@@ -45,7 +45,7 @@ Public copy must say **Go2Busan editorial research shortlist**. Do not name a re
 - Do not publish price/hours from snapshots as venue-confirmed.
 
 ### 6) Culture/event window — Dec 6–13, 2026
-Ten candidate items are recorded in `culture-window-wave13-2026-12-06-13.csv`. Publication-ready subset must be rechecked at publish time.
+Ten original candidate items are recorded in `culture-window-wave13-2026-12-06-13.csv`; the Wave14 recheck addendum adds BICBF and Busan Bridge Marathon (12 rows total). Publication-ready subset must be rechecked at publish time.
 
 **Higher-confidence official-source candidates:**
 - **The Gardens of Joseon:** Busan Museum Special Exhibition Hall through Dec 13; free, closed Mondays, English audio guide. Official Busan City source.
