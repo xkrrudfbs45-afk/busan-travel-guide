@@ -1975,6 +1975,23 @@
       "reply_container_created_at": "2026-11-29T11:00:44.902Z",
       "reply_id": "18066701735530831",
       "reply_error": null
+    },
+    "d25-tw-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-11-29T12:00:43.798Z",
+      "creation_id": "18080307683504979",
+      "container_created_at": "2026-11-29T12:00:43.798Z",
+      "thread_id": "18150407248602246",
+      "permalink": "https://www.threads.com/@go2busan.tw/post/DgUx99JoFyR",
+      "published_at": "2026-11-29T12:00:43.798Z",
+      "last_error": null,
+      "reply_attempts": 1,
+      "reply_status": "done",
+      "reply_creation_id": "18080308160504979",
+      "reply_container_created_at": "2026-11-29T12:00:43.798Z",
+      "reply_id": "17981772264158732",
+      "reply_error": null
     }
   }
 }
