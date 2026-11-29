@@ -65,3 +65,29 @@ See `culture-window-wave17-2026-12-06-13-2026-11-29.csv`.
 
 ### SEO metadata update
 The existing weekly-page title, description, OG/Twitter description and Article JSON-LD description now mention K-Pet Fair in EN/JA/zh-TW. Canonical and hreflang remain unchanged.
+
+
+## Conditional food article copy (HOLD until venue and photo checks)
+
+### zh-TW
+**SEO title:** 釜山Bib Gourmand美食研究清單｜7家候選店  
+**Meta:** 以2026 MICHELIN Guide Busan Bib Gourmand名單為研究起點，整理7家候選。分店、營業、菜單價格與照片權利仍在核查；不是排名或親訪推薦。
+
+**Draft:**  
+這份釜山美食研究清單以2026 MICHELIN Guide Busan Bib Gourmand名單為起點，整理七家候選店：Jeongjitgan、Anmok、100.1 Pyeongnaeng、Pyeongyangjip、Haemok、Nagahama Mangetsu與Shunsai Kubo。名單只作為後續查核的研究線索；各店分店、當日營業、菜單與價格仍需確認，照片使用權也尚未取得。本頁不是排名、親訪推薦或新聞社背書。
+
+### EN
+**SEO title:** Busan Bib Gourmand Research List: 7 Restaurant Leads (2026)  
+**Meta:** Seven research leads from the 2026 Michelin Busan Bib Gourmand list. Branch details, current operation, menu prices and photo rights remain under checking—not a ranking or firsthand review.
+
+**Draft:**  
+This Busan food research shortlist starts with the 2026 MICHELIN Guide Bib Gourmand selection and identifies seven leads: Jeongjitgan, Anmok, 100.1 Pyeongnaeng, Pyeongyangjip, Haemok, Nagahama Mangetsu and Shunsai Kubo. These names are research leads, not confirmed recommendations. Check the exact branch, current operation, menu and prices before visiting; photo-use rights are still unresolved. This is independent Go2Busan research, not a ranking, firsthand review or newspaper endorsement.
+
+### JA
+**SEO title:** 釜山Bib Gourmand調査候補7店｜2026年版  
+**Meta:** 2026年MICHELIN Guide Busan Bib Gourmandを調査起点に7店を整理。店舗、営業、価格、写真利用権は確認中。ランキングや訪問記ではありません。
+
+**Draft:**  
+2026年のMICHELIN Guide Busan Bib Gourmandを調査の出発点に、Jeongjitgan、Anmok、100.1 Pyeongnaeng、Pyeongyangjip、Haemok、Nagahama Mangetsu、Shunsai Kuboの7店を候補として整理しました。現時点では研究候補であり、推薦ではありません。店舗、営業、メニュー価格を確認し、写真利用権も取得する必要があります。Go2Busan独自の調査で、ランキング、訪問記、新聞社の推薦ではありません。
+
+**Internal links (after branch/name verification):** reuse existing localized /guides/busan-local-food-picks/, /guides/local-food-by-neighborhood/, /guides/busan-map/, and neighborhood pages for verified areas only. No new URL.
