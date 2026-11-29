@@ -1,3 +1,10 @@
+## 2026-11-29 KST — Site fixes 1–4 (Claude, owner-requested)
+
+- Affiliate CTAs on high-search pages that had none: zh-TW Bukangi shark (Visit Busan Pass), zh-TW cash/card payment (eSIM), EN 1001 bus alternatives (day tour). Data-only in `content/affiliate/*-cta.json`.
+- Removed the per-page `related-guides.js` / `mobile-article-toc.js` includes from PRs #721/#724 on 7 pages: the build already adds a TOC (`guide-toc`) and "Keep exploring" to every guide, so they duplicated it, and `related-guides.js` had a regex syntax error (never ran). Asset files left unused; delete later.
+- Contextual "related" links to under-linked zh-TW/JA pages (shark, parking, Catchtable, suyuk baekban, jjimjilbang, family, local traits) from 7 hub/high-traffic pages.
+- Trimmed over-long title/meta on EN drone show, Danubi train and taxi guides.
+
 ## 2026-11-29 13:35 KST — Food/Culture Wave16 and Growth Ops repair (ChatGPT)
 
 - Verified main SHA: `420d1c56eb191a39e3fe93c708d01627da50d050` (PR #747 merge). PRs #743–#747 are observed merged in the current main history.
