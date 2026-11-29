@@ -1,3 +1,11 @@
+## 2026-11-29 13:35 KST — Food/Culture Wave16 and Growth Ops repair (ChatGPT)
+
+- Verified main SHA: `420d1c56eb191a39e3fe93c708d01627da50d050` (PR #747 merge). PRs #743–#747 are observed merged in the current main history.
+- Draft PR #749: `fix-growth-ops-scan-step-20261129`; corrects the confirmed `run:` indentation under the Growth scan step. Exact-head checks are in progress; issue #748 remains open pending CI.
+- Draft PR #750: `food-culture-wave16-2026-11-29`; candidates 75–84 from the 2026 Taste of Busan guidebook (all HOLD) and localized weekly-page additions for the Dec 11–13 Handmade Fair WINTER and BIWS Expo.
+- BIAF (Dec 3–6) and the 52nd Busan Art Exhibition remain HOLD pending primary-source/ticket verification. The original ~43-item list remains unrecovered; the 44-row reconstruction, 37-card page, 12 incorporated additions and candidates 41–84 are kept distinct.
+- Reused existing verified BEXCO venue photo (M.M.Minderhoud, CC BY-SA 3.0); no restaurant photos. No merge, production deploy, SNS posting/scheduling, analytics or ticket purchases. Live site/deployed SHA and 360/390/1280 browser QA remain unverified.
+
 ## 2026-11-27 23:30 KST — Food wording, neighborhood picks, December drone programme (Claude, owner-requested)
 
 - PR #729: zh-TW food-picks title/H1/meta use 道地美食 / 在地人常去 instead of 真・在地美食 (native-phrasing review).
