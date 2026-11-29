@@ -1,3 +1,8 @@
+## 2026-11-29 KST — next contributor (Claude fixes 1–4)
+
+- Do not re-add `assets/js/related-guides.js` or `mobile-article-toc.js` to pages; `scripts/enhance-public-ux.mjs` already injects TOC + related guides at build. The four unused asset files can be deleted.
+- New CTA ids: cta-bukangi-pass, cta-payment-esim (zh-TW), cta-1001-daytour (EN). Compare affiliate_cta_view/click after ~2 weeks.
+
 ## 2026-11-29 13:35 KST — next contributor
 
 - Review Draft PR #749: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/749. The `run:` block was confirmed nested under the `env:` mapping in `.github/workflows/growth-ops.yml`; the draft fixes the indentation. Recheck exact-head CI and issue #748 before considering it resolved. Do not merge or deploy without owner approval.

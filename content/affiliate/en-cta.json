@@ -87,6 +87,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/airport-transfers/service/pus-gimhae-international-airport/",
       "button": "Check Gimhae airport transfer options ↗"
+    },
+    {
+      "path": "guides/busan-1001-bus-crowded-alternatives/index.html",
+      "before": "<h2 id=\"official-sources\">",
+      "id": "cta-1001-daytour",
+      "product": "tour",
+      "kicker": "DAY TOUR · EAST COAST",
+      "title": "Would you rather skip the crowded buses for one day?",
+      "body": "If your main goal is the east-coast sights and the bus queues are wearing you down, a guided Busan day tour handles the transport between stops. It visits a fixed set of places on a set schedule, so it is not a replacement for a flexible day by bus. Check the itinerary, meeting point, language and cancellation terms before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/3298-east-coast-cultural-day-tour-busan/",
+      "button": "See the Busan day tour on Klook ↗"
     }
   ]
 }
