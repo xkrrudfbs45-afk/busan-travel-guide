@@ -3277,16 +3277,14 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-11-29T11:00:00.000Z",
-      "text": "海雲台光祭りへは、地下鉄2号線・海雲台駅の3番か5番出口から九南路を歩いて海辺へ向かうのが分かりやすいルートです。点灯は23:00までですが、帰りの終電時刻は自分の行き先に合わせて先に確認を。",
+      "text": "海雲台光祭りへは、地下鉄2号線・海雲台駅の5番出口から九南路を歩いて海辺へ向かうのが分かりやすいルートです。点灯は23:00までですが、帰りの終電時刻は自分の行き先に合わせて先に確認を。",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Official Visit Busan access guide and Busan City festival listing, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Exit 5-only access wording and 18:00–23:00 lighting hours checked against official Visit Busan and Busan City listings."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
@@ -3315,16 +3313,14 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-11-29T13:00:00.000Z",
-      "text": "Heading to the Haeundae Light Festival? Take Metro Line 2 to Haeundae Station, use Exit 3 or 5, and walk down Gunam-ro to the beach. Lights stay on until 11 p.m., but check the last train to your own stop before you set out.",
+      "text": "Heading to the Haeundae Light Festival? Take Metro Line 2 to Haeundae Station, use Exit 5, and walk down Gunam-ro to the beach. Lights stay on until 11 p.m., but check the last train to your own stop before you set out.",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Official Visit Busan access guide and Busan City festival listing, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Exit 5-only access wording and 18:00–23:00 lighting hours checked against official Visit Busan and Busan City listings."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
@@ -3530,14 +3526,12 @@
       "publish_at_utc": "2026-12-01T13:00:00.000Z",
       "text": "Before you finalize your Busan itinerary, check for days with too much travel. Group nearby stops, add meal breaks, and leave a buffer. The best plan is one you can actually enjoy.",
       "verification": {
-        "status": "needs_check",
+        "status": "evergreen",
         "issues": [],
-        "flags": [
-          "superlative / unverifiable claim"
-        ],
-        "verified_by": "Tak (chat approval 2026-11-05)",
-        "verified_at": "2026-11-05T12:40:00.000Z",
-        "note": "'the best' is used as a subjective travel reflection, not a factual ranking of a business; owner accepted the wording as-is"
+        "flags": [],
+        "verified_by": null,
+        "verified_at": null,
+        "note": "Subjective itinerary-planning reflection, not an objective ranking. Owner-approved wording on 2026-11-05; evergreen classification proposed."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-05)",
@@ -3608,14 +3602,12 @@
       "publish_at_utc": "2026-12-02T11:00:00.000Z",
       "text": "この冬の釜山・光のイベント：西面光祭り（〜2/14）、民楽ルーチェフェスタ（〜1/10、18:00〜23:30、無料）、海雲台光祭り（〜1/10、18:00〜23:00、無料）。光復路のツリー点灯は12月4日からの予定です。エリアごとに一晩ずつ回るのがおすすめ。",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Busan City and Visit Busan official event listings, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Winter-light dates/hours checked: Seomyeon (Oct 29–Feb 14, 18:00–24:00); Millak (Nov 14–Jan 10, 18:00–23:30, free); Haeundae (Nov 28–Jan 10, 18:00–23:00, free); Gwangbok-ro (Dec 4–Jan 31, 17:30–22:30). Official sources: https://www.busan.go.kr/eng/bsevents/1762644 ; https://www.busan.go.kr/eng/bsevents/1762643 ; https://www.busan.go.kr/eng/bsevents/1762645 ; https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204019000000"
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
@@ -3646,14 +3638,12 @@
       "publish_at_utc": "2026-12-02T13:00:00.000Z",
       "text": "Busan's winter lights this season: Seomyeon Light Festival (to Feb 14), Millak Luce Festa (to Jan 10, 6–11:30 p.m., free), Haeundae Light Festival (to Jan 10, 6–11 p.m., free). Gwangbok-ro's tree lighting is planned from Dec 4. Pick one area per evening.",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Busan City and Visit Busan official event listings, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Winter-light dates/hours checked: Seomyeon (Oct 29–Feb 14, 18:00–24:00); Millak (Nov 14–Jan 10, 18:00–23:30, free); Haeundae (Nov 28–Jan 10, 18:00–23:00, free); Gwangbok-ro (Dec 4–Jan 31, 17:30–22:30). Official sources: https://www.busan.go.kr/eng/bsevents/1762644 ; https://www.busan.go.kr/eng/bsevents/1762643 ; https://www.busan.go.kr/eng/bsevents/1762645 ; https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204019000000"
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
@@ -5369,16 +5359,14 @@
       "local_time": "20:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-11-29T12:00:00.000Z",
-      "text": "去海雲台燈光節，最簡單的走法是搭地鐵 2 號線到海雲台站，從 3 號或 5 號出口沿九南路走到海邊。燈光亮到 23:00，但回程請先查好自己目的地的末班車時間。",
+      "text": "去海雲台燈光節，最簡單的走法是搭地鐵 2 號線到海雲台站，從 5 號出口沿九南路走到海邊。燈光亮到 23:00，但回程請先查好自己目的地的末班車時間。",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Official Visit Busan access guide and Busan City festival listing, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Exit 5-only access wording and 18:00–23:00 lighting hours checked against official Visit Busan and Busan City listings."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
@@ -5534,14 +5522,12 @@
       "publish_at_utc": "2026-12-02T12:00:00.000Z",
       "text": "今年冬天釜山的燈光活動：西面燈光節（～2/14）、民樂 Luce Festa（～1/10，18:00–23:30，免費）、海雲台燈光節（～1/10，18:00–23:00，免費）。光復路聖誕樹點燈預計 12/4 開始。建議一個區域安排一個晚上。",
       "verification": {
-        "status": "needs_check",
+        "status": "verified",
         "issues": [],
-        "flags": [
-          "dated facts: event dates/hours"
-        ],
-        "verified_by": "Claude (checked against go2busan winter-lights page sources: Busan City event listings, YES24 notice, Jung-gu re-notice, Busan City drone schedule), 2026-11-23",
-        "verified_at": "2026-11-23T14:30:00.000Z",
-        "note": "No prices. Dates/hours copied from the live winter-lights guide, which cites the official notices."
+        "flags": [],
+        "verified_by": "Busan City and Visit Busan official event listings, checked 2026-11-29",
+        "verified_at": "2026-11-28T23:29:38.000Z",
+        "note": "Winter-light dates/hours checked: Seomyeon (Oct 29–Feb 14, 18:00–24:00); Millak (Nov 14–Jan 10, 18:00–23:30, free); Haeundae (Nov 28–Jan 10, 18:00–23:00, free); Gwangbok-ro (Dec 4–Jan 31, 17:30–22:30). Official sources: https://www.busan.go.kr/eng/bsevents/1762644 ; https://www.busan.go.kr/eng/bsevents/1762643 ; https://www.busan.go.kr/eng/bsevents/1762645 ; https://visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204019000000"
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-23; seasonal winter-lights set)",
