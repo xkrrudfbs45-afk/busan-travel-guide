@@ -133,3 +133,7 @@ The supplemental CSV records 8 items. Existing weekly culture guide corrections 
 - Photo licenses and direct venue confirmation remain the publication gate for all ten food candidates.
 - City Hall Art Exhibition details remain HOLD until the primary notice is retrieved.
 - PR is Draft only; merge/deployment/external posting require owner approval.
+
+
+## Full source-list inventory
+The complete 20-row city citizen-nominated list and selection/overlap notes are recorded separately in `busan-city-citizen-nominated-gukbap-20-2026-11-29.csv`. The current 37-card page overlap is flagged for Sikbok; the Yeongjin main branch is kept distinct from the existing Nam-gu Office branch.
