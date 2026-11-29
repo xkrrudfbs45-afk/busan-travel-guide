@@ -1,3 +1,10 @@
+## 2026-11-29 13:35 KST — next contributor
+
+- Review Draft PR #749: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/749. The `run:` block was confirmed nested under the `env:` mapping in `.github/workflows/growth-ops.yml`; the draft fixes the indentation. Recheck exact-head CI and issue #748 before considering it resolved. Do not merge or deploy without owner approval.
+- Review Draft PR #750: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/750. It adds candidates 75–84 (all HOLD) and updates the existing weekly EN/JA/zh-TW page with two primary-source confirmed BEXCO events. BIAF and the City Hall art exhibition remain HOLD.
+- Original ~43 food list remains unrecovered. Do not conflate the 44-row reconstruction, existing 37 cards, 12 incorporated additions, candidates 41–74 or candidates 75–84. Venue-confirmation and commercial photo rights are publication gates.
+- Main SHA verified at this pass: `420d1c56eb191a39e3fe93c708d01627da50d050`. No merge, production deploy, SNS post/schedule change, GA4/GSC, affiliate or purchase. Live browser QA and deployed SHA remain unverified.
+
 ## 2026-11-27 23:30 KST — next contributor
 
 - Next food additions: start from the "Next candidates" list in `RESEARCH-NEWSPAPER-FOOD-ARCHIVE-2026-11-27.md`; verify current status first. Add to existing pages only (#613).
