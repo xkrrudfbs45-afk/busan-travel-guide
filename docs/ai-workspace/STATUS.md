@@ -333,7 +333,7 @@ _Last checked: 2026-11-18 13:50 KST_
 
 - Draft branch `food-culture-wave18-20261130`: food candidates 102–111 from Busan's 2026 citizen-nominated pork-soup list (research-only; no public food cards). Candidate 106 (Sikbok) is refresh-only because it already exists on the 37-card page; candidate 108 is a different Yeongjin branch from the existing Nam-gu-cheong card.
 - Original ~43 list remains unrecovered; 44-row tracker reconstruction, 37-card page, 12 incorporated additions and candidates 102–111 remain distinct. No journalist personal-visit or newspaper-endorsement wording.
-- Culture research for Dec 7–14: 20-row verification CSV. 52nd Busan Art Exhibition (Invited Artists) and 22nd International Comprehensive Art Exhibition remain HOLD pending direct organizer/venue confirmation.
+- Culture research for Dec 7–14: 22-row verification CSV. 52nd Busan Art Exhibition (Invited Artists) and 22nd International Comprehensive Art Exhibition remain HOLD pending direct organizer/venue confirmation.
 - Draft updates to EN/JA/zh-TW `this-week-in-busan`: window through Dec 14; Dec 11 Busan MoCA reopening and Little Singers of Paris; Dec 13 final day of The Gardens of Joseon; Monday Dec 14 closure note. No new URL.
 - No restaurant photos or event posters reused; photo rights remain unverified. Draft PR only; no merge, production deployment, external posting, ticket purchase, bookings, analytics or affiliate/account changes.
 - PR #752 (Wave17) is now merged; exact-head run #2770 passed. Its merged status and CI result were checked in this pass.
