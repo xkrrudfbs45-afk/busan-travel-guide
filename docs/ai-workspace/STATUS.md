@@ -311,3 +311,12 @@ _Last checked: 2026-11-18 13:50 KST_
 - Proposed initial scope: mainland access test, localized zh-CN homepage and 5–8 high-intent guides, Baidu platform readiness, Xiaohongshu draft calendar.
 - Mainland-specific live network tests, Baidu account verification, sitemap submission and social account access have not been performed. Do not claim indexation or social reach.
 - No hosting migration, ICP filing, DNS change, paid service activation, account creation or publication is authorized.
+
+## 2026-11-29 21:39 KST — Wave17 K-Pet and food/culture research
+
+- Verified main SHA: `d65a4cfb2215590241c82e7a2d9d861e958f1d7b`; PR #750 (Wave16) and PR #751 (airport bus route correction) are merged on current main.
+- Draft PR #752: `food-culture-wave17-kpet-20261129`; adds K-Pet Fair Busan Season 2 (Dec 11–13) to EN/JA/zh-TW weekly pages and Wave17 research files (food candidates 95–101, culture verification supplement, report).
+- Food candidates 95–101 are Michelin Bib Gourmand discovery leads only; all HOLD. Exact branch, current operation, menu/prices/hours, photo licensing and dedup against the reconstructed 44-row tracker remain unresolved. Original ~43 list remains unrecovered; 37 cards and 12 incorporated additions remain separate.
+- 52nd Busan Art Exhibition (Invited Artists) is still HOLD: secondary/official-portal attributed listings corroborate dates, venue, free entry and hours, but the direct portal page could not be retrieved in this run.
+- K-Pet schedule confirmed on organizer page; detailed entry and registration conditions from the registration partner. Foreign registration, overseas payment/ID support remain unconfirmed.
+- No restaurant images, merge, production deployment, SNS posting/scheduling, bookings, ticket purchase, analytics or affiliate changes. PR #752 exact-head CI, browser QA (360/390/1280), custom-domain response and live deployed SHA are not verified.
