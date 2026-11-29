@@ -1,11 +1,3 @@
-## 2026-11-30 KST — Food Archive Wave19 (ChatGPT, Draft PR)
-
-- Draft research batch: candidates 112–121 from the 2025 Busan Taste of Busan guidebook's Busanjin-gu section; all HOLD pending direct venue confirmation and commercial photo rights.
-- Restored 41 names from a prior-context snapshot in a separate CSV with two unresolved slots; this is not the exact original ~43 list and is not the 44-row reconstructed tracker.
-- Candidate 119 (Yasumaru Ninniku) has unresolved identity/address/phone mismatch against current Yasumaru Shokudo listings; Candidate 112 (RAN A HAN) also has address conflict. Do not merge these records.
-- Added candidate CSV, archive-reconstruction CSV, Wave19 report and image-rights brief. No public-page edit, image, SNS, booking, purchase, merge or deployment.
-- Current culture window Dec 7–14 remains in Draft PR #766; exact-head Technical SEO audit 46286133047 passed. Preliminary Dec 14–21 items (Dec 19 drone theme; Christmas Village daily from Dec 21) are research-only, not added to the current weekly page.
-
 ## 2026-11-29 KST — Site fixes 1–4 (Claude, owner-requested)
 
 - Affiliate CTAs on high-search pages that had none: zh-TW Bukangi shark (Visit Busan Pass), zh-TW cash/card payment (eSIM), EN 1001 bus alternatives (day tour). Data-only in `content/affiliate/*-cta.json`.
