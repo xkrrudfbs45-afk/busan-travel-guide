@@ -61,7 +61,7 @@ jobs:
         id: scan
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-                  run: |
+        run: |
           node scripts/growth/scan.mjs --public public --out growth-report
           cat growth-report/report.md >> "$GITHUB_STEP_SUMMARY"
           echo "priorities=$(node -e 'console.log(require("./growth-report/report.json").priorities.length)')" >> "$GITHUB_OUTPUT"
