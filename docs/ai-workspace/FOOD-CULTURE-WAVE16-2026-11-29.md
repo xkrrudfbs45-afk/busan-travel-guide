@@ -22,7 +22,7 @@ Busan City’s 2026 Taste of Busan guidebook covers 146 eateries. The city says 
 75 Dongnae Halmae Pajeon; 76 Baejongwan Dongrae Samgyetang; 77 Jogwangsim Folk Sundae; 78 Busan Yak Kong Milmyeon Igidae Main; 79 Chowon Bokguk Daeyeon Main; 80 Tambok Main; 81 611WoodFire; 82 Godeung-eo Daji Yeonsan Main; 83 Bommil Bindaetteok; 84 Shinbalwon. No ranking implied.
 
 ### 4) Address/menu/price/hours snapshots
-CSV records address, phone, current-listing hours and menu-price snapshots where available. Price/hours conflicts are explicitly retained. These are secondary-listing snapshots, not venue-confirmed facts. All candidates are HOLD.
+CSV records address, phone, hours and menu-price snapshots where available. Seven candidates (75, 77, 79–82 and 84) now have matching Visit Busan official listing pages; three (76, 78 and 83) remain secondary-only. Candidate 77's address was corrected to the official listing. Price/hour conflicts are retained rather than averaged. Official tourism listings still do not substitute for direct venue confirmation. All candidates remain HOLD.
 
 ### 5) Publication gate
 - Confirm exact branch, current operation, menu/price and hours directly with the venue or official listing.
@@ -90,6 +90,7 @@ The existing weekly page already covers Haeundae/Millak/Seomyeon lights, Christm
 ## Sources
 
 ### Food
+- Visit Busan official listings: Dongnae Halmae Pajeon (75), Jogwangsim (77), Chowon Bokguk (79), Tambok (80), 611WoodFire (81), Godeung-eo Daji (82), Shinbalwon (84): https://www.visitbusan.net/ (exact listing URLs in CSV)
 - Busan City, Taste of Busan 2026 (146 eateries, 4 languages): https://www.busan.go.kr/eng/bsnews01/1727489 and https://www.busan.go.kr/busaninseoul/deptpart02/1727042
 - District-list discovery article: https://issuefeed.dcinside.com/content/2210559
 - Dongnae Halmae Pajeon: https://festival.ttpk.co.kr/places/2565287; https://placenote.kr/busan/dongnae-gu/restaurants/dongraehalmaepajeon-2565287
