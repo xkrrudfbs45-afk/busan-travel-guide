@@ -299,6 +299,29 @@
       "button": "在 Klook 查看松島海上纜車 ↗",
       "dest": "https://www.klook.com/zh-TW/activity/29068-busan-air-cruise-cable-car-ticket/",
       "aff_adid": "1546323"
+    },
+    {
+      "path": "zh-tw/guides/bukangi-busan-north-port-shark/index.html",
+      "before": "<h2 id=\"sources\">",
+      "id": "cta-bukangi-pass",
+      "kicker": "景點通票・順路規劃",
+      "title": "看完北港，當天還想多跑幾個景點嗎？",
+      "body": "北港離釜山站不遠，很多人會順路安排其他景點。釜山通行證（Visit Busan Pass）是可用於多個釜山景點的通票；合不合算取決於你實際會去哪些地方，購買前請核對適用設施、有效期限與使用規定。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/",
+      "button": "在 Klook 查看釜山通行證 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-cash-card-payment-guide/index.html",
+      "before": "<h2>出門前快速確認</h2>",
+      "id": "cta-payment-esim",
+      "product": "esim",
+      "kicker": "出發前・手機上網",
+      "title": "行動支付和地圖都需要網路",
+      "body": "在韓國用手機查匯率、地圖或行動支付時，需要穩定的行動數據。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期確認流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
     }
   ]
 }
