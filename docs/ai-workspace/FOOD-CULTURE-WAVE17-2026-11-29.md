@@ -45,3 +45,23 @@ See `culture-window-wave17-2026-12-06-13-2026-11-29.csv`.
 - K-Pet: organizer schedule verified; detailed ticket terms are from the registration partner. Overseas/foreign-language support unconfirmed.
 - The three weekly pages updated in this branch; visual QA at 360/390/1280 and live deploy check not done.
 - No merge, deployment or external posting.
+
+
+## Image brief and SNS summary
+
+### K-Pet Fair image brief
+- Preferred: event-organizer poster only after checking its permitted use; no poster or event photo is included in this PR.
+- Fallback: commissioned/cleared editorial illustration of pet accessories and a dog/cat in a carrier near an abstract exhibition hall; avoid claiming it depicts the actual 2026 show, exhibitor lineup or products.
+- Keep the existing BEXCO Commons venue photo captioned as a venue image, not a photo of any event.
+
+### Conditional food-image brief
+- No restaurant photos until branch/identity checks and commercial photo-license/attribution are cleared.
+- Use neutral dish-category illustration (soup bowl, cold noodles, dumplings, eel bowl, ramen) without restaurant logos or misleading location imagery.
+
+### SNS snippets (not posted)
+- **zh-TW:** 「12/11–13 釜山BEXCO有手作博覽會與K-Pet Fair。K-Pet可在12/10前免費預登記，現場票10,000韓元/日；海外登記與付款條件仍待確認，先看官方規則。」
+- **EN:** “BEXCO’s Dec 11–13 weekend includes the Handmade Fair and K-Pet Fair Busan Season 2. K-Pet offers free advance registration through Dec 10; on-site entry is ₩10,000/day. Overseas registration/payment support is unconfirmed—check the entry rules.”
+- **JA:** 「12/11〜13のBEXCOではハンドメイドフェアとK-Pet Fair Busan Season 2。K-Petは12/10まで無料事前登録、当日券は1日10,000ウォン。海外登録・決済対応は未確認のため、規則を確認してください。」
+
+### SEO metadata update
+The existing weekly-page title, description, OG/Twitter description and Article JSON-LD description now mention K-Pet Fair in EN/JA/zh-TW. Canonical and hreflang remain unchanged.
