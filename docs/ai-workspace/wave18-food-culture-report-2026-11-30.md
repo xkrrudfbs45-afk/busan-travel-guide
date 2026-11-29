@@ -43,7 +43,7 @@ All copy remains conditional. No restaurant page/card is added or updated in thi
 - Culture page uses existing licensed/general venue imagery only; no event poster or AI-generated venue photograph is added.
 
 ### 6. Culture window: 7–14 December
-- Culture verification CSV contains 20 rows, including recurring light displays, Christmas Village, BEXCO fairs, concerts, exhibitions and Monday closure checks.
+- Culture verification CSV contains 22 rows, including recurring light displays, Christmas Village, BEXCO fairs, concerts, exhibitions and Monday closure checks.
 - Primary-source confirmed public items are distinguished from HOLD entries.
 - 52nd Busan Art Exhibition (Invited Artists) and 22nd International Comprehensive Art Exhibition remain HOLD because a direct organizer/venue page was not confirmed in this check.
 
