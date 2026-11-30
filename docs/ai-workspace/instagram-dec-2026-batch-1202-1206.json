@@ -1,707 +1,692 @@
 [
   {
-    "id": "ig-dec20-1202-us",
+    "id": "ig-dec-2026-02-us",
     "account": "US",
     "lang": "en",
     "publish_at_utc": "2026-12-02T17:00:00.000Z",
-    "topic": "gwangalli-drone-show",
+    "topic": "Gwangalli Drone Show",
     "guide_url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/",
     "cards": [
       {
         "cat": "LOCAL GUIDE",
-        "title": "Watch Gwangalli Drone Show",
-        "body": "Enjoy the drone show from a comfortable spot along the waterfront."
+        "title": "DECEMBER SHOWS",
+        "body": "Every Saturday in December"
       },
       {
-        "cat": "DISCOVER",
-        "title": "Choose Your Viewing Spot",
-        "body": "Choose a viewing area that fits your arrival and departure plan."
+        "cat": "DETAILS",
+        "title": "DEC 5",
+        "body": "Secrets of the Deep"
       },
       {
         "cat": "PLANNING",
-        "title": "Check Seasonal Show Times",
-        "body": "Winter schedules may differ; check the linked guide before going."
+        "title": "SHOW LENGTH",
+        "body": "About 12 minutes"
       },
       {
         "cat": "TRAVEL TIP",
-        "title": "Prepare For Coastal Wind",
-        "body": "Coastal wind can make evenings feel colder."
+        "title": "VIEWING",
+        "body": "Gwangalli Beach"
       },
       {
-        "cat": "LOCAL CONTEXT",
-        "title": "Plan Your Return",
-        "body": "Plan your route home before the show.",
-        "cta": "Save · Full guide in profile"
+        "cat": "FINAL TIP",
+        "title": "PLAN AHEAD",
+        "body": "Weather can affect the show Check official updates for weather or operational changes before publishing."
       }
     ],
-    "caption": "Enjoy the drone show from a comfortable spot along the waterfront. Choose a viewing area that fits your arrival and departure plan.\nFull guide: https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/\nSource: Go2Busan guide (page 기준).\nIllustration: AI-generated.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).\nAI-generated illustrations.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Wide night sea at Gwangalli with a coordinated drone formation glowing above the water. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: A waterfront viewing crowd shown only as distant silhouettes, no faces. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Abstract laser beams over dark waves and a winter coastline. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Coastal cafe window framing a distant drone display. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Winter seaside scene with wind-swept waves and glowing drones. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "Check official updates for weather or operational changes before publishing."
     ]
   },
   {
-    "id": "ig-dec20-1202-jp",
+    "id": "ig-dec-2026-02-jp",
     "account": "JP",
     "lang": "ja",
     "publish_at_utc": "2026-12-02T03:00:00.000Z",
-    "topic": "gwangalli-drone-show",
+    "topic": "Gwangalli Drone Show",
     "guide_url": "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/",
     "cards": [
       {
-        "cat": "旅ガイド",
-        "title": "広安里ドローン",
-        "body": "海辺で無理のない場所から観覧しよう。"
+        "cat": "LOCAL GUIDE",
+        "title": "12月公演",
+        "body": "毎週土曜 19時・21時"
       },
       {
-        "cat": "発見",
-        "title": "観覧場所を選ぶ",
-        "body": "到着と帰路を考えて場所を選ぶ。"
+        "cat": "DETAILS",
+        "title": "12月5日",
+        "body": "Secrets of the Deep"
       },
       {
-        "cat": "計画",
-        "title": "季節時間を確認",
-        "body": "季節によって時間が異なるためガイドで確認。"
+        "cat": "PLANNING",
+        "title": "所要時間",
+        "body": "通常 約12分"
       },
       {
-        "cat": "旅のヒント",
-        "title": "海風に備える",
-        "body": "海風で寒く感じることも。"
+        "cat": "TRAVEL TIP",
+        "title": "観覧場所",
+        "body": "広安里海水浴場"
       },
       {
-        "cat": "現地目線",
-        "title": "帰り道も計画",
-        "body": "帰りの交通も先に考えよう。",
-        "cta": "保存 · 詳細ガイドはプロフィールへ"
+        "cat": "FINAL TIP",
+        "title": "当日の確認",
+        "body": "天候等で変更あり 天候や運営状況の変更は最新の公式案内で確認。"
       }
     ],
-    "caption": "海辺で無理のない場所から観覧しよう。 到着と帰路を考えて場所を選ぶ。\nガイド：https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/\nSource: Go2Busan guide (page 기준).\nイラスト：AI生成\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。\nAI生成イラスト。\n#釜山旅行 #韓国旅行 #旅ガイド #旅行情報 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Wide night sea at Gwangalli with a coordinated drone formation glowing above the water. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: A waterfront viewing crowd shown only as distant silhouettes, no faces. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Abstract laser beams over dark waves and a winter coastline. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Coastal cafe window framing a distant drone display. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Winter seaside scene with wind-swept waves and glowing drones. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "天候や運営状況の変更は最新の公式案内で確認。"
     ]
   },
   {
-    "id": "ig-dec20-1202-tw",
+    "id": "ig-dec-2026-02-tw",
     "account": "TW",
     "lang": "zh-TW",
     "publish_at_utc": "2026-12-02T04:00:00.000Z",
-    "topic": "gwangalli-drone-show",
+    "topic": "Gwangalli Drone Show",
     "guide_url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/",
     "cards": [
       {
-        "cat": "在地指南",
-        "title": "廣安里無人機秀",
-        "body": "在海岸選擇舒適的位置欣賞演出。"
+        "cat": "LOCAL GUIDE",
+        "title": "12月演出",
+        "body": "每週六 19:00、21:00"
       },
       {
-        "cat": "探索",
-        "title": "選擇觀賞位置",
-        "body": "依抵達與離開安排選擇觀賞區域。"
+        "cat": "DETAILS",
+        "title": "12月5日",
+        "body": "Secrets of the Deep"
       },
       {
-        "cat": "行程規劃",
-        "title": "確認季節場次",
-        "body": "季節場次可能不同，出發前查看指南。"
+        "cat": "PLANNING",
+        "title": "演出時間",
+        "body": "一般約12分鐘"
       },
       {
-        "cat": "旅行提醒",
-        "title": "準備應對海風",
-        "body": "海風可能讓夜晚更冷。"
+        "cat": "TRAVEL TIP",
+        "title": "觀賞位置",
+        "body": "廣安里海水浴場"
       },
       {
-        "cat": "在地視角",
-        "title": "提前規劃回程",
-        "body": "提前規劃散場後的交通。",
-        "cta": "收藏 · 完整指南見個人檔案"
+        "cat": "FINAL TIP",
+        "title": "出發前",
+        "body": "可能因天候等變更 出發前確認天候或營運變更的官方公告。"
       }
     ],
-    "caption": "在海岸選擇舒適的位置欣賞演出。 依抵達與離開安排選擇觀賞區域。\n完整指南：https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/\nSource: Go2Busan guide (page 기준).\n插畫：AI 生成 · Go2Busan\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。\nAI生成插畫。\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about gwangalli drone show in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Wide night sea at Gwangalli with a coordinated drone formation glowing above the water. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: A waterfront viewing crowd shown only as distant silhouettes, no faces. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Abstract laser beams over dark waves and a winter coastline. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Coastal cafe window framing a distant drone display. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Winter seaside scene with wind-swept waves and glowing drones. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "出發前確認天候或營運變更的官方公告。"
     ]
   },
   {
-    "id": "ig-dec20-1203-us",
+    "id": "ig-dec-2026-03-us",
     "account": "US",
     "lang": "en",
     "publish_at_utc": "2026-12-03T17:00:00.000Z",
-    "topic": "busan-winter-lights-christmas-2026",
-    "guide_url": "https://go2busan.com/guides/busan-winter-lights-christmas-2026/",
-    "cards": [
-      {
-        "cat": "LOCAL GUIDE",
-        "title": "Busan Winter Lights",
-        "body": "Discover winter lights and festive scenes around Busan."
-      },
-      {
-        "cat": "DISCOVER",
-        "title": "Explore Seasonal Light Displays",
-        "body": "Enjoy public displays while respecting other visitors."
-      },
-      {
-        "cat": "PLANNING",
-        "title": "Enjoy Festive Night Walks",
-        "body": "Make a relaxed evening walk part of your winter itinerary."
-      },
-      {
-        "cat": "TRAVEL TIP",
-        "title": "Check Event Updates",
-        "body": "Confirm event dates and hours through the guide."
-      },
-      {
-        "cat": "LOCAL CONTEXT",
-        "title": "Plan A Cozy Evening",
-        "body": "Dress warmly and plan transport.",
-        "cta": "Save · Full guide in profile"
-      }
-    ],
-    "caption": "Discover winter lights and festive scenes around Busan. Enjoy public displays while respecting other visitors.\nFull guide: https://go2busan.com/guides/busan-winter-lights-christmas-2026/\nSource: Go2Busan guide (page 기준).\nIllustration: AI-generated.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1203-jp",
-    "account": "JP",
-    "lang": "ja",
-    "publish_at_utc": "2026-12-03T03:00:00.000Z",
-    "topic": "busan-winter-lights-christmas-2026",
-    "guide_url": "https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/",
-    "cards": [
-      {
-        "cat": "旅ガイド",
-        "title": "釜山冬の灯り",
-        "body": "釜山の冬の灯りを楽しもう。"
-      },
-      {
-        "cat": "発見",
-        "title": "冬のライトを楽しむ",
-        "body": "周囲に配慮して公共の展示を楽しむ。"
-      },
-      {
-        "cat": "計画",
-        "title": "夜の散歩",
-        "body": "冬の夜散歩を旅程に取り入れて。"
-      },
-      {
-        "cat": "旅のヒント",
-        "title": "開催情報を確認",
-        "body": "開催日と時間はガイドで確認。"
-      },
-      {
-        "cat": "現地目線",
-        "title": "冬の夜を満喫",
-        "body": "暖かい服装と交通計画を。",
-        "cta": "保存 · 詳細ガイドはプロフィールへ"
-      }
-    ],
-    "caption": "釜山の冬の灯りを楽しもう。 周囲に配慮して公共の展示を楽しむ。\nガイド：https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/\nSource: Go2Busan guide (page 기준).\nイラスト：AI生成\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1203-tw",
-    "account": "TW",
-    "lang": "zh-TW",
-    "publish_at_utc": "2026-12-03T04:00:00.000Z",
-    "topic": "busan-winter-lights-christmas-2026",
-    "guide_url": "https://go2busan.com/zh-tw/guides/busan-winter-lights-christmas-2026/",
-    "cards": [
-      {
-        "cat": "在地指南",
-        "title": "釜山冬季燈景",
-        "body": "探索釜山冬季燈飾與節慶景色。"
-      },
-      {
-        "cat": "探索",
-        "title": "欣賞季節燈飾",
-        "body": "欣賞公共展示並留意其他遊客。"
-      },
-      {
-        "cat": "行程規劃",
-        "title": "享受夜間散步",
-        "body": "把悠閒夜間散步加入冬季行程。"
-      },
-      {
-        "cat": "旅行提醒",
-        "title": "確認活動公告",
-        "body": "活動日期與時間請查看指南。"
-      },
-      {
-        "cat": "在地視角",
-        "title": "安排暖心夜晚",
-        "body": "穿暖並安排交通。",
-        "cta": "收藏 · 完整指南見個人檔案"
-      }
-    ],
-    "caption": "探索釜山冬季燈飾與節慶景色。 欣賞公共展示並留意其他遊客。\n完整指南：https://go2busan.com/zh-tw/guides/busan-winter-lights-christmas-2026/\nSource: Go2Busan guide (page 기준).\n插畫：AI 生成 · Go2Busan\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan winter lights christmas 2026 in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1204-us",
-    "account": "US",
-    "lang": "en",
-    "publish_at_utc": "2026-12-04T17:00:00.000Z",
-    "topic": "busan-dwaeji-gukbap-history",
-    "guide_url": "https://go2busan.com/guides/busan-dwaeji-gukbap-history/",
-    "cards": [
-      {
-        "cat": "LOCAL GUIDE",
-        "title": "Busan Pork Soup",
-        "body": "Dwaeji gukbap is a pork soup and rice dish linked to Busan."
-      },
-      {
-        "cat": "DISCOVER",
-        "title": "Discover Dwaeji Gukbap",
-        "body": "Learn about the broth, rice and customary accompaniments."
-      },
-      {
-        "cat": "PLANNING",
-        "title": "Understand The Soup",
-        "body": "Seasoning and serving styles can vary by restaurant."
-      },
-      {
-        "cat": "TRAVEL TIP",
-        "title": "Explore Local Food Culture",
-        "body": "Explore its place in local food culture."
-      },
-      {
-        "cat": "LOCAL CONTEXT",
-        "title": "Learn Before Ordering",
-        "body": "Use the guide to prepare for your meal.",
-        "cta": "Save · Full guide in profile"
-      }
-    ],
-    "caption": "Dwaeji gukbap is a pork soup and rice dish linked to Busan. Learn about the broth, rice and customary accompaniments.\nFull guide: https://go2busan.com/guides/busan-dwaeji-gukbap-history/\nSource: Go2Busan guide (page 기준).\nIllustration: AI-generated.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1204-jp",
-    "account": "JP",
-    "lang": "ja",
-    "publish_at_utc": "2026-12-04T03:00:00.000Z",
-    "topic": "busan-dwaeji-gukbap-history",
-    "guide_url": "https://go2busan.com/ja/guides/busan-dwaeji-gukbap-history/",
-    "cards": [
-      {
-        "cat": "旅ガイド",
-        "title": "釜山の豚スープ",
-        "body": "テジクッパは釜山にゆかりのある豚肉スープご飯。"
-      },
-      {
-        "cat": "発見",
-        "title": "テジクッパを知る",
-        "body": "スープ、ご飯、付け合わせを知ろう。"
-      },
-      {
-        "cat": "計画",
-        "title": "スープの特徴",
-        "body": "味付けや提供方法は店によって異なる。"
-      },
-      {
-        "cat": "旅のヒント",
-        "title": "食文化を知る",
-        "body": "地域の食文化を知るきっかけに。"
-      },
-      {
-        "cat": "現地目線",
-        "title": "注文前に予習",
-        "body": "ガイドで食事の準備を。",
-        "cta": "保存 · 詳細ガイドはプロフィールへ"
-      }
-    ],
-    "caption": "テジクッパは釜山にゆかりのある豚肉スープご飯。 スープ、ご飯、付け合わせを知ろう。\nガイド：https://go2busan.com/ja/guides/busan-dwaeji-gukbap-history/\nSource: Go2Busan guide (page 기준).\nイラスト：AI生成\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1204-tw",
-    "account": "TW",
-    "lang": "zh-TW",
-    "publish_at_utc": "2026-12-04T04:00:00.000Z",
-    "topic": "busan-dwaeji-gukbap-history",
-    "guide_url": "https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/",
-    "cards": [
-      {
-        "cat": "在地指南",
-        "title": "釜山豬肉湯飯",
-        "body": "豬肉湯飯是與釜山飲食文化相關的料理。"
-      },
-      {
-        "cat": "探索",
-        "title": "認識豬肉湯飯",
-        "body": "認識湯頭、米飯與常見配菜。"
-      },
-      {
-        "cat": "行程規劃",
-        "title": "了解湯頭特色",
-        "body": "調味與供應方式可能因店而異。"
-      },
-      {
-        "cat": "旅行提醒",
-        "title": "探索飲食文化",
-        "body": "從料理了解地方飲食文化。"
-      },
-      {
-        "cat": "在地視角",
-        "title": "點餐前先了解",
-        "body": "利用指南做好用餐準備。",
-        "cta": "收藏 · 完整指南見個人檔案"
-      }
-    ],
-    "caption": "豬肉湯飯是與釜山飲食文化相關的料理。 認識湯頭、米飯與常見配菜。\n完整指南：https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/\nSource: Go2Busan guide (page 기준).\n插畫：AI 生成 · Go2Busan\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
-    "art_scenes": [
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan dwaeji gukbap history in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
-    ],
-    "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
-    ]
-  },
-  {
-    "id": "ig-dec20-1205-us",
-    "account": "US",
-    "lang": "en",
-    "publish_at_utc": "2026-12-05T17:00:00.000Z",
-    "topic": "busan-december-winter-events",
+    "topic": "Busan December winter events",
     "guide_url": "https://go2busan.com/guides/busan-december-winter-events/",
     "cards": [
       {
         "cat": "LOCAL GUIDE",
-        "title": "Busan December Events",
-        "body": "Explore seasonal activities happening around Busan in December."
+        "title": "WINTER LIGHTS",
+        "body": "Dec 4–Jan 31"
       },
       {
-        "cat": "DISCOVER",
-        "title": "Explore Winter Activities",
-        "body": "Choose events that fit your interests and travel route."
+        "cat": "DETAILS",
+        "title": "LIGHT HOURS",
+        "body": "5:30–10:30 PM"
       },
       {
         "cat": "PLANNING",
-        "title": "Build Your Seasonal Plan",
-        "body": "Build a flexible itinerary around winter activities."
+        "title": "DEC 5",
+        "body": "Street Festa · 4–10 PM"
       },
       {
         "cat": "TRAVEL TIP",
-        "title": "Check Event Details",
-        "body": "Confirm dates, hours and locations before visiting."
+        "title": "DEC 12 & 19",
+        "body": "Balcony Music · 6–9 PM"
       },
       {
-        "cat": "LOCAL CONTEXT",
-        "title": "Keep Plans Flexible",
-        "body": "Weather or organizers may change plans; check updates.",
-        "cta": "Save · Full guide in profile"
+        "cat": "FINAL TIP",
+        "title": "GET THERE",
+        "body": "Nampo Station · Line 1 Check official updates for weather or operational changes before publishing."
       }
     ],
-    "caption": "Explore seasonal activities happening around Busan in December. Choose events that fit your interests and travel route.\nFull guide: https://go2busan.com/guides/busan-december-winter-events/\nSource: Go2Busan guide (page 기준).\nIllustration: AI-generated.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).\nSource: Visit Busan / Jung-gu Office (checked Nov 27, 2026)\nAI-generated illustrations.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Illuminated winter tree-lined street along Gwangbok-ro. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Street parade atmosphere with festive lights, no identifiable people. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Elegant balcony music performance silhouette on a lit facade. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm light canopy along a pedestrian street at dusk. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Nampo district winter street scene with glowing trees. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "Check official updates for weather or operational changes before publishing."
     ]
   },
   {
-    "id": "ig-dec20-1205-jp",
+    "id": "ig-dec-2026-03-jp",
     "account": "JP",
     "lang": "ja",
-    "publish_at_utc": "2026-12-05T03:00:00.000Z",
-    "topic": "busan-december-winter-events",
+    "publish_at_utc": "2026-12-03T03:00:00.000Z",
+    "topic": "Busan December winter events",
     "guide_url": "https://go2busan.com/ja/guides/busan-december-winter-events/",
     "cards": [
       {
-        "cat": "旅ガイド",
-        "title": "釜山12月イベント",
-        "body": "12月の釜山で季節の催しを探そう。"
+        "cat": "LOCAL GUIDE",
+        "title": "冬のライト",
+        "body": "12/4〜1/31"
       },
       {
-        "cat": "発見",
-        "title": "冬の催しを探す",
-        "body": "興味と移動ルートに合わせて選ぶ。"
+        "cat": "DETAILS",
+        "title": "点灯時間",
+        "body": "17:30〜22:30"
       },
       {
-        "cat": "計画",
-        "title": "季節の予定を組む",
-        "body": "冬のイベントを中心に柔軟な旅程を。"
+        "cat": "PLANNING",
+        "title": "12月5日",
+        "body": "Street Festa 16〜22時"
       },
       {
-        "cat": "旅のヒント",
-        "title": "詳細を確認",
-        "body": "日程、時間、場所を事前確認。"
+        "cat": "TRAVEL TIP",
+        "title": "12/12・19",
+        "body": "Balcony Music 18〜21時"
       },
       {
-        "cat": "現地目線",
-        "title": "予定に余裕を",
-        "body": "天候や主催者の変更情報も確認。",
-        "cta": "保存 · 詳細ガイドはプロフィールへ"
+        "cat": "FINAL TIP",
+        "title": "アクセス",
+        "body": "南浦駅・地下鉄1号線 天候や運営状況の変更は最新の公式案内で確認。"
       }
     ],
-    "caption": "12月の釜山で季節の催しを探そう。 興味と移動ルートに合わせて選ぶ。\nガイド：https://go2busan.com/ja/guides/busan-december-winter-events/\nSource: Go2Busan guide (page 기준).\nイラスト：AI生成\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。\nSource: Visit Busan / Jung-gu Office (checked Nov 27, 2026)\nAI生成イラスト。\n#釜山旅行 #韓国旅行 #旅ガイド #旅行情報 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Illuminated winter tree-lined street along Gwangbok-ro. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Street parade atmosphere with festive lights, no identifiable people. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Elegant balcony music performance silhouette on a lit facade. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm light canopy along a pedestrian street at dusk. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Nampo district winter street scene with glowing trees. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "天候や運営状況の変更は最新の公式案内で確認。"
     ]
   },
   {
-    "id": "ig-dec20-1205-tw",
+    "id": "ig-dec-2026-03-tw",
     "account": "TW",
     "lang": "zh-TW",
-    "publish_at_utc": "2026-12-05T04:00:00.000Z",
-    "topic": "busan-december-winter-events",
+    "publish_at_utc": "2026-12-03T04:00:00.000Z",
+    "topic": "Busan December winter events",
     "guide_url": "https://go2busan.com/zh-tw/guides/busan-december-winter-events/",
     "cards": [
       {
-        "cat": "在地指南",
-        "title": "釜山12月活動",
-        "body": "探索釜山12月的季節活動。"
+        "cat": "LOCAL GUIDE",
+        "title": "冬季燈樹",
+        "body": "12/4至1/31"
       },
       {
-        "cat": "探索",
-        "title": "探索冬季活動",
-        "body": "依興趣與旅遊路線選擇活動。"
+        "cat": "DETAILS",
+        "title": "點燈時間",
+        "body": "17:30–22:30"
       },
       {
-        "cat": "行程規劃",
-        "title": "安排季節行程",
-        "body": "以冬季活動安排彈性行程。"
+        "cat": "PLANNING",
+        "title": "12月5日",
+        "body": "Street Festa 16–22時"
       },
       {
-        "cat": "旅行提醒",
-        "title": "先查活動資訊",
-        "body": "出發前確認日期、時間與地點。"
+        "cat": "TRAVEL TIP",
+        "title": "12/12、19",
+        "body": "Balcony Music 18–21時"
       },
       {
-        "cat": "在地視角",
-        "title": "行程保留彈性",
-        "body": "留意天氣或主辦單位更新。",
-        "cta": "收藏 · 完整指南見個人檔案"
+        "cat": "FINAL TIP",
+        "title": "交通",
+        "body": "南浦站 · 地鐵1號線 出發前確認天候或營運變更的官方公告。"
       }
     ],
-    "caption": "探索釜山12月的季節活動。 依興趣與旅遊路線選擇活動。\n完整指南：https://go2busan.com/zh-tw/guides/busan-december-winter-events/\nSource: Go2Busan guide (page 기준).\n插畫：AI 生成 · Go2Busan\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。\nSource: Visit Busan / Jung-gu Office (checked Nov 27, 2026)\nAI生成插畫。\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan december winter events in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Illuminated winter tree-lined street along Gwangbok-ro. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Street parade atmosphere with festive lights, no identifiable people. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Elegant balcony music performance silhouette on a lit facade. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm light canopy along a pedestrian street at dusk. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Nampo district winter street scene with glowing trees. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "出發前確認天候或營運變更的官方公告。"
     ]
   },
   {
-    "id": "ig-dec20-1206-us",
+    "id": "ig-dec-2026-04-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-04T17:00:00.000Z",
+    "topic": "Busan dwaeji gukbap",
+    "guide_url": "https://go2busan.com/guides/busan-dwaeji-gukbap-history/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "BUSAN CLASSIC",
+        "body": "Pork, rice & bone broth"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "SEASON IT",
+        "body": "Chives · shrimp salt · sauce"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "ORDERING",
+        "body": "Gukbap"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "ALTERNATIVES",
+        "body": "Ttaro gukbap · suyuk baekban"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "TRY THIS",
+        "body": "“Suyuk baekban hana juseyo” Check official updates for weather or operational changes before publishing."
+      }
+    ],
+    "caption": "Full guide: link in bio (go2busan.com).\nAI-generated illustrations.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A steaming bowl of pork soup rice with sliced pork, rice and broth. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Side dishes of chives, fermented shrimp and spicy seasoning bowls. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Separate rice bowl beside pork broth and a plate of boiled pork. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional Korean soup table setting in a modest dining scene. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Close-up of soup being gently seasoned with chives and shrimp salt. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "Check official updates for weather or operational changes before publishing."
+    ]
+  },
+  {
+    "id": "ig-dec-2026-04-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-04T03:00:00.000Z",
+    "topic": "Busan dwaeji gukbap",
+    "guide_url": "https://go2busan.com/ja/guides/busan-dwaeji-gukbap-history/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "釜山名物",
+        "body": "豚肉・ご飯・豚骨スープ"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "自分で味調整",
+        "body": "ニラ・アミ塩辛・薬味"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "注文",
+        "body": "テジクッパ"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "別メニュー",
+        "body": "タロクッパ・スユクペッパン"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "ひとこと",
+        "body": "「スユクペッパン ハナ ジュセヨ」 天候や運営状況の変更は最新の公式案内で確認。"
+      }
+    ],
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。\nAI生成イラスト。\n#釜山旅行 #韓国旅行 #旅ガイド #旅行情報 #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A steaming bowl of pork soup rice with sliced pork, rice and broth. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Side dishes of chives, fermented shrimp and spicy seasoning bowls. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Separate rice bowl beside pork broth and a plate of boiled pork. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional Korean soup table setting in a modest dining scene. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Close-up of soup being gently seasoned with chives and shrimp salt. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "天候や運営状況の変更は最新の公式案内で確認。"
+    ]
+  },
+  {
+    "id": "ig-dec-2026-04-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-04T04:00:00.000Z",
+    "topic": "Busan dwaeji gukbap",
+    "guide_url": "https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "釜山經典",
+        "body": "豬肉、米飯、豬骨湯"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "自行調味",
+        "body": "韭菜、蝦醬、辣醬"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "點餐",
+        "body": "豬肉湯飯"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "其他選擇",
+        "body": "分開湯飯、白切肉套餐"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "韓語",
+        "body": "「수육백반 하나 주세요」 出發前確認天候或營運變更的官方公告。"
+      }
+    ],
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。\nAI生成插畫。\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A steaming bowl of pork soup rice with sliced pork, rice and broth. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Side dishes of chives, fermented shrimp and spicy seasoning bowls. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Separate rice bowl beside pork broth and a plate of boiled pork. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional Korean soup table setting in a modest dining scene. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Close-up of soup being gently seasoned with chives and shrimp salt. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "出發前確認天候或營運變更的官方公告。"
+    ]
+  },
+  {
+    "id": "ig-dec-2026-05-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-05T17:00:00.000Z",
+    "topic": "Haeundae lights and Christmas",
+    "guide_url": "https://go2busan.com/guides/busan-winter-travel-guide/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "HAEUNDAE LIGHT FESTIVAL",
+        "body": "Nov 28–Jan 10"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "GET THERE",
+        "body": "Haeundae Station · Line 2"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "CHRISTMAS VILLAGE",
+        "body": "Nov 26–Dec 25"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "ENTRY",
+        "body": "₩5,900–₩14,900"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "MORE LIGHTS",
+        "body": "Millak · Seomyeon Check official updates for weather or operational changes before publishing."
+      }
+    ],
+    "caption": "Full guide: link in bio (go2busan.com).\nSource: Busan City / YES24 ticket notice (checked Nov 27, 2026)\nAI-generated illustrations.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A glowing light tunnel on Haeundae Beach at winter night. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Haeundae beachfront illuminated festival installations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Christmas village outdoor festive plaza with carousel-like decorations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Millak waterfront park lights reflecting on the sea. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Seomyeon winter street illuminated with festive light displays. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "Check official updates for weather or operational changes before publishing."
+    ]
+  },
+  {
+    "id": "ig-dec-2026-05-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-05T03:00:00.000Z",
+    "topic": "Haeundae lights and Christmas",
+    "guide_url": "https://go2busan.com/ja/guides/busan-winter-travel-guide/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "海雲台光祭",
+        "body": "11/28〜1/10"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "アクセス",
+        "body": "海雲台駅・地下鉄2号線"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "クリスマス村",
+        "body": "11/26〜12/25"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "入場料金",
+        "body": "₩5,900〜₩14,900"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "ほかの灯り",
+        "body": "ミラク・西面 天候や運営状況の変更は最新の公式案内で確認。"
+      }
+    ],
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。\nSource: Busan City / YES24 ticket notice (checked Nov 27, 2026)\nAI生成イラスト。\n#釜山旅行 #韓国旅行 #旅ガイド #旅行情報 #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A glowing light tunnel on Haeundae Beach at winter night. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Haeundae beachfront illuminated festival installations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Christmas village outdoor festive plaza with carousel-like decorations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Millak waterfront park lights reflecting on the sea. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Seomyeon winter street illuminated with festive light displays. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "天候や運営状況の変更は最新の公式案内で確認。"
+    ]
+  },
+  {
+    "id": "ig-dec-2026-05-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-05T04:00:00.000Z",
+    "topic": "Haeundae lights and Christmas",
+    "guide_url": "https://go2busan.com/zh-tw/guides/busan-winter-travel-guide/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "海雲台燈光節",
+        "body": "11/28至1/10"
+      },
+      {
+        "cat": "DETAILS",
+        "title": "交通",
+        "body": "海雲台站 · 地鐵2號線"
+      },
+      {
+        "cat": "PLANNING",
+        "title": "聖誕村",
+        "body": "11/26至12/25"
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "票價",
+        "body": "₩5,900–₩14,900"
+      },
+      {
+        "cat": "FINAL TIP",
+        "title": "其他燈景",
+        "body": "Millak · 西面 出發前確認天候或營運變更的官方公告。"
+      }
+    ],
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。\nSource: Busan City / YES24 ticket notice (checked Nov 27, 2026)\nAI生成插畫。\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A detailed illustrative scene: A glowing light tunnel on Haeundae Beach at winter night. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Haeundae beachfront illuminated festival installations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Christmas village outdoor festive plaza with carousel-like decorations. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Millak waterfront park lights reflecting on the sea. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Seomyeon winter street illuminated with festive light displays. No text, lettering, numbers, logos, signage or identifiable real people."
+    ],
+    "needs_check": [
+      "出發前確認天候或營運變更的官方公告。"
+    ]
+  },
+  {
+    "id": "ig-dec-2026-06-us",
     "account": "US",
     "lang": "en",
     "publish_at_utc": "2026-12-06T17:00:00.000Z",
-    "topic": "busan-spa-land-guide",
+    "topic": "Spa Land Centum City",
     "guide_url": "https://go2busan.com/guides/busan-spa-land-guide/",
     "cards": [
       {
         "cat": "LOCAL GUIDE",
-        "title": "Relax At Spa Land",
-        "body": "Spa Land offers a wellness break during a Busan trip."
+        "title": "LOCATION",
+        "body": "Shinsegae Centum City"
       },
       {
-        "cat": "DISCOVER",
-        "title": "Understand Spa Land Basics",
-        "body": "Learn the facility basics and what to expect."
+        "cat": "DETAILS",
+        "title": "ADMISSION",
+        "body": "Adults ₩26,000"
       },
       {
         "cat": "PLANNING",
-        "title": "Prepare For Your Visit",
-        "body": "Prepare personal items and understand entry procedures."
+        "title": "OPEN",
+        "body": "9 AM–10 PM"
       },
       {
         "cat": "TRAVEL TIP",
-        "title": "Check Facility Rules",
-        "body": "Check current rules, prices and operating details."
+        "title": "TIME LIMIT",
+        "body": "Up to 4 hours"
       },
       {
-        "cat": "LOCAL CONTEXT",
-        "title": "Plan A Restful Break",
-        "body": "Set aside time to relax without rushing.",
-        "cta": "Save · Full guide in profile"
+        "cat": "FINAL TIP",
+        "title": "BAG STORAGE",
+        "body": "₩3,000 first 5 hours Check official updates for weather or operational changes before publishing."
       }
     ],
-    "caption": "Spa Land offers a wellness break during a Busan trip. Learn the facility basics and what to expect.\nFull guide: https://go2busan.com/guides/busan-spa-land-guide/\nSource: Go2Busan guide (page 기준).\nIllustration: AI-generated.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).\nSource: Shinsegae Spa Land official (checked Nov 16, 2026)\nAI-generated illustrations.\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Stylized modern spa entrance inspired by a department store wellness facility without signage. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm indoor spa pools with steam. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Quiet relaxation lounge with towels and wood textures. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional sauna room with stone and wood. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Suitcase beside a luggage storage counter in a modern spa lobby. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "Check official updates for weather or operational changes before publishing."
     ]
   },
   {
-    "id": "ig-dec20-1206-jp",
+    "id": "ig-dec-2026-06-jp",
     "account": "JP",
     "lang": "ja",
     "publish_at_utc": "2026-12-06T03:00:00.000Z",
-    "topic": "busan-spa-land-guide",
+    "topic": "Spa Land Centum City",
     "guide_url": "https://go2busan.com/ja/guides/busan-spa-land-guide/",
     "cards": [
       {
-        "cat": "旅ガイド",
-        "title": "スパランド利用",
-        "body": "釜山旅行中の休息時間にスパランドを検討。"
+        "cat": "LOCAL GUIDE",
+        "title": "場所",
+        "body": "新世界センタムシティ"
       },
       {
-        "cat": "発見",
-        "title": "施設の基本を知る",
-        "body": "施設の基本と利用の流れを知ろう。"
+        "cat": "DETAILS",
+        "title": "料金",
+        "body": "大人 ₩26,000"
       },
       {
-        "cat": "計画",
-        "title": "訪問前に準備",
-        "body": "持ち物と入場方法を確認。"
+        "cat": "PLANNING",
+        "title": "営業時間",
+        "body": "9〜22時"
       },
       {
-        "cat": "旅のヒント",
-        "title": "利用規則を確認",
-        "body": "料金、規則、営業時間は最新情報を確認。"
+        "cat": "TRAVEL TIP",
+        "title": "利用時間",
+        "body": "最大4時間"
       },
       {
-        "cat": "現地目線",
-        "title": "休息時間を計画",
-        "body": "ゆっくり過ごす時間を確保。",
-        "cta": "保存 · 詳細ガイドはプロフィールへ"
+        "cat": "FINAL TIP",
+        "title": "荷物",
+        "body": "最初の5時間 ₩3,000 天候や運営状況の変更は最新の公式案内で確認。"
       }
     ],
-    "caption": "釜山旅行中の休息時間にスパランドを検討。 施設の基本と利用の流れを知ろう。\nガイド：https://go2busan.com/ja/guides/busan-spa-land-guide/\nSource: Go2Busan guide (page 기준).\nイラスト：AI生成\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。\nSource: Shinsegae Spa Land official (checked Nov 16, 2026)\nAI生成イラスト。\n#釜山旅行 #韓国旅行 #旅ガイド #旅行情報 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Stylized modern spa entrance inspired by a department store wellness facility without signage. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm indoor spa pools with steam. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Quiet relaxation lounge with towels and wood textures. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional sauna room with stone and wood. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Suitcase beside a luggage storage counter in a modern spa lobby. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "天候や運営状況の変更は最新の公式案内で確認。"
     ]
   },
   {
-    "id": "ig-dec20-1206-tw",
+    "id": "ig-dec-2026-06-tw",
     "account": "TW",
     "lang": "zh-TW",
     "publish_at_utc": "2026-12-06T04:00:00.000Z",
-    "topic": "busan-spa-land-guide",
+    "topic": "Spa Land Centum City",
     "guide_url": "https://go2busan.com/zh-tw/guides/busan-spa-land-guide/",
     "cards": [
       {
-        "cat": "在地指南",
-        "title": "Spa Land體驗",
-        "body": "Spa Land可作為釜山旅途中放鬆休息的選擇。"
+        "cat": "LOCAL GUIDE",
+        "title": "位置",
+        "body": "新世界百貨Centum City"
       },
       {
-        "cat": "探索",
-        "title": "了解設施基本資訊",
-        "body": "先了解設施基本資訊與流程。"
+        "cat": "DETAILS",
+        "title": "票價",
+        "body": "成人 ₩26,000"
       },
       {
-        "cat": "行程規劃",
-        "title": "入場前先準備",
-        "body": "準備個人物品並確認入場方式。"
+        "cat": "PLANNING",
+        "title": "營業時間",
+        "body": "09:00–22:00"
       },
       {
-        "cat": "旅行提醒",
-        "title": "確認使用規則",
-        "body": "價格、規則與營業資訊請查最新公告。"
+        "cat": "TRAVEL TIP",
+        "title": "停留時間",
+        "body": "最多4小時"
       },
       {
-        "cat": "在地視角",
-        "title": "安排放鬆時間",
-        "body": "安排不匆忙的休息時間。",
-        "cta": "收藏 · 完整指南見個人檔案"
+        "cat": "FINAL TIP",
+        "title": "行李",
+        "body": "前5小時 ₩3,000 出發前確認天候或營運變更的官方公告。"
       }
     ],
-    "caption": "Spa Land可作為釜山旅途中放鬆休息的選擇。 先了解設施基本資訊與流程。\n完整指南：https://go2busan.com/zh-tw/guides/busan-spa-land-guide/\nSource: Go2Busan guide (page 기준).\n插畫：AI 生成 · Go2Busan\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。\nSource: Shinsegae Spa Land official (checked Nov 16, 2026)\nAI生成插畫。\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
     "art_scenes": [
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors.",
-      "A simplified illustration scene about busan spa land guide in Busan, depicting a conceptual setting without text, numbers, signs, logos, identifiable people or specific restaurant exteriors."
+      "A detailed illustrative scene: Stylized modern spa entrance inspired by a department store wellness facility without signage. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Warm indoor spa pools with steam. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Quiet relaxation lounge with towels and wood textures. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Traditional sauna room with stone and wood. No text, lettering, numbers, logos, signage or identifiable real people.",
+      "A detailed illustrative scene: Suitcase beside a luggage storage counter in a modern spa lobby. No text, lettering, numbers, logos, signage or identifiable real people."
     ],
     "needs_check": [
-      "Verify specific dates, times, prices, operating status and any changing details against the linked guide before publishing; use [確認필요] for unsupported specifics."
+      "出發前確認天候或營運變更的官方公告。"
     ]
   }
 ]
