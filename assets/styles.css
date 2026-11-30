@@ -1853,3 +1853,15 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
  .article-body figure img{border-radius:3px}
  .article-photo-grid figcaption,.article-photo-pair figcaption{font-size:10px}
 }
+
+/* Homepage "Now in Busan" news strip (update items in index.html, ja/, zh-tw/, zh-cn/) */
+.now-busan{margin:18px auto 8px;padding:0}
+.now-busan__head{display:flex;align-items:baseline;gap:12px;margin:0 0 10px}
+.now-busan__head h2{margin:0;font-size:clamp(1.15rem,2.4vw,1.45rem)}
+.now-busan__head span{font-size:.82rem;color:var(--muted,#667085)}
+.now-busan__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.now-busan__card{display:flex;flex-direction:column;gap:6px;padding:14px 16px;border-radius:14px;background:#153b43;color:#fff;text-decoration:none;line-height:1.5;transition:transform .15s}
+.now-busan__card:hover{transform:translateY(-2px)}
+.now-busan__tag{font-size:.75rem;font-weight:700;letter-spacing:.04em;color:#ffd7a8;text-transform:uppercase}
+.now-busan__text{font-size:.95rem;font-weight:600}
+@media(max-width:560px){.now-busan__grid{grid-template-columns:1fr}}
