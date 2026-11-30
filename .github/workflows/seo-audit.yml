@@ -103,3 +103,24 @@ jobs:
           node scripts/inject-place-maps.mjs --check
           node scripts/enhance-images.mjs --check
           node scripts/enhance-social-meta.mjs --check public
+      - name: Syntax-check every browser script
+        run: for f in assets/js/*.js; do node --check "$f"; done
+
+  rendered-layout:
+    name: Rendered layout (overlap, overflow, JS errors)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build the public site
+        run: sh scripts/build-static.sh
+      - name: Install Playwright Chromium
+        run: |
+          npm install --no-save --no-package-lock playwright@1.48.2
+          npx playwright install --with-deps chromium
+      - name: Check key pages at 1280/390/360px
+        run: node scripts/visual-overlap-audit.mjs public
