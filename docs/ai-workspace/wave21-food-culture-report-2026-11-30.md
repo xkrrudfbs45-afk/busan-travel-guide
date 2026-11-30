@@ -21,7 +21,7 @@ Verified/partially verified entries (13 rows):
 6. Jean-Michel Othoniel, In the Labyrinth of Love — F1963, through Dec 31; open visit dates in this window Dec 15–20.
 7. HAMILTON previews Dec 15–16 and opening-week performances Dec 17–21, Dream Theatre.
 8. Gwangbok-ro Balcony Music Show — Dec 19, 18:00–21:00, free.
-9. Gwangalli M Drone x Laser Show — Dec 19, 19:00 and 21:00, free.
+9. Gwangalli M Drone x Laser Show — Dec 19, 19:00 and 21:00, free; third Saturday laser show, theme not announced as of Nov 30.
 10. Haeundae Light Festival — nightly 18:00–23:00, free.
 11. 3rd Millak Luce Festa — nightly 18:00–23:30, free.
 12. Seomyeon Light Festival — nightly 18:00–24:00, free.
@@ -74,3 +74,8 @@ Verified/partially verified entries (13 rows):
 - Local guide links in the new weekly sections were checked against existing EN/JA/zh-TW guide files.
 - CSV parsing: food 10 records × 15 columns; culture 13 records × 10 columns; all food status values are HOLD.
 - GitHub Actions has no workflow run/status for the current PR head at this check. Exact-head Technical SEO audit and browser QA remain unrun.
+
+
+## Drone-show source correction
+
+The Dec 19 recurring Gwangalli show is based on the official winter schedule (19:00/21:00) and first/third-Saturday laser pattern. The specific 2026-12-19 theme is not published as of 2026-11-30; an older December program notice was not reused.
