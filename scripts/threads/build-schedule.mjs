@@ -8,7 +8,7 @@
 //   node scripts/threads/build-schedule.mjs --check                        # verify file matches calendar copy
 import { readFileSync } from "node:fs";
 import { checkLinkReply } from "./link-replies.mjs";
-import { ACCOUNTS, CALENDAR_MD, CALENDAR_TW_MD, SCHEDULE_FILE, parseCalendar, localToUtc, addDays, checkPost, readJson, writeJson } from "./lib.mjs";
+import { ACCOUNTS, CALENDAR_MD, CALENDAR_TW_MD, CALENDAR_DEC_MD, SCHEDULE_FILE, parseCalendar, localToUtc, addDays, checkPost, readJson, writeJson } from "./lib.mjs";
 
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
@@ -60,7 +60,7 @@ export function validateSchedule(s, md) {
   return errs;
 }
 
-export const readCalendars = () => readFileSync(CALENDAR_MD, "utf8") + "\n" + readFileSync(CALENDAR_TW_MD, "utf8");
+export const readCalendars = () => [CALENDAR_MD, CALENDAR_TW_MD, CALENDAR_DEC_MD].map((f) => readFileSync(f, "utf8")).join("\n");
 
 // Adds one market (e.g. TW) with its own launch date to an existing schedule. All new posts are drafts.
 export function addMarket(s, md, market, start) {
