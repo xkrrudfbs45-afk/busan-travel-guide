@@ -47,6 +47,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/privacy.html" />
   </url>
   <url>
+    <loc>https://go2busan.com/partner.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://go2busan.com/disclosure.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/disclosure.html" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/disclosure.html" />
