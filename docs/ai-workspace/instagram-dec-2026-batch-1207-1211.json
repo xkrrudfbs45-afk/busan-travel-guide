@@ -9,32 +9,32 @@
     "cards": [
       {
         "cat": "LOCAL UPDATE",
-        "title": "Bukangi Is No Longer Here",
-        "body": "Bukangi is no longer in the North Port waterway; sightings have not been confirmed."
+        "title": "STATUS",
+        "body": "No confirmed sightings since Oct 27"
       },
       {
         "cat": "WHAT CHANGED",
-        "title": "The Shark Has Left",
-        "body": "The shark was last reported earlier; its current whereabouts remain unknown."
+        "title": "WHERE NOW?",
+        "body": "Location remains unknown"
       },
       {
         "cat": "TRIP PLANNING",
-        "title": "Do Not Visit For Sightings",
-        "body": "Do not make a special trip expecting to see Bukangi at the waterfront."
+        "title": "EXPERT VIEW",
+        "body": "May have moved south"
       },
       {
         "cat": "NORTH PORT",
-        "title": "Explore The Waterfront",
-        "body": "The area remains public waterfront space, not a current shark-viewing attraction."
+        "title": "BARRIER",
+        "body": "Removal planned Dec 1"
       },
       {
         "cat": "LOCAL STORY",
-        "title": "Follow The Story Instead",
-        "body": "Read the guide for the story and context rather than a live viewing plan.",
+        "title": "TRAVEL TIP",
+        "body": "Don't visit expecting a sighting",
         "cta": "Save · Full guide in profile"
       }
     ],
-    "caption": "A local update for travelers: Bukangi is no longer at the North Port waterway, and its current whereabouts are unknown. This is a retrospective story, not a shark-viewing guide.\\nFull guide: https://go2busan.com/guides/bukangi-busan-north-port-shark/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#BusanNorthPort #BusanUpdate #BusanTravel #LocalStory #Go2Busan",
+    "caption": "Source: Busan Dong-gu / news reports (as of Nov 29, 2026)\nFull guide: link in bio (go2busan.com).",
     "art_scenes": [
       "A simplified harbor waterway with broad concrete edges and distant city shapes.",
       "A quiet abstract underwater scene with a small shark silhouette swimming away into open water.",
@@ -81,7 +81,7 @@
         "cta": "保存 · 詳細ガイドはプロフィールへ"
       }
     ],
-    "caption": "釜山駅で乗り換えるだけでなく、時間があれば周辺を歩いてみよう。荷物と出発時間を考えた街歩きのヒント。\\nガイド：https://go2busan.com/ja/guides/busan-station-local-walk/\\nイラスト：AI生成\\n#釜山駅 #釜山旅行 #街歩き #韓国旅行 #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。",
     "art_scenes": [
       "A simplified railway station plaza with abstract architecture and no lettering.",
       "A narrow urban walking street with simple building shapes and trees.",
@@ -103,32 +103,32 @@
     "cards": [
       {
         "cat": "最新狀況",
-        "title": "北港鯊魚已不在",
-        "body": "鯊魚目前已不在北港水道，近期也沒有確認目擊紀錄。"
+        "title": "現況",
+        "body": "10月27日後未確認目擊"
       },
       {
         "cat": "故事回顧",
-        "title": "牠已離開水道",
-        "body": "先前曾有相關報導，但目前位置仍無法確認。"
+        "title": "位置",
+        "body": "目前位置未明"
       },
       {
         "cat": "旅遊提醒",
-        "title": "別為了看鯊魚前往",
-        "body": "不要把北港當成現在可以觀賞鯊魚的景點。"
+        "title": "專家看法",
+        "body": "可能移往南方暖海"
       },
       {
         "cat": "北港散步",
-        "title": "仍可欣賞港灣",
-        "body": "北港是公共海岸空間，但不是目前的鯊魚觀賞地。"
+        "title": "阻隔設施",
+        "body": "預定12月1日拆除"
       },
       {
         "cat": "在地故事",
-        "title": "閱讀故事與背景",
-        "body": "透過指南了解事件背景，而不是安排即時觀賞行程。",
+        "title": "旅遊提醒",
+        "body": "不要為目擊而前往",
         "cta": "收藏 · 完整指南見個人檔案"
       }
     ],
-    "caption": "旅遊提醒：北港水道的鯊魚已不在當地，目前位置不明。這篇是事件回顧，不是現場觀賞指南。\\n完整指南：https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#釜山北港 #釜山旅行 #在地故事 #旅行提醒 #Go2Busan",
+    "caption": "Source: Busan Dong-gu / news reports (as of Nov 29, 2026)\n完整指南請見個人檔案連結（go2busan.com）。",
     "art_scenes": [
       "A simplified harbor waterway with broad concrete edges and distant city shapes.",
       "A small abstract shark silhouette swimming away through open blue water.",
@@ -150,32 +150,32 @@
     "cards": [
       {
         "cat": "CHRISTMAS",
-        "title": "Find Busan Christmas Village",
-        "body": "Explore a seasonal village atmosphere and festive city scenes."
+        "title": "DATES",
+        "body": "Nov 26–Dec 25"
       },
       {
         "cat": "SEASONAL",
-        "title": "Enjoy The Decorations",
-        "body": "Look for festive details and public spaces designed for winter visits."
+        "title": "GET THERE",
+        "body": "Centum City Station · Line 2"
       },
       {
         "cat": "PHOTO TIPS",
-        "title": "Capture The Atmosphere",
-        "body": "Focus on light, scenery and candid moments without blocking other visitors."
+        "title": "TICKETS",
+        "body": "₩5,900–₩14,900"
       },
       {
         "cat": "PLANNING",
-        "title": "Check Current Information",
-        "body": "Confirm event dates, access and operating details before heading out."
+        "title": "FREE ENTRY",
+        "body": "Under 36 months"
       },
       {
         "cat": "WINTER NIGHT",
-        "title": "Make Room For Wandering",
-        "body": "Leave time to explore nearby streets and enjoy the evening at your own pace.",
+        "title": "HOURS",
+        "body": "Weekdays 4–10 PM",
         "cta": "Save · Full guide in profile"
       }
     ],
-    "caption": "A seasonal Christmas atmosphere is one way to enjoy Busan in December. Check the guide for current details before planning a visit.\\nFull guide: https://go2busan.com/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#BusanChristmas #ChristmasVillage #BusanWinter #BusanTravel #Go2Busan",
+    "caption": "Source: Busan City / YES24 ticket notice (checked Nov 2026)\nFull guide: link in bio (go2busan.com).",
     "art_scenes": [
       "A simplified festive plaza with abstract holiday decorations and warm lights.",
       "A simplified village walkway with decorative trees and glowing shapes.",
@@ -197,32 +197,32 @@
     "cards": [
       {
         "cat": "クリスマス",
-        "title": "釜山のクリスマス村",
-        "body": "冬の季節感とクリスマスの街の雰囲気を楽しもう。"
+        "title": "開催期間",
+        "body": "11/26〜12/25"
       },
       {
         "cat": "季節の装飾",
-        "title": "飾りを楽しむ",
-        "body": "冬の装飾や公共スペースの雰囲気をゆっくり見てみよう。"
+        "title": "アクセス",
+        "body": "センタムシティ駅・2号線"
       },
       {
         "cat": "写真",
-        "title": "雰囲気を撮影する",
-        "body": "光や風景を中心に、周囲の人の迷惑にならない撮影を。"
+        "title": "料金",
+        "body": "₩5,900〜₩14,900"
       },
       {
         "cat": "旅行計画",
-        "title": "最新情報を確認",
-        "body": "日程、アクセス、運営情報は訪問前に確認しておこう。"
+        "title": "無料対象",
+        "body": "36か月未満"
       },
       {
         "cat": "冬の夜",
-        "title": "街歩きも楽しむ",
-        "body": "周辺の街を歩く時間も旅程に取り入れてみよう。",
+        "title": "時間",
+        "body": "平日16〜22時",
         "cta": "保存 · 詳細ガイドはプロフィールへ"
       }
     ],
-    "caption": "12月の釜山でクリスマスの雰囲気を楽しむなら、最新情報を確認して計画を。周辺の街歩きもおすすめ。\\nガイド：https://go2busan.com/ja/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\nイラスト：AI生成\\n#釜山旅行 #クリスマス #冬の釜山 #韓国旅行 #Go2Busan",
+    "caption": "Source: Busan City / YES24 ticket notice (checked Nov 2026)\n詳しいガイドはプロフィールのリンクから（go2busan.com）。",
     "art_scenes": [
       "A simplified festive plaza with abstract holiday decorations and warm lights.",
       "A simplified village walkway with decorative trees and glowing shapes.",
@@ -244,32 +244,32 @@
     "cards": [
       {
         "cat": "聖誕季",
-        "title": "釜山聖誕村",
-        "body": "感受釜山冬季的聖誕裝飾與節慶氛圍。"
+        "title": "日期",
+        "body": "11/26–12/25"
       },
       {
         "cat": "季節裝飾",
-        "title": "欣賞冬季布置",
-        "body": "慢慢欣賞燈飾、裝飾與公共空間的季節景色。"
+        "title": "交通",
+        "body": "Centum City站 · 2號線"
       },
       {
         "cat": "拍照",
-        "title": "拍下節慶氣氛",
-        "body": "以燈景與環境為主，拍照時留意不要妨礙其他遊客。"
+        "title": "票價",
+        "body": "₩5,900–₩14,900"
       },
       {
         "cat": "行程規劃",
-        "title": "先確認最新資訊",
-        "body": "出發前確認活動日期、交通與營運資訊。"
+        "title": "免費",
+        "body": "未滿36個月"
       },
       {
         "cat": "冬夜散步",
-        "title": "留時間逛街區",
-        "body": "安排周邊散步時間，慢慢享受冬季夜晚。",
+        "title": "時間",
+        "body": "平日16–22時",
         "cta": "收藏 · 完整指南見個人檔案"
       }
     ],
-    "caption": "12月到釜山也可以感受聖誕季的街景與裝飾。先確認最新資訊，再安排周邊散步。\\n完整指南：https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#釜山聖誕 #釜山冬季 #聖誕村 #韓國旅行 #Go2Busan",
+    "caption": "Source: Busan City / YES24 ticket notice (checked Nov 2026)\n完整指南請見個人檔案連結（go2busan.com）。",
     "art_scenes": [
       "A simplified festive plaza with abstract holiday decorations and warm lights.",
       "A simplified village walkway with decorative trees and glowing shapes.",
@@ -316,7 +316,7 @@
         "cta": "Save · Full guide in profile"
       }
     ],
-    "caption": "Milmyeon is a noodle dish closely associated with Busan. Discover its story, texture and customary ways to enjoy it.\\nFull guide: https://go2busan.com/guides/busan-milmyeon-history/\\nIllustration: AI-generated.\\n#Milmyeon #BusanFood #KoreanNoodles #LocalFood #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).",
     "art_scenes": [
       "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
       "A close simplified view of pale noodles curling in a bowl.",
@@ -363,7 +363,7 @@
         "cta": "保存 · 詳細ガイドはプロフィールへ"
       }
     ],
-    "caption": "ミルミョンは釜山とゆかりのある麺料理。料理の背景や食べ方を知って、地元の味を楽しもう。\\nガイド：https://go2busan.com/ja/guides/busan-milmyeon-history/\\nイラスト：AI生成\\n#釜山グルメ #ミルミョン #韓国麺料理 #釜山旅行 #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。",
     "art_scenes": [
       "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
       "A close simplified view of pale noodles curling in a bowl.",
@@ -410,7 +410,7 @@
         "cta": "收藏 · 完整指南見個人檔案"
       }
     ],
-    "caption": "釜山冷麵是與釜山飲食文化相關的麵食。認識料理故事、口感與常見吃法。\\n完整指南：https://go2busan.com/zh-tw/guides/busan-milmyeon-history/\\n插畫：AI 生成 · Go2Busan\\n#釜山美食 #冷麵 #韓國麵食 #在地美食 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。",
     "art_scenes": [
       "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
       "A close simplified view of pale noodles curling in a bowl.",
@@ -457,7 +457,7 @@
         "cta": "Save · Full guide in profile"
       }
     ],
-    "caption": "Taejongdae's coastal scenery is worth planning around. Check the Danubi train details and current operating conditions before your visit.\\nFull guide: https://go2busan.com/guides/taejongdae-danubi-train-tips/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#Taejongdae #BusanCoast #BusanTravel #KoreaTravel #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).",
     "art_scenes": [
       "A simplified coastal park landscape with cliffs and open sea.",
       "A small abstract sightseeing train traveling along a green coastal path.",
@@ -504,7 +504,7 @@
         "cta": "保存 · 詳細ガイドはプロフィールへ"
       }
     ],
-    "caption": "太宗台の海岸風景を楽しむなら、観光列車の情報も事前に確認。運行状況をチェックして旅程を組もう。\\nガイド：https://go2busan.com/ja/guides/taejongdae/\\nSource: Go2Busan guide (page 기준).\\nイラスト：AI生成\\n#太宗台 #釜山旅行 #韓国旅行 #海岸散歩 #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。",
     "art_scenes": [
       "A simplified coastal park landscape with cliffs and open sea.",
       "A small abstract sightseeing train traveling along a green coastal path.",
@@ -551,7 +551,7 @@
         "cta": "收藏 · 完整指南見個人檔案"
       }
     ],
-    "caption": "太宗台的海岸風景值得慢慢探索。出發前先確認觀光列車資訊與營運狀況。\\n完整指南：https://go2busan.com/zh-tw/guides/taejongdae/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#太宗台 #釜山旅行 #海岸風景 #韓國旅行 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。",
     "art_scenes": [
       "A simplified coastal park landscape with cliffs and open sea.",
       "A small abstract sightseeing train traveling along a green coastal path.",
@@ -598,7 +598,7 @@
         "cta": "Save · Full guide in profile"
       }
     ],
-    "caption": "A little eSIM preparation can make arrival in Busan easier. Check compatibility and setup instructions before departure.\\nFull guide: https://go2busan.com/guides/korea-esim-busan/\\nIllustration: AI-generated.\\n#KoreaTravel #eSIM #BusanTravel #TravelTips #Go2Busan",
+    "caption": "Full guide: link in bio (go2busan.com).",
     "art_scenes": [
       "A simplified smartphone beside a suitcase and travel accessories.",
       "A phone silhouette with abstract wireless connectivity shapes.",
@@ -645,7 +645,7 @@
         "cta": "保存 · 詳細ガイドはプロフィールへ"
       }
     ],
-    "caption": "到着後の通信をスムーズにするため、eSIMは出発前に準備。端末対応と設定方法を確認しよう。\\nガイド：https://go2busan.com/ja/guides/korea-esim/\\nイラスト：AI生成\\n#韓国旅行 #eSIM #釜山旅行 #旅行準備 #Go2Busan",
+    "caption": "詳しいガイドはプロフィールのリンクから（go2busan.com）。",
     "art_scenes": [
       "A simplified smartphone beside a suitcase and travel accessories.",
       "A phone silhouette with abstract wireless connectivity shapes.",
@@ -692,7 +692,7 @@
         "cta": "收藏 · 完整指南見個人檔案"
       }
     ],
-    "caption": "提前準備eSIM可以讓抵達釜山後的連線更方便。先確認手機相容性與設定步驟。\\n完整指南：https://go2busan.com/zh-tw/guides/korea-esim/\\n插畫：AI 生成 · Go2Busan\\n#韓國旅行 #eSIM #釜山旅行 #旅行準備 #Go2Busan",
+    "caption": "完整指南請見個人檔案連結（go2busan.com）。",
     "art_scenes": [
       "A simplified smartphone beside a suitcase and travel accessories.",
       "A phone silhouette with abstract wireless connectivity shapes.",
