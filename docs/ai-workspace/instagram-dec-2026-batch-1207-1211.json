@@ -1,0 +1,707 @@
+[
+  {
+    "id": "ig-dec20-1207-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-07T17:00:00.000Z",
+    "topic": "bukangi-busan-north-port-shark",
+    "guide_url": "https://go2busan.com/guides/bukangi-busan-north-port-shark/",
+    "cards": [
+      {
+        "cat": "LOCAL UPDATE",
+        "title": "Bukangi Is No Longer Here",
+        "body": "Bukangi is no longer in the North Port waterway; sightings have not been confirmed."
+      },
+      {
+        "cat": "WHAT CHANGED",
+        "title": "The Shark Has Left",
+        "body": "The shark was last reported earlier; its current whereabouts remain unknown."
+      },
+      {
+        "cat": "TRIP PLANNING",
+        "title": "Do Not Visit For Sightings",
+        "body": "Do not make a special trip expecting to see Bukangi at the waterfront."
+      },
+      {
+        "cat": "NORTH PORT",
+        "title": "Explore The Waterfront",
+        "body": "The area remains public waterfront space, not a current shark-viewing attraction."
+      },
+      {
+        "cat": "LOCAL STORY",
+        "title": "Follow The Story Instead",
+        "body": "Read the guide for the story and context rather than a live viewing plan.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "A local update for travelers: Bukangi is no longer at the North Port waterway, and its current whereabouts are unknown. This is a retrospective story, not a shark-viewing guide.\\nFull guide: https://go2busan.com/guides/bukangi-busan-north-port-shark/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#BusanNorthPort #BusanUpdate #BusanTravel #LocalStory #Go2Busan",
+    "art_scenes": [
+      "A simplified harbor waterway with broad concrete edges and distant city shapes.",
+      "A quiet abstract underwater scene with a small shark silhouette swimming away into open water.",
+      "A simplified waterfront park walkway beside a harbor, without animals or signage.",
+      "A broad harbor view with boats represented as simple abstract shapes.",
+      "A calm harbor scene with rippling water and distant skyline."
+    ],
+    "needs_check": [
+      "현재 상어 위치와 목격 여부는 확정할 수 없음; 현 상태 문구는 가이드 내용 기준으로 재확인"
+    ]
+  },
+  {
+    "id": "ig-dec20-1207-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-07T03:00:00.000Z",
+    "topic": "busan-station-local-walk",
+    "guide_url": "https://go2busan.com/ja/guides/busan-station-local-walk/",
+    "cards": [
+      {
+        "cat": "駅周辺散歩",
+        "title": "釜山駅周辺を歩く",
+        "body": "乗車前後に楽しめる、釜山駅周辺の街歩きガイド。"
+      },
+      {
+        "cat": "散歩",
+        "title": "少し街へ出てみる",
+        "body": "駅だけで過ごさず、周辺の街並みもゆっくり歩いてみよう。"
+      },
+      {
+        "cat": "旅の時間",
+        "title": "無理なく予定を組む",
+        "body": "荷物や乗車時間を考えて、余裕のある散歩計画を。"
+      },
+      {
+        "cat": "街の風景",
+        "title": "街の日常を感じる",
+        "body": "観光地だけではない、駅周辺の日常の風景に注目。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "帰り道も確認",
+        "body": "駅への戻り方と出発時刻を先に確認しておこう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "釜山駅で乗り換えるだけでなく、時間があれば周辺を歩いてみよう。荷物と出発時間を考えた街歩きのヒント。\\nガイド：https://go2busan.com/ja/guides/busan-station-local-walk/\\nイラスト：AI生成\\n#釜山駅 #釜山旅行 #街歩き #韓国旅行 #Go2Busan",
+    "art_scenes": [
+      "A simplified railway station plaza with abstract architecture and no lettering.",
+      "A narrow urban walking street with simple building shapes and trees.",
+      "A traveler represented as a tiny anonymous silhouette walking with a small bag.",
+      "A simplified city block with pedestrian paths and low-rise buildings.",
+      "A railway station approach with abstract city buildings in the background."
+    ],
+    "needs_check": [
+      "周辺施設の営業状況、アクセス、時間情報 [確認필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1207-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-07T04:00:00.000Z",
+    "topic": "bukangi-busan-north-port-shark",
+    "guide_url": "https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/",
+    "cards": [
+      {
+        "cat": "最新狀況",
+        "title": "北港鯊魚已不在",
+        "body": "鯊魚目前已不在北港水道，近期也沒有確認目擊紀錄。"
+      },
+      {
+        "cat": "故事回顧",
+        "title": "牠已離開水道",
+        "body": "先前曾有相關報導，但目前位置仍無法確認。"
+      },
+      {
+        "cat": "旅遊提醒",
+        "title": "別為了看鯊魚前往",
+        "body": "不要把北港當成現在可以觀賞鯊魚的景點。"
+      },
+      {
+        "cat": "北港散步",
+        "title": "仍可欣賞港灣",
+        "body": "北港是公共海岸空間，但不是目前的鯊魚觀賞地。"
+      },
+      {
+        "cat": "在地故事",
+        "title": "閱讀故事與背景",
+        "body": "透過指南了解事件背景，而不是安排即時觀賞行程。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "旅遊提醒：北港水道的鯊魚已不在當地，目前位置不明。這篇是事件回顧，不是現場觀賞指南。\\n完整指南：https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#釜山北港 #釜山旅行 #在地故事 #旅行提醒 #Go2Busan",
+    "art_scenes": [
+      "A simplified harbor waterway with broad concrete edges and distant city shapes.",
+      "A small abstract shark silhouette swimming away through open blue water.",
+      "A simplified waterfront park path beside a harbor without animals or signage.",
+      "A broad harbor view with boats represented as simple abstract shapes.",
+      "A calm harbor scene with rippling water and distant skyline."
+    ],
+    "needs_check": [
+      "鯊魚目前位置及目擊資訊仍未確認；發布前重新核對指南"
+    ]
+  },
+  {
+    "id": "ig-dec20-1208-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-08T17:00:00.000Z",
+    "topic": "christmas-village-busan-2026",
+    "guide_url": "https://go2busan.com/guides/christmas-village-busan-2026/",
+    "cards": [
+      {
+        "cat": "CHRISTMAS",
+        "title": "Find Busan Christmas Village",
+        "body": "Explore a seasonal village atmosphere and festive city scenes."
+      },
+      {
+        "cat": "SEASONAL",
+        "title": "Enjoy The Decorations",
+        "body": "Look for festive details and public spaces designed for winter visits."
+      },
+      {
+        "cat": "PHOTO TIPS",
+        "title": "Capture The Atmosphere",
+        "body": "Focus on light, scenery and candid moments without blocking other visitors."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Check Current Information",
+        "body": "Confirm event dates, access and operating details before heading out."
+      },
+      {
+        "cat": "WINTER NIGHT",
+        "title": "Make Room For Wandering",
+        "body": "Leave time to explore nearby streets and enjoy the evening at your own pace.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "A seasonal Christmas atmosphere is one way to enjoy Busan in December. Check the guide for current details before planning a visit.\\nFull guide: https://go2busan.com/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#BusanChristmas #ChristmasVillage #BusanWinter #BusanTravel #Go2Busan",
+    "art_scenes": [
+      "A simplified festive plaza with abstract holiday decorations and warm lights.",
+      "A simplified village walkway with decorative trees and glowing shapes.",
+      "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
+      "A simplified outdoor seasonal event space with pathways and decorative elements.",
+      "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+    ],
+    "needs_check": [
+      "행사 날짜, 위치, 운영시간, 입장 관련 정보 [확인필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1208-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-08T03:00:00.000Z",
+    "topic": "christmas-village-busan-2026",
+    "guide_url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/",
+    "cards": [
+      {
+        "cat": "クリスマス",
+        "title": "釜山のクリスマス村",
+        "body": "冬の季節感とクリスマスの街の雰囲気を楽しもう。"
+      },
+      {
+        "cat": "季節の装飾",
+        "title": "飾りを楽しむ",
+        "body": "冬の装飾や公共スペースの雰囲気をゆっくり見てみよう。"
+      },
+      {
+        "cat": "写真",
+        "title": "雰囲気を撮影する",
+        "body": "光や風景を中心に、周囲の人の迷惑にならない撮影を。"
+      },
+      {
+        "cat": "旅行計画",
+        "title": "最新情報を確認",
+        "body": "日程、アクセス、運営情報は訪問前に確認しておこう。"
+      },
+      {
+        "cat": "冬の夜",
+        "title": "街歩きも楽しむ",
+        "body": "周辺の街を歩く時間も旅程に取り入れてみよう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "12月の釜山でクリスマスの雰囲気を楽しむなら、最新情報を確認して計画を。周辺の街歩きもおすすめ。\\nガイド：https://go2busan.com/ja/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\nイラスト：AI生成\\n#釜山旅行 #クリスマス #冬の釜山 #韓国旅行 #Go2Busan",
+    "art_scenes": [
+      "A simplified festive plaza with abstract holiday decorations and warm lights.",
+      "A simplified village walkway with decorative trees and glowing shapes.",
+      "A winter visitor photographing abstract lights without identifiable features.",
+      "A simplified outdoor seasonal event space with pathways and decorations.",
+      "A cozy winter street scene with glowing windows and abstract ornaments."
+    ],
+    "needs_check": [
+      "開催日、場所、営業時間、入場情報 [確認필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1208-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-08T04:00:00.000Z",
+    "topic": "christmas-village-busan-2026",
+    "guide_url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/",
+    "cards": [
+      {
+        "cat": "聖誕季",
+        "title": "釜山聖誕村",
+        "body": "感受釜山冬季的聖誕裝飾與節慶氛圍。"
+      },
+      {
+        "cat": "季節裝飾",
+        "title": "欣賞冬季布置",
+        "body": "慢慢欣賞燈飾、裝飾與公共空間的季節景色。"
+      },
+      {
+        "cat": "拍照",
+        "title": "拍下節慶氣氛",
+        "body": "以燈景與環境為主，拍照時留意不要妨礙其他遊客。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "先確認最新資訊",
+        "body": "出發前確認活動日期、交通與營運資訊。"
+      },
+      {
+        "cat": "冬夜散步",
+        "title": "留時間逛街區",
+        "body": "安排周邊散步時間，慢慢享受冬季夜晚。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "12月到釜山也可以感受聖誕季的街景與裝飾。先確認最新資訊，再安排周邊散步。\\n完整指南：https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#釜山聖誕 #釜山冬季 #聖誕村 #韓國旅行 #Go2Busan",
+    "art_scenes": [
+      "A simplified festive plaza with abstract holiday decorations and warm lights.",
+      "A simplified village walkway with decorative trees and glowing shapes.",
+      "A winter visitor photographing abstract lights without identifiable features.",
+      "A simplified outdoor seasonal event space with pathways and decorations.",
+      "A cozy winter street scene with glowing windows and abstract ornaments."
+    ],
+    "needs_check": [
+      "活動日期、地點、營運時間與入場資訊 [確認필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1209-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-09T17:00:00.000Z",
+    "topic": "busan-milmyeon-history",
+    "guide_url": "https://go2busan.com/guides/busan-milmyeon-history/",
+    "cards": [
+      {
+        "cat": "LOCAL FOOD",
+        "title": "Meet Busan's Milmyeon Noodles",
+        "body": "Learn why this chilled noodle dish became part of Busan's food identity."
+      },
+      {
+        "cat": "THE NOODLES",
+        "title": "Wheat Noodles And Broth",
+        "body": "Milmyeon brings wheat noodles together with a chilled or cool broth."
+      },
+      {
+        "cat": "FLAVOR",
+        "title": "Balance The Seasoning",
+        "body": "Try condiments gradually and adjust the flavor to your own preference."
+      },
+      {
+        "cat": "FOOD CULTURE",
+        "title": "A Regional Favorite",
+        "body": "Explore the story behind a dish associated with Busan's local food culture."
+      },
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "Learn Before You Order",
+        "body": "Use the guide to understand the dish and its customary accompaniments.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Milmyeon is a noodle dish closely associated with Busan. Discover its story, texture and customary ways to enjoy it.\\nFull guide: https://go2busan.com/guides/busan-milmyeon-history/\\nIllustration: AI-generated.\\n#Milmyeon #BusanFood #KoreanNoodles #LocalFood #Go2Busan",
+    "art_scenes": [
+      "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
+      "A close simplified view of pale noodles curling in a bowl.",
+      "Small condiment dishes beside a noodle bowl on a plain table.",
+      "A simplified kitchen scene with a bowl of noodles and utensils.",
+      "A tabletop meal scene with noodles and small side dishes."
+    ],
+    "needs_check": [
+      "역사, 면 구성, 계절별 제공 방식 등 상세 주장 [확인필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1209-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-09T03:00:00.000Z",
+    "topic": "busan-milmyeon-history",
+    "guide_url": "https://go2busan.com/ja/guides/busan-milmyeon-history/",
+    "cards": [
+      {
+        "cat": "釜山グルメ",
+        "title": "釜山のミルミョン",
+        "body": "釜山の食文化に親しまれる冷たい麺料理を紹介。"
+      },
+      {
+        "cat": "麺料理",
+        "title": "小麦麺とスープ",
+        "body": "小麦麺と冷たい、または冷やしたスープを合わせる料理。"
+      },
+      {
+        "cat": "味付け",
+        "title": "調味料を少しずつ",
+        "body": "薬味を少しずつ加え、自分好みの味を見つけよう。"
+      },
+      {
+        "cat": "食文化",
+        "title": "地域の味を知る",
+        "body": "釜山にゆかりのある麺料理の背景を知ってみよう。"
+      },
+      {
+        "cat": "注文のヒント",
+        "title": "食べ方を知って注文",
+        "body": "ガイドで料理と一般的な付け合わせを確認しよう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "ミルミョンは釜山とゆかりのある麺料理。料理の背景や食べ方を知って、地元の味を楽しもう。\\nガイド：https://go2busan.com/ja/guides/busan-milmyeon-history/\\nイラスト：AI生成\\n#釜山グルメ #ミルミョン #韓国麺料理 #釜山旅行 #Go2Busan",
+    "art_scenes": [
+      "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
+      "A close simplified view of pale noodles curling in a bowl.",
+      "Small condiment dishes beside a noodle bowl on a plain table.",
+      "A simplified kitchen scene with noodles and utensils.",
+      "A tabletop meal scene with noodles and small side dishes."
+    ],
+    "needs_check": [
+      "料理の歴史、麺の構成、提供方法の詳細 [確認필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1209-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-09T04:00:00.000Z",
+    "topic": "busan-milmyeon-history",
+    "guide_url": "https://go2busan.com/zh-tw/guides/busan-milmyeon-history/",
+    "cards": [
+      {
+        "cat": "在地美食",
+        "title": "認識釜山冷麵",
+        "body": "了解與釜山飲食文化密切相關的冷麵料理。"
+      },
+      {
+        "cat": "麵食",
+        "title": "小麥麵與冷湯",
+        "body": "小麥麵搭配冷湯或冰涼湯汁，是這道料理的特色。"
+      },
+      {
+        "cat": "調味",
+        "title": "慢慢調整味道",
+        "body": "先少量加入調味料，再找到自己喜歡的風味。"
+      },
+      {
+        "cat": "飲食文化",
+        "title": "認識地方料理",
+        "body": "探索這道與釜山飲食文化相關的麵食故事。"
+      },
+      {
+        "cat": "點餐指南",
+        "title": "先了解吃法",
+        "body": "利用指南認識料理與常見搭配，再選擇自己的吃法。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "釜山冷麵是與釜山飲食文化相關的麵食。認識料理故事、口感與常見吃法。\\n完整指南：https://go2busan.com/zh-tw/guides/busan-milmyeon-history/\\n插畫：AI 生成 · Go2Busan\\n#釜山美食 #冷麵 #韓國麵食 #在地美食 #Go2Busan",
+    "art_scenes": [
+      "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
+      "A close simplified view of pale noodles curling in a bowl.",
+      "Small condiment dishes beside a noodle bowl on a plain table.",
+      "A simplified kitchen scene with noodles and utensils.",
+      "A tabletop meal scene with noodles and small side dishes."
+    ],
+    "needs_check": [
+      "料理歷史、麵條組成與提供方式的詳細資訊 [確認필要]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1210-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-10T17:00:00.000Z",
+    "topic": "taejongdae-danubi-train-tips",
+    "guide_url": "https://go2busan.com/guides/taejongdae-danubi-train-tips/",
+    "cards": [
+      {
+        "cat": "COASTAL TRIP",
+        "title": "Explore Taejongdae By Train",
+        "body": "The Danubi train can help visitors explore Taejongdae's coastal landscape."
+      },
+      {
+        "cat": "ROUTE",
+        "title": "Plan Your Stops Carefully",
+        "body": "Check the route and stop information before deciding how to explore."
+      },
+      {
+        "cat": "SCENERY",
+        "title": "Enjoy The Coastal Views",
+        "body": "Allow time to enjoy the sea, cliffs and natural surroundings."
+      },
+      {
+        "cat": "ACCESS",
+        "title": "Check Operating Conditions",
+        "body": "Confirm service status, access and ticket information before visiting."
+      },
+      {
+        "cat": "LOCAL TIP",
+        "title": "Leave Room For Walking",
+        "body": "Plan a flexible visit and enjoy the landscape at a comfortable pace.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Taejongdae's coastal scenery is worth planning around. Check the Danubi train details and current operating conditions before your visit.\\nFull guide: https://go2busan.com/guides/taejongdae-danubi-train-tips/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#Taejongdae #BusanCoast #BusanTravel #KoreaTravel #Go2Busan",
+    "art_scenes": [
+      "A simplified coastal park landscape with cliffs and open sea.",
+      "A small abstract sightseeing train traveling along a green coastal path.",
+      "A simplified cliffside viewpoint above a calm ocean.",
+      "A park pathway with abstract train tracks and vegetation.",
+      "A scenic coastal landscape with a small train and distant water."
+    ],
+    "needs_check": [
+      "열차 운행, 노선, 요금, 운영 시간 [확인필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1210-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-10T03:00:00.000Z",
+    "topic": "taejongdae",
+    "guide_url": "https://go2busan.com/ja/guides/taejongdae/",
+    "cards": [
+      {
+        "cat": "海岸散策",
+        "title": "太宗台の列車ガイド",
+        "body": "海岸の景色を楽しむ太宗台の観光列車について紹介。"
+      },
+      {
+        "cat": "ルート",
+        "title": "停車場所を確認",
+        "body": "ルートや停車情報を確認して散策計画を立てよう。"
+      },
+      {
+        "cat": "景色",
+        "title": "海の景色を楽しむ",
+        "body": "海や崖、自然の景色をゆっくり楽しむ時間を確保。"
+      },
+      {
+        "cat": "アクセス",
+        "title": "運行情報を確認",
+        "body": "訪問前に運行状況、アクセス、チケット情報を確認。"
+      },
+      {
+        "cat": "旅行のヒント",
+        "title": "歩く時間も確保",
+        "body": "余裕を持った計画で、景色を自分のペースで楽しもう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "太宗台の海岸風景を楽しむなら、観光列車の情報も事前に確認。運行状況をチェックして旅程を組もう。\\nガイド：https://go2busan.com/ja/guides/taejongdae/\\nSource: Go2Busan guide (page 기준).\\nイラスト：AI生成\\n#太宗台 #釜山旅行 #韓国旅行 #海岸散歩 #Go2Busan",
+    "art_scenes": [
+      "A simplified coastal park landscape with cliffs and open sea.",
+      "A small abstract sightseeing train traveling along a green coastal path.",
+      "A simplified cliffside viewpoint above a calm ocean.",
+      "A park pathway with vegetation and abstract rail elements.",
+      "A scenic coastal landscape with a small train and distant water."
+    ],
+    "needs_check": [
+      "列車の運行、ルート、料金、営業時間 [確認필要]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1210-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-10T04:00:00.000Z",
+    "topic": "taejongdae",
+    "guide_url": "https://go2busan.com/zh-tw/guides/taejongdae/",
+    "cards": [
+      {
+        "cat": "海岸旅行",
+        "title": "太宗台觀光列車",
+        "body": "認識利用觀光列車探索太宗台海岸風景的方式。"
+      },
+      {
+        "cat": "路線",
+        "title": "先確認停靠資訊",
+        "body": "先了解路線與停靠位置，再安排探索行程。"
+      },
+      {
+        "cat": "風景",
+        "title": "欣賞海岸景色",
+        "body": "留些時間欣賞海洋、岩壁與自然環境。"
+      },
+      {
+        "cat": "交通",
+        "title": "確認營運資訊",
+        "body": "出發前確認服務狀況、交通與票券資訊。"
+      },
+      {
+        "cat": "在地提醒",
+        "title": "保留散步時間",
+        "body": "安排彈性行程，依自己的步調享受海岸風景。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "太宗台的海岸風景值得慢慢探索。出發前先確認觀光列車資訊與營運狀況。\\n完整指南：https://go2busan.com/zh-tw/guides/taejongdae/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#太宗台 #釜山旅行 #海岸風景 #韓國旅行 #Go2Busan",
+    "art_scenes": [
+      "A simplified coastal park landscape with cliffs and open sea.",
+      "A small abstract sightseeing train traveling along a green coastal path.",
+      "A simplified cliffside viewpoint above a calm ocean.",
+      "A park pathway with vegetation and abstract rail elements.",
+      "A scenic coastal landscape with a small train and distant water."
+    ],
+    "needs_check": [
+      "列車運行、路線、票價、營運時間 [確認필要]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1211-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-11T17:00:00.000Z",
+    "topic": "korea-esim-busan",
+    "guide_url": "https://go2busan.com/guides/korea-esim-busan/",
+    "cards": [
+      {
+        "cat": "TRAVEL TECH",
+        "title": "Set Up Your Korea Travel eSIM",
+        "body": "Prepare mobile data before arriving in Busan to simplify your travel day."
+      },
+      {
+        "cat": "PREPARATION",
+        "title": "Check Your Phone Compatibility",
+        "body": "Confirm your device supports eSIM and is unlocked before purchasing."
+      },
+      {
+        "cat": "INSTALLATION",
+        "title": "Install Before You Travel",
+        "body": "Follow provider instructions and keep access to your setup details."
+      },
+      {
+        "cat": "ARRIVAL",
+        "title": "Connect After Landing",
+        "body": "Check activation instructions and network settings when you arrive."
+      },
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "Keep Your Setup Simple",
+        "body": "Save important instructions offline so you can access them without data.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "A little eSIM preparation can make arrival in Busan easier. Check compatibility and setup instructions before departure.\\nFull guide: https://go2busan.com/guides/korea-esim-busan/\\nIllustration: AI-generated.\\n#KoreaTravel #eSIM #BusanTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified smartphone beside a suitcase and travel accessories.",
+      "A phone silhouette with abstract wireless connectivity shapes.",
+      "A simplified hand holding a phone beside a travel bag.",
+      "A phone displaying abstract connection symbols beside airport luggage.",
+      "A travel desk with a smartphone, passport-shaped blank object and bag, without readable text."
+    ],
+    "needs_check": [
+      "eSIM 제공사별 호환 기종, 설치·활성화 절차, 가격 [확인필요]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1211-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-11T03:00:00.000Z",
+    "topic": "korea-esim",
+    "guide_url": "https://go2busan.com/ja/guides/korea-esim/",
+    "cards": [
+      {
+        "cat": "旅行準備",
+        "title": "韓国旅行のeSIM準備",
+        "body": "釜山到着前にモバイル通信の準備をしておこう。"
+      },
+      {
+        "cat": "対応端末",
+        "title": "対応機種を確認",
+        "body": "購入前にeSIM対応と端末のSIMロック状況を確認。"
+      },
+      {
+        "cat": "設定",
+        "title": "出発前に設定",
+        "body": "提供会社の説明に従い、設定情報を保存しておこう。"
+      },
+      {
+        "cat": "到着後",
+        "title": "接続方法を確認",
+        "body": "到着後は案内とネットワーク設定を確認して接続。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "設定情報を保存",
+        "body": "通信がなくても読めるよう、設定案内をオフライン保存。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "到着後の通信をスムーズにするため、eSIMは出発前に準備。端末対応と設定方法を確認しよう。\\nガイド：https://go2busan.com/ja/guides/korea-esim/\\nイラスト：AI生成\\n#韓国旅行 #eSIM #釜山旅行 #旅行準備 #Go2Busan",
+    "art_scenes": [
+      "A simplified smartphone beside a suitcase and travel accessories.",
+      "A phone silhouette with abstract wireless connectivity shapes.",
+      "A simplified hand holding a phone beside a travel bag.",
+      "A phone with abstract connection symbols beside luggage.",
+      "A travel desk with a smartphone and travel accessories without readable text."
+    ],
+    "needs_check": [
+      "機種対応、設定・開通方法、料金 [確認필要]"
+    ]
+  },
+  {
+    "id": "ig-dec20-1211-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-11T04:00:00.000Z",
+    "topic": "korea-esim",
+    "guide_url": "https://go2busan.com/zh-tw/guides/korea-esim/",
+    "cards": [
+      {
+        "cat": "旅行科技",
+        "title": "韓國旅行eSIM準備",
+        "body": "抵達釜山前先準備好行動網路，讓旅程更順利。"
+      },
+      {
+        "cat": "手機相容",
+        "title": "確認手機支援",
+        "body": "購買前確認手機支援eSIM且沒有SIM卡鎖。"
+      },
+      {
+        "cat": "安裝",
+        "title": "出發前完成設定",
+        "body": "依照服務商說明安裝，並保存相關設定資訊。"
+      },
+      {
+        "cat": "抵達後",
+        "title": "確認連線方式",
+        "body": "抵達後依照啟用說明與網路設定連線。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "保存設定說明",
+        "body": "將重要設定資訊存成離線資料，避免無網路時無法查看。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "提前準備eSIM可以讓抵達釜山後的連線更方便。先確認手機相容性與設定步驟。\\n完整指南：https://go2busan.com/zh-tw/guides/korea-esim/\\n插畫：AI 生成 · Go2Busan\\n#韓國旅行 #eSIM #釜山旅行 #旅行準備 #Go2Busan",
+    "art_scenes": [
+      "A simplified smartphone beside a suitcase and travel accessories.",
+      "A phone silhouette with abstract wireless connectivity shapes.",
+      "A simplified hand holding a phone beside a travel bag.",
+      "A phone with abstract connection symbols beside luggage.",
+      "A travel desk with a smartphone and travel accessories without readable text."
+    ],
+    "needs_check": [
+      "手機相容性、安裝啟用方式與價格 [確認필要]"
+    ]
+  }
+]
