@@ -151,7 +151,7 @@
     {
       "path": "zh-tw/guides/gwangalli-drone-show-viewing-tips/index.html",
       "en_counterpart": "guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h2 id=\"checklist\"",
+      "before": "<h2 id=\"weather\"",
       "id": "cta-drone-yacht",
       "kicker": "廣安里・海上觀賞",
       "title": "想從海上看廣安大橋與夜景嗎？",
@@ -302,7 +302,7 @@
     },
     {
       "path": "zh-tw/guides/bukangi-busan-north-port-shark/index.html",
-      "before": "<h2 id=\"sources\">",
+      "before": "<h2 id=\"related\">",
       "id": "cta-bukangi-pass",
       "kicker": "景點通票・順路規劃",
       "title": "看完北港，當天還想多跑幾個景點嗎？",

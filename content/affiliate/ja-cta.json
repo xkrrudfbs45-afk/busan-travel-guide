@@ -191,6 +191,18 @@
       "button": "KlookでVisit Busan Passを見る ↗",
       "dest": "https://www.klook.com/ja/activity/81576-visit-busan-pass/",
       "aff_adid": "1546323"
+    },
+    {
+      "path": "ja/guides/gwangalli-drone-show-viewing-tips/index.html",
+      "en_counterpart": "guides/gwangalli-drone-show-viewing-tips/index.html",
+      "before": "<h2 id=\"weather\"",
+      "id": "cta-drone-yacht",
+      "kicker": "広安里・夜のクルーズ",
+      "title": "海から広安大橋の夜景を見たい方へ",
+      "body": "夕方から夜に広安大橋の近くを通るヨットツアーがあります。ドローンショーの観覧スポットとは別のものなので、出発時刻・ルート・ショーの時間に合うかを予約前に確認してください。天候によっては運休になる場合があります。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
+      "button": "Klookでヨットツアーを見る ↗"
     }
   ]
 }
