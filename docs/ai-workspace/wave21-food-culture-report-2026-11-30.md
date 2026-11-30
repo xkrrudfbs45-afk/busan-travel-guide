@@ -65,3 +65,12 @@ Verified/partially verified entries (13 rows):
 - Internal draft file: `docs/ai-workspace/food-editorial-draft-wave21-2026-11-30.md`.
 - Includes zh-TW, EN and JA titles/meta, candidate names only, verified internal neighborhood-guide links and SNS summaries.
 - **HOLD:** no addresses, current prices or restaurant images are publicized; venue-direct and photo-rights checks remain incomplete.
+
+
+## Manual HTML audit (PR branch)
+
+- EN title 52 characters / description 170; JA 39 / 84; zh-TW 42 / 92.
+- Canonical and four hreflang entries preserved in all three pages; JSON-LD parsed and dateModified checked.
+- Local guide links in the new weekly sections were checked against existing EN/JA/zh-TW guide files.
+- CSV parsing: food 10 records × 15 columns; culture 13 records × 10 columns; all food status values are HOLD.
+- GitHub Actions has no workflow run/status for the current PR head at this check. Exact-head Technical SEO audit and browser QA remain unrun.
