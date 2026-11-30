@@ -11,5 +11,5 @@ Correct the localized weekly hub's focus period. As of 2026-11-30, the current n
 ## QA boundary
 - Exact-source files retrieved from main before editing.
 - Three existing callouts per language were verified and reordered without rewriting their event details.
-- Static build, exact-head SEO audit and responsive browser QA have not been run on this branch.
+- Exact-head Technical SEO audit run #2879 passed: build, dependency-free audit, browser-script syntax, and rendered-layout checks at 1280/390/360px all completed successfully (https://github.com/xkrrudfbs45-afk/busan-travel-guide/actions/runs/46421340035).
 - No booking, public posting, merge or production deployment performed.
