@@ -1,0 +1,707 @@
+[
+  {
+    "id": "ig-dec20-1217-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-17T17:00:00.000Z",
+    "topic": "gimhae-airport-to-seomyeon",
+    "guide_url": "https://go2busan.com/guides/gimhae-airport-to-seomyeon/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "Airport To Seomyeon",
+        "body": "Seomyeon is a popular city base; plan your airport transfer in advance."
+      },
+      {
+        "cat": "DISCOVER",
+        "title": "Compare Your Options",
+        "body": "Compare available transport options using the guide."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Know Your Route",
+        "body": "Check route details and transfer points."
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "Plan For Luggage",
+        "body": "Consider luggage and arrival time when choosing."
+      },
+      {
+        "cat": "LOCAL CONTEXT",
+        "title": "Check Before Landing",
+        "body": "Confirm current transport details before departure.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Seomyeon is a popular city base; plan your airport transfer in advance. Compare available transport options using the guide.\\nFull guide: https://go2busan.com/guides/gimhae-airport-to-seomyeon/\\nIllustration: AI-generated.\\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1217-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-17T03:00:00.000Z",
+    "topic": "gimhae-airport-to-seomyeon",
+    "guide_url": "https://go2busan.com/ja/guides/airport-to-seomyeon/",
+    "cards": [
+      {
+        "cat": "旅ガイド",
+        "title": "空港から西面へ",
+        "body": "空港から西面への移動方法を事前に考えよう。"
+      },
+      {
+        "cat": "発見",
+        "title": "移動手段を比較",
+        "body": "交通手段を比較して選ぼう。"
+      },
+      {
+        "cat": "計画",
+        "title": "ルートを確認",
+        "body": "ルートと乗り換えを確認。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "荷物も考慮",
+        "body": "荷物や到着時間も考慮しよう。"
+      },
+      {
+        "cat": "現地目線",
+        "title": "到着前に準備",
+        "body": "出発前に最新情報を確認。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "空港から西面への移動方法を事前に考えよう。 交通手段を比較して選ぼう。\\nガイド：https://go2busan.com/ja/guides/airport-to-seomyeon/\\nイラスト：AI生成\\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1217-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-17T04:00:00.000Z",
+    "topic": "gimhae-airport-to-seomyeon",
+    "guide_url": "https://go2busan.com/zh-tw/guides/airport-to-seomyeon/",
+    "cards": [
+      {
+        "cat": "在地指南",
+        "title": "機場前往西面",
+        "body": "先規劃從機場前往西面的交通方式。"
+      },
+      {
+        "cat": "探索",
+        "title": "比較交通方式",
+        "body": "利用指南比較交通選項。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "先了解路線",
+        "body": "了解路線與轉乘位置。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "考慮行李移動",
+        "body": "選擇時考慮行李與抵達時間。"
+      },
+      {
+        "cat": "在地視角",
+        "title": "抵達前先準備",
+        "body": "出發前確認最新交通資訊。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "先規劃從機場前往西面的交通方式。 利用指南比較交通選項。\\n完整指南：https://go2busan.com/zh-tw/guides/airport-to-seomyeon/\\n插畫：AI 生成 · Go2Busan\\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of gimhae airport to seomyeon in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1218-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-18T17:00:00.000Z",
+    "topic": "solo-dining-busan",
+    "guide_url": "https://go2busan.com/guides/undefined/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "Dining Alone In Busan",
+        "body": "Eating solo can be part of exploring Busan's everyday food culture."
+      },
+      {
+        "cat": "DISCOVER",
+        "title": "Know What To Expect",
+        "body": "Understand how menus and ordering work before you go."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Check Menu Options",
+        "body": "Check whether menu options suit a solo diner."
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "Choose Your Comfort",
+        "body": "Choose a place and meal that feel comfortable."
+      },
+      {
+        "cat": "LOCAL CONTEXT",
+        "title": "Enjoy Your Own Pace",
+        "body": "Enjoy your meal without rushing.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Eating solo can be part of exploring Busan's everyday food culture. Understand how menus and ordering work before you go.\\nFull guide: https://go2busan.com/guides/undefined/\\nIllustration: AI-generated.\\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1218-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-18T03:00:00.000Z",
+    "topic": "solo-dining-busan",
+    "guide_url": "https://go2busan.com/ja/guides/undefined/",
+    "cards": [
+      {
+        "cat": "旅ガイド",
+        "title": "釜山の一人ご飯",
+        "body": "一人で食事をする旅のヒント。"
+      },
+      {
+        "cat": "発見",
+        "title": "店の雰囲気を知る",
+        "body": "注文方法や店の雰囲気を事前に知ろう。"
+      },
+      {
+        "cat": "計画",
+        "title": "メニューを確認",
+        "body": "メニューや注文条件を確認。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "気楽に選ぼう",
+        "body": "自分に合った食事を選ぼう。"
+      },
+      {
+        "cat": "現地目線",
+        "title": "自分のペースで",
+        "body": "焦らず食事を楽しもう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "一人で食事をする旅のヒント。 注文方法や店の雰囲気を事前に知ろう。\\nガイド：https://go2busan.com/ja/guides/undefined/\\nイラスト：AI生成\\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1218-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-18T04:00:00.000Z",
+    "topic": "solo-dining-busan",
+    "guide_url": "https://go2busan.com/zh-tw/guides/undefined/",
+    "cards": [
+      {
+        "cat": "在地指南",
+        "title": "釜山一人用餐",
+        "body": "獨自用餐也能體驗釜山日常飲食。"
+      },
+      {
+        "cat": "探索",
+        "title": "了解店家用餐方式",
+        "body": "先了解菜單與點餐方式。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "先看菜單選項",
+        "body": "確認菜單選項是否適合單人。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "選擇舒適方式",
+        "body": "選擇讓自己自在的用餐方式。"
+      },
+      {
+        "cat": "在地視角",
+        "title": "享受自己的步調",
+        "body": "不必匆忙，享受餐點。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "獨自用餐也能體驗釜山日常飲食。 先了解菜單與點餐方式。\\n完整指南：https://go2busan.com/zh-tw/guides/undefined/\\n插畫：AI 生成 · Go2Busan\\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of solo dining busan in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1219-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-19T17:00:00.000Z",
+    "topic": "busan-night-views-local-tips",
+    "guide_url": "https://go2busan.com/guides/busan-night-views-local-tips/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "Busan After Dark",
+        "body": "Explore Busan's nighttime scenery with a local planning perspective."
+      },
+      {
+        "cat": "DISCOVER",
+        "title": "Explore Night Views",
+        "body": "Choose a night view that fits your route and pace."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Plan Your Evening",
+        "body": "Consider transport and timing when planning your evening."
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "Stay Aware Outdoors",
+        "body": "Stay aware of weather and surroundings after dark."
+      },
+      {
+        "cat": "LOCAL CONTEXT",
+        "title": "Enjoy The City Lights",
+        "body": "Enjoy the city lights at your own pace.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Explore Busan's nighttime scenery with a local planning perspective. Choose a night view that fits your route and pace.\\nFull guide: https://go2busan.com/guides/busan-night-views-local-tips/\\nIllustration: AI-generated.\\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1219-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-19T03:00:00.000Z",
+    "topic": "haeundae-neighborhood-guide",
+    "guide_url": "https://go2busan.com/ja/guides/haeundae-neighborhood-guide/",
+    "cards": [
+      {
+        "cat": "旅ガイド",
+        "title": "海雲台街歩き",
+        "body": "海雲台の街区を地元目線で紹介。"
+      },
+      {
+        "cat": "発見",
+        "title": "街区を知ろう",
+        "body": "街の特徴を知って散策しよう。"
+      },
+      {
+        "cat": "計画",
+        "title": "夜の計画",
+        "body": "夜の移動も考えて計画。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "周辺を歩く",
+        "body": "周辺を歩きながら街を感じよう。"
+      },
+      {
+        "cat": "現地目線",
+        "title": "街の雰囲気を",
+        "body": "街の雰囲気を楽しもう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "海雲台の街区を地元目線で紹介。 街の特徴を知って散策しよう。\\nガイド：https://go2busan.com/ja/guides/haeundae-neighborhood-guide/\\nイラスト：AI生成\\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of haeundae neighborhood guide in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of haeundae neighborhood guide in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of haeundae neighborhood guide in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of haeundae neighborhood guide in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of haeundae neighborhood guide in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1219-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-19T04:00:00.000Z",
+    "topic": "busan-night-views-local-tips",
+    "guide_url": "https://go2busan.com/zh-tw/guides/busan-night-views-local-tips/",
+    "cards": [
+      {
+        "cat": "在地指南",
+        "title": "釜山夜景探索",
+        "body": "從在地角度探索釜山夜間景色。"
+      },
+      {
+        "cat": "探索",
+        "title": "欣賞夜間風景",
+        "body": "依路線與步調選擇夜景行程。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "安排夜晚行程",
+        "body": "規劃時考慮交通與時間。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "留意戶外安全",
+        "body": "夜間留意天氣與周遭環境。"
+      },
+      {
+        "cat": "在地視角",
+        "title": "享受城市燈景",
+        "body": "慢慢享受城市燈光。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "從在地角度探索釜山夜間景色。 依路線與步調選擇夜景行程。\\n完整指南：https://go2busan.com/zh-tw/guides/busan-night-views-local-tips/\\n插畫：AI 生成 · Go2Busan\\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan night views local tips in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1220-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-20T17:00:00.000Z",
+    "topic": "dongnae-hot-spring-half-day",
+    "guide_url": "https://go2busan.com/guides/undefined/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "A Half Day In Dongnae",
+        "body": "Build a relaxed half-day around Dongnae's hot spring area."
+      },
+      {
+        "cat": "DISCOVER",
+        "title": "Explore Hot Spring Culture",
+        "body": "Learn about the neighborhood and its hot spring culture."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Plan Your Relaxation",
+        "body": "Allow time for a slower pace and rest."
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "Check Facility Details",
+        "body": "Check facilities, rules and operating information."
+      },
+      {
+        "cat": "LOCAL CONTEXT",
+        "title": "Slow Down In Busan",
+        "body": "Take a break from a packed sightseeing schedule.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Build a relaxed half-day around Dongnae's hot spring area. Learn about the neighborhood and its hot spring culture.\\nFull guide: https://go2busan.com/guides/undefined/\\nIllustration: AI-generated.\\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1220-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-20T03:00:00.000Z",
+    "topic": "dongnae-hot-spring-half-day",
+    "guide_url": "https://go2busan.com/ja/guides/undefined/",
+    "cards": [
+      {
+        "cat": "旅ガイド",
+        "title": "東莱温泉半日",
+        "body": "東莱温泉周辺で半日をゆっくり過ごす案。"
+      },
+      {
+        "cat": "発見",
+        "title": "温泉文化を知る",
+        "body": "街と温泉文化を知ろう。"
+      },
+      {
+        "cat": "計画",
+        "title": "休息を計画",
+        "body": "休息時間を確保。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "施設情報を確認",
+        "body": "施設や利用規則を確認。"
+      },
+      {
+        "cat": "現地目線",
+        "title": "ゆっくり過ごす",
+        "body": "観光の予定を少しゆるめよう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "東莱温泉周辺で半日をゆっくり過ごす案。 街と温泉文化を知ろう。\\nガイド：https://go2busan.com/ja/guides/undefined/\\nイラスト：AI生成\\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1220-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-20T04:00:00.000Z",
+    "topic": "dongnae-hot-spring-half-day",
+    "guide_url": "https://go2busan.com/zh-tw/guides/undefined/",
+    "cards": [
+      {
+        "cat": "在地指南",
+        "title": "東萊溫泉半日",
+        "body": "安排東萊溫泉周邊的悠閒半日行程。"
+      },
+      {
+        "cat": "探索",
+        "title": "認識溫泉文化",
+        "body": "了解街區與溫泉文化。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "安排放鬆時間",
+        "body": "預留放鬆休息時間。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "確認設施資訊",
+        "body": "確認設施與使用規則。"
+      },
+      {
+        "cat": "在地視角",
+        "title": "慢慢享受釜山",
+        "body": "讓密集行程稍微放慢。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "安排東萊溫泉周邊的悠閒半日行程。 了解街區與溫泉文化。\\n完整指南：https://go2busan.com/zh-tw/guides/undefined/\\n插畫：AI 生成 · Go2Busan\\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of dongnae hot spring half day in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1221-us",
+    "account": "US",
+    "lang": "en",
+    "publish_at_utc": "2026-12-21T17:00:00.000Z",
+    "topic": "busan-new-year-countdown-2027",
+    "guide_url": "https://go2busan.com/guides/undefined/",
+    "cards": [
+      {
+        "cat": "LOCAL GUIDE",
+        "title": "New Year In Busan",
+        "body": "Explore options for welcoming 2027 in Busan."
+      },
+      {
+        "cat": "DISCOVER",
+        "title": "Plan Your Countdown",
+        "body": "Choose a location and plan transport ahead."
+      },
+      {
+        "cat": "PLANNING",
+        "title": "Check Event Updates",
+        "body": "Check official announcements for event details."
+      },
+      {
+        "cat": "TRAVEL TIP",
+        "title": "Prepare For Crowds",
+        "body": "Expect crowds and keep your return plan flexible."
+      },
+      {
+        "cat": "LOCAL CONTEXT",
+        "title": "Start The Year Well",
+        "body": "Enjoy the countdown safely and thoughtfully.",
+        "cta": "Save · Full guide in profile"
+      }
+    ],
+    "caption": "Explore options for welcoming 2027 in Busan. Choose a location and plan transport ahead.\\nFull guide: https://go2busan.com/guides/undefined/\\nSource: Go2Busan guide (page 기준).\\nIllustration: AI-generated.\\n#BusanTravel #LocalGuide #KoreaTravel #TravelTips #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1221-jp",
+    "account": "JP",
+    "lang": "ja",
+    "publish_at_utc": "2026-12-21T03:00:00.000Z",
+    "topic": "busan-new-year-countdown-2027",
+    "guide_url": "https://go2busan.com/ja/guides/undefined/",
+    "cards": [
+      {
+        "cat": "旅ガイド",
+        "title": "釜山年越し",
+        "body": "釜山で新年を迎える計画。"
+      },
+      {
+        "cat": "発見",
+        "title": "カウントダウン計画",
+        "body": "場所と交通を事前に考えよう。"
+      },
+      {
+        "cat": "計画",
+        "title": "開催情報を確認",
+        "body": "公式案内で開催情報を確認。"
+      },
+      {
+        "cat": "旅のヒント",
+        "title": "混雑に備える",
+        "body": "混雑を想定し帰路も計画。"
+      },
+      {
+        "cat": "現地目線",
+        "title": "新年を迎えよう",
+        "body": "安全に新年を迎えよう。",
+        "cta": "保存 · 詳細ガイドはプロフィールへ"
+      }
+    ],
+    "caption": "釜山で新年を迎える計画。 場所と交通を事前に考えよう。\\nガイド：https://go2busan.com/ja/guides/undefined/\\nSource: Go2Busan guide (page 기준).\\nイラスト：AI生成\\n#釜山旅行 #韓国旅行 #旅ガイド #旅行のヒント #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  },
+  {
+    "id": "ig-dec20-1221-tw",
+    "account": "TW",
+    "lang": "zh-TW",
+    "publish_at_utc": "2026-12-21T04:00:00.000Z",
+    "topic": "busan-new-year-countdown-2027",
+    "guide_url": "https://go2busan.com/zh-tw/guides/undefined/",
+    "cards": [
+      {
+        "cat": "在地指南",
+        "title": "釜山迎接新年",
+        "body": "規劃在釜山迎接2027年的方式。"
+      },
+      {
+        "cat": "探索",
+        "title": "規劃跨年行程",
+        "body": "先選擇地點並安排交通。"
+      },
+      {
+        "cat": "行程規劃",
+        "title": "先確認活動公告",
+        "body": "確認官方公告中的活動資訊。"
+      },
+      {
+        "cat": "旅行提醒",
+        "title": "準備人潮與交通",
+        "body": "預留人潮與回程交通彈性。"
+      },
+      {
+        "cat": "在地視角",
+        "title": "迎接新的一年",
+        "body": "安全且愉快地迎接新年。",
+        "cta": "收藏 · 完整指南見個人檔案"
+      }
+    ],
+    "caption": "規劃在釜山迎接2027年的方式。 先選擇地點並安排交通。\\n完整指南：https://go2busan.com/zh-tw/guides/undefined/\\nSource: Go2Busan guide (page 기준).\\n插畫：AI 生成 · Go2Busan\\n#釜山旅行 #韓國旅行 #旅遊指南 #旅行資訊 #Go2Busan",
+    "art_scenes": [
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors.",
+      "A simplified illustration of busan new year countdown 2027 in Busan, using abstract scenery and omitting text, numbers, signage, logos, identifiable people and specific restaurant exteriors."
+    ],
+    "needs_check": [
+      "Verify dates, prices, event status, hours, transport and facility conditions against the linked guide before publishing; mark unsupported specifics [확인필요]."
+    ]
+  }
+]
