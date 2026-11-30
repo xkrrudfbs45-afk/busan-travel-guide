@@ -1,3 +1,5 @@
+> **Superseded (2026-11-30):** replaced by `threads-december-2026-calendar.md`, which covers JP, US and TW with checked facts. Kept for reference only.
+
 # Threads editorial calendar — December 5–31, 2026 (DRAFT / NOT SCHEDULED)
 
 **Status:** draft only. No publishing or scheduling until approval.  

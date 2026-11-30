@@ -377,6 +377,446 @@
       "recheck": "2026-11-27 and morning of 2026-11-28",
       "checked_on": "2026-11-17",
       "note": "Draft-only localized Instagram proposal. Use official English band names in TW/JA/EN. AI illustrations are not actual event photos. Required art direction: Gwangbok-ro pedestrian shopping street in Jung-gu with low-rise storefronts and balcony performers; no beach, Gwangan Bridge, Marine City or coastal skyline. No external account posting or schedule activation."
+    },
+    "ig-dec20-1202": {
+      "facts": [
+        "DECEMBER SHOWS: Every Saturday in December",
+        "DEC 5: Secrets of the Deep",
+        "SHOW LENGTH: About 12 minutes",
+        "VIEWING: Gwangalli Beach",
+        "PLAN AHEAD: Weather can affect the show Check official updates for weather or operational changes before publishing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/",
+        "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/",
+        "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1203": {
+      "facts": [
+        "WINTER LIGHTS: Dec 4–Jan 31",
+        "LIGHT HOURS: 5:30–10:30 PM",
+        "DEC 5: Street Festa · 4–10 PM",
+        "DEC 12 & 19: Balcony Music · 6–9 PM",
+        "GET THERE: Nampo Station · Line 1 Check official updates for weather or operational changes before publishing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-december-winter-events/",
+        "https://go2busan.com/ja/guides/busan-december-winter-events/",
+        "https://go2busan.com/zh-tw/guides/busan-december-winter-events/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1204": {
+      "facts": [
+        "BUSAN CLASSIC: Pork, rice & bone broth",
+        "SEASON IT: Chives · shrimp salt · sauce",
+        "ORDERING: Gukbap",
+        "ALTERNATIVES: Ttaro gukbap · suyuk baekban",
+        "TRY THIS: “Suyuk baekban hana juseyo” Check official updates for weather or operational changes before publishing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-dwaeji-gukbap-history/",
+        "https://go2busan.com/ja/guides/busan-dwaeji-gukbap-history/",
+        "https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1205": {
+      "facts": [
+        "HAEUNDAE LIGHT FESTIVAL: Nov 28–Jan 10",
+        "GET THERE: Haeundae Station · Line 2",
+        "CHRISTMAS VILLAGE: Nov 26–Dec 25",
+        "ENTRY: ₩5,900–₩14,900",
+        "MORE LIGHTS: Millak · Seomyeon Check official updates for weather or operational changes before publishing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-winter-travel-guide/",
+        "https://go2busan.com/ja/guides/busan-winter-travel-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-winter-travel-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1206": {
+      "facts": [
+        "LOCATION: Shinsegae Centum City",
+        "ADMISSION: Adults ₩26,000",
+        "OPEN: 9 AM–10 PM",
+        "TIME LIMIT: Up to 4 hours",
+        "BAG STORAGE: ₩3,000 first 5 hours Check official updates for weather or operational changes before publishing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-spa-land-guide/",
+        "https://go2busan.com/ja/guides/busan-spa-land-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-spa-land-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1207": {
+      "facts": [
+        "STATUS: No confirmed sightings since Oct 27",
+        "WHERE NOW?: Location remains unknown",
+        "EXPERT VIEW: May have moved south",
+        "BARRIER: Removal planned Dec 1",
+        "TRAVEL TIP: Don't visit expecting a sighting"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/bukangi-busan-north-port-shark/",
+        "https://go2busan.com/ja/guides/busan-station-local-walk/",
+        "https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1208": {
+      "facts": [
+        "DATES: Nov 26–Dec 25",
+        "GET THERE: Centum City Station · Line 2",
+        "TICKETS: ₩5,900–₩14,900",
+        "FREE ENTRY: Under 36 months",
+        "HOURS: Weekdays 4–10 PM"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/christmas-village-busan-2026/",
+        "https://go2busan.com/ja/guides/christmas-village-busan-2026/",
+        "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1209": {
+      "facts": [
+        "Meet Busan's Milmyeon Noodles: Learn why this chilled noodle dish became part of Busan's food identity.",
+        "Wheat Noodles And Broth: Milmyeon brings wheat noodles together with a chilled or cool broth.",
+        "Balance The Seasoning: Try condiments gradually and adjust the flavor to your own preference.",
+        "A Regional Favorite: Explore the story behind a dish associated with Busan's local food culture.",
+        "Learn Before You Order: Use the guide to understand the dish and its customary accompaniments."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-milmyeon-history/",
+        "https://go2busan.com/ja/guides/busan-milmyeon-history/",
+        "https://go2busan.com/zh-tw/guides/busan-milmyeon-history/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1210": {
+      "facts": [
+        "Explore Taejongdae By Train: The Danubi train can help visitors explore Taejongdae's coastal landscape.",
+        "Plan Your Stops Carefully: Check the route and stop information before deciding how to explore.",
+        "Enjoy The Coastal Views: Allow time to enjoy the sea, cliffs and natural surroundings.",
+        "Check Operating Conditions: Confirm service status, access and ticket information before visiting.",
+        "Leave Room For Walking: Plan a flexible visit and enjoy the landscape at a comfortable pace."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/taejongdae-danubi-train-tips/",
+        "https://go2busan.com/ja/guides/taejongdae/",
+        "https://go2busan.com/zh-tw/guides/taejongdae/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1211": {
+      "facts": [
+        "Set Up Your Korea Travel eSIM: Prepare mobile data before arriving in Busan to simplify your travel day.",
+        "Check Your Phone Compatibility: Confirm your device supports eSIM and is unlocked before purchasing.",
+        "Install Before You Travel: Follow provider instructions and keep access to your setup details.",
+        "Connect After Landing: Check activation instructions and network settings when you arrive.",
+        "Keep Your Setup Simple: Save important instructions offline so you can access them without data."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/korea-esim-busan/",
+        "https://go2busan.com/ja/guides/korea-esim/",
+        "https://go2busan.com/zh-tw/guides/korea-esim/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1212": {
+      "facts": [
+        "KOREAN PREMIERE: Hamilton · Dream Theatre",
+        "SHOW TIMES: Tue–Fri 7:30 PM",
+        "DURATION: About 170 minutes",
+        "TICKET PRICES: VIP ₩220,000 · R ₩180,000",
+        "ALSO IN DECEMBER: Nutcracker · Dec 4"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/hamilton-busan-winter-shows-2026/",
+        "https://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/",
+        "https://go2busan.com/zh-tw/guides/hamilton-busan-winter-shows-2026/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1213": {
+      "facts": [
+        "Busan Dialect: Busan speech has expressions you may hear in daily conversation.",
+        "Hear Local Speech: Listen for tone and context, not just individual words.",
+        "Learn Friendly Phrases: A few familiar phrases can make interactions feel easier.",
+        "Context Matters: Expressions may vary by speaker and situation.",
+        "Try Listening First: Start by listening and learning naturally."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-street-dialect-guide/",
+        "https://go2busan.com/ja/guides/travel-mistakes/",
+        "https://go2busan.com/zh-tw/guides/busan-street-dialect-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1214": {
+      "facts": [
+        "Busan Eomuk: Eomuk is a familiar fishcake food in Busan.",
+        "A Fishcake Story: Fishcake comes in different shapes and serving styles.",
+        "Warm Street Food: Warm broth is one way people enjoy it.",
+        "Know Your Choices: Learn about ingredients and serving customs.",
+        "Taste Local Culture: Explore the story behind a local food."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-eomuk-history/",
+        "https://go2busan.com/ja/guides/busan-eomuk-history/",
+        "https://go2busan.com/zh-tw/guides/busan-eomuk-history/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1215": {
+      "facts": [
+        "Winter In Busan: Busan winters can feel different near the coast.",
+        "Dress For The Wind: Wind can change how cold it feels outdoors.",
+        "Layer Up Outdoors: Layers help adapt as you move between outside and indoors.",
+        "Check Weather Updates: Check forecasts before setting out.",
+        "Plan Warm Breaks: Plan warm indoor breaks along the way."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-winter-travel-guide/",
+        "https://go2busan.com/ja/guides/busan-winter-travel-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-winter-travel-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1216": {
+      "facts": [
+        "Visit Gamcheon Respectfully: Gamcheon is also a residential neighborhood.",
+        "Remember Its Residents: Remember that people live in the village.",
+        "Keep Voices Low: Keep voices low on narrow streets.",
+        "Respect Private Spaces: Do not enter private homes or spaces.",
+        "Walk With Care: Walk thoughtfully and respect local life."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/gamcheon-culture-village-visiting-rules/",
+        "https://go2busan.com/ja/guides/gamcheon-culture-village-visiting-rules/",
+        "https://go2busan.com/zh-tw/guides/gamcheon-culture-village-visiting-rules/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1217": {
+      "facts": [
+        "FROM THE AIRPORT: Busan–Gimhae Light Rail",
+        "TRANSFER: Sasang Station",
+        "ROUTE: Line 2 · Seomyeon direction",
+        "LATE ARRIVAL: Check last trains",
+        "WHEN TO TAXI: Luggage or group travel"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/gimhae-airport-to-seomyeon/",
+        "https://go2busan.com/ja/guides/airport-to-seomyeon/",
+        "https://go2busan.com/zh-tw/guides/airport-to-seomyeon/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1218": {
+      "facts": [
+        "Dining Alone In Busan: Eating solo can be part of exploring Busan's everyday food culture.",
+        "Know What To Expect: Understand how menus and ordering work before you go.",
+        "Check Menu Options: Check whether menu options suit a solo diner.",
+        "Choose Your Comfort: Choose a place and meal that feel comfortable.",
+        "Enjoy Your Own Pace: Enjoy your meal without rushing."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/solo-dining-busan/",
+        "https://go2busan.com/ja/guides/solo-dining-busan/",
+        "https://go2busan.com/zh-tw/guides/solo-dining-busan/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1219": {
+      "facts": [
+        "Busan After Dark: Explore Busan's nighttime scenery with a local planning perspective.",
+        "Explore Night Views: Choose a night view that fits your route and pace.",
+        "Plan Your Evening: Consider transport and timing when planning your evening.",
+        "Stay Aware Outdoors: Stay aware of weather and surroundings after dark.",
+        "Enjoy The City Lights: Enjoy the city lights at your own pace."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-night-views-local-tips/",
+        "https://go2busan.com/ja/guides/haeundae-neighborhood-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-night-views-local-tips/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1220": {
+      "facts": [
+        "A Half Day In Dongnae: Build a relaxed half-day around Dongnae's hot spring area.",
+        "Explore Hot Spring Culture: Learn about the neighborhood and its hot spring culture.",
+        "Plan Your Relaxation: Allow time for a slower pace and rest.",
+        "Check Facility Details: Check facilities, rules and operating information.",
+        "Slow Down In Busan: Take a break from a packed sightseeing schedule."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/dongnae-hot-spring-half-day/",
+        "https://go2busan.com/ja/guides/dongnae-hot-spring-half-day/",
+        "https://go2busan.com/zh-tw/guides/dongnae-hot-spring-half-day/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1221": {
+      "facts": [
+        "CONFIRMED EVENT: Yongdusan Park",
+        "PROGRAM: Year-end concert & countdown",
+        "MIDNIGHT: Bell ringing",
+        "TIME: Start time not announced",
+        "UNCONFIRMED: Other countdowns"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-new-year-countdown-2027/",
+        "https://go2busan.com/ja/guides/busan-new-year-countdown-2027/",
+        "https://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-11-30",
+      "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
     }
   }
 }

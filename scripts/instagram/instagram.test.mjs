@@ -90,7 +90,7 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
   const sched = realSchedule;
   const reg = JSON.parse(rf("content/social/instagram/source-register.json", "utf8"));
   const v2 = sched.posts.filter((p) => p.design === "v2");
-  assert.equal(v2.length, 69); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts
+  assert.equal(v2.length, 129); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts + 60 Dec 2-21 drafts
   for (const p of v2) {
     assert.deepEqual(checkPost(p), [], p.id);
     // Only posts whose topic was fact-checked (verification.verified) may be approved; everything else stays a draft.
@@ -109,6 +109,9 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
     // Keep the original set's remaining locales together and require each split set to be registered.
     const expectedCount = set === "ig-fresh15-14-bright" ? 2
       : set === "ig-fresh15-14-jp-locality-v2" ? 1
+      // December series: on days where the JP account covers a different guide, JP gets its own "-jp" art set.
+      : /^ig-dec20-\d{4}-.+-jp$/.test(set) ? 1
+      : bySet[`${set}-jp`] ? 2
       : 3;
     assert.equal(ps.length, expectedCount, set);
     assert.equal(new Set(ps.map((p) => JSON.stringify(p.art.prompts))).size, 1, `${set} backgrounds identical within the art set`);

@@ -5,6 +5,8 @@ import { dirname } from "node:path";
 
 export const CALENDAR_MD = "marketing/threads-30-day-ja-en-calendar.md";
 export const CALENDAR_TW_MD = "marketing/threads-30-day-zh-tw-calendar.md";
+// December 2026 extension (Day 31–58 for JP, US and TW), same format.
+export const CALENDAR_DEC_MD = "marketing/threads-december-2026-calendar.md";
 export const SCHEDULE_FILE = "content/social/threads-30day/schedule.json";
 export const LOG_FILE = "content/social/threads-30day/publish-log.json";
 export const CHANGELOG_FILE = "content/social/threads-30day/CHANGELOG.md";
