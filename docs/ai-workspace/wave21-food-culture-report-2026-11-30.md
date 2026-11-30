@@ -39,8 +39,8 @@ Verified/partially verified entries (13 rows):
 
 ## SEO/localization
 
-- EN title: **Busan This Week: Winter Lights, Hamilton & Dec 14–21 Events**
-  - Meta: Plan Busan Dec 14–21 with Gwangbok-ro concerts, Gwangalli drone show, three Busan MoCA exhibitions, Hamilton, free winter lights and Christmas Village opening. Check Monday closures and tickets.
+- EN title: **Busan Winter Lights & Hamilton: Dec 14–21 | Go2Busan**
+  - Meta: Busan Dec 14–21: Gwangalli drone show, Gwangbok-ro music, MoCA exhibitions, Hamilton, winter lights and Christmas Village opening. Check Monday closures and ticket terms.
 - JA title: **今週の釜山：冬の光、ハミルトン、12/14〜21イベント**
 - zh-TW title: **釜山本週活動：冬季燈光、Hamilton、12/14–21行程**
 - Existing URLs, canonical and hreflang retained; no new URLs.
@@ -54,7 +54,7 @@ Verified/partially verified entries (13 rows):
 
 ## QA and publication boundaries
 
-- Food CSV: 10 records × 14 columns; all HOLD; 8 unique additions + 2 archive refreshes.
+- Food CSV: 10 records × 15 columns; all HOLD; 8 unique additions + 2 archive refreshes.
 - Culture CSV: 13 entries; checked 2026-11-30.
 - No photo, poster, booking, purchase, SNS posting, merge or production deployment.
 - Browser QA at 360/390/1280 and exact-head Technical SEO audit remain pending.
