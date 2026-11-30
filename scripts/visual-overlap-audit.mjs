@@ -19,7 +19,7 @@ const PAGES = [
   "/guides/gwangalli-drone-show-viewing-tips/", "/zh-tw/guides/gwangalli-drone-show-viewing-tips/",
   "/guides/busan-winter-lights-christmas-2026/", "/ja/guides/busan-winter-lights-christmas-2026/",
   "/guides/busan-three-days/", "/guides/bts-in-busan/", "/guides/gimhae-airport-to-haeundae/",
-  "/zh-tw/guides/bukangi-busan-north-port-shark/", "/guides/this-week-in-busan/",
+  "/zh-tw/guides/bukangi-busan-north-port-shark/", "/guides/this-week-in-busan/", "/guides/hamilton-busan-winter-shows-2026/",
 ];
 const VIEWPORTS = [[1280, 900], [390, 844], [360, 780]];
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".json": "application/json", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".xml": "application/xml" };
