@@ -461,6 +461,33 @@
       "title": "正在安排賞櫻住宿？",
       "body": "櫻花期很短，住在地鐵站附近，遇到下雨也比較好調整行程。去迎月路可以住海雲台，去南川洞可以住廣安里，溫泉川與河岸公園則從市中心西面出發較方便。此連結會開啟釜山市區住宿搜尋，請先設定區域，再比較含稅總價與取消規定。",
       "button": "在 Agoda 搜尋釜山住宿"
+    },
+    {
+      "path": "guides/hamilton-busan-winter-shows-2026/index.html",
+      "before": "<h2 id=\"other-shows\">",
+      "id": "agoda-stay-dream-theatre",
+      "locale": "en",
+      "title": "Staying overnight for the show?",
+      "body": "This opens Agoda's Busan-wide hotel search. Set Seomyeon or Munhyeon as the area, then compare the walk or subway ride to Dream Theatre, the total price and the cancellation terms for your show date.",
+      "button": "Search Busan hotels on Agoda"
+    },
+    {
+      "path": "ja/guides/hamilton-busan-winter-shows-2026/index.html",
+      "before": "<h2 id=\"other-shows\">",
+      "id": "agoda-stay-dream-theatre",
+      "locale": "ja",
+      "title": "観劇の日に泊まるなら",
+      "body": "Agodaの釜山全体のホテル検索が開きます。エリアを西面または文峴に設定し、ドリームシアターまでの移動、総額、キャンセル条件を観劇日で比べてください。",
+      "button": "Agodaで釜山のホテルを探す"
+    },
+    {
+      "path": "zh-tw/guides/hamilton-busan-winter-shows-2026/index.html",
+      "before": "<h2 id=\"other-shows\">",
+      "id": "agoda-stay-dream-theatre",
+      "locale": "zh-tw",
+      "title": "看劇當晚要住釜山？",
+      "body": "此連結開啟 Agoda 釜山全區飯店搜尋。請把區域設為西面或門峴，再依演出日期比較到夢想劇場的交通、總價與取消規定。",
+      "button": "在 Agoda 搜尋釜山飯店"
     }
   ]
 }
