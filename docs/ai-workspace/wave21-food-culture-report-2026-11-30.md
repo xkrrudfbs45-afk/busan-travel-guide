@@ -58,3 +58,10 @@ Verified/partially verified entries (13 rows):
 - Culture CSV: 13 entries; checked 2026-11-30.
 - No photo, poster, booking, purchase, SNS posting, merge or production deployment.
 - Browser QA at 360/390/1280 and exact-head Technical SEO audit remain pending.
+
+
+## Three-language food article draft
+
+- Internal draft file: `docs/ai-workspace/food-editorial-draft-wave21-2026-11-30.md`.
+- Includes zh-TW, EN and JA titles/meta, candidate names only, verified internal neighborhood-guide links and SNS summaries.
+- **HOLD:** no addresses, current prices or restaurant images are publicized; venue-direct and photo-rights checks remain incomplete.
