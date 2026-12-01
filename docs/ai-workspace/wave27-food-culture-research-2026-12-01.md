@@ -20,7 +20,7 @@ Checked: 2026-12-01 KST
 | 198 | 칠암사계 | Gijang | 칠암1길 7-10; phone snapshots conflict; 10–21; salt bread 2pc 4,800 KRW snapshot |
 | 199 | 우리포차 본점 | Suyeong | address and Sunday closure conflict across sources; 방어 69–129k and 김밥 23k snapshots |
 | 200 | 나룻터국수 | Suyeong | 수영로741번길 25; 11–21, break 16–17, Mon closed; menu/price/phone unverified |
-| 201 | 광안리 언양불고기부산집 | Suyeong | 남천바다로 32; 051-754-1004; 11–21:30; 불고기 36,000 KRW snapshot; branch distinction needs confirmation |
+| 201 | 광안리 언양불고기부산집 | Suyeong | 남천바다로 32; 051-754-1004; 11–21:30; price unverified; avoid conflating with 부산집본가 branch |
 
 ## Editorial approach
 - Describe cooking mechanics and neighborhood context only as source-derived or general food context; do not claim firsthand tasting.
@@ -51,7 +51,7 @@ Checked: 2026-12-01 KST
 - Dec 15–20: Busan MoCA’s three exhibitions continue after opening Dec 11. Monday Dec 14 museum closure noted. Admission and language support are not confirmed.
 - Dec 17–21: HAMILTON opening week at Dream Theatre; English production, 170 minutes, ticket snapshot KRW 70,000–220,000. Age guidance conflicts; cancellation and foreign-payment details should be checked on the seller.
 - Dec 19: Gwangbok-ro Balcony Music Show, official Visit Busan time 17:00–20:00, free.
-- Dec 19: Gwangalli Drone Show regular winter times 19:00/21:00, free; theme not verified from a 2026 primary source.
+- Dec 19 (third Saturday): Gwangalli M Drone × Laser Show, regular winter slots 19:00/21:00, free; exact theme not verified from a 2026 primary source.
 - Dec 17–21: Christmas Village open on scheduled dates; Dec 21 is an added Monday. Ticketed, date-specific entry.
 - Winter lights continue at Haeundae, Gwangbok-ro and Millak. Outdoor weather and crowd conditions apply.
 
