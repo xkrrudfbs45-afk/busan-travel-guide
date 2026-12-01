@@ -2129,6 +2129,17 @@
       "permalink": "https://www.threads.com/@go2busan.tw/post/DgZ7kAbG_yG",
       "published_at": "2026-12-01T12:00:46.735Z",
       "last_error": null
+    },
+    "d28-us-1": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-01T13:00:48.274Z",
+      "creation_id": "18050780639656190",
+      "container_created_at": "2026-12-01T13:00:48.274Z",
+      "thread_id": "17981161941139647",
+      "permalink": "https://www.threads.com/@go2busan.us/post/DgaCbvTIMrx",
+      "published_at": "2026-12-01T13:00:48.274Z",
+      "last_error": null
     }
   }
 }
