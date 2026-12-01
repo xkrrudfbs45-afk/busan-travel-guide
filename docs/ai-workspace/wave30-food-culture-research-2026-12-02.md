@@ -32,7 +32,7 @@ Checked: 2026-12-02 KST. Research-only batch. No public guide edits, SNS posts, 
 - **Cheomdan Dolsot Gamjatang:** compare pot-based bone-soup/steam-braised bone dishes and solo soup format, not a generic “rich and comforting” claim.
 - **Bab Jitneun Bueok:** write a lunch-window/rotating-banchan format, but first resolve exact address and price.
 - **Soba Jaeujae:** the strongest evidence-backed menu angle is yuzu soba, wheat/wholegrain noodle texture and broth/finishing sequence described by the listing; paraphrase and attribute, never imply our tasting.
-- **Busan Dwaeji-gukbap:** do not conflate it with other same-name pork-soup businesses; resolve branch and price first.
+- **Busan Dwaeji-gukbap:** address/phone snapshots at 남천동로 107 are corroborated by a secondary business-data listing, but current price/hours are unverified; keep separate from other same-name pork-soup businesses.
 - **Geumgang Bok Agu:** explain the menu distinction between bok soup and monkfish dishes only after current menu confirmation.
 - **Cha Ae Jeon Halmae Kalguksu:** menu/ordering comparison (small/medium/large, bibim, seasonal bean noodles) can be grounded in listing snapshots; verify seasonal availability.
 - **Keunbawi Hoetjip:** seasonal fish-soup and rice-pot dishes could support a seasonal/seafood angle, but current season/menu confirmation is required.
