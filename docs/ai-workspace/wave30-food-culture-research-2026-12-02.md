@@ -19,7 +19,7 @@ Checked: 2026-12-02 KST. Research-only batch. No public guide edits, SNS posts, 
 | 224 | 첨단돌솥감자탕 엄궁점 | address/phone/menu snapshots; hours vary by listing | HOLD |
 | 225 | 밥짓는부엌 | address/price/hour snapshots conflict; old video not current proof | HOLD |
 | 226 | 소바재우재 | address/menu/hour snapshots corroborate; no venue-direct check | HOLD |
-| 227 | 부산돼지국밥 | generic name; identity and price conflict | HOLD |
+| 227 | 부산돼지국밥 | name/address/phone snapshot corroborated; current menu price and hours unverified | HOLD |
 | 228 | 금강 복아구전문점 | address/phone/menu snapshots; hours not verified | HOLD |
 | 229 | 차애전할매칼국수 | address, hours and menu snapshots; no venue-direct check | HOLD |
 | 230 | 큰바위횟집 | address, phone, menu snapshots; hours/seasonal items not verified | HOLD |
