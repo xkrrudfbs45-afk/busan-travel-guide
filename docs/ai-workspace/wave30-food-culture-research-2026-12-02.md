@@ -50,7 +50,7 @@ Reference links: https://play.google.com/store/books/details?id=QqmWDwAAQBAJ ; h
 The CSV includes 17 entries. The strongest first-party or ticket-page anchors are:
 
 - Dec 3 — 부산시립합창단 *A Child of Our Time*: 19:30, 80 min, age 7+, R/S/A 30,000/20,000/10,000 won, 부산콘서트홀. Official venue ticket page.
-- Dec 4 — Christmas concert with 첼로댁: 19:30, 120 min, age 5+, 60,000 won. Official venue listing.
+- Dec 4 — Christmas concert with 첼로댁: the official venue page link exists, but its details are dynamically hidden in this inspection; 19:30, 120 min, age 5+ and 60,000 won remain unverified snapshots and are HOLD.
 - Dec 5–6 — NAM WOOHYUN: BEXCO Auditorium, 165,000 won, 150 min, age 7+; TicketLink notice.
 - Dec 5 — Balcony Music Show & Street Festa: 16:00–21:00 snapshot, free (some activity booths may be paid); times are secondary-source snapshots.
 - Dec 6 — 안치환: 18:00, 120 min, age 15+, VIP/R/S 110,000/99,000/77,000 won; NOL product.
