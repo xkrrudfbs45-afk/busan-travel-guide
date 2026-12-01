@@ -38,6 +38,13 @@ Checked: 2026-12-02 KST. Research-only batch. No public guide edits, SNS posts, 
 - **Keunbawi Hoetjip:** seasonal fish-soup and rice-pot dishes could support a seasonal/seafood angle, but current season/menu confirmation is required.
 - **Compound:** focus on baked-goods assortment and gift/set ordering, not an invented café atmosphere; exact menu, contact and hours need confirmation.
 
+
+## 4A. Editorial method reference — food journalism, not imitation
+
+The public descriptions of 박종호's *부산을 맛보다* / *부산을 맛보다 두 번째 이야기* frame food writing around local food culture, ingredient and dish context, neighborhood/area structure and story rather than bare venue lists. Go2Busan will use this as a broad editorial-method reference only: do not copy phrasing, claim 부산일보 endorsement, or present the candidate list as a reporter's recommendation. For each confirmed entry, aim to document (1) cooking method and specific ingredient/cut, (2) sensory vocabulary only when supported by firsthand observation or an attributable source, (3) seasonality and local food context, (4) portion/order/price units and ordering friction, (5) the neighborhood's role in a realistic itinerary, and (6) the source/date/branch verification trail.
+
+Reference links: https://play.google.com/store/books/details?id=QqmWDwAAQBAJ ; https://www.yes24.com/product/goods/33173689
+
 ## 3. Culture window: Dec 3–9 (plus ongoing seasonal events)
 
 The CSV includes 17 entries. The strongest first-party or ticket-page anchors are:
