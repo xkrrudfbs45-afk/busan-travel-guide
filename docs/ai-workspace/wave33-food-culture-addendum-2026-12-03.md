@@ -5,10 +5,10 @@
 ### 239 삼천포식당 — HOLD
 - Address: 부산 서구 충무대로282번길 13, 1층 (충무동1가; lot 12-54)
 - Phone: 051-243-5662
-- Seo-gu official "효도업소" listing and secondary administrative/business directories agree on name, address and phone. No direct operation check was made.
+- Seo-gu official "장인맛집" listing and secondary administrative/business directories agree on name, address and phone. No direct operation check was made.
 - A secondary administrative-data aggregator reports a permit date of 1975-05-24. Do not turn this into a verified "50-year history" claim without the underlying permit record and venue identity check.
 - Review/video listings mention 돼지불백, grilled fish, kimchi stew, bean-sprout soup and scorched rice. These are not an official current menu.
-- Hours conflict: Diningcode shows 06:00–15:00; Rockpin/Bizsurfing show 07:00–17:00, with one listing starting at 08:00 on Friday/Saturday. No direct confirmation.
+- Hours conflict: Diningcode shows 06:00–15:00; Google/Business directory shows 07:00–17:00 (08:00 start on Fri/Sat). No direct confirmation. Price mentions of ₩9,000–₩10,000 are review snapshots, not current prices.
 - Historical "₩10,000" review language is not a current price. No photo rights cleared.
 
 Sources:
@@ -21,7 +21,7 @@ Sources:
 - Address: 부산 서구 해안새벽시장길 10 (충무동1가; lot 12-31)
 - Phone: 051-242-5018
 - Secondary permit listing reports 1992-02-17; this is not direct proof of current operation.
-- Public menu descriptions mention hand-cut noodles made to order, bibim kalguksu and a light broth with seaweed and clams. Current availability is unverified.
+- Diningcode snapshot lists noodles ₩5,000; kalguksu/bibim noodles/soybean noodles ₩6,000; bibim kalguksu/soybean kalguksu/rice-cake soup ₩7,000 and 08:00–22:00. A separate visit post says the third Sunday is a regular day off. Reviews describe noodles cut to order and clear broth, but broth ingredients vary across descriptions. Treat all prices/hours as platform snapshots, not confirmed current information.
 - A 2019 video mentions ₩4,000; historical only, never use as current price.
 - Current hours and menu prices are unverified.
 - Administrative/business listings say 진미칼국수; one review platform says 진미손칼국수. Address and phone match; keep both names visible until venue confirmation.
@@ -81,3 +81,7 @@ Sources:
 - No GitHub Actions run or combined status was returned for this latest head. The earlier successful run #3011 belonged to the previous head `f8d604d2546c848eb5128cbbbac8154d5c2aa2bc` and does not validate the current additions.
 - PR #834 remains open and also edits `sitemap.xml`; review merge order and re-check the sitemap diff after either PR merges.
 - No merge, public production update, or Render deploy was performed.
+
+
+## 2026-12-03 source correction
+The Seo-gu page's restaurant rows are under the section heading **장인맛집**, not 효도업소. The page was last updated 2026-07-13 and lists 삼천포식당, 산수식당, 남해원조장어구이, 해남식당, 신풍식당 and 대성식당 with addresses and phone numbers. The page states its text is Public Nuri Type 1 (attribution); no restaurant photographs were reused.
