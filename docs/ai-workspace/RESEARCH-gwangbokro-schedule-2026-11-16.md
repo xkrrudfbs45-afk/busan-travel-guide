@@ -58,7 +58,7 @@ No new image added. Existing seasonal images remain unchanged; no 2026 Gwangbok-
 
 Visit Busan's official visitor-facing 2026 event listing is now available:
 - URL: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000
-- It lists the Gwangbok-ro Winter Light Tree Festival for 2026-12-04 to 2027-01-31 and daily lighting hours 17:30–22:30.
+- It lists the Gwangbok-ro Winter Light Tree Festival for 2026-12-04 to 2027-01-31, daily lighting hours 17:30–22:30 and the address 부산광역시 중구 광복로 45 (45 Gwangbok-ro, Jung-gu).
 - This upgrades the dates and daily lighting hours from "procurement-planned only" to confirmed visitor-facing event-listing information.
 - Jung-gu's 2026-09-08 procurement re-notice remains useful for the installation area (Gwangbok-ro, Gwangbokjungang-ro and hillside-road sections in Bosu-dong, Daecheong-dong and Yeongju-dong).
 - The Visit Busan listing does not state an admission price or establish a detailed opening ceremony, daily performances, parking plan or accessibility arrangements. Keep those items unconfirmed.
