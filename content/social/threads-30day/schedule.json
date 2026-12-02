@@ -5656,7 +5656,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-03T23:00:00.000Z",
-      "text": "今日12月4日から、南浦洞の光復路で「冬の光ツリー祭り」が始まります🎄\n点灯は17:30〜22:30、入場無料。地下鉄1号線・南浦駅から光復路方面へ歩いてすぐです。\n市場の食べ歩きと組み合わせるなら、夕方から動くのがおすすめ。",
+      "text": "今日12月4日から、南浦洞の光復路で「冬の光ツリー祭り」が始まります🎄\n点灯は17:30〜22:30。地下鉄1号線・南浦駅から光復路方面へ歩いてすぐです。\n市場の食べ歩きと組み合わせるなら、夕方から動くのがおすすめ。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -5664,15 +5664,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day31",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day31"
@@ -5714,7 +5714,7 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-04T13:00:00.000Z",
-      "text": "Gwangbok-ro's Winter Light Tree Festival in Nampo started Dec 4 and runs to Jan 31.\nLights are on 5:30–10:30 p.m. and it's free. Take Metro Line 1 to Nampo Station and walk toward Gwangbok-ro.\nPair it with a market snack walk rather than a cross-city dash.",
+      "text": "Gwangbok-ro's Winter Light Tree Festival in Nampo started Dec 4 and runs to Jan 31.\nLights are on 5:30–10:30 p.m. Take Metro Line 1 to Nampo Station and walk toward Gwangbok-ro.\nPair it with a market snack walk rather than a cross-city dash.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -5722,15 +5722,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/busan-winter-lights-christmas-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day31",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/busan-winter-lights-christmas-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day31"
@@ -5747,7 +5747,7 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-04T23:00:00.000Z",
-      "text": "Today in Busan (Sat, Dec 5): the Gwangalli drone show, \"Secrets of the Deep,\" with a laser show—7 and 9 p.m. local time, free. Laser nights run about 24 minutes.\nThere's also a free street festa on Gwangbok-ro, 4–10 p.m. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.",
+      "text": "Today in Busan (Sat, Dec 5): the Gwangalli drone show, \"Secrets of the Deep,\" with a laser show—7 and 9 p.m. local time. The Gwangbok-ro Street Festa runs 3–10 p.m. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -5756,15 +5756,15 @@
           "specific date / event",
           "superlative / unverifiable claim"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day31",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day31"
@@ -5781,7 +5781,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-04T23:00:00.000Z",
-      "text": "今夜（12月5日・土）は広安里ドローンショー。19時と21時の2回、無料です。\n今日のテーマは「Secrets of the Deep」でレーザーショー付き。レーザーのある日は約24分、通常回は約12分です。\n天候で中止・延期になることもあるので、出発前に公式発表を確認してください。",
+      "text": "今夜（12月5日・土）は広安里ドローンショー。19時と21時の2回。今日のテーマは「Secrets of the Deep」で、レーザーショーも予定されています。天候で中止・延期になることがあるため、出発前に公式発表を確認してください。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -5790,15 +5790,15 @@
           "specific date / event",
           "superlative / unverifiable claim"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day32",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day32"
@@ -5815,22 +5815,22 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-05T11:00:00.000Z",
-      "text": "今日の光復路は「ストリートフェスタ」（16:00〜22:00、無料）。パフォーマンスやパレードがある一日限りのイベントです。\nドローンショーと同じ日なので、広安里か南浦か、どちらか一方に絞ると移動がずっと楽になります。",
+      "text": "今日の光復路は「ストリートフェスタ」（15:00〜22:00）。パフォーマンスやパレードがある一日限りのイベントです。\nドローンショーと同じ日なので、広安里か南浦か、どちらか一方に絞ると移動がずっと楽になります。",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d32-us-1",
@@ -6125,7 +6125,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-07T23:00:00.000Z",
-      "text": "「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催中（地下鉄2号線センタムシティ駅）。\n入場は時間指定の有料チケットで5,900〜14,900ウォン。平日は16:00〜22:00、週末と24・25日は11:00〜22:00。\n当日券に頼らず、行く日の時間枠を先に確保しておきましょう。",
+      "text": "「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。\n12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。\n入場枠：木・金16:00〜22:00、週末11:00〜15:00または16:00〜22:00。12月24・25日は11:00〜22:00。週末15〜16時は新規入場不可。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6133,15 +6133,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day35",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day35"
@@ -6187,7 +6187,7 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-08T13:00:00.000Z",
-      "text": "Christmas Village Busan runs to Dec 25 at the Busan Cinema Center outdoor plaza (Metro Line 2, Centum City Station).\nEntry is by timed ticket, ₩5,900–₩14,900. Weekdays 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m.\nBook your time slot before you go.",
+      "text": "Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends 11 a.m.–3 p.m. or 4–10 p.m. (no new entry 3–4); Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6195,15 +6195,15 @@
           "price/amount",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day35",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day35"
@@ -6365,22 +6365,22 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-09T23:00:00.000Z",
-      "text": "太宗台へ行く前に大事なお知らせ。見つかった最新の告知（7月10日付）では、ダヌビ列車は緊急安全点検のため運休中で、再開日は発表されていません。\n臨時のシャトルについての情報もありますが、運行パターンが変わったとの報道もあるので、出発前に運営側へ確認してください。",
+      "text": "太宗台へ行く前に、ダヌビ列車の運行状況を確認してください。7月10日付の運休案内がある一方、釜山市の観光案内ページには通常の運行時間が掲載されたままです。現在の列車・臨時シャトルの運行状況は、出発前に運営側へ直接確認してください。",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/taejongdae/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day37",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/taejongdae/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day37"
@@ -6426,22 +6426,22 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-10T13:00:00.000Z",
-      "text": "Heads-up before Taejongdae: the latest notice we found (July 10) says the Danubi train is suspended for an emergency safety inspection, with no restart date given.\nA temporary shuttle has been listed, but reports describe changed operating days. Confirm with the operator before you go—and expect hills and walking.",
+      "text": "Before Taejongdae, check the Danubi train directly with the operator. A July 10 suspension notice conflicts with Busan's tourism page, which still lists regular operating hours. The current train and temporary-shuttle status is unclear; confirm before travelling.",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/taejongdae-danubi-train-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day37",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/taejongdae-danubi-train-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day37"
@@ -6512,7 +6512,7 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-11T11:00:00.000Z",
-      "text": "ミュージカル「ハミルトン」の韓国初演が、釜山のドリームシアターで12月17日から1月16日まで（英語上演）。\n火〜金19:30、土日14:00・19:00、約170分（休憩含む）。VIP 22万ウォン〜B席7万ウォン。\nチケットサイトによって開幕日の表記が違うので、予約前に確認を。",
+      "text": "ミュージカル「ハミルトン」の韓国初演が、釜山のドリームシアターで上演予定（英語）。プレビュー公演は12月15〜16日、本公演は12月17日〜1月16日です。\n火〜金19:30、土日14:00・19:00、約170分（休憩含む）。VIP 22万ウォン〜B席7万ウォン。希望公演日時は公式の予約画面で確認してください。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6520,15 +6520,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day38",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day38"
@@ -6574,7 +6574,7 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-11T23:00:00.000Z",
-      "text": "Today in Busan (Sat, Dec 12): the Gwangalli drone show, \"Frozen Kingdom: The Lost Sun\"—7 and 9 p.m. local time, free, about 12 minutes.\nIn Nampo, a free Balcony Music Show plays above Gwangbok-ro, 6–9 p.m. The beach gets cold after dark: gloves and a warm drink help.",
+      "text": "Today in Busan (Sat, Dec 12): the Gwangalli drone show, \"Frozen Kingdom: The Lost Sun\"—7 and 9 p.m. local time, about 12 minutes. In Nampo, the Balcony Music Show runs 5–8 p.m. on Gwangbok-ro. The beach gets cold after dark: gloves and a warm drink help.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6582,15 +6582,15 @@
           "duration / travel time",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day38",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day38"
@@ -6607,7 +6607,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-11T23:00:00.000Z",
-      "text": "今夜（12月12日・土）の広安里ドローンショーは「Frozen Kingdom: The Lost Sun」。19時と21時、無料、約12分です。\n海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。",
+      "text": "今夜（12月12日・土）の広安里ドローンショーは「Frozen Kingdom: The Lost Sun」。19時と21時、各回約12分です。\n海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6615,15 +6615,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day39",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day39"
@@ -6640,7 +6640,7 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-12T11:00:00.000Z",
-      "text": "今日の光復路では「バルコニー・ミュージックショー」（18:00〜21:00、無料）。\n建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日。",
+      "text": "今日の光復路では「バルコニー・ミュージックショー」（17:00〜20:00）。\n建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日も17:00〜20:00です。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6648,15 +6648,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d39-us-1",
@@ -6669,7 +6669,7 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-12T13:00:00.000Z",
-      "text": "Hamilton's Korean premiere plays Busan's Dream Theatre from Dec 17 to Jan 16, in English.\nTue–Fri 7:30 p.m.; Sat–Sun 2 and 7 p.m.; about 170 minutes with intermission. Seats from ₩70,000 (B) to ₩220,000 (VIP). Ticketing sites list different opening dates, so check yours.",
+      "text": "Hamilton's Korean premiere plays Busan's Dream Theatre in English. Preview performances are Dec 15–16; the main run is Dec 17–Jan 16. Tue–Fri shows start at 7:30 p.m.; weekends at 2 and 7 p.m. The show runs about 170 minutes. Seats range from ₩70,000 (B) to ₩220,000 (VIP).",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6679,15 +6679,15 @@
           "duration / travel time",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day39",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day39"
@@ -6704,22 +6704,22 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-12T23:00:00.000Z",
-      "text": "Gwangbok-ro's Balcony Music Show is exactly what it sounds like: musicians playing from the balconies above Nampo's pedestrian street while people stroll below.\nOne more this year, on Sat, Dec 19, 6–9 p.m. Busan time, free.",
+      "text": "Gwangbok-ro's Balcony Music Show is exactly what it sounds like: musicians playing from the balconies above Nampo's pedestrian street while people stroll below.\nThe next show is Sat, Dec 19, 5–8 p.m. Busan time.",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d40-jp-1",
@@ -7183,7 +7183,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-16T23:00:00.000Z",
-      "text": "ミュージカル「ハミルトン」韓国初演、今日12月17日からドリームシアターで（1月16日まで、英語上演）。\n平日は19:30開演、約170分。中学生以上で、身分証の確認があります。\n劇場までの帰りのルートも先に調べておくと安心です。",
+      "text": "ミュージカル「ハミルトン」は、釜山ドリームシアターで本日12月17日から本公演が始まります（1月16日まで、英語上演）。プレビューは12月15〜16日でした。\n平日は19:30、土日は14:00・19:00。上演時間は約170分です。予約した公演日時と年齢条件を確認してからお出かけください。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -7191,15 +7191,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day44",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day44"
@@ -7245,7 +7245,7 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-17T13:00:00.000Z",
-      "text": "Hamilton's Korean premiere opens at Busan's Dream Theatre on Dec 17 (per the official listing) and runs to Jan 16, in English.\nWeekday shows start at 7:30 p.m. and run about 170 minutes. Middle-school age and up, with ID checks.",
+      "text": "Hamilton's main run opens at Busan's Dream Theatre today, Dec 17, and runs to Jan 16, in English. Preview performances took place Dec 15–16. Weekday shows start at 7:30 p.m.; weekends at 2 and 7 p.m. The show runs about 170 minutes. Check the age rule and your exact ticket time before travelling.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -7254,15 +7254,15 @@
           "duration / travel time",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day44",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/hamilton-busan-winter-shows-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day44"
@@ -8917,7 +8917,7 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-05T00:00:00.000Z",
-      "text": "今晚（12月5日·六）廣安里無人機表演，19:00 和 21:00 兩場，免費。\n今天的主題是「Secrets of the Deep」，有雷射秀，約 24 分鐘。天候可能造成延後或取消，出發前請看主辦單位的公告。\n同一天光復路還有「Street Festa」（16:00–22:00，免費）。兩邊在城市兩端，建議二選一。",
+      "text": "今晚（12月5日·六）廣安里無人機表演，19:00和21:00兩場。主題是「Secrets of the Deep」，並安排雷射秀。天候可能造成延後或取消，出發前請看主辦單位公告。\n同一天光復路還有「Street Festa」（15:00–22:00）。兩邊在城市兩端，建議二選一。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -8926,15 +8926,15 @@
           "specific date / event",
           "superlative / unverifiable claim"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day31",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day31"
@@ -9095,22 +9095,22 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-08T00:00:00.000Z",
-      "text": "「釜山聖誕村」在電影殿堂戶外廣場舉辦到 12 月 25 日（地鐵 2 號線 Centum City 站）。\n採分時段售票，票價 5,900–14,900 韓元。平日 16:00–22:00，週末與 24、25 日 11:00–22:00。\n建議先買好想去那天的時段。",
+      "text": "釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時段：週四、週五16:00–22:00；週末11:00–15:00或16:00–22:00（15:00–16:00不開放新入場）；12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day34",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/christmas-village-busan-2026/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day34"
@@ -9333,7 +9333,7 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-12T00:00:00.000Z",
-      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00 和 21:00，免費，約 12 分鐘。\n南浦的光復路今天也有「陽台音樂秀」（18:00–21:00，免費）。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
+      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。\n南浦的光復路今天也有「陽台音樂秀」（17:00–20:00）。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -9341,15 +9341,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day38",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day38"
@@ -9366,22 +9366,22 @@
       "local_time": "20:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-12T12:00:00.000Z",
-      "text": "光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。\n今年還有最後一場：12 月 19 日（六）18:00–21:00，免費。",
+      "text": "光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。\n今年還有最後一場：12月19日（六）17:00–20:00。",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z",
         "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d39-tw-1",
