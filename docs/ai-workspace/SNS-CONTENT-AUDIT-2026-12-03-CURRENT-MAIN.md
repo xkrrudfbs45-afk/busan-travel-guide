@@ -51,8 +51,9 @@
 - Existing PR #834 (Gwangbok-ro page corrections) and #835 (Dec 3–14 culture refresh) remain Draft and unmerged; neither currently updates the SNS schedule.
 
 ## Official sources
-- Visit Busan December Street Festa / Balcony Music notice: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6483&menuCd=DOM_000000204012000000
+- Visit Busan December Street Festa / Balcony Music notice: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6482&menuCd=DOM_000000204012000000
 - Visit Busan Gwangbok-ro Winter Light Tree Festival: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000
+- MCST Street Festa / Balcony Music admission information: https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pSeq=13470
 - Busan City Christmas Village: https://www.busan.go.kr/eng/bsevents/1762667
 - YES24 Christmas Village ticket notice: https://m.ticket.yes24.com/Notice/Detail.aspx?bid=18701
 - Yonhap Bukangi barrier removal (Dec 1): https://www.yna.co.kr/view/AKR20261201071900051
