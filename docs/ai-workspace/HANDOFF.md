@@ -1,3 +1,14 @@
+## 2026-12-02 KST — next contributor handoff
+
+- Review Draft PR #826: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/826 (branch `food-culture-wave31-ushulang-complete-ja-food-depth-20261202`). It recovers Wave28 candidates 202–211, adds final U슐랭 Busan leads 232–234 and a 24-entry source map, and deepens the existing Japanese neighborhood food guide without creating a new URL.
+- Check exact-head GitHub Actions after the STATUS/HANDOFF commits. Do not merge or deploy without owner approval.
+- Candidates 202–211 and 232–234 remain HOLD. Directly verify business identity, branch, phone, current hours, menu/price, minimum order and photo rights before any public recommendation. In particular: 육미당찬 phone/hours conflict; 분식회계 has address only and U슐랭-only menu snapshot; 그집한우 has dine-in vs meat-sales identity conflict plus phone/hours discrepancies.
+- The 2026 U슐랭 Busan discovery list is mapped 24/24. 봉식당 is cross-source duplicate candidate 206; do not create another ID. The official Visit Busan download page lists the 2026 Busan Taste and Post Office guidebooks, but the PDF payload was not parsed in this run.
+- PR #818 and #819 are merged; both exact-head CI runs passed. PR #821 is still Draft/Open with successful exact-head CI; it covers the 2026 public-vote pork soup picks and winter dates. Avoid duplicating its detailed pork-soup content.
+- Owner issue #613 pauses new guide URLs in all languages. Deepen existing pages and localized counterparts only; do not add `/ja/guides/busan-local-food-picks/` unless the owner lifts the pause.
+- Production/live SHA is not verified. `go2busan.com/version.txt` was inaccessible via the web reader and the Render connector has no selected workspace. Do not report #818/#819 as deployed without a live SHA check.
+- Original ~43-item list remains unrecovered. Keep the 44-row reconstruction, 37-card page, 12 incorporated additions, Wave28 recovery and candidate tracker as separate datasets until identity-level reconciliation.
+
 ## 2026-11-29 KST — next contributor (Claude fixes 1–4)
 
 - Do not re-add `assets/js/related-guides.js` or `mobile-article-toc.js` to pages; `scripts/enhance-public-ux.mjs` already injects TOC + related guides at build. The four unused asset files can be deleted.
