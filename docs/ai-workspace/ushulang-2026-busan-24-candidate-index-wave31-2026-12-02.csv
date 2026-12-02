@@ -1,0 +1,25 @@
+source_order,korean_name,district,candidate_id,tracking_status,record_location,duplicate_note
+1,주화횟집,강서구,212,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+2,대박손칼국수,금정구,213,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+3,LAB 이흥용과자점 두실점,금정구,214,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+4,소달구지,기장군,215,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+5,마파람해물찜해물탕,동구,216,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+6,용궁횟집,동구,217,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+7,쿠루미과자점,동래구,218,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+8,봉식당,동래구,206,HOLD,Wave28 local file recovered in PR #824,Cross-source duplicate: already tracked as candidate 206 from 2026 Busan Taste discovery; do not create a new ID
+9,리바이브,동래구,222,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+10,당감우체국카페,부산진구,219,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+11,부자집생고기,부산진구,220,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+12,소설가,북구,223,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+13,첨단돌솥감자탕 엄궁점,사상구,224,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+14,밥짓는부엌,사상구,225,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+15,화반,사하구,221,HOLD,PR #818 merged,2026 U슐랭 discovery lead
+16,소바재우재,수영구,226,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+17,부산돼지국밥,수영구,227,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+18,금강 복아구전문점,수영구,228,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+19,차애전할매칼국수,연제구,229,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+20,큰바위횟집,연제구,230,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+21,콤파운드,연제구,231,HOLD,PR #819 merged,2026 U슐랭 discovery lead
+22,육미당찬,영도구,232,HOLD,PR #824 new,2026 U슐랭 discovery lead
+23,분식회계,중구,233,HOLD,PR #824 new,2026 U슐랭 discovery lead
+24,그집한우,해운대구,234,HOLD,PR #824 new,2026 U슐랭 discovery lead
