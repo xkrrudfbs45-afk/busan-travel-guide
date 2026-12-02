@@ -353,3 +353,14 @@ _Last checked: 2026-11-18 13:50 KST_
 - No restaurant photos or event posters reused; photo rights remain unverified. Draft PR only; no merge, production deployment, external posting, ticket purchase, bookings, analytics or affiliate/account changes.
 - PR #752 (Wave17) is now merged; exact-head run #2770 passed. Its merged status and CI result were checked in this pass.
 - Browser QA (360/390/1280), custom-domain/live SHA and full image layout QA remain pending for Wave18.
+
+
+## 2026-12-02 — Wave31 source audit and three-language guidebook context
+
+- Added official-source audit and eight-row Gijang cross-check for the 2026 Busan Taste guidebook to Draft PR #826. Seven names map to candidates 192–198; 탐복 본점 remains existing candidate 80.
+- Official Busan City release confirms 146 restaurants in Korean/English/Chinese/Japanese and describes chef, producer, food-alley, local-food and QR-menu context. Full guide PDF download payload was not parsed; individual restaurant names are only secondary corroboration.
+- Added a guidebook discovery callout to existing EN /guides/busan-neighborhood-food-guide/, JA /ja/guides/local-food-by-neighborhood/ and zh-TW /zh-tw/guides/local-food-by-neighborhood/; updated their search-index summaries/tags. No new URL or image.
+- Photo rights remain uncleared; all eight Gijang candidates remain HOLD. Do not present guidebook inclusion as proof of current operation, menu, price or opening hours.
+- PR #826 latest recorded head before this status append: 43d1ca707f67d8cc6364f61b54cc40ac2c8f9c2a; exact-head run #2959 was queued/in progress. Recheck the new head and CI after this commit.
+- PR #828 overlaps the JA page; merge coordination is recorded in both PR descriptions.
+- Main / latest Render live deploy SHA: 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc; Render auto-deploy is off. PR #826 remains Draft and has not been merged or deployed.
