@@ -21,7 +21,9 @@
 ### Candidate ledger
 - **235 충무고갈비 — HOLD.** MOIS-derived permit snapshot dated 2026-06-05 lists a same-name Korean restaurant at 22 Chungmu-sijang-gil, 1F, Chungmu-dong 1-ga. The 2025 Busan Ilbo feature names 충무고갈비 but does not expose the shop's street address, so continuity between the reported shop and the 2026 permit record is unconfirmed. No current menu, price, phone, hours or photo rights confirmed. The KRW 10,000 figure is only a 2025 article snapshot.
 - **236 금강파전 — HOLD.** The previously unnumbered Wave24 lead is promoted here, not duplicated. A directory snapshot gives 30 Chungmu-sijang-gil and 051-242-5522; the map/business listing resolves to Chungmu-daero 275beon-gil, so the exact storefront address remains conflicted. A business listing shows Mon-Sat 12:00–23:00, but Sunday is not listed and no venue-direct confirmation was made. The 2025 article describes a “special galkalbi” and sauce served separately but does not provide a current price. Current menu/price and photo rights remain unverified.
-- **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. Repository search found no exact existing candidate/card matches for these names, but current branch/address and operating data were not resolved. Keep them unnumbered until the current business identity is verified.
+- **237 영진빈대떡 — HOLD.** Diningcode's area listing gives 21 Chungmu-daero 275beon-gil; a third-party blog dated 2025-01-14 identifies the same business across from Chungmu-dong Free Market and mentions shrimp fry and snack dishes. The 2025-09-12 Busan Ilbo feature describes its flour-dusted grilled-mackerel method. No phone, current operating status, venue-direct hours, current price or photo rights confirmed.
+- **238 세명빈대떡 — HOLD.** A Google Business snapshot returns a same-name restaurant at lot number 29-5 Chungmu-dong 1-ga and phone 051-243-1712. The 2025-09-12 Busan Ilbo feature names 세명빈대떡 among the galkalbi-serving businesses. The road address, current operating status, menu, price, hours and identity continuity are not venue-confirmed; do not use the provider rating as an editorial endorsement.
+- **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전 and 등대파전. Repository search found no exact existing candidate/card matches, but current business identity and address/operating data remain unresolved. Keep them unnumbered until the exact business is verified.
 
 ### Public-page decision
 - Added a clearly dated, non-recommendation food-culture section to the existing Nampo guide in EN / JA / zh-TW.
@@ -37,6 +39,9 @@
 - [Original Busan Ilbo / BusanONNA feature](https://onna.busan.com/html/board/?board_idx=67&idx=10066&keyword=&mode=read&pagenum=1&search_select=)
 - [Candidate 235 permit-data snapshot](https://dining.ayo.pe/restaurant/d68f21ddae1ad35195179dafab7b436e)
 - [Candidate 236 directory snapshot](https://bizsurfing.com/p/548271/%EA%B8%88%EA%B0%95%ED%8C%8C%EC%A0%84)
+- [Candidate 237 area listing](https://www.diningcode.com/rank/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%84%9C%EA%B5%AC-%EC%B6%A9%EB%AC%B4%EB%8F%992%EA%B0%80)
+- [Candidate 237 dated third-party blog snapshot](https://foodtravels.tistory.com/entry/%EB%B6%80%EC%82%B0-%EC%B6%A9%EB%AC%B4%EB%8F%99-%ED%98%BC%EC%88%A0-%EC%88%A0%EC%A7%91-%EC%98%81%EC%A7%84%EB%B9%88%EB%8C%80%EB%96%A1-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%A2%8B%EC%9D%80-%EC%95%88%EC%A3%BC%EA%B1%B0%EB%A6%AC%EC%97%90-%EC%88%A0%ED%95%9C%EC%9E%94)
+- [Candidate 238 Google Maps search snapshot](https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EB%AA%85%EB%B9%88%EB%8C%80%EB%96%A1+%EB%B6%80%EC%82%B0+%EC%84%9C%EA%B5%AC+%EC%B6%A9%EB%AC%B4%EB%8F%99)
 
 ## Culture refresh: Dec 3–14
 
@@ -60,10 +65,10 @@
 - Do not reuse Busan Ilbo / BusanONNA photographs from the Chungmu-dong galkalbi feature; the article page does not grant commercial reuse rights.
 - Do not reuse the 2017 Seo-gu announcement photograph or 2021 policy-study PDF images without checking the asset-level terms.
 - Existing Nampo guide Commons images and their existing license captions were left unchanged.
-- Candidate 235 충무고갈비 and candidate 236 금강파전 have no cleared restaurant-specific commercial photo.
+- Candidates 235 충무고갈비, 236 금강파전, 237 영진빈대떡 and 238 세명빈대떡 have no cleared restaurant-specific commercial photo.
 
 ## Release state
-- All restaurant candidates 235–236 remain HOLD; 영진빈대떡 remains an unnumbered lead.
+- All restaurant candidates 235–238 remain HOLD; six other article leads remain unnumbered.
 - No venue calls or visits were made; no current shop menu, price or hours are claimed as directly verified.
 - No social posts, ticket purchases, bookings, merge, or production deployment were performed.
 - Draft PR only; exact-head CI and rendered QA are to be checked before any review/merge decision.
