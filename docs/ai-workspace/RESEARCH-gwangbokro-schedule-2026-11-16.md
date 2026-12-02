@@ -52,3 +52,15 @@ No new image added. Existing seasonal images remain unchanged; no 2026 Gwangbok-
 - Added a licensed Haeundae Light Festival archive photograph from 2020 to the English aggregation page. Visible caption, alt text and social metadata explicitly label it as an archival reference image, not a preview of the 2026 installation.
 - Added a direct official Gwangalli show source, analytics script, updated date and search summary; sitemap lastmod updated to 2026-11-17.
 - Official image record: https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA003506 — author Lee Jeong-il, publisher Busan Metropolitan City, produced 2020, KOGL Type 1.
+
+
+## Follow-up verification — 2026-12-02
+
+Visit Busan's official visitor-facing 2026 event listing is now available:
+- URL: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000
+- It lists the Gwangbok-ro Winter Light Tree Festival for 2026-12-04 to 2027-01-31 and daily lighting hours 17:30–22:30.
+- This upgrades the dates and daily lighting hours from "procurement-planned only" to confirmed visitor-facing event-listing information.
+- Jung-gu's 2026-09-08 procurement re-notice remains useful for the installation area (Gwangbok-ro, Gwangbokjungang-ro and hillside-road sections in Bosu-dong, Daecheong-dong and Yeongju-dong).
+- The Visit Busan listing does not establish a detailed opening ceremony, daily performances, parking plan or accessibility arrangements. Keep those items unconfirmed.
+- The event page is Korean-language; EN/JA/zh-TW guides link to it as the official source and provide localized summaries.
+- Checked 2026-12-02. No production deployment was performed by this research update.
