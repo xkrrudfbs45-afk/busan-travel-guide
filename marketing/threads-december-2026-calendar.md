@@ -91,14 +91,14 @@ It's casual and often used as a friendly reaction in conversation. Treat it as a
 ### Japan · Post 1 (08:00 JST)
 「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。
 12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。
-入場枠：木・金16:00〜22:00、週末11:00〜15:00または16:00〜22:00。12月24・25日は11:00〜22:00。週末15〜16時は新規入場不可。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。
+入場時間：木・金16:00〜22:00、週末および12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。
 
 ### Japan · Post 2 (20:00 JST)
 釜山の「ミルミョン（小麦麺）」は、朝鮮戦争の時代、避難民が集まった釜山で生まれた麺料理として知られています。
 小麦粉を使った麺はそば粉の冷麺より柔らかく弾力があるのが特徴。冬でも食べる地元の人は多いですよ。
 
 ### USA · Post 1 (08:00 ET)
-Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends 11 a.m.–3 p.m. or 4–10 p.m. (no new entry 3–4); Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.
+Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.
 
 ### USA · Post 2 (18:00 ET)
 Busan milmyeon is a chilled wheat-noodle dish that emerged after 1950, when Busan became a temporary capital and refuge during the Korean War.
@@ -556,7 +556,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 34 — Christmas Village and a noodle story
 
 ### Taiwan · Post 1 (08:00 TST)
-釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時段：週四、週五16:00–22:00；週末11:00–15:00或16:00–22:00（15:00–16:00不開放新入場）；12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。
+釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。
 
 ### Taiwan · Post 2 (20:00 TST)
 釜山的「小麥冷麵（밀면）」一般認為是韓戰時期、大量避難民來到釜山後出現的麵食。
