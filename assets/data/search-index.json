@@ -1576,15 +1576,18 @@
     ]
   },
   {
-    "title": "南浦洞エリアガイド",
+    "title": "南浦洞ガイド：市場・コカルビ文化",
     "url": "/ja/guides/nampo-neighborhood-guide/",
-    "summary": "チャガルチ市場、BIFF広場の屋台、旧市街と地下鉄1号線での行き方。",
+    "summary": "チャガルチ市場、BIFF広場、カントン市場と、近隣の忠武洞に伝わるコカルビ（焼きサバ）文化。店舗情報は訪問前に確認。",
     "tags": [
       "南浦洞",
       "南浦",
       "チャガルチ",
       "BIFF広場",
       "旧市街",
+      "忠武洞",
+      "コカルビ",
+      "焼きサバ",
       "エリアガイド",
       "nampo"
     ]
@@ -1659,15 +1662,18 @@
     ]
   },
   {
-    "title": "南浦洞區域指南",
+    "title": "釜山南浦洞指南：市場與烤鯖魚文化",
     "url": "/zh-tw/guides/nampo-neighborhood-guide/",
-    "summary": "札嘎其市場、BIFF 廣場小吃、老城區與搭 1 號線的交通方式。",
+    "summary": "札嘎其海鮮、BIFF 廣場小吃、罐頭市場，以及鄰近忠武洞的烤鯖魚（고갈비）飲食文化；店家營業資訊請先確認。",
     "tags": [
       "南浦洞",
       "南浦",
       "札嘎其",
       "BIFF廣場",
       "老城區",
+      "忠武洞",
+      "烤鯖魚",
+      "고갈비",
       "區域指南",
       "nampo"
     ]
@@ -2553,9 +2559,9 @@
     ]
   },
   {
-    "title": "Nampo-dong Neighborhood Guide",
+    "title": "Nampo-dong Guide: Jagalchi, Markets & Galkalbi",
     "url": "/guides/nampo-neighborhood-guide/",
-    "summary": "Markets, street food, the old downtown and how to get there on Metro Line 1.",
+    "summary": "Jagalchi seafood, BIFF Square snacks, Kkangtong Market and nearby Chungmu-dong's mackerel-galkalbi history; check current shop details before visiting.",
     "tags": [
       "nampo",
       "nampo-dong",
@@ -2563,10 +2569,12 @@
       "jagalchi",
       "kkangtong",
       "biff square",
-      "jung-gu",
-      "neighborhood",
-      "南浦洞",
-      "남포동"
+      "chungmu-dong",
+      "galkalbi",
+      "mackerel",
+      "충무동골목시장",
+      "고갈비",
+      "neighborhood"
     ]
   },
   {
@@ -3435,6 +3443,54 @@
       "釜山計程車跳表",
       "釜山計程車多收車資",
       "韓國旅遊申訴 1330"
+    ]
+  },
+  {
+    "title": "Busan Events Dec 3–14",
+    "url": "/guides/this-week-in-busan/",
+    "summary": "Dec 3–14 events: BEXCO Children's Book Fair and BIAF, Gwangbok-ro Street Festa, Gwangalli drone show, Dec 6 bridge-marathon traffic changes and winter lights.",
+    "tags": [
+      "Busan events",
+      "December 2026",
+      "BEXCO",
+      "children's book fair",
+      "Busan International Art Fair",
+      "Gwangbok-ro",
+      "Gwangalli drone show",
+      "Busan Bridge Marathon",
+      "winter lights"
+    ]
+  },
+  {
+    "title": "釜山イベント 12月3〜14日",
+    "url": "/ja/guides/this-week-in-busan/",
+    "summary": "12月3〜14日の釜山イベント。BEXCOの児童図書展とBIAF、光復路Street Festa、広安里ドローンショー、12/6の交通規制、冬のライトを紹介。",
+    "tags": [
+      "釜山イベント",
+      "12月",
+      "BEXCO",
+      "児童図書展",
+      "釜山国際アートフェア",
+      "光復路",
+      "広安里ドローン",
+      "ブリッジマラソン",
+      "冬のライト"
+    ]
+  },
+  {
+    "title": "釜山活動 12/3–14",
+    "url": "/zh-tw/guides/this-week-in-busan/",
+    "summary": "釜山 12/3–14 活動：BEXCO 兒童圖書展與 BIAF、光復路 Street Festa、廣安里無人機秀、12/6 橋梁馬拉松交通管制與冬季燈光。",
+    "tags": [
+      "釜山活動",
+      "12月",
+      "BEXCO",
+      "兒童圖書展",
+      "釜山國際藝術博覽會",
+      "光復路",
+      "廣安里無人機秀",
+      "橋梁馬拉松",
+      "冬季燈光"
     ]
   }
 ]
