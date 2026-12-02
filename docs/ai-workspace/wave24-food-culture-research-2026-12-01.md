@@ -77,6 +77,6 @@ Only link to existing pages that are confirmed in the repository; otherwise omit
 ## Update 2026-12-02 — Chungmu-dong galkalbi source resolution
 
 - The previously unnumbered 금강파전 lead is promoted to candidate 236 in Wave32; do not create a second row for it.
-- A Busan Ilbo / BusanONNA feature by 박종호 기자 describes Chungmu-dong market galkalbi and several shop-level preparation examples. The accessible page does not expose a publication date; use it as a historical/editorial source, not current menu, price or hours evidence.
-- The 2017 Seo-gu notice records the launch of the galkalbi street with seven specialist restaurants and 12 related shops at that time. A 2021 policy study later reported that the dedicated function had weakened and that no shop exclusively specialising in galkalbi remained at the time of that study.
+- A Busan Ilbo / BusanONNA feature by 박종호 기자 describes Chungmu-dong market galkalbi and several shop-level preparation examples. The original BusanONNA page's accessible view does not expose a date; its Daum syndicated copy identifies publication as 2025-09-12 07:00. Use that date as a reporting snapshot, not current menu, price or hours evidence.
+- The 2017 Seo-gu notice records the launch of the galkalbi street with seven specialist restaurants and 12 related shops at that time. The Busan Metropolitan Council final report's cover is dated November 2020 (the PDF archive path contains /2021/, which is not the publication date). It records nine galkalbi-serving eateries among 12 related shops, but no shop exclusively specialising in galkalbi and a weakened themed-street function at that time.
 - Candidate 235 충무고갈비 and candidate 236 금강파전 remain HOLD. See `food-candidates-235-236-wave32-2026-12-02.csv` and the Wave32 research memo.
