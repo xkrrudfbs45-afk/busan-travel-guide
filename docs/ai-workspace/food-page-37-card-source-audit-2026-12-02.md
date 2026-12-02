@@ -99,3 +99,20 @@ Final page QA after this change: 37 cards, 32 direct article URLs, 3 Go2Busan ed
 
 
 A final wording pass also qualified the remaining 장우손부산어묵 and 이가네떡볶이 public listing lines as 2026-11-11 snapshots, not direct store confirmation.
+
+
+## 2026-12-02 follow-up source verification
+
+The linked BusanONNA pages were opened directly and their visible bylines checked:
+- 선화당 (board_idx=67, idx=11180): 박종호 기자; published 2026-03-06.
+- 88수육 (board_idx=65, idx=11119): 박종호 기자; published 2026-02-13.
+- 할매곱창 (board_idx=67, idx=11123): 박종호 기자; published 2026-02-13.
+
+Additional corrections to the public-listing spot-check:
+- 선화당: the article headline says 2,600 KRW, while the body says 2,500 KRW. Neither is current pricing. The March 6 article records the proprietor's concern about continuing after customer numbers fell. A third-party visitor video published 2026-06-19 lists the same address, but it is not an official operating notice. The December 2 public listing still does not resolve current status; the page now advises confirming before a special trip.
+- 부부한방밀면: Rockpin lists 명륜동 321, 1층, while ijip.app lists 명륜로138번길 21-3. The address conflict is now explicit; the page no longer treats the location as settled.
+- 동방밀면: the road address 꿈나무길 239 and parcel address 영선동2가 222-1 are recorded together. Public opening-hour snapshots conflict materially: Rockpin 10:30–20:00, Tableling 10:30–19:00, EatRank/odiga 10:30–15:00. The page no longer publishes a single closing time as settled.
+- 언제나밀면: retrievable directories support the address 과정로 172 but do not support the previously recorded phone and hours. Those values have been removed from the public page pending a traceable source.
+- 시민냉면밀면: Tableling and Rockpin now provide linked public listing references; Tableling's current menu snapshot is recorded separately from the 2011 historical article.
+
+No store calls, visits or tastings are claimed. These remain dated public-source snapshots, not direct confirmation.
