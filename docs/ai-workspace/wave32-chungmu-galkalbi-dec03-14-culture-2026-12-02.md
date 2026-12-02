@@ -5,28 +5,37 @@
 
 ## Food research: Chungmu-dong galkalbi
 
-### Editorial finding
-- The Busan Ilbo / BusanONNA feature page is authored by **박종호 기자** (byline at the bottom of the accessible article). The accessible page does not expose a publication date; do not invent one.
-- The article records different reported preparations: one shop served mackerel on a hot stone plate with a spicy sauce; another used a light flour coating before grilling to help keep the flesh intact and crisp the outside. These are attributed examples, not universal cooking rules or Go2Busan tasting claims.
-- The article names ten businesses at the time of reporting: 탐라왕족발, 금강파전, 진주집, 영동상회, 충무고갈비, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. The accessible article page does not expose a publication date; its footer copyright year is not used as a publication date. The ten-name list is a reporting snapshot, not a current directory.
-- The 2017 Seo-gu notice records the launch of the galkalbi street with seven specialist restaurants and 12 related shops at that time. A 2021 policy study found no shops exclusively specialising in galkalbi and said the themed street's dedicated function had weakened. This is compatible with the later Busan Ilbo feature: the ten businesses it names offered galkalbi as part of broader menus, not necessarily as exclusive galkalbi shops. Do not market the area as a currently functioning row of galkalbi-only restaurants.
+### Source chronology and corrected dates
+- The Busan Ilbo / BusanONNA feature is by **박종호 기자**. The original BusanONNA page's accessible view does not expose a publication date, but the syndicated Daum copy identifies the article as **2025-09-12 07:00**. Use 2025-09-12 as the article date and retain the Daum copy as date-verification evidence. Public Go2Busan pages do not name the reporter; they describe it as a dated Busan Ilbo feature.
+- The policy report's cover page is dated **2020.11** and is titled `부산시어 고등어의 문화관광상품화 방안 연구`. The PDF archive path contains `/2021/`, but that is not the report's publication date. Correct the earlier shorthand “2021 policy study” to **November 2020 final report**.
+- The 2017 Seo-gu official launch notice records **7 specialist restaurants and 12 related shops** at launch.
+- The November 2020 Busan Metropolitan Council final report (printed pp.45–48; field notes pp.130–132) records **9 eateries serving galkalbi among 12 related shops**, but says there were no shops exclusively specialising in galkalbi and the themed street had lost its distinct function at that time. It also identifies support, registration, restroom, parking and differentiation issues. The counts and conclusions are time-specific; the 2017 and 2020 records are not interchangeable.
+- The 2025-09-12 Busan Ilbo feature later describes **10 businesses** serving galkalbi as one part of broader menus at the time of reporting. It names 탐라왕족발, 금강파전, 진주집, 영동상회, 충무고갈비, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. This is a 2025 reporting snapshot, not a current 2026 directory. The feature's description of the street as active at that time does not prove that every named business remains open today.
+
+### Culinary detail from the 2025 feature — historical reporting, not firsthand tasting
+- **충무고갈비:** the article describes mackerel served on a stone plate and a small half-portion with spicy green-chili seasoning applied to the boneless side. The article's 2025-09-12 price snapshot lists galkalbi at **KRW 10,000**; this is not a current price.
+- **영진빈대떡:** the article describes lightly dusting mackerel with flour before grilling, to help the flesh stay intact and the exterior become crisp. It also records jeon dishes at KRW 7,000 and a broader menu, but these are historical snapshots only.
+- **금강파전:** the article notes a “special galkalbi” sign and that sauce was offered separately. The article says the business had started under its then-current operators in the preceding March; do not treat that as current ownership information.
+- These details are useful for explaining how the same fish dish can vary by shop. Attribute each method to the 2025 report; do not turn it into a universal cooking rule, current menu promise or Go2Busan tasting note.
 
 ### Candidate ledger
-- **235 충무고갈비 — HOLD.** MOIS-derived permit snapshot dated 2026-06-05 lists a same-name Korean restaurant at 22 Chungmu-sijang-gil, 1F, Chungmu-dong 1-ga. The Busan Ilbo feature does not expose the shop's address, so continuity between the reported shop and the 2026 permit record is unconfirmed. No current menu, price, phone, hours or photo rights confirmed.
-- **236 금강파전 — HOLD.** The previously unnumbered Wave24 lead is promoted here, not duplicated. A directory snapshot gives 30 Chungmu-sijang-gil and 051-242-5522; the map/business listing resolves to Chungmu-daero 275beon-gil, so the exact storefront address remains conflicted. A business listing shows Mon-Sat 12:00–23:00, but Sunday is not listed and no venue-direct confirmation was made. Current menu/price and photo rights remain unverified.
+- **235 충무고갈비 — HOLD.** MOIS-derived permit snapshot dated 2026-06-05 lists a same-name Korean restaurant at 22 Chungmu-sijang-gil, 1F, Chungmu-dong 1-ga. The 2025 Busan Ilbo feature names 충무고갈비 but does not expose the shop's street address, so continuity between the reported shop and the 2026 permit record is unconfirmed. No current menu, price, phone, hours or photo rights confirmed. The KRW 10,000 figure is only a 2025 article snapshot.
+- **236 금강파전 — HOLD.** The previously unnumbered Wave24 lead is promoted here, not duplicated. A directory snapshot gives 30 Chungmu-sijang-gil and 051-242-5522; the map/business listing resolves to Chungmu-daero 275beon-gil, so the exact storefront address remains conflicted. A business listing shows Mon-Sat 12:00–23:00, but Sunday is not listed and no venue-direct confirmation was made. The 2025 article describes a “special galkalbi” and sauce served separately but does not provide a current price. Current menu/price and photo rights remain unverified.
 - **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. Repository search found no exact existing candidate/card matches for these names, but current branch/address and operating data were not resolved. Keep them unnumbered until the current business identity is verified.
 
 ### Public-page decision
-- Added a clearly historical, non-recommendation food-culture section to the existing Nampo guide in EN / JA / zh-TW.
-- The section states that Chungmu-dong is in Seo-gu, not Nampo-dong proper; distinguishes the 2017 opening count, the 2021 finding about no galkalbi-only shops, and the later Busan Ilbo report of ten multi-menu eateries; attributes preparation details to the Busan Ilbo feature; and tells readers to verify individual shops.
+- Added a clearly dated, non-recommendation food-culture section to the existing Nampo guide in EN / JA / zh-TW.
+- The section states that Chungmu-dong is in Seo-gu, not Nampo-dong proper; distinguishes the 2017 opening count, the November 2020 report's findings, and the 2025 Busan Ilbo feature; attributes preparation details to the 2025 article; and tells readers to verify individual shops.
+- Public pages link to both the original BusanONNA article and its dated Daum syndicated copy. They do not name the reporter, following the existing public-page editorial rule.
 - No shop card, rating, current price, opening-hours claim, map pin or first-person review was added.
 
 ### Primary and supporting sources
 - [Seo-gu official market guide](https://www.bsseogu.go.kr/tour/board/view.do?boardId=BBS_0000080&dataSid=5065&menuCd=DOM_000000304014000000&paging=ok&startPage=1)
 - [Seo-gu 2017 galkalbi-street launch notice](https://www.bsseogu.go.kr/news/board/view.do?boardId=BBS_0000105&dataSid=5368&menuCd=DOM_000000501000000000&paging=ok&startPage=73)
-- [2021 policy study, p.56](https://clik.nanet.go.kr/clikr-collection/policyinfo/2/8/2021/CLIKC505359955992063_attach_1.pdf#page=56)
-- [Busan Ilbo / BusanONNA feature by 박종호 기자](https://onna.busan.com/html/board/?board_idx=67&idx=10066&keyword=&mode=read&pagenum=1&search_select=)
-- [Candidate 235 permit-data snapshot](https://dining.ayo.pe.kr/restaurant/d68f21ddae1ad35195179dafab7b436e)
+- [Busan Metropolitan Council final report, Nov 2020, pp.45–48](https://clik.nanet.go.kr/clikr-collection/policyinfo/2/8/2021/CLIKC505359955992063_attach_1.pdf#page=56)
+- [Busan Ilbo feature, 2025-09-12, syndicated copy with date/byline](https://v.daum.net/v/3r4bZiIiHF)
+- [Original Busan Ilbo / BusanONNA feature](https://onna.busan.com/html/board/?board_idx=67&idx=10066&keyword=&mode=read&pagenum=1&search_select=)
+- [Candidate 235 permit-data snapshot](https://dining.ayo.pe/restaurant/d68f21ddae1ad35195179dafab7b436e)
 - [Candidate 236 directory snapshot](https://bizsurfing.com/p/548271/%EA%B8%88%EA%B0%95%ED%8C%8C%EC%A0%84)
 
 ## Culture refresh: Dec 3–14
