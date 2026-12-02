@@ -30,6 +30,7 @@ LOC = {
 LOC_BY_LANG = {
  'ja': {'/guides/songdo-beach-local-breakfast/': 'local-food-by-neighborhood'},
  'zh-tw': {
+  '/guides/busan-local-food-picks/': 'busan-local-food-picks',
   '/guides/kkangtong-market-food-guide/': 'kkangtong-market-food-guide',
   '/guides/songdo-beach-local-breakfast/': 'songdo-beach-local-breakfast',
  },
@@ -46,6 +47,7 @@ ANCHOR_MAP = {
   '/guides/busan-three-days/': {'day-two': 'section-2', 'day-three': 'section-3'},
   '/guides/busan-neighborhood-food-guide/': {'seomyeon': 'section-2', 'nampo': 'section-3'},
   '/guides/dongnae-hot-spring-half-day/': {'hurshimchung': 'hurshimchung', 'history': 'history', 'food': 'food'},
+  '/guides/busan-local-food-picks/': {'dongnae-market': 'market', 'halmae-gukbap': 'gukbap'},
   '/guides/kkangtong-market-food-guide/': {'market-favorites': 'market'},
  },
 }
