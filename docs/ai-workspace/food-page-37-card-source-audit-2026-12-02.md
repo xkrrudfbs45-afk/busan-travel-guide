@@ -70,3 +70,20 @@ The user's Naver photo authorization was not used because the exact posts/media 
 - Merge/deploy: not performed.
 
 See the companion CSV for the per-card source map.
+
+## 2026-12-02 public business listing spot-check — 10 cards
+
+A separate same-day spot-check was completed for cards 1–10. These are public listing snapshots, not store calls or visits. The per-store details and source URLs are in `food-page-37-card-business-spotcheck-2026-12-02.csv`.
+
+- 진역밀면: address/phone align; hours conflict (Google 11:00–21:00 vs Tableling/BusanTaste 11:00–20:00, 15:00–16:30 break); public menu snapshot 7,500/7,500/7,000 KRW.
+- 시민냉면밀면: current listing name is 시민냉면밀면, while the 2011 article title uses 시민냉면; address/phone and 11:00–20:00 listing captured.
+- 부부한방밀면: address/phone align; 10:00 vs 11:00 opening-time conflict.
+- 동방밀면: address/phone align; listing shows Mon–Sat 10:30–20:00, Sunday closed.
+- 언제나밀면: address/phone align; hours not available in Google listing; secondary sources show 10:30–21:00 and a winter Monday closure.
+- 선화당: address/phone align; Google listing shows Mon–Sat 10:00–18:00, Sunday 10:00–14:00.
+- 수미식당: Dong-gu branch confirmed at 고관로 109-9 / 051-467-9509; Google search returned a different same-name Nam-gu restaurant, so branch identity must be preserved.
+- 해풍횟집: current listing shows 진성로9번길 62 / 051-464-2231 / 10:00–22:30; older records show 139-3 Sujeong-dong, suggesting a move or address-history issue. Prices differ by platform.
+- 북경: Dong-gu branch is 고관로 129 / 051-467-8117; Google search returned a different Yeongdo branch with the same name. Do not merge the two.
+- 88수육: current listing shows 진성로9번길 52 / 051-467-8047; hours conflict between 11:00–21:30 and 11:00–20:00, with Sunday flexibility noted by one source. Public menu snapshot recorded.
+
+The page now distinguishes the original 2026-11-11 public-data snapshot from these 10 additional 2026-12-02 listing checks. No direct calls, visits or tasting are claimed.
