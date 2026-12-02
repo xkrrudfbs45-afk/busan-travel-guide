@@ -87,3 +87,12 @@ A separate same-day spot-check was completed for cards 1–10. These are public 
 - 88수육: current listing shows 진성로9번길 52 / 051-467-8047; hours conflict between 11:00–21:30 and 11:00–20:00, with Sunday flexibility noted by one source. Public menu snapshot recorded.
 
 The page now distinguishes the original 2026-11-11 public-data snapshot from these 10 additional 2026-12-02 listing checks. No direct calls, visits or tasting are claimed.
+
+
+## Editorial-source wording correction
+
+Two cards without a recovered individual article URL were tightened to avoid implying a verified press profile:
+- 영진돼지국밥 남구청점 now states that the card refers to the Nam-gu Office branch and that its individual article URL has not been restored.
+- 명당만두 now attributes the 30-year-history clue only to an article-list entry; the individual article URL, shop history and hand-made process remain unverified.
+
+Final page QA after this change: 37 cards, 32 direct article URLs, 3 Go2Busan editorial additions, 2 unresolved individual article URLs, and 10 separate current-listing notes (47 provenance/source notes total).
