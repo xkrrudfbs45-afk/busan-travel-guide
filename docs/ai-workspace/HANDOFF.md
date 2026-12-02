@@ -1032,3 +1032,15 @@ Use this file as the shared continuity point for the project owner, ChatGPT, and
 - Exact-head run #1837 (head `b954b723370f7c70dcbf33d9670fb871ac9b07b0`) built successfully and passed first-trip checklist and deterministic map-generation checks, but strict image-credit audit found one stale `Gimhae_International_Airport.jpg` OG image URL left in the new page metadata.
 - Corrected all remaining references to the already registered LERK / Wikimedia Commons airport-terminal photo (CC BY-SA 4.0). Exact-head run #1838 passed on `ffc9825d43c1a18f6006e98512d8caf4de6a3b95`; docs-only follow-up run #1839 also passed on `c05b3599915901460dce9fb252c7767f3b6a8ad3`.
 - Do not report final CI success until #1838 completes. PR #540 remains Draft.
+
+
+## Handoff — 2026 Busan Taste guidebook cross-check (2026-12-02)
+
+- Busan City's 2026-04-07 release confirms the guidebook's 146-restaurant scope, four languages, chef / ingredient-producer stories, food-alley and local-food context, and QR-based foreign-menu information.
+- The official Visit Busan resource page lists the 2026 Busan Taste guide. Its download endpoint returned an application/octet-stream binary in this run; the full PDF and complete 146-name list were not parsed. Do not claim a full guidebook extraction.
+- Secondary coverage names eight Gijang entries: candidates 192–198 plus existing candidate 80 탐복 본점. Candidate 80 stays ID 80; no duplicate. The eight-row cross-check is in 2026-busan-taste-guide-crosscheck-2026-12-02.csv.
+- The Busan City press-release page shows Korea Open Government License Type 4 for that press release only. The separate guidebook's asset-level license remains unverified. No guidebook image, cover, page, QR screenshot, translated passage or restaurant photo was reused.
+- Existing EN, JA and zh-TW neighborhood-food pages now include a short guidebook discovery note and links. Search-index summaries/tags were updated. No new URL, photo, affiliate CTA or social post was added.
+- PR #826 remains Draft / Open / Mergeable. PR #828 also changes the Japanese neighborhood-food page; coordinate the merge order and rebase/reapply one branch before merging both.
+- Render static site auto-deploy is off. Latest live deploy is status live at main SHA 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc. PR #826 is not live. The Render subdomain currently serves the pre-PR Japanese page; custom-domain and version.txt checks were inaccessible.
+- Exact-head CI must be checked after the latest documentation commits; earlier run #2956 does not validate subsequent commits.
