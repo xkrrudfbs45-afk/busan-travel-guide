@@ -508,7 +508,7 @@
   {
     "title": "Where to Eat by Neighborhood",
     "url": "/guides/busan-neighborhood-food-guide/",
-    "summary": "Find what to eat near your Busan itinerary: Seomyeon pork soup, Nampo market snacks, Jagalchi seafood, Haeundae food stalls, Dongnae pajeon and PNU local picks.",
+    "summary": "Plan Busan meals by neighborhood, then use the city's 2026 Busan Taste guide as a discovery source for 146 restaurants, local dishes and food stories. It is not a live directory; check the exact branch, current menu, prices and hours.",
     "tags": [
       "food",
       "restaurants",
@@ -530,7 +530,11 @@
       "Pusan National University food",
       "Busan food by area",
       "釜山美食地圖",
-      "釜山各區美食"
+      "釜山各區美食",
+      "2026 Busan Taste guide",
+      "Busan food guidebook",
+      "146 Busan restaurants",
+      "Busan QR menu"
     ]
   },
   {
@@ -1177,7 +1181,7 @@
   {
     "title": "エリア別に楽しむ釜山グルメガイド",
     "url": "/ja/guides/local-food-by-neighborhood/",
-    "summary": "西面のテジクッパ、南浦の屋台、東莱の丸鶏揚げ、釜山大学周辺のカレー味チキン、海雲台の河豚スープ、凡一洞のナッコプセを旅程に合わせて選ぶ方法と注文のコツを紹介。",
+    "summary": "西面のテジクッパ、南浦の屋台、東莱の丸鶏揚げ、釜山大学周辺のカレー味チキンなどをエリア別に紹介。釜山市の2026年版「釜山の味」ガイド（146店）も発見用資料として案内し、最新の支店・価格・営業時間は別途確認します。",
     "tags": [
       "釜山 グルメ",
       "釜山 ローカルフード",
@@ -1193,7 +1197,10 @@
       "釜山 市場グルメ",
       "釜山 一人旅 グルメ",
       "釜山 食べ歩き",
-      "釜山 注文 韓国語"
+      "釜山 注文 韓国語",
+      "2026 釜山の味 ガイド",
+      "釜山 グルメガイド 146店",
+      "釜山 QR メニュー"
     ]
   },
   {
@@ -1403,7 +1410,7 @@
   {
     "title": "釜山在地美食指南：依區域安排吃什麼",
     "url": "/zh-tw/guides/local-food-by-neighborhood/",
-    "summary": "釜山在地美食地圖：從西面的豬肉湯飯、南浦洞街頭小吃，到札嘎其海鮮，依旅遊區域安排用餐，讓美食行程更順路。",
+    "summary": "依街區安排釜山在地美食，並介紹釜山市2026年《釜山之味》指南收錄的146家餐廳與地方料理故事。這是探索參考，不是即時營業名錄；出發前請確認分店、菜單、價格與營業時間。",
     "tags": [
       "釜山在地美食指南：依區域安排吃什麼",
       "釜山在地美食地圖：從西面的豬肉湯飯、南浦洞街頭小吃，到札嘎其海鮮，依旅遊區域安排用餐，讓美食行程更順路。",
@@ -1420,7 +1427,10 @@
       "南浦洞逛市場",
       "釜山種籽糖餅",
       "釜山韓式魚板",
-      "南浦洞市場美食"
+      "南浦洞市場美食",
+      "2026 釜山之味",
+      "釜山美食指南 146家餐廳",
+      "釜山多語言菜單 QR"
     ]
   },
   {
