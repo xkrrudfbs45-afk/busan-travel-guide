@@ -8,17 +8,17 @@
 ### Editorial finding
 - The Busan Ilbo / BusanONNA feature page is authored by **박종호 기자** (byline at the bottom of the accessible article). The accessible page does not expose a publication date; do not invent one.
 - The article records different reported preparations: one shop served mackerel on a hot stone plate with a spicy sauce; another used a light flour coating before grilling to help keep the flesh intact and crisp the outside. These are attributed examples, not universal cooking rules or Go2Busan tasting claims.
-- The article names 충무고갈비, 영진빈대떡 and 금강파전. It does not provide a full current shop directory, current hours or reliable current prices.
-- The 2017 Seo-gu notice records the launch of the galkalbi street with seven specialist restaurants and 12 related shops at that time. A 2021 policy study later reported that the dedicated function had weakened and that no shop exclusively specialising in galkalbi remained at the time of that study. Do not market the area as a currently functioning row of specialist galkalbi restaurants.
+- The article names ten businesses at the time of reporting: 탐라왕족발, 금강파전, 진주집, 영동상회, 충무고갈비, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. The accessible article page does not expose a publication date; its footer copyright year is not used as a publication date. The ten-name list is a reporting snapshot, not a current directory.
+- The 2017 Seo-gu notice records the launch of the galkalbi street with seven specialist restaurants and 12 related shops at that time. A 2021 policy study found no shops exclusively specialising in galkalbi and said the themed street's dedicated function had weakened. This is compatible with the later Busan Ilbo feature: the ten businesses it names offered galkalbi as part of broader menus, not necessarily as exclusive galkalbi shops. Do not market the area as a currently functioning row of galkalbi-only restaurants.
 
 ### Candidate ledger
 - **235 충무고갈비 — HOLD.** MOIS-derived permit snapshot dated 2026-06-05 lists a same-name Korean restaurant at 22 Chungmu-sijang-gil, 1F, Chungmu-dong 1-ga. The Busan Ilbo feature does not expose the shop's address, so continuity between the reported shop and the 2026 permit record is unconfirmed. No current menu, price, phone, hours or photo rights confirmed.
 - **236 금강파전 — HOLD.** The previously unnumbered Wave24 lead is promoted here, not duplicated. A directory snapshot gives 30 Chungmu-sijang-gil and 051-242-5522; the map/business listing resolves to Chungmu-daero 275beon-gil, so the exact storefront address remains conflicted. A business listing shows Mon-Sat 12:00–23:00, but Sunday is not listed and no venue-direct confirmation was made. Current menu/price and photo rights remain unverified.
-- **영진빈대떡 — unnumbered research lead.** Named in the article, but a current exact branch/address listing was not resolved. Do not assign a candidate ID or publish a shop card yet.
+- **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전, 세명빈대떡, 등대파전 and 영진빈대떡. Repository search found no exact existing candidate/card matches for these names, but current branch/address and operating data were not resolved. Keep them unnumbered until the current business identity is verified.
 
 ### Public-page decision
 - Added a clearly historical, non-recommendation food-culture section to the existing Nampo guide in EN / JA / zh-TW.
-- The section states that Chungmu-dong is in Seo-gu, not Nampo-dong proper; distinguishes the 2017 opening count from current status; cites the 2021 policy study; attributes preparation details to the Busan Ilbo feature; and tells readers to verify individual shops.
+- The section states that Chungmu-dong is in Seo-gu, not Nampo-dong proper; distinguishes the 2017 opening count, the 2021 finding about no galkalbi-only shops, and the later Busan Ilbo report of ten multi-menu eateries; attributes preparation details to the Busan Ilbo feature; and tells readers to verify individual shops.
 - No shop card, rating, current price, opening-hours claim, map pin or first-person review was added.
 
 ### Primary and supporting sources
