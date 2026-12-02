@@ -73,3 +73,11 @@ Sources:
 - Commercial photo rights: none cleared for new candidates.
 - Existing public pages: changes proposed in PR #835 only.
 - Merge/deploy: not performed.
+
+
+## 6. PR, CI and deployment status
+- PR #835 remains Draft and Open; latest head: `449383a48824843ff20d919d316893697fcb1ae0`.
+- Compare against main: 46 commits ahead, 0 behind; GitHub reports mergeable=true at the time of this check.
+- No GitHub Actions run or combined status was returned for this latest head. The earlier successful run #3011 belonged to the previous head `f8d604d2546c848eb5128cbbbac8154d5c2aa2bc` and does not validate the current additions.
+- PR #834 remains open and also edits `sitemap.xml`; review merge order and re-check the sitemap diff after either PR merges.
+- No merge, public production update, or Render deploy was performed.
