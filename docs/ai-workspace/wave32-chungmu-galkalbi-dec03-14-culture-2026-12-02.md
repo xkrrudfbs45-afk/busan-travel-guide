@@ -77,3 +77,9 @@
 - No venue calls or visits were made; no current shop menu, price or hours are claimed as directly verified.
 - No social posts, ticket purchases, bookings, merge, or production deployment were performed.
 - Draft PR only; exact-head CI and rendered QA are to be checked before any review/merge decision.
+
+## 2026 Busan Taste guidebook — full-list extraction status
+- Visit Busan's official Guidebooks & Maps page lists **2026 부산의 맛** and provides a download control. The official portal page is [here](https://visitbusan.net/board/list.do?boardId=BBS_0000007&contentsSid=61&menuCd=DOM_000000203001000000); the download endpoint surfaced as [fileSid 10322](https://visitbusan.net/board/download.do?boardId=BBS_0000007&dataSid=5445&fileSid=10322).
+- The Busan City release states that the guidebook contains **146 restaurants** in Korean, English, Chinese and Japanese. A separate News1 report says 50 participating restaurants have QR digital menus supporting seven languages. These figures describe the guidebook and QR project; they do not establish current operating status for each shop.
+- The download endpoint returned an inaccessible response in this run. The PDF's complete 146-name list has **not** been extracted or reconciled. Keep the existing 8 Gijang matches and other previously sourced names as partial cross-checks only; do not mark the 146-shop audit complete.
+- Next retrieval attempt should use the official file itself or an official mirror, then extract names, district, Korean shop name, page number, foreign-language menu support and the guidebook's own verification date. Do not reuse its photos or page designs until the guidebook-specific rights are confirmed.
