@@ -64,3 +64,20 @@ Visit Busan's official visitor-facing 2026 event listing is now available:
 - The Visit Busan listing does not state an admission price or establish a detailed opening ceremony, daily performances, parking plan or accessibility arrangements. Keep those items unconfirmed.
 - The event page is Korean-language; EN/JA/zh-TW guides link to it as the official source and provide localized summaries.
 - Checked 2026-12-02. No production deployment was performed by this research update.
+
+
+## Follow-up programme correction — 2026-12-02
+
+The earlier public page used 16:00–22:00 for the December 5 Street Festa and 18:00–21:00 for the December 12 / 19 Balcony Music Shows, based on older secondary / conflicting snapshots. The latest Korean-language Visit Busan notices now provide the visitor-facing schedule:
+- Street Festa: 2026-12-05, 15:00–22:00; street performances, parade, spot performances, experience activities and flea market.
+- Balcony Music Show: 2026-12-12 and 2026-12-19, 17:00–20:00.
+- 2026-12-12 HERITAGE LIGHT SHOW: 오직목소리 (Brand Shop 2F), 문치치밴드 (parade car).
+- 2026-12-19 CHRISTMAS FINALE: 팀유즈 (Brand Shop 2F), 분리수거밴드 (parade car).
+- The two official notices do not publish an admission price or ticket requirement. Do not describe the event as free unless a later official notice confirms it.
+- The Winter Light Tree Festival's daily 17:30–22:30 lighting hours remain a separate schedule.
+
+Primary sources checked:
+- https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6482&menuCd=DOM_000000204012000000
+- https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6516&menuCd=DOM_000000204019000000
+
+The three localized winter-lights pages and both overlapping culture-window CSVs were updated to use the latest Korean official notice. Older 16:00–22:00 / 18:00–21:00 snapshots are superseded. No ticket price, foreign-language support or on-site interpretation is inferred.
