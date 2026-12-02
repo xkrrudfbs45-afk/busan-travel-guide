@@ -475,6 +475,16 @@
       "permalink": "https://www.instagram.com/p/DgNl7rvlWsf/",
       "published_at": "2026-11-26T17:00:36.496Z",
       "last_error": null
+    },
+    "ig-dec20-1202-jp": {
+      "status": "missed",
+      "attempts": 0,
+      "missed_at": "2026-12-02T11:01:15.184Z"
+    },
+    "ig-dec20-1202-tw": {
+      "status": "missed",
+      "attempts": 0,
+      "missed_at": "2026-12-02T11:01:15.184Z"
     }
   }
 }
