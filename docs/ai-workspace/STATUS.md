@@ -1,3 +1,18 @@
+## 2026-12-02 KST — Wave31 food archive recovery + Japanese food-guide deepening (ChatGPT)
+
+- Verified main baseline at branch creation: `3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc`, after PR #818 and #819 merged.
+- Recovered the local-only Wave28 food candidate CSV 202–211 into the shared repository. The overlapping Wave28 Dec 15–22 culture snapshot was not recommitted because existing PR #818 already covers Dec 9–16 and the current culture window would duplicate dates without a new verified fact.
+- Added candidates 232–234 (육미당찬, 분식회계, 그집한우) and a 24-entry U슐랭 Busan mapping. 23 unique new leads map to 212–234; 봉식당 maps to candidate 206 from Wave28 and was not renumbered.
+- Duplicate check: 15 main-branch candidate CSVs including the 44-row reconstruction, plus the recovered Wave28 local file; no exact match for 232–234. Original ~43 list remains unrecovered.
+- All 202–211 and 232–234 remain HOLD. No venue-direct calls/visits and no photo rights cleared. Phone, hours, price and business-identity conflicts are explicitly logged.
+- Owner issue #613 (pause new guide URLs in every language) was respected. Instead of creating a Japanese page, expanded existing `/ja/guides/local-food-by-neighborhood/` with a dish-first section and links to existing JA guides. Updated that page's search-index summary/tags and sitemap lastmod; no new image or image-credit record.
+- PR #818 merged at `832c42bf3ea8ade6ff879da2e5fc9b982cb5abc9`; exact-head CI run #2931 passed both local SEO and rendered-layout jobs.
+- PR #819 merged at `3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc`; exact-head CI run #2936 passed both local SEO and rendered-layout jobs.
+- PR #821 remains Draft/Open; exact-head run #46780075507 passed both jobs. It updates existing pork-soup history pages and the winter travel guide.
+- Draft PR #826: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/826. It contains the Wave28 recovery, final U슐랭 candidates/index, existing Japanese guide update, search-index/sitemap changes and image brief. Exact-head CI is pending/recheck after this status update.
+- Production deployment is unverified: the web reader could not fetch `https://go2busan.com/version.txt`; Render workspace selection is unavailable in this run. No merge or deployment was performed for #826.
+- No SNS posting/scheduling, analytics, affiliate or booking changes.
+
 ## 2026-11-29 KST — Site fixes 1–4 (Claude, owner-requested)
 
 - Affiliate CTAs on high-search pages that had none: zh-TW Bukangi shark (Visit Busan Pass), zh-TW cash/card payment (eSIM), EN 1001 bus alternatives (day tour). Data-only in `content/affiliate/*-cta.json`.
@@ -338,3 +353,14 @@ _Last checked: 2026-11-18 13:50 KST_
 - No restaurant photos or event posters reused; photo rights remain unverified. Draft PR only; no merge, production deployment, external posting, ticket purchase, bookings, analytics or affiliate/account changes.
 - PR #752 (Wave17) is now merged; exact-head run #2770 passed. Its merged status and CI result were checked in this pass.
 - Browser QA (360/390/1280), custom-domain/live SHA and full image layout QA remain pending for Wave18.
+
+
+## 2026-12-02 — Wave31 source audit and three-language guidebook context
+
+- Added official-source audit and eight-row Gijang cross-check for the 2026 Busan Taste guidebook to Draft PR #826. Seven names map to candidates 192–198; 탐복 본점 remains existing candidate 80.
+- Official Busan City release confirms 146 restaurants in Korean/English/Chinese/Japanese and describes chef, producer, food-alley, local-food and QR-menu context. Full guide PDF download payload was not parsed; individual restaurant names are only secondary corroboration.
+- Added a guidebook discovery callout to existing EN /guides/busan-neighborhood-food-guide/, JA /ja/guides/local-food-by-neighborhood/ and zh-TW /zh-tw/guides/local-food-by-neighborhood/; updated their search-index summaries/tags. No new URL or image.
+- Photo rights remain uncleared; all eight Gijang candidates remain HOLD. Do not present guidebook inclusion as proof of current operation, menu, price or opening hours.
+- PR #826 latest recorded head before this status append: 43d1ca707f67d8cc6364f61b54cc40ac2c8f9c2a; exact-head run #2959 was queued/in progress. Recheck the new head and CI after this commit.
+- PR #828 overlaps the JA page; merge coordination is recorded in both PR descriptions.
+- Main / latest Render live deploy SHA: 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc; Render auto-deploy is off. PR #826 remains Draft and has not been merged or deployed.

@@ -1,3 +1,14 @@
+## 2026-12-02 KST — next contributor handoff
+
+- Review Draft PR #826: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/826 (branch `food-culture-wave31-ushulang-complete-ja-food-depth-20261202`). It recovers Wave28 candidates 202–211, adds final U슐랭 Busan leads 232–234 and a 24-entry source map, and deepens the existing Japanese neighborhood food guide without creating a new URL.
+- Check exact-head GitHub Actions after the STATUS/HANDOFF commits. Do not merge or deploy without owner approval.
+- Candidates 202–211 and 232–234 remain HOLD. Directly verify business identity, branch, phone, current hours, menu/price, minimum order and photo rights before any public recommendation. In particular: 육미당찬 phone/hours conflict; 분식회계 has address only and U슐랭-only menu snapshot; 그집한우 has dine-in vs meat-sales identity conflict plus phone/hours discrepancies.
+- The 2026 U슐랭 Busan discovery list is mapped 24/24. 봉식당 is cross-source duplicate candidate 206; do not create another ID. The official Visit Busan download page lists the 2026 Busan Taste and Post Office guidebooks, but the PDF payload was not parsed in this run.
+- PR #818 and #819 are merged; both exact-head CI runs passed. PR #821 is still Draft/Open with successful exact-head CI; it covers the 2026 public-vote pork soup picks and winter dates. Avoid duplicating its detailed pork-soup content.
+- Owner issue #613 pauses new guide URLs in all languages. Deepen existing pages and localized counterparts only; do not add `/ja/guides/busan-local-food-picks/` unless the owner lifts the pause.
+- Production/live SHA is not verified. `go2busan.com/version.txt` was inaccessible via the web reader and the Render connector has no selected workspace. Do not report #818/#819 as deployed without a live SHA check.
+- Original ~43-item list remains unrecovered. Keep the 44-row reconstruction, 37-card page, 12 incorporated additions, Wave28 recovery and candidate tracker as separate datasets until identity-level reconciliation.
+
 ## 2026-11-29 KST — next contributor (Claude fixes 1–4)
 
 - Do not re-add `assets/js/related-guides.js` or `mobile-article-toc.js` to pages; `scripts/enhance-public-ux.mjs` already injects TOC + related guides at build. The four unused asset files can be deleted.
@@ -1021,3 +1032,15 @@ Use this file as the shared continuity point for the project owner, ChatGPT, and
 - Exact-head run #1837 (head `b954b723370f7c70dcbf33d9670fb871ac9b07b0`) built successfully and passed first-trip checklist and deterministic map-generation checks, but strict image-credit audit found one stale `Gimhae_International_Airport.jpg` OG image URL left in the new page metadata.
 - Corrected all remaining references to the already registered LERK / Wikimedia Commons airport-terminal photo (CC BY-SA 4.0). Exact-head run #1838 passed on `ffc9825d43c1a18f6006e98512d8caf4de6a3b95`; docs-only follow-up run #1839 also passed on `c05b3599915901460dce9fb252c7767f3b6a8ad3`.
 - Do not report final CI success until #1838 completes. PR #540 remains Draft.
+
+
+## Handoff — 2026 Busan Taste guidebook cross-check (2026-12-02)
+
+- Busan City's 2026-04-07 release confirms the guidebook's 146-restaurant scope, four languages, chef / ingredient-producer stories, food-alley and local-food context, and QR-based foreign-menu information.
+- The official Visit Busan resource page lists the 2026 Busan Taste guide. Its download endpoint returned an application/octet-stream binary in this run; the full PDF and complete 146-name list were not parsed. Do not claim a full guidebook extraction.
+- Secondary coverage names eight Gijang entries: candidates 192–198 plus existing candidate 80 탐복 본점. Candidate 80 stays ID 80; no duplicate. The eight-row cross-check is in 2026-busan-taste-guide-crosscheck-2026-12-02.csv.
+- The Busan City press-release page shows Korea Open Government License Type 4 for that press release only. The separate guidebook's asset-level license remains unverified. No guidebook image, cover, page, QR screenshot, translated passage or restaurant photo was reused.
+- Existing EN, JA and zh-TW neighborhood-food pages now include a short guidebook discovery note and links. Search-index summaries/tags were updated. No new URL, photo, affiliate CTA or social post was added.
+- PR #826 remains Draft / Open / Mergeable. PR #828 also changes the Japanese neighborhood-food page; coordinate the merge order and rebase/reapply one branch before merging both.
+- Render static site auto-deploy is off. Latest live deploy is status live at main SHA 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc. PR #826 is not live. The Render subdomain currently serves the pre-PR Japanese page; custom-domain and version.txt checks were inaccessible.
+- Exact-head CI must be checked after the latest documentation commits; earlier run #2956 does not validate subsequent commits.
