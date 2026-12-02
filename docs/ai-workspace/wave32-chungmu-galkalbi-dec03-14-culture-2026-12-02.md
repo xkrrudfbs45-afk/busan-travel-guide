@@ -23,7 +23,10 @@
 - **236 금강파전 — HOLD.** The previously unnumbered Wave24 lead is promoted here, not duplicated. A directory snapshot gives 30 Chungmu-sijang-gil and 051-242-5522; the map/business listing resolves to Chungmu-daero 275beon-gil, so the exact storefront address remains conflicted. A business listing shows Mon-Sat 12:00–23:00, but Sunday is not listed and no venue-direct confirmation was made. The 2025 article describes a “special galkalbi” and sauce served separately but does not provide a current price. Current menu/price and photo rights remain unverified.
 - **237 영진빈대떡 — HOLD.** Diningcode's area listing gives 21 Chungmu-daero 275beon-gil; a third-party blog dated 2025-01-14 identifies the same business across from Chungmu-dong Free Market and mentions shrimp fry and snack dishes. The 2025-09-12 Busan Ilbo feature describes its flour-dusted grilled-mackerel method. No phone, current operating status, venue-direct hours, current price or photo rights confirmed.
 - **238 세명빈대떡 — HOLD.** A Google Business snapshot returns a same-name restaurant at lot number 29-5 Chungmu-dong 1-ga and phone 051-243-1712. The 2025-09-12 Busan Ilbo feature names 세명빈대떡 among the galkalbi-serving businesses. The road address, current operating status, menu, price, hours and identity continuity are not venue-confirmed; do not use the provider rating as an editorial endorsement.
-- **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전 and 등대파전. Repository search found no exact existing candidate/card matches, but current business identity and address/operating data remain unresolved. Keep them unnumbered until the exact business is verified.
+- **Other unnumbered article leads:** 탐라왕족발, 진주집, 영동상회, 거제집, 진주파전 and 등대파전. Repository search found no exact existing candidate/card matches, but current business identity and address/operating data remain unresolved.
+  - **진주집 name collision:** a Google Business result returns a generic 진주집 with no street address; a separate result identifies 진주통닭집 at 30 Chungmusijang-gil with phone 051-254-8520, and a 2025 third-party blog uses “진주집” for that chicken business. The 2025 Busan Ilbo article's galkalbi-serving 진주집 is not proven to be the same shop. Do not merge these records.
+  - **진주파전 name collision:** the 2025 article says 진주파전; a dining listing gives 충무대로275번길 17, while a Google Business result is named 진주해물파전 at lot 4-3, Chungmu-dong 2-ga. They may refer to the same storefront, but name/address equivalence is not verified. Keep unnumbered.
+  - **영동상회** may be a market trader rather than a restaurant; do not create a restaurant card until its food-service identity is established.
 
 ### Public-page decision
 - Added a clearly dated, non-recommendation food-culture section to the existing Nampo guide in EN / JA / zh-TW.
@@ -42,6 +45,8 @@
 - [Candidate 237 area listing](https://www.diningcode.com/rank/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%84%9C%EA%B5%AC-%EC%B6%A9%EB%AC%B4%EB%8F%992%EA%B0%80)
 - [Candidate 237 dated third-party blog snapshot](https://foodtravels.tistory.com/entry/%EB%B6%80%EC%82%B0-%EC%B6%A9%EB%AC%B4%EB%8F%99-%ED%98%BC%EC%88%A0-%EC%88%A0%EC%A7%91-%EC%98%81%EC%A7%84%EB%B9%88%EB%8C%80%EB%96%A1-%EA%B0%80%EC%84%B1%EB%B9%84-%EC%A2%8B%EC%9D%80-%EC%95%88%EC%A3%BC%EA%B1%B0%EB%A6%AC%EC%97%90-%EC%88%A0%ED%95%9C%EC%9E%94)
 - [Candidate 238 Google Maps search snapshot](https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EB%AA%85%EB%B9%88%EB%8C%80%EB%96%A1+%EB%B6%80%EC%82%B0+%EC%84%9C%EA%B5%AC+%EC%B6%A9%EB%AC%B4%EB%8F%99)
+- [2025 third-party blog using the name 진주집 for 진주통닭집](https://www.google.com/search?q=%EC%A7%84%EC%A3%BC%ED%86%B5%EB%8B%AD%EC%A7%91+%EC%B6%A9%EB%AC%B4%EB%8F%99)
+- [Diningcode listing for 충무동2가](https://www.diningcode.com/rank/%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C-%EC%84%9C%EA%B5%AC-%EC%B6%A9%EB%AC%B4%EB%8F%992%EA%B0%80)
 
 ## Culture refresh: Dec 3–14
 
