@@ -1,3 +1,18 @@
+## 2026-12-02 KST — Wave31 food archive recovery + Japanese food-guide deepening (ChatGPT)
+
+- Verified main baseline at branch creation: `3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc`, after PR #818 and #819 merged.
+- Recovered the local-only Wave28 food candidate CSV 202–211 into the shared repository. The overlapping Wave28 Dec 15–22 culture snapshot was not recommitted because existing PR #818 already covers Dec 9–16 and the current culture window would duplicate dates without a new verified fact.
+- Added candidates 232–234 (육미당찬, 분식회계, 그집한우) and a 24-entry U슐랭 Busan mapping. 23 unique new leads map to 212–234; 봉식당 maps to candidate 206 from Wave28 and was not renumbered.
+- Duplicate check: 15 main-branch candidate CSVs including the 44-row reconstruction, plus the recovered Wave28 local file; no exact match for 232–234. Original ~43 list remains unrecovered.
+- All 202–211 and 232–234 remain HOLD. No venue-direct calls/visits and no photo rights cleared. Phone, hours, price and business-identity conflicts are explicitly logged.
+- Owner issue #613 (pause new guide URLs in every language) was respected. Instead of creating a Japanese page, expanded existing `/ja/guides/local-food-by-neighborhood/` with a dish-first section and links to existing JA guides. Updated that page's search-index summary/tags and sitemap lastmod; no new image or image-credit record.
+- PR #818 merged at `832c42bf3ea8ade6ff879da2e5fc9b982cb5abc9`; exact-head CI run #2931 passed both local SEO and rendered-layout jobs.
+- PR #819 merged at `3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc`; exact-head CI run #2936 passed both local SEO and rendered-layout jobs.
+- PR #821 remains Draft/Open; exact-head run #46780075507 passed both jobs. It updates existing pork-soup history pages and the winter travel guide.
+- Draft PR #826: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/826. It contains the Wave28 recovery, final U슐랭 candidates/index, existing Japanese guide update, search-index/sitemap changes and image brief. Exact-head CI is pending/recheck after this status update.
+- Production deployment is unverified: the web reader could not fetch `https://go2busan.com/version.txt`; Render workspace selection is unavailable in this run. No merge or deployment was performed for #826.
+- No SNS posting/scheduling, analytics, affiliate or booking changes.
+
 ## 2026-11-29 KST — Site fixes 1–4 (Claude, owner-requested)
 
 - Affiliate CTAs on high-search pages that had none: zh-TW Bukangi shark (Visit Busan Pass), zh-TW cash/card payment (eSIM), EN 1001 bus alternatives (day tour). Data-only in `content/affiliate/*-cta.json`.
