@@ -96,3 +96,6 @@ Two cards without a recovered individual article URL were tightened to avoid imp
 - 명당만두 now attributes the 30-year-history clue only to an article-list entry; the individual article URL, shop history and hand-made process remain unverified.
 
 Final page QA after this change: 37 cards, 32 direct article URLs, 3 Go2Busan editorial additions, 2 unresolved individual article URLs, and 10 separate current-listing notes (47 provenance/source notes total).
+
+
+A final wording pass also qualified the remaining 장우손부산어묵 and 이가네떡볶이 public listing lines as 2026-11-11 snapshots, not direct store confirmation.
