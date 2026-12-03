@@ -2268,6 +2268,17 @@
       "permalink": "https://www.threads.com/@go2busan.jp/post/Dge-TkKG_pf",
       "published_at": "2026-12-03T11:00:56.538Z",
       "last_error": null
+    },
+    "d29-tw-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-03T12:00:54.422Z",
+      "creation_id": "18081410159504979",
+      "container_created_at": "2026-12-03T12:00:54.422Z",
+      "thread_id": "18666707419025305",
+      "permalink": "https://www.threads.com/@go2busan.tw/post/DgfFKuIFeqT",
+      "published_at": "2026-12-03T12:00:54.422Z",
+      "last_error": null
     }
   }
 }
