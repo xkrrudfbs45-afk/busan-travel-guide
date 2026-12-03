@@ -485,6 +485,21 @@
       "status": "missed",
       "attempts": 0,
       "missed_at": "2026-12-02T11:01:15.184Z"
+    },
+    "ig-dec20-1202-us": {
+      "status": "missed",
+      "attempts": 0,
+      "missed_at": "2026-12-03T15:11:28.377Z"
+    },
+    "ig-dec20-1203-jp": {
+      "status": "missed",
+      "attempts": 0,
+      "missed_at": "2026-12-03T15:11:28.377Z"
+    },
+    "ig-dec20-1203-tw": {
+      "status": "missed",
+      "attempts": 0,
+      "missed_at": "2026-12-03T15:11:28.377Z"
     }
   }
 }
