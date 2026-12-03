@@ -52,3 +52,32 @@ No new image added. Existing seasonal images remain unchanged; no 2026 Gwangbok-
 - Added a licensed Haeundae Light Festival archive photograph from 2020 to the English aggregation page. Visible caption, alt text and social metadata explicitly label it as an archival reference image, not a preview of the 2026 installation.
 - Added a direct official Gwangalli show source, analytics script, updated date and search summary; sitemap lastmod updated to 2026-11-17.
 - Official image record: https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA003506 — author Lee Jeong-il, publisher Busan Metropolitan City, produced 2020, KOGL Type 1.
+
+
+## Follow-up verification — 2026-12-02
+
+Visit Busan's official visitor-facing 2026 event listing is now available:
+- URL: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6505&menuCd=DOM_000000204012000000
+- It lists the Gwangbok-ro Winter Light Tree Festival for 2026-12-04 to 2027-01-31, daily lighting hours 17:30–22:30 and the address 부산광역시 중구 광복로 45 (45 Gwangbok-ro, Jung-gu).
+- This upgrades the dates and daily lighting hours from "procurement-planned only" to confirmed visitor-facing event-listing information.
+- Jung-gu's 2026-09-08 procurement re-notice remains useful for the installation area (Gwangbok-ro, Gwangbokjungang-ro and hillside-road sections in Bosu-dong, Daecheong-dong and Yeongju-dong).
+- The Visit Busan listing does not state an admission price or establish a detailed opening ceremony, daily performances, parking plan or accessibility arrangements. Keep those items unconfirmed.
+- The event page is Korean-language; EN/JA/zh-TW guides link to it as the official source and provide localized summaries.
+- Checked 2026-12-02. No production deployment was performed by this research update.
+
+
+## Follow-up programme correction — 2026-12-02
+
+The earlier public page used 16:00–22:00 for the December 5 Street Festa and 18:00–21:00 for the December 12 / 19 Balcony Music Shows, based on older secondary / conflicting snapshots. The latest Korean-language Visit Busan notices now provide the visitor-facing schedule:
+- Street Festa: 2026-12-05, 15:00–22:00; street performances, parade, spot performances, experience activities and flea market.
+- Balcony Music Show: 2026-12-12 and 2026-12-19, 17:00–20:00.
+- 2026-12-12 HERITAGE LIGHT SHOW: 오직목소리 (Brand Shop 2F), 문치치밴드 (parade car).
+- 2026-12-19 CHRISTMAS FINALE: 팀유즈 (Brand Shop 2F), 분리수거밴드 (parade car).
+- The two official notices do not publish an admission price or ticket requirement. Do not describe the event as free unless a later official notice confirms it.
+- The Winter Light Tree Festival's daily 17:30–22:30 lighting hours remain a separate schedule.
+
+Primary sources checked:
+- https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6482&menuCd=DOM_000000204012000000
+- https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000009&dataSid=6516&menuCd=DOM_000000204019000000
+
+The three localized winter-lights pages and both overlapping culture-window CSVs were updated to use the latest Korean official notice. Older 16:00–22:00 / 18:00–21:00 snapshots are superseded. No ticket price, foreign-language support or on-site interpretation is inferred.
