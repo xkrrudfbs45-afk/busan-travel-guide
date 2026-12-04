@@ -4390,7 +4390,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-03T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -4419,12 +4419,12 @@
         {
           "cat": "PLANNING",
           "title": "DEC 5",
-          "body": "Street Festa · 4–10 PM"
+          "body": "Street Festa · 3–10 PM"
         },
         {
           "cat": "TRAVEL TIP",
           "title": "DEC 12 & 19",
-          "body": "Balcony Music · 6–9 PM"
+          "body": "Balcony Music · 5–8 PM"
         },
         {
           "cat": "FINAL TIP",
@@ -4433,23 +4433,23 @@
           "cta": "Save · Full guide in profile"
         }
       ],
-      "caption": "• Winter Lights — Dec 4–Jan 31\n• Light Hours — 5:30–10:30 PM\n• Dec 5 — Street Festa · 4–10 PM\n• Dec 12 & 19 — Balcony Music · 6–9 PM\n\nSource: Visit Busan / Jung-gu Office (checked Nov 2026)\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #Nampo #BusanWinter #Go2Busan",
+      "caption": "• Winter Lights — Dec 4–Jan 31\n• Light Hours — 5:30–10:30 PM\n• Dec 5 — Street Festa · 3–10 PM\n• Dec 12 & 19 — Balcony Music · 5–8 PM\n\nSource: Visit Busan December event notice (checked Dec 3, 2026). Street Festa and Balcony Music Show are free to attend; some activity booths may be paid (MCST official listing).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #Nampo #BusanWinter #Go2Busan",
       "guide_url": "https://go2busan.com/guides/busan-december-winter-events/",
       "bio_link_url": "https://go2busan.com/guides/busan-december-winter-events/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261203",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1203",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Event times rechecked Dec 3 against the dedicated Visit Busan December notice: Street Festa Dec 5 15:00–22:00; Balcony Music Shows Dec 12 and 19 17:00–20:00. The official notice does not publish admission prices.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -4457,7 +4457,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-03T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -4500,23 +4500,23 @@
           "cta": "保存 · 詳細ガイドはプロフィールへ"
         }
       ],
-      "caption": "・冬のライト：12/4〜1/31\n・点灯時間：17:30〜22:30\n・12月5日：Street Festa 16〜22時\n・12/12・19：Balcony Music 18〜21時\n\nSource: Visit Busan / Jung-gu Office (checked Nov 2026)\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #南浦洞 #釜山の冬 #Go2Busan",
+      "caption": "・冬のライト：12/4〜1/31\n・点灯時間：17:30〜22:30\n・12月5日：Street Festa 16〜22時\n・12/12・19：Balcony Music 18〜21時\n\nSource: Visit Busan December event notice (checked Dec 3, 2026). 観覧無料（一部体験は有料、MCST公式案内）。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #南浦洞 #釜山の冬 #Go2Busan",
       "guide_url": "https://go2busan.com/ja/guides/busan-december-winter-events/",
       "bio_link_url": "https://go2busan.com/ja/guides/busan-december-winter-events/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_jp&utm_content=20261203",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1203",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Event times rechecked Dec 3 against the dedicated Visit Busan December notice: Street Festa Dec 5 15:00–22:00; Balcony Music Shows Dec 12 and 19 17:00–20:00. The official notice does not publish admission prices.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -4524,7 +4524,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-03T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -4567,23 +4567,23 @@
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・冬季燈樹：12/4至1/31\n・點燈時間：17:30–22:30\n・12月5日：Street Festa 16–22時\n・12/12、19：Balcony Music 18–21時\n\nSource: Visit Busan / Jung-gu Office (checked Nov 2026)\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #南浦洞 #釜山冬季 #Go2Busan",
+      "caption": "・冬季燈樹：12/4至1/31\n・點燈時間：17:30–22:30\n・12月5日：Street Festa 16–22時\n・12/12、19：Balcony Music 18–21時\n\nSource: Visit Busan December event notice (checked Dec 3, 2026). 免費入場，部分體驗活動需付費（MCST官方資料）。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #南浦洞 #釜山冬季 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/busan-december-winter-events/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-december-winter-events/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261203",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1203",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Event times rechecked Dec 3 against the dedicated Visit Busan December notice: Street Festa Dec 5 15:00–22:00; Balcony Music Shows Dec 12 and 19 17:00–20:00. The official notice does not publish admission prices.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -4725,7 +4725,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-04T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -4749,7 +4749,7 @@
         {
           "cat": "DETAILS",
           "title": "自行調味",
-          "body": "韭菜、蝦醬、辣醬"
+          "body": "韭菜、韓式鹽漬蝦（새우젓）、辣醬"
         },
         {
           "cat": "PLANNING",
@@ -4768,23 +4768,23 @@
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・釜山經典：豬肉、米飯、豬骨湯\n・自行調味：韭菜、蝦醬、辣醬\n・點餐：豬肉湯飯\n・其他選擇：分開湯飯、白切肉套餐\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #豬肉湯飯 #釜山美食 #Go2Busan",
+      "caption": "・釜山經典：豬肉、米飯、豬骨湯\n・自行調味：韭菜、韓式鹽漬蝦（새우젓）、辣醬\n・點餐：豬肉湯飯\n・其他選擇：分開湯飯、白切肉套餐\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #豬肉湯飯 #釜山美食 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-dwaeji-gukbap-history/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261204",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1204",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Traditional Chinese wording corrected: Korean 새우젓 is salted fermented shrimp, not shrimp paste (蝦醬).",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5194,7 +5194,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-07T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5202,7 +5202,7 @@
         "stylized": true,
         "prompts": [
           "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A quiet abstract underwater scene with a small shark silhouette swimming away into open water.",
+          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
           "A simplified waterfront park walkway beside a harbor, without animals or signage.",
           "A broad harbor view with boats represented as simple abstract shapes.",
           "A calm harbor scene with rippling water and distant skyline."
@@ -5222,13 +5222,13 @@
         },
         {
           "cat": "TRIP PLANNING",
-          "title": "EXPERT VIEW",
-          "body": "May have moved south"
+          "title": "LAST SIGHTING",
+          "body": "Oct 27, 2026"
         },
         {
           "cat": "NORTH PORT",
           "title": "BARRIER",
-          "body": "Removal planned Dec 1"
+          "body": "Removed Dec 1, 2026"
         },
         {
           "cat": "LOCAL STORY",
@@ -5237,23 +5237,23 @@
           "cta": "Save · Full guide in profile"
         }
       ],
-      "caption": "• Status — No confirmed sightings since Oct 27\n• Where Now? — Location remains unknown\n• Expert View — May have moved south\n• Barrier — Removal planned Dec 1\n\nSource: Busan Dong-gu / news reports (as of Nov 29, 2026)\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #BusanNorthPort #BusanNow #Go2Busan",
+      "caption": "• Last confirmed sighting — Oct 27, 2026\n• Current location — Unknown; no confirmed sightings since Oct 27\n• Barrier — Removed Dec 1 by Busan Port Authority\n• Travel tip — Visit for the waterfront walk, not to look for a shark.\n\nSource: Yonhap, Dec 1, 2026 (Busan Port Authority removal; last confirmed sighting Oct 27).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #KoreaTravel #BusanNorthPort #BusanNow #Go2Busan",
       "guide_url": "https://go2busan.com/guides/bukangi-busan-north-port-shark/",
       "bio_link_url": "https://go2busan.com/guides/bukangi-busan-north-port-shark/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261207",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1207",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Updated Dec 3 from Yonhap Dec 1: Busan Port Authority removed the re-entry barrier on Dec 1; last confirmed sighting was Oct 27; current location remains unknown. Removed unverified southward-movement claim.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5328,7 +5328,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-07T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5336,7 +5336,7 @@
         "stylized": true,
         "prompts": [
           "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A quiet abstract underwater scene with a small shark silhouette swimming away into open water.",
+          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
           "A simplified waterfront park walkway beside a harbor, without animals or signage.",
           "A broad harbor view with boats represented as simple abstract shapes.",
           "A calm harbor scene with rippling water and distant skyline."
@@ -5356,13 +5356,13 @@
         },
         {
           "cat": "旅遊提醒",
-          "title": "專家看法",
-          "body": "可能移往南方暖海"
+          "title": "最後目擊",
+          "body": "2026年10月27日"
         },
         {
           "cat": "北港散步",
           "title": "阻隔設施",
-          "body": "預定12月1日拆除"
+          "body": "12月1日已拆除"
         },
         {
           "cat": "在地故事",
@@ -5371,23 +5371,23 @@
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・現況：10月27日後未確認目擊\n・位置：目前位置未明\n・專家看法：可能移往南方暖海\n・阻隔設施：預定12月1日拆除\n\nSource: Busan Dong-gu / news reports (as of Nov 29, 2026)\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #釜山北港 #釜山話題 #Go2Busan",
+      "caption": "・最後確認目擊：2026年10月27日\n・目前位置：不明；10月27日後無確認目擊\n・阻隔設施：12月1日已由釜山港灣公社拆除\n・旅遊提醒：可以到北港親水公園散步，不要為了目擊鯊魚特地前往。\n\nSource: Yonhap, 2026-12-01 (Busan Port Authority barrier removal; last confirmed sighting Oct 27).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #釜山北港 #釜山話題 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/bukangi-busan-north-port-shark/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261207",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1207",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Updated Dec 3 from Yonhap Dec 1: Busan Port Authority removed the re-entry barrier on Dec 1; last confirmed sighting was Oct 27; current location remains unknown. Removed unverified southward-movement claim.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5395,7 +5395,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-08T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5433,28 +5433,28 @@
         },
         {
           "cat": "WINTER NIGHT",
-          "title": "HOURS",
-          "body": "Weekdays 4–10 PM",
+          "title": "CLOSED TODAY",
+          "body": "Tue Dec 8 · Next open Thu Dec 10",
           "cta": "Save · Full guide in profile"
         }
       ],
-      "caption": "• Dates — Nov 26–Dec 25\n• Get There — Centum City Station · Line 2\n• Tickets — ₩5,900–₩14,900\n• Free Entry — Under 36 months\n\nSource: Busan City / YES24 ticket notice (checked Nov 2026)\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #ChristmasVillage #BusanChristmas #Go2Busan",
+      "caption": "• Dates — Nov 26–Dec 25 (selected dates)\n• Open Days — Thu–Sun through Dec 20; daily Dec 21–25. Closed Tue Dec 8; next open Thu Dec 10.\n• Entry — Thu–Fri 4–10 PM; weekends and Dec 24–25 11 AM–10 PM.\n• Tickets — ₩5,900–₩14,900; under 36 months free with proof.\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #KoreaTravel #ChristmasVillage #BusanChristmas #Go2Busan",
       "guide_url": "https://go2busan.com/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261208",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1208",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5462,7 +5462,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-08T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5500,28 +5500,28 @@
         },
         {
           "cat": "冬の夜",
-          "title": "時間",
-          "body": "平日16〜22時",
+          "title": "本日休業",
+          "body": "12/8（火）は休業。次回営業は12/10（木）。",
           "cta": "保存 · 詳細ガイドはプロフィールへ"
         }
       ],
-      "caption": "・開催期間：11/26〜12/25\n・アクセス：センタムシティ駅・2号線\n・料金：₩5,900〜₩14,900\n・無料対象：36か月未満\n\nSource: Busan City / YES24 ticket notice (checked Nov 2026)\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #クリスマスマーケット #釜山クリスマス #Go2Busan",
+      "caption": "・開催期間：11/26〜12/25（指定日）\n・営業日：12/20までは木〜日曜、12/21〜25は毎日。12/8（火）は休業、次回営業は12/10（木）。\n・入場時間：木・金16:00〜22:00、週末および12/24〜25は11:00〜22:00。\n・料金：₩5,900〜₩14,900、36か月未満無料（年齢証明が必要）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #クリスマスマーケット #釜山クリスマス #Go2Busan",
       "guide_url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_jp&utm_content=20261208",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1208",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5529,7 +5529,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-08T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5567,28 +5567,28 @@
         },
         {
           "cat": "冬夜散步",
-          "title": "時間",
-          "body": "平日16–22時",
+          "title": "今日休館",
+          "body": "12/8（二）休館；下一個開放日為12/10（四）。",
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・日期：11/26–12/25\n・交通：Centum City站 · 2號線\n・票價：₩5,900–₩14,900\n・免費：未滿36個月\n\nSource: Busan City / YES24 ticket notice (checked Nov 2026)\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #聖誕村 #釜山聖誕 #Go2Busan",
+      "caption": "・日期：11/26–12/25（指定日期）\n・開放日：12/20前每週四至週日；12/21–25每日開放。12/8（二）休館，下一個開放日為12/10（四）。\n・入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。\n・票價：₩5,900–₩14,900；未滿36個月免費（需出示年齡證明）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #聖誕村 #釜山聖誕 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261208",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1208",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5797,7 +5797,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-10T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5807,8 +5807,8 @@
           "A simplified coastal park landscape with cliffs and open sea.",
           "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
           "A simplified cliffside viewpoint above a calm ocean.",
-          "A park pathway with abstract train tracks and vegetation.",
-          "A scenic coastal landscape with a small train and distant water."
+          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
+          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5845,18 +5845,18 @@
       "bio_link_url": "https://go2busan.com/guides/taejongdae-danubi-train-tips/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261210",
       "theme": "bright",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "register": "ig-dec20-1210",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing. 2026-11-30 correction: the Danubi train has been suspended since July (latest notice 10 July 2026, per the linked guide), so cards 1-2 now say so instead of suggesting a train ride.",
+        "checked_on": "2026-12-03",
+        "note": "HOLD: no current operator notice found. The July 10 suspension notice in the guide conflicts with Busan GeoPark's official page, which still lists regular Danubi train hours and fares. Confirm actual train and shuttle status with the operator before publishing.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5864,7 +5864,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-10T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5874,8 +5874,8 @@
           "A simplified coastal park landscape with cliffs and open sea.",
           "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
           "A simplified cliffside viewpoint above a calm ocean.",
-          "A park pathway with abstract train tracks and vegetation.",
-          "A scenic coastal landscape with a small train and distant water."
+          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
+          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5912,18 +5912,18 @@
       "bio_link_url": "https://go2busan.com/ja/guides/taejongdae/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_jp&utm_content=20261210",
       "theme": "bright",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "register": "ig-dec20-1210",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing. 2026-11-30 correction: the Danubi train has been suspended since July (latest notice 10 July 2026, per the linked guide), so cards 1-2 now say so instead of suggesting a train ride.",
+        "checked_on": "2026-12-03",
+        "note": "HOLD: no current operator notice found. The July 10 suspension notice in the guide conflicts with Busan GeoPark's official page, which still lists regular Danubi train hours and fares. Confirm actual train and shuttle status with the operator before publishing.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -5931,7 +5931,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-10T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5941,8 +5941,8 @@
           "A simplified coastal park landscape with cliffs and open sea.",
           "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
           "A simplified cliffside viewpoint above a calm ocean.",
-          "A park pathway with abstract train tracks and vegetation.",
-          "A scenic coastal landscape with a small train and distant water."
+          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
+          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -5979,18 +5979,18 @@
       "bio_link_url": "https://go2busan.com/zh-tw/guides/taejongdae/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261210",
       "theme": "bright",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "register": "ig-dec20-1210",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing. 2026-11-30 correction: the Danubi train has been suspended since July (latest notice 10 July 2026, per the linked guide), so cards 1-2 now say so instead of suggesting a train ride.",
+        "checked_on": "2026-12-03",
+        "note": "HOLD: no current operator notice found. The July 10 suspension notice in the guide conflicts with Busan GeoPark's official page, which still lists regular Danubi train hours and fares. Confirm actual train and shuttle status with the operator before publishing.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -6199,7 +6199,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-12T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -6237,28 +6237,28 @@
         },
         {
           "cat": "LOCAL CONTEXT",
-          "title": "ALSO IN DECEMBER",
-          "body": "Nutcracker · Dec 4",
+          "title": "PREVIEW DATES",
+          "body": "Dec 15–16 · Main run Dec 17–Jan 16",
           "cta": "Save · Full guide in profile"
         }
       ],
-      "caption": "• Korean Premiere — Hamilton · Dream Theatre\n• Show Times — Tue–Fri 7:30 PM\n• Duration — About 170 minutes\n• Ticket Prices — VIP ₩220,000 · R ₩180,000\n\nSource: Dream Theatre / ticketing notices\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #Hamilton #BusanMusical #Go2Busan",
+      "caption": "• Korean Premiere — Hamilton · Dream Theatre\n• Preview Performances — Dec 15–16, 2026\n• Main Run — Dec 17, 2026–Jan 16, 2027\n• Show Times — Tue–Fri 7:30 PM; Sat–Sun 2 PM and 7 PM\n• Duration — About 170 minutes, including intermission\n• Ticket Prices — VIP ₩220,000 · R ₩180,000\n\nSource: Dream Theatre official notice (checked Dec 3, 2026).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #KoreaTravel #Hamilton #BusanMusical #Go2Busan",
       "guide_url": "https://go2busan.com/guides/hamilton-busan-winter-shows-2026/",
       "bio_link_url": "https://go2busan.com/guides/hamilton-busan-winter-shows-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261212",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1212",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Checked Dec 3 against Dream Theatre official notice: preview performances Dec 15–16; main run Dec 17, 2026–Jan 16, 2027. Official notice confirms showtimes, 170-minute running time, age limit and ticket prices. Removed expired Dec 4 Nutcracker reference.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -6266,7 +6266,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-12T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -6304,28 +6304,28 @@
         },
         {
           "cat": "現地目線",
-          "title": "ほかの公演",
-          "body": "くるみ割り人形・12/4",
+          "title": "プレビュー日程",
+          "body": "12/15〜16 · 本公演12/17〜1/16",
           "cta": "保存 · 詳細ガイドはプロフィールへ"
         }
       ],
-      "caption": "・韓国初演：ハミルトン · ドリームシアター\n・公演時間：火〜金 19:30\n・上演時間：約170分\n・料金：VIP ₩220,000・R ₩180,000\n\nSource: Dream Theatre / ticketing notices\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #ハミルトン #ミュージカル #Go2Busan",
+      "caption": "・韓国初演：ハミルトン · ドリームシアター\n・プレビュー公演：2026年12月15〜16日\n・本公演：2026年12月17日〜2027年1月16日\n・公演時間：火〜金19:30、土日14:00・19:00\n・上演時間：約170分（休憩含む）\n・料金：VIP ₩220,000・R ₩180,000\n\nSource: Dream Theatre official notice (checked Dec 3, 2026).\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #ハミルトン #ミュージカル #Go2Busan",
       "guide_url": "https://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/",
       "bio_link_url": "https://go2busan.com/ja/guides/hamilton-busan-winter-shows-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_jp&utm_content=20261212",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1212",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Checked Dec 3 against Dream Theatre official notice: preview performances Dec 15–16; main run Dec 17, 2026–Jan 16, 2027. Official notice confirms showtimes, 170-minute running time, age limit and ticket prices. Removed expired Dec 4 Nutcracker reference.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {
@@ -6333,7 +6333,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-12T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -6371,28 +6371,28 @@
         },
         {
           "cat": "在地視角",
-          "title": "其他演出",
-          "body": "胡桃鉗 · 12/4",
+          "title": "預演日期",
+          "body": "12/15–16 · 正式演出12/17–1/16",
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・韓國首演：Hamilton · Dream Theatre\n・場次：週二至週五19:30\n・演出時間：約170分鐘\n・票價：VIP ₩220,000 · R ₩180,000\n\nSource: Dream Theatre / ticketing notices\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #漢密爾頓 #音樂劇 #Go2Busan",
+      "caption": "・韓國首演：Hamilton · Dream Theatre\n・預演場次：2026年12月15–16日\n・正式演出：2026年12月17日–2027年1月16日\n・場次：週二至週五19:30；週六、週日14:00及19:00\n・演出時間：約170分鐘（含中場休息）\n・票價：VIP ₩220,000 · R ₩180,000\n\nSource: Dream Theatre official notice (checked Dec 3, 2026).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #漢密爾頓 #音樂劇 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/hamilton-busan-winter-shows-2026/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/hamilton-busan-winter-shows-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261212",
       "theme": "bright",
       "verification": {
         "status": "verified",
         "register": "ig-dec20-1212",
-        "checked_on": "2026-11-30",
-        "note": "Card facts checked on 2026-11-30 against the linked Go2Busan guide page (which cites the official source named in the caption). Text drafted in ChatGPT (PRs #789-#792); Claude added last-card CTA, removed internal editor notes, rebuilt the caption from the card text with AI disclosure and topic hashtags, and fixed 12/05 guide_url. Recheck event status the day before publishing.",
+        "checked_on": "2026-12-03",
+        "note": "Checked Dec 3 against Dream Theatre official notice: preview performances Dec 15–16; main run Dec 17, 2026–Jan 16, 2027. Official notice confirms showtimes, 170-minute running time, age limit and ticket prices. Removed expired Dec 4 Nutcracker reference.",
         "issues": [],
         "flags": [],
-        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
-        "verified_at": "2026-11-30T06:00:00.000Z"
+        "verified_by": "Go2Busan audit",
+        "verified_at": "2026-12-02T23:07:31Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null
       }
     },
     {

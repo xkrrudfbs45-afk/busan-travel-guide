@@ -5,7 +5,7 @@
 
 **How days map to dates:** same rolling rule as the 30-day calendar. JP and US started 2026-11-04, so Day 31 = 2026-12-04 and Day 58 = 2026-12-31. TW started 2026-11-05, so Day 31 = 2026-12-05 and Day 58 = 2027-01-01. The Taiwan section is therefore written for its own dates.
 
-**Facts:** every date, time and price below was taken from the linked Go2Busan guide (checked 2026-11-30), which cites the official source. US posts are written with explicit dates because the US slots fall late at night in Korea. Recheck event posts on the day.
+**Facts:** evergreen guide facts were checked 2026-11-30. Event-specific dates, hours and ticket windows in the Dec 3–17 posts were rechecked 2026-12-03 against official Visit Busan, Busan City, YES24, Suyeong-gu and Dream Theatre notices. Where the MCST event listing confirms free admission with some paid activities, the copy makes that distinction; where no official price or duration is published, the copy does not state one. Recheck event posts on the day.
 
 This file replaces the table draft in `threads-december-2026-draft-calendar.md`.
 
@@ -13,7 +13,7 @@ This file replaces the table draft in `threads-december-2026-draft-calendar.md`.
 
 ### Japan · Post 1 (08:00 JST)
 今日12月4日から、南浦洞の光復路で「冬の光ツリー祭り」が始まります🎄
-点灯は17:30〜22:30、入場無料。地下鉄1号線・南浦駅から光復路方面へ歩いてすぐです。
+点灯は17:30〜22:30。地下鉄1号線・南浦駅から光復路方面へ歩いてすぐです。
 市場の食べ歩きと組み合わせるなら、夕方から動くのがおすすめ。
 
 ### Japan · Post 2 (20:00 JST)
@@ -23,22 +23,19 @@ This file replaces the table draft in `threads-december-2026-draft-calendar.md`.
 
 ### USA · Post 1 (08:00 ET)
 Gwangbok-ro's Winter Light Tree Festival in Nampo started Dec 4 and runs to Jan 31.
-Lights are on 5:30–10:30 p.m. and it's free. Take Metro Line 1 to Nampo Station and walk toward Gwangbok-ro.
+Lights are on 5:30–10:30 p.m. Take Metro Line 1 to Nampo Station and walk toward Gwangbok-ro.
 Pair it with a market snack walk rather than a cross-city dash.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 5): the Gwangalli drone show, "Secrets of the Deep," with a laser show—7 and 9 p.m. local time, free. Laser nights run about 24 minutes.
-There's also a free street festa on Gwangbok-ro, 4–10 p.m. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.
+Today in Busan (Sat, Dec 5): the Gwangalli drone show, "Secrets of the Deep," with a laser show—7 and 9 p.m. local time. The Gwangbok-ro Street Festa runs 3–10 p.m.; admission is free, though some activity booths may charge. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.
 
 ## Day 32 — Saturday night: drones and a street festa
 
 ### Japan · Post 1 (08:00 JST)
-今夜（12月5日・土）は広安里ドローンショー。19時と21時の2回、無料です。
-今日のテーマは「Secrets of the Deep」でレーザーショー付き。レーザーのある日は約24分、通常回は約12分です。
-天候で中止・延期になることもあるので、出発前に公式発表を確認してください。
+今夜（12月5日・土）は広安里ドローンショー。19時と21時の2回。今日のテーマは「Secrets of the Deep」で、レーザーショーも予定されています。天候で中止・延期になることがあるため、出発前に公式発表を確認してください。
 
 ### Japan · Post 2 (20:00 JST)
-今日の光復路は「ストリートフェスタ」（16:00〜22:00、無料）。パフォーマンスやパレードがある一日限りのイベントです。
+今日の光復路は「ストリートフェスタ」（15:00〜22:00）。観覧無料（一部体験は有料）です。パフォーマンスやパレードがある一日限りのイベント。
 ドローンショーと同じ日なので、広安里か南浦か、どちらか一方に絞ると移動がずっと楽になります。
 
 ### USA · Post 1 (08:00 ET)
@@ -92,18 +89,16 @@ It's casual and often used as a friendly reaction in conversation. Treat it as a
 ## Day 35 — Christmas Village and a noodle story
 
 ### Japan · Post 1 (08:00 JST)
-「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催中（地下鉄2号線センタムシティ駅）。
-入場は時間指定の有料チケットで5,900〜14,900ウォン。平日は16:00〜22:00、週末と24・25日は11:00〜22:00。
-当日券に頼らず、行く日の時間枠を先に確保しておきましょう。
+「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。
+12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。
+入場時間：木・金16:00〜22:00、週末および12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。
 
 ### Japan · Post 2 (20:00 JST)
 釜山の「ミルミョン（小麦麺）」は、朝鮮戦争の時代、避難民が集まった釜山で生まれた麺料理として知られています。
 小麦粉を使った麺はそば粉の冷麺より柔らかく弾力があるのが特徴。冬でも食べる地元の人は多いですよ。
 
 ### USA · Post 1 (08:00 ET)
-Christmas Village Busan runs to Dec 25 at the Busan Cinema Center outdoor plaza (Metro Line 2, Centum City Station).
-Entry is by timed ticket, ₩5,900–₩14,900. Weekdays 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m.
-Book your time slot before you go.
+Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.
 
 ### USA · Post 2 (18:00 ET)
 Busan milmyeon is a chilled wheat-noodle dish that emerged after 1950, when Busan became a temporary capital and refuge during the Korean War.
@@ -130,16 +125,14 @@ A fishcake skewer in a paper cup of hot broth is a Busan winter classic.
 ## Day 37 — Taejongdae, honestly
 
 ### Japan · Post 1 (08:00 JST)
-太宗台へ行く前に大事なお知らせ。見つかった最新の告知（7月10日付）では、ダヌビ列車は緊急安全点検のため運休中で、再開日は発表されていません。
-臨時のシャトルについての情報もありますが、運行パターンが変わったとの報道もあるので、出発前に運営側へ確認してください。
+太宗台へ行く前に、ダヌビ列車の運行状況を確認してください。7月10日付の運休案内がある一方、釜山市の観光案内ページには通常の運行時間が掲載されたままです。現在の列車・臨時シャトルの運行状況は、出発前に運営側へ直接確認してください。
 
 ### Japan · Post 2 (20:00 JST)
 影島（ヨンド）は半日でも楽しめる島。海沿いの道、坂の上のカフェ、港の景色がぎゅっと詰まっています。
 太宗台と組み合わせるなら、移動に余裕を持って。全部回ろうとしないのがコツです。
 
 ### USA · Post 1 (08:00 ET)
-Heads-up before Taejongdae: the latest notice we found (July 10) says the Danubi train is suspended for an emergency safety inspection, with no restart date given.
-A temporary shuttle has been listed, but reports describe changed operating days. Confirm with the operator before you go—and expect hills and walking.
+Before Taejongdae, check the Danubi train directly with the operator. A July 10 suspension notice conflicts with Busan's tourism page, which still lists regular operating hours. The current train and temporary-shuttle status is unclear; confirm before travelling.
 
 ### USA · Post 2 (18:00 ET)
 Yeongdo works well as a half-day: a coastal road, cafés on the slopes and wide harbour views.
@@ -153,35 +146,32 @@ If you pair it with Taejongdae, give yourself extra time and leave one stop for 
 帰りの足を確保できないなら、海辺の低い展望地点が安心です。
 
 ### Japan · Post 2 (20:00 JST)
-ミュージカル「ハミルトン」の韓国初演が、釜山のドリームシアターで12月17日から1月16日まで（英語上演）。
-火〜金19:30、土日14:00・19:00、約170分（休憩含む）。VIP 22万ウォン〜B席7万ウォン。
-チケットサイトによって開幕日の表記が違うので、予約前に確認を。
+ミュージカル「ハミルトン」の韓国初演が、釜山のドリームシアターで上演予定（英語）。プレビュー公演は12月15〜16日、本公演は12月17日〜1月16日です。
+火〜金19:30、土日14:00・19:00、約170分（休憩含む）。VIP 22万ウォン〜B席7万ウォン。希望公演日時は公式の予約画面で確認してください。
 
 ### USA · Post 1 (08:00 ET)
 Picking a Busan night view? Solve the ride home first.
 Hwangnyeongsan has wide city-and-harbour views, but the simplest way up is a taxi from Geumnyeonsan Station; public transport ends with an uphill walk. No sure ride back? Choose a waterfront viewpoint near a metro station.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 12): the Gwangalli drone show, "Frozen Kingdom: The Lost Sun"—7 and 9 p.m. local time, free, about 12 minutes.
-In Nampo, a free Balcony Music Show plays above Gwangbok-ro, 6–9 p.m. The beach gets cold after dark: gloves and a warm drink help.
+Today in Busan (Sat, Dec 12): the Gwangalli drone show, "Frozen Kingdom: The Lost Sun"—7 and 9 p.m. local time, about 12 minutes. In Nampo, the Balcony Music Show runs 5–8 p.m. on Gwangbok-ro; watching is free, though some festival activities may be paid. The beach gets cold after dark: gloves and a warm drink help.
 
 ## Day 39 — Frozen Kingdom over Gwangalli
 
 ### Japan · Post 1 (08:00 JST)
-今夜（12月12日・土）の広安里ドローンショーは「Frozen Kingdom: The Lost Sun」。19時と21時、無料、約12分です。
+今夜（12月12日・土）の広安里ドローンショーは「Frozen Kingdom: The Lost Sun」。19時と21時、各回約12分です。
 海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。
 
 ### Japan · Post 2 (20:00 JST)
-今日の光復路では「バルコニー・ミュージックショー」（18:00〜21:00、無料）。
-建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日。
+今日の光復路では「バルコニー・ミュージックショー」（17:00〜20:00）。観覧無料（一部体験は有料）です。
+建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日も17:00〜20:00です。
 
 ### USA · Post 1 (08:00 ET)
-Hamilton's Korean premiere plays Busan's Dream Theatre from Dec 17 to Jan 16, in English.
-Tue–Fri 7:30 p.m.; Sat–Sun 2 and 7 p.m.; about 170 minutes with intermission. Seats from ₩70,000 (B) to ₩220,000 (VIP). Ticketing sites list different opening dates, so check yours.
+Hamilton's Korean premiere plays Busan's Dream Theatre in English. Preview performances are Dec 15–16; the main run is Dec 17–Jan 16. Tue–Fri shows start at 7:30 p.m.; weekends at 2 and 7 p.m. The show runs about 170 minutes. Seats range from ₩70,000 (B) to ₩220,000 (VIP).
 
 ### USA · Post 2 (18:00 ET)
-Gwangbok-ro's Balcony Music Show is exactly what it sounds like: musicians playing from the balconies above Nampo's pedestrian street while people stroll below.
-One more this year, on Sat, Dec 19, 6–9 p.m. Busan time, free.
+Gwangbok-ro's Balcony Music Show is exactly what it sounds like: musicians playing from the balconies above Nampo's pedestrian street while people stroll below. Watching is free; some festival activities may be paid.
+The next show is Sat, Dec 19, 5–8 p.m. Busan time.
 
 ## Day 40 — East coast Sunday
 
@@ -265,17 +255,15 @@ It's often just directness, not rudeness. Watch what people do—the vendor who 
 ## Day 44 — Hamilton opens; airport to Seomyeon
 
 ### Japan · Post 1 (08:00 JST)
-ミュージカル「ハミルトン」韓国初演、今日12月17日からドリームシアターで（1月16日まで、英語上演）。
-平日は19:30開演、約170分。中学生以上で、身分証の確認があります。
-劇場までの帰りのルートも先に調べておくと安心です。
+ミュージカル「ハミルトン」は、釜山ドリームシアターで本日12月17日から本公演が始まります（1月16日まで、英語上演）。プレビューは12月15〜16日でした。
+平日は19:30、土日は14:00・19:00。上演時間は約170分です。予約した公演日時と年齢条件を確認してからお出かけください。
 
 ### Japan · Post 2 (20:00 JST)
 金海空港から西面へは、軽電鉄（釜山-金海軽電鉄）で沙上駅まで行き、地下鉄2号線に乗り換えるのが定番ルート。
 荷物が多い、人数が多い、到着が遅いときはタクシーと比べて。夜の便は入国審査と荷物の受け取り時間も見込んで、最終便を確認しましょう。
 
 ### USA · Post 1 (08:00 ET)
-Hamilton's Korean premiere opens at Busan's Dream Theatre on Dec 17 (per the official listing) and runs to Jan 16, in English.
-Weekday shows start at 7:30 p.m. and run about 170 minutes. Middle-school age and up, with ID checks.
+Hamilton's main run opens at Busan's Dream Theatre today, Dec 17, and runs to Jan 16, in English. Preview performances took place Dec 15–16. Weekday shows start at 7:30 p.m.; weekends at 2 and 7 p.m. The show runs about 170 minutes. Check the age rule and your exact ticket time before travelling.
 
 ### USA · Post 2 (18:00 ET)
 Gimhae Airport to Seomyeon: take the Busan–Gimhae Light Rail to Sasang, then transfer to Metro Line 2 toward Seomyeon.
@@ -537,9 +525,8 @@ Here's to a year with room for the city, its people and a little spontaneity.
 ## Day 31 — Saturday night: drones and a street festa
 
 ### Taiwan · Post 1 (08:00 TST)
-今晚（12月5日·六）廣安里無人機表演，19:00 和 21:00 兩場，免費。
-今天的主題是「Secrets of the Deep」，有雷射秀，約 24 分鐘。天候可能造成延後或取消，出發前請看主辦單位的公告。
-同一天光復路還有「Street Festa」（16:00–22:00，免費）。兩邊在城市兩端，建議二選一。
+今晚（12月5日·六）廣安里無人機表演，19:00和21:00兩場。主題是「Secrets of the Deep」，並安排雷射秀。天候可能造成延後或取消，出發前請看主辦單位公告。
+同一天光復路還有「Street Festa」（15:00–22:00），免費入場，部分體驗活動需付費。兩邊在城市兩端，建議二選一。
 
 ### Taiwan · Post 2 (20:00 TST)
 大型活動的在地小習慣：開始前先想好怎麼回去。
@@ -569,9 +556,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 34 — Christmas Village and a noodle story
 
 ### Taiwan · Post 1 (08:00 TST)
-「釜山聖誕村」在電影殿堂戶外廣場舉辦到 12 月 25 日（地鐵 2 號線 Centum City 站）。
-採分時段售票，票價 5,900–14,900 韓元。平日 16:00–22:00，週末與 24、25 日 11:00–22:00。
-建議先買好想去那天的時段。
+釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。
 
 ### Taiwan · Post 2 (20:00 TST)
 釜山的「小麥冷麵（밀면）」一般認為是韓戰時期、大量避難民來到釜山後出現的麵食。
@@ -612,12 +597,12 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 38 — Frozen Kingdom over Gwangalli
 
 ### Taiwan · Post 1 (08:00 TST)
-今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00 和 21:00，免費，約 12 分鐘。
-南浦的光復路今天也有「陽台音樂秀」（18:00–21:00，免費）。入夜後海邊很冷，帶手套和熱飲會舒服很多。
+今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。
+南浦的光復路今天也有「陽台音樂秀」（17:00–20:00），免費觀賞（部分活動體驗可能收費）。入夜後海邊很冷，帶手套和熱飲會舒服很多。
 
 ### Taiwan · Post 2 (20:00 TST)
-光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。
-今年還有最後一場：12 月 19 日（六）18:00–21:00，免費。
+光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。免費觀賞，部分活動體驗可能收費。
+今年還有最後一場：12月19日（六）17:00–20:00。
 
 ## Day 39 — East coast Sunday
 
