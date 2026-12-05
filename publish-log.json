@@ -540,6 +540,16 @@
       "permalink": "https://www.instagram.com/p/Dgj0R5RGx96/",
       "published_at": "2026-12-05T08:08:46.238Z",
       "last_error": null
+    },
+    "ig-dec20-1205-us": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-05T20:44:34.945Z",
+      "creation_id": "18139945348745304",
+      "media_id": "18127684085286904",
+      "permalink": "https://www.instagram.com/p/DglKuoTCX9_/",
+      "published_at": "2026-12-05T20:44:34.945Z",
+      "last_error": null
     }
   }
 }
