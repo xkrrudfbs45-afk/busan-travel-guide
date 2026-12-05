@@ -90,3 +90,23 @@ Never let an official “artisan/old shop” designation imply current operation
 - No restaurant promoted to a current-open/recommended state.
 - No third-party photographs copied.
 - No public page or production change made by this research note.
+
+
+## 6) Correction and detail expansion — 해풍횟집 winter mulhoe source (checked 2026-12-05)
+
+The 부산온나 / 부산일보 feature URL recorded above resolves to the article titled **동구 해풍횟집…여름 음식 편견 깬 ‘겨울 물회’**, published **2026-02-13** (not 2026-01-16).
+
+Source: https://onna.busan.com/html/board/?board_idx=67&idx=11120&mode=read
+
+Details stated in the article:
+- The venue is 해풍횟집 in 수정동, in the 수정시장 seafood-restaurant cluster in **Dong-gu**. Do not classify it as a Seo-gu artisan venue.
+- The article names six nearby seafood restaurants: 천일횟집, 틈새횟집, 동해횟집, 해풍횟집, 물금횟집 and 큰바다횟집.
+- It describes the business as having been in 수정동 for 25 years at the time of publication.
+- The proprietor, 박성태, is described as having 45 years of cooking experience.
+- The article says the shop serves mulhoe in summer and rockfish soup (우럭탕) in winter; it describes winter mulhoe as a distinctive item and pairs it editorially with 우럭 지리탕.
+
+Publication safeguards:
+- These are facts attributed to the dated article, not a current 2026-12 menu or operation check.
+- Before creating a venue card, independently confirm the current address, business status, winter mulhoe availability, whether 우럭 지리탕 is a regular item or an editorial pairing, current prices, hours and ordering conditions.
+- Do not transfer the article's first-person tasting language into Go2Busan as if staff visited. Use attributed reporting or neutral factual description.
+- Treat the six-restaurant cluster as a neighbourhood research lead, not as six verified current recommendations.
