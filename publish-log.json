@@ -550,6 +550,26 @@
       "permalink": "https://www.instagram.com/p/DglKuoTCX9_/",
       "published_at": "2026-12-05T20:44:34.945Z",
       "last_error": null
+    },
+    "ig-dec20-1206-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T07:53:45.928Z",
+      "creation_id": "18161966551516320",
+      "media_id": "17969994650984710",
+      "permalink": "https://www.instagram.com/p/DgmXTqkEQPB/",
+      "published_at": "2026-12-06T07:53:45.928Z",
+      "last_error": null
+    },
+    "ig-dec20-1206-tw": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-06T07:53:45.928Z",
+      "creation_id": "18120266071946342",
+      "media_id": "17939074338421311",
+      "permalink": "https://www.instagram.com/p/DgmXWyWESsN/",
+      "published_at": "2026-12-06T07:53:45.928Z",
+      "last_error": null
     }
   }
 }
