@@ -99,6 +99,28 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/3298-east-coast-cultural-day-tour-busan/",
       "button": "See the Busan day tour on Klook ↗"
+    },
+    {
+      "path": "guides/bts-in-busan/index.html",
+      "before": "<h2>Make it a Busan food trip, too</h2>",
+      "id": "cta-bts-car-charter",
+      "kicker": "Getting around · Private car",
+      "title": "Fan stops spread across Busan? Compare a private car for the day",
+      "body": "Gamcheon, Mandeok and Dadaepo sit in different corners of the city, and public transport between them can mean long transfers and hill climbs. A private car charter lets your group set its own order of stops. Compare hours included, driver language, pickup area and cancellation terms before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/129035-busan-car-rental-with-the-best-driver-to-busan-major-spots/",
+      "button": "Compare Busan private car charters on Klook ↗"
+    },
+    {
+      "path": "guides/busan-city-tour-bus-guide/index.html",
+      "before": "<h2 id=\"official-sources\">",
+      "id": "cta-citytour-daytour",
+      "kicker": "Alternative · Guided day tour",
+      "title": "Prefer a guide and fixed plan instead of hop-on, hop-off?",
+      "body": "The City Tour Bus lets you choose your own stops. If you would rather have a set route with a guide handling the timing, a guided Busan day tour is the other option. Check which stops are included, the meeting point, the total duration and cancellation terms before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/3298-east-coast-cultural-day-tour-busan/",
+      "button": "See a guided Busan day tour on Klook ↗"
     }
   ]
 }
