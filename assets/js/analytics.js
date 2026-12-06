@@ -150,7 +150,7 @@
   }
 
   // Klook links are commission-attributable only through the affiliate redirect with numeric aid and aff_adid;
-  // Agoda links only when they carry a numeric partner cid. Anything else on these domains is a plain outbound link.
+  // Agoda links only when they carry a numeric partner cid; Trip.com links only with numeric Allianceid and SID. Anything else on these domains is a plain outbound link.
   function classifyPartnerLink(url) {
     const host = url.hostname.toLowerCase();
     const numeric = (name, re) => re.test(url.searchParams.get(name) || '');
@@ -162,6 +162,9 @@
     }
     if (host === 'agoda.com' || host.endsWith('.agoda.com')) {
       return { partner: 'agoda', attributable: numeric('cid', /^[0-9]{4,12}$/) };
+    }
+    if (host === 'trip.com' || host.endsWith('.trip.com')) {
+      return { partner: 'tripcom', attributable: numeric('Allianceid', /^[0-9]{4,12}$/) && numeric('SID', /^[0-9]{4,12}$/) };
     }
     return null;
   }
@@ -280,6 +283,11 @@
             if (['en-US', 'ja', 'zh-TW'].includes(locale)) eventParams.affiliate_destination_locale = locale;
           } catch (_) { /* Ignore malformed destination URLs. */ }
         }
+      } else if (affiliatePartner === 'tripcom') {
+        const placement = link.closest('.agoda-stay-cta')?.dataset.affiliatePlacement || affiliateUrl.searchParams.get('trip_sub1');
+        if (placement) eventParams.affiliate_placement = placement;
+        const destinationLocale = affiliateUrl.searchParams.get('locale');
+        if (destinationLocale) eventParams.affiliate_destination_locale = destinationLocale;
       } else if (affiliatePartner === 'agoda') {
         const placement = link.closest('.agoda-stay-cta')?.dataset.affiliatePlacement;
         if (placement) eventParams.affiliate_placement = placement;
