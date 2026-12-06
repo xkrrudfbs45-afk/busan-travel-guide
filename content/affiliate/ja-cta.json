@@ -203,6 +203,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
       "button": "Klookでヨットツアーを見る ↗"
+    },
+    {
+      "path": "ja/guides/bts-in-busan/index.html",
+      "before": "<h2>釜山のローカルグルメも楽しもう</h2>",
+      "id": "cta-bts-car-charter",
+      "kicker": "移動・貸切車",
+      "title": "ゆかりの場所が市内に散らばるなら、貸切車も比較を",
+      "body": "甘川・萬徳・多大浦は市内の別々のエリアにあり、公共交通では乗り換えや坂道で時間がかかることがあります。貸切車なら回る順番を自分たちで決められます。予約前に利用時間、ドライバーの対応言語、送迎エリア、キャンセル条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/129035-busan-car-rental-with-the-best-driver-to-busan-major-spots/",
+      "button": "Klookで釜山の貸切車を比較する ↗"
     }
   ]
 }
