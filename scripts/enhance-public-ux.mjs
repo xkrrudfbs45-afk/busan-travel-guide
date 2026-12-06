@@ -207,7 +207,7 @@ export function pageQuality(html, url, loc) {
   }
   // i. New-tab links in article text say so to screen readers (partner links keep their text for analytics).
   body = body.replace(/(<a\b[^>]*target="_blank"[^>]*>)([\s\S]*?)(<\/a>)/g, (m, open, inner, close) => {
-    if (/klook|agoda/i.test(open) || inner.includes("g2b-sr")) return m;
+    if (/klook|agoda|trip\.com/i.test(open) || inner.includes("g2b-sr")) return m;
     bump("14 new-tab labels"); return `${open}${inner}<span class="g2b-sr"> ${q.newTab}</span>${close}`;
   });
   // j. Mark Korean phrases so screen readers and translation tools treat them as Korean.
@@ -255,7 +255,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
         const seen = new Set(); const items = [];
         for (const m of body.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
           const u = m[1].replace(/&amp;/g, "&");
-          if (/go2busan\.com|klook|agoda|instagram|threads|creativecommons|wikimedia|wikipedia|zimcarry\.net\/reserve|google\.com|naver\.|yanolja|seantour|c1\.co\.kr/i.test(u) || seen.has(u)) continue;
+          if (/go2busan\.com|klook|agoda|instagram|threads|creativecommons|wikimedia|wikipedia|zimcarry\.net\/reserve|google\.com|trip\.com|naver\.|yanolja|seantour|c1\.co\.kr/i.test(u) || seen.has(u)) continue;
           const label = unesc(m[2]); if (!label || label.length > 90) continue;
           seen.add(u); items.push(`<li><a href="${esc(u)}" rel="noopener noreferrer" target="_blank">${esc(label)}</a></li>`);
         }

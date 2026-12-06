@@ -66,7 +66,7 @@ for (const file of htmlFiles) {
     const host = url.hostname.toLowerCase();
     const partner = host === "klook.com" || host.endsWith(".klook.com")
       ? "Klook"
-      : (host === "agoda.com" || host.endsWith(".agoda.com") ? "Agoda" : "");
+      : (host === "agoda.com" || host.endsWith(".agoda.com") ? "Agoda" : (host === "trip.com" || host.endsWith(".trip.com") ? "Trip.com" : ""));
     if (partner) partnerLinks.push({ file, partner, href, tag, html });
     if (attr(tag, "target").toLowerCase() === "_blank") {
       const rel = attr(tag, "rel").toLowerCase().split(/\s+/);

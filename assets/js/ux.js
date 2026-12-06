@@ -183,7 +183,7 @@
       let u; try { u = new URL(a.href, location.href); } catch (_) { return; }
       if (!/^https?:$/.test(u.protocol) || u.hostname === location.hostname) return;
       const h = u.hostname.toLowerCase();
-      if (/(^|\.)(klook|agoda)\.com$/.test(h) || h === 'affiliate.klook.com') return;
+      if (/(^|\.)(klook|agoda|trip)\.com$/.test(h) || h === 'affiliate.klook.com') return;
       send('outbound_click', { link_domain: h.replace(/^www\./, ''), link_url: u.origin + u.pathname });
     }, { capture: true });
   }
@@ -269,16 +269,17 @@
       if (h === 'affiliate.klook.com') return q('aid', /^[0-9]{3,12}$/) && q('aff_adid', /^[0-9]{4,12}$/);
       if (h === 'klook.com' || h.endsWith('.klook.com')) return q('aid', /^[0-9]{3,12}$/);
       if (h === 'agoda.com' || h.endsWith('.agoda.com')) return q('cid', /^[0-9]{4,12}$/);
+      if (h === 'trip.com' || h.endsWith('.trip.com')) return q('Allianceid', /^[0-9]{4,12}$/) && q('SID', /^[0-9]{4,12}$/);
       return false;
     };
-    const links = [...doc.querySelectorAll('a[href*="klook.com"], a[href*="agoda.com"]')].filter(attributable);
+    const links = [...doc.querySelectorAll('a[href*="klook.com"], a[href*="agoda.com"], a[href*="trip.com"]')].filter(attributable);
     if (!links.length) return;
     const seen = new Set();
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (!e.isIntersecting) return;
         const a = e.target; io.unobserve(a);
-        const partner = /agoda/.test(a.href) ? 'agoda' : 'klook';
+        const partner = /agoda/.test(a.href) ? 'agoda' : (/trip\.com/.test(a.href) ? 'tripcom' : 'klook');
         const box = a.closest('section[aria-labelledby], .pass-conversion-cta, aside, .callout');
         const where = (box && (box.getAttribute('aria-labelledby') || box.className) || 'inline').toString().slice(0, 60);
         const key = partner + '|' + where; if (seen.has(key)) return; seen.add(key);
