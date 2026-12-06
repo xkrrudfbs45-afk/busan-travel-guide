@@ -214,6 +214,28 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/129035-busan-car-rental-with-the-best-driver-to-busan-major-spots/",
       "button": "Klookで釜山の貸切車を比較する ↗"
+    },
+    {
+      "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
+      "before": "<h2 id=\"date-picker\">旅行日程から選ぶ：冬のイルミネーション3選</h2>",
+      "id": "cta-lights-blueline",
+      "kicker": "海雲台・点灯前に",
+      "title": "夜は海雲台なら、午後はブルーラインパークへ",
+      "body": "スカイカプセルと海辺列車は海雲台ビーチ東端の尾浦から海沿いを走るので、ビーチのライトアップ前の午後に組み込みやすい体験です。人気の時間帯は売り切れることがあります。予約前に時間帯、券種、キャンセル条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Klookでブルーラインパークのチケットを見る ↗"
+    },
+    {
+      "path": "ja/guides/haeundae-food-guide/index.html",
+      "before": "<h2 id=\"plan\">食事の目的別にルートを組む</h2>",
+      "id": "cta-haeundae-food-yacht",
+      "kicker": "海雲台・夕方",
+      "title": "夕食の前後に、海から海雲台と広安大橋を眺める",
+      "body": "海雲台の海辺から夕方〜夜に出航するヨットクルーズもあり、近くでの海鮮や焼肉の夕食と組み合わせやすい体験です。予約前に乗船場所、出航時間、含まれる内容、天候による中止時の条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
+      "button": "Klookで海雲台のヨットクルーズを比較する ↗"
     }
   ]
 }

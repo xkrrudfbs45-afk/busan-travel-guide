@@ -121,6 +121,28 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/3298-east-coast-cultural-day-tour-busan/",
       "button": "See a guided Busan day tour on Klook ↗"
+    },
+    {
+      "path": "guides/busan-winter-lights-christmas-2026/index.html",
+      "before": "<h2 id=\"choose\">Which winter event should you choose?</h2>",
+      "id": "cta-lights-blueline",
+      "kicker": "Haeundae · Before the lights",
+      "title": "Spending the evening at Haeundae? Use the afternoon on Blueline Park",
+      "body": "The Sky Capsule and Beach Train start from Mipo at the east end of Haeundae Beach and run along the coast, so they fit an afternoon before the beach lights come on. Seats on popular slots can sell out; compare time slots, ticket types and cancellation terms for your date before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Check Blueline Park tickets on Klook ↗"
+    },
+    {
+      "path": "guides/haeundae-food-guide/index.html",
+      "before": "<h2 id=\"plan\">How to plan a Haeundae food outing</h2>",
+      "id": "cta-haeundae-food-yacht",
+      "kicker": "Haeundae · Evening",
+      "title": "Before or after dinner: see Haeundae and Gwangan Bridge from the water",
+      "body": "Some yacht cruises leave from the Haeundae waterfront in the late afternoon and evening, which pairs easily with a seafood or barbecue dinner nearby. Check the departure point, sailing time, what is included and the weather-cancellation policy before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
+      "button": "Compare Haeundae yacht cruises on Klook ↗"
     }
   ]
 }
