@@ -6640,17 +6640,17 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-12T11:00:00.000Z",
-      "text": "今日の光復路では「バルコニー・ミュージックショー」（17:00〜20:00）。観覧無料（一部体験は有料）です。\n建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日も17:00〜20:00です。",
+      "text": "12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜22:00に開催。観覧無料（一部体験は有料）です。\n12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "issues": [],
         "flags": [
-          "clock time / opening hours",
-          "specific date / event"
+          "specific date / event",
+          "clock time / opening hours"
         ],
-        "verified_by": "Go2Busan audit",
-        "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": null,
+        "verified_at": null,
+        "note": "Proposed correction from Visit Busan December schedule dataSid=6524 checked 2026-12-06: Dec 12 combined Street Festa & Balcony Music event 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Keep draft pending owner review and event-day confirmation."
       },
       "approval": {
         "approved_by": null,
@@ -9216,17 +9216,23 @@
       "publish_at_utc": "2026-12-10T00:00:00.000Z",
       "text": "去太宗台前請注意：我們找到的最新公告（7 月 10 日）表示，Danubi 列車因緊急安全檢查停駛，尚未公布恢復日期。\n有臨時接駁車的資訊，但也有報導提到營運日改變了，出發前請向營運單位確認。",
       "verification": {
-        "status": "evergreen",
-        "issues": [],
-        "flags": [],
+        "status": "needs_check",
+        "issues": [
+          "The July 10 suspension notice conflicts with the still-published Busan GeoPark regular-hours page; current operator status is unconfirmed."
+        ],
+        "flags": [
+          "operating status",
+          "specific date"
+        ],
         "verified_by": null,
-        "verified_at": null
+        "verified_at": null,
+        "note": "Hold. Do not state that the train remains suspended or that a temporary shuttle is currently operating until the operator confirms current service. Checked 2026-12-06."
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/taejongdae/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day36",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/taejongdae/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day36"
@@ -9333,17 +9339,17 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-12T00:00:00.000Z",
-      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。\n南浦的光復路今天也有「陽台音樂秀」（17:00–20:00），免費觀賞（部分活動體驗可能收費）。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
+      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。\n光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–22:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
       "verification": {
-        "status": "verified",
+        "status": "needs_check",
         "issues": [],
         "flags": [
-          "clock time / opening hours",
-          "specific date / event"
+          "specific date / event",
+          "clock time / opening hours"
         ],
-        "verified_by": "Go2Busan audit",
-        "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": null,
+        "verified_at": null,
+        "note": "Proposed correction from Visit Busan December schedule dataSid=6524 checked 2026-12-06: Dec 12 combined Street Festa & Balcony Music event 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Keep draft pending owner review and event-day confirmation."
       },
       "approval": {
         "approved_by": null,
