@@ -90,7 +90,7 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
   const sched = realSchedule;
   const reg = JSON.parse(rf("content/social/instagram/source-register.json", "utf8"));
   const v2 = sched.posts.filter((p) => p.design === "v2");
-  assert.equal(v2.length, 129); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts + 60 Dec 2-21 drafts
+  assert.equal(v2.length, 132); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts + 60 Dec 2-21 drafts + 3 Dec 31 New Year's Eve drafts
   for (const p of v2) {
     assert.deepEqual(checkPost(p), [], p.id);
     // Only posts whose topic was fact-checked (verification.verified) may be approved; everything else stays a draft.
