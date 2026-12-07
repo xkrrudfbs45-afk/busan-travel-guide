@@ -154,7 +154,7 @@ Picking a Busan night view? Solve the ride home first.
 Hwangnyeongsan has wide city-and-harbour views, but the simplest way up is a taxi from Geumnyeonsan Station; public transport ends with an uphill walk. No sure ride back? Choose a waterfront viewpoint near a metro station.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–9 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.
+Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–10 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.
 
 ## Day 39 — Frozen Kingdom over Gwangalli
 
@@ -163,7 +163,7 @@ Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom:
 海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。
 
 ### Japan · Post 2 (20:00 JST)
-12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜21:00に開催。観覧無料（一部体験は有料）です。
+12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜22:00に開催。観覧無料（一部体験は有料）です。
 12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。
 
 ### USA · Post 1 (08:00 ET)
@@ -286,7 +286,7 @@ Since Oct 1, 2026, foreign travellers can book up to two months ahead (it was on
 
 ### USA · Post 2 (18:00 ET)
 Today in Busan (Sat, Dec 19): the Gwangalli drone show, "Anpanman's Winter Vacation in Gwangalli," with a laser show—7 and 9 p.m. local time, free.
-It's also the last Balcony Music Show of the year on Gwangbok-ro, 6–9 p.m. With kids at the beach, pick a spot near the edge of the crowd with an easy way out.
+It's also the last Balcony Music Show of the year on Gwangbok-ro, 5–8 p.m. With kids at the beach, pick a spot near the edge of the crowd with an easy way out.
 
 ## Day 46 — Anpanman over the bay
 
@@ -295,7 +295,7 @@ It's also the last Balcony Music Show of the year on Gwangbok-ro, 6–9 p.m. Wit
 19時と21時、無料。子ども連れなら人の少ない端のほうで、帰りやすい場所を選ぶのがおすすめです。
 
 ### Japan · Post 2 (20:00 JST)
-今日は光復路のバルコニー・ミュージックショー、今年最後の回（18:00〜21:00、無料）。
+今日は光復路のバルコニー・ミュージックショー、今年最後の回（17:00〜20:00、無料）。
 冬の光ツリーと一緒に楽しめるので、南浦で夕食をとってから歩くのにちょうどいい夜です。
 
 ### USA · Post 1 (08:00 ET)
@@ -600,7 +600,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。
-光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–21:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。
+光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–22:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。
 
 ### Taiwan · Post 2 (20:00 TST)
 光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。免費觀賞，部分活動體驗可能收費。
@@ -675,7 +675,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 今晚（12月19日·六）廣安里無人機表演主題是「Anpanman's Winter Vacation in Gwangalli」，有雷射秀。
-19:00 和 21:00，免費。今天也是光復路陽台音樂秀今年最後一場（18:00–21:00）。
+19:00 和 21:00，免費。今天也是光復路陽台音樂秀今年最後一場（17:00–20:00）。
 帶小孩去看無人機的話，選人群邊緣、方便離開的位置。
 
 ### Taiwan · Post 2 (20:00 TST)
