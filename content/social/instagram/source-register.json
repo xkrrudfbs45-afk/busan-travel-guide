@@ -817,6 +817,30 @@
       "recheck": "day before publish_at_utc",
       "checked_on": "2026-11-30",
       "note": "EN card text listed as facts; each figure was cross-checked against the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-ny2027-1231": {
+      "facts": [
+        "Busan City notice dated 2026-12-03 lists one Gwangalli M Drone Light Show special performance on 2026-12-31 at 23:50 KST.",
+        "The show is free, includes a laser show and lasts approximately 12 minutes.",
+        "This is distinct from the regular December Saturday performances at 19:00 and 21:00.",
+        "Rain or strong winds may cause cancellation or delay; check the operator's notice the day before and on the day.",
+        "A 2026–27 New Year's Eve late-night subway extension and detailed event-area traffic controls were not confirmed in the notices checked on 2026-12-07."
+      ],
+      "urls": [
+        "https://www.busan.go.kr/eng/bsnews01/1766064",
+        "https://www.humetro.busan.kr/english/main.do",
+        "https://go2busan.com/guides/busan-new-year-countdown-2027/",
+        "https://go2busan.com/ja/guides/busan-new-year-countdown-2027/",
+        "https://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/"
+      ],
+      "volatile": [
+        "weather and cancellation",
+        "year-specific late-night subway/bus service",
+        "traffic control and permitted taxi pickup locations"
+      ],
+      "recheck": "2026-12-30 and 2026-12-31 before publication",
+      "checked_on": "2026-12-07",
+      "note": "Three localized Instagram carousel drafts. Keep status draft / needs_check until weather and transport notices are rechecked. AI illustrations are symbolic; they must not be represented as actual event photographs."
     }
   }
 }
