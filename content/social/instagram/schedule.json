@@ -5601,14 +5601,14 @@
       "publish_at_utc": "2026-12-09T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1209-milmyeon",
+        "set": "ig-dec20-1209-milmyeon-v2",
         "stylized": true,
         "prompts": [
-          "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
-          "A close simplified view of pale noodles curling in a bowl.",
-          "Small condiment dishes beside a noodle bowl on a plain table.",
-          "A simplified kitchen scene with a bowl of noodles and utensils.",
-          "A tabletop meal scene with noodles and small side dishes."
+          "Flat editorial food illustration, overhead view of Busan milmyeon: thin wheat noodles submerged in clear, icy-cold beef-based broth, cucumber matchsticks and half a boiled egg, chilled bowl with subtle condensation, restrained winter-cool palette, simple clean shapes. No seafood or seafood props.",
+          "Flat editorial food illustration, close three-quarter view of a ceramic bowl of milmyeon with pale wheat noodles visible beneath transparent cold broth, cucumber garnish and sliced beef, crisp chilled presentation, uncluttered background. No seafood or seafood props.",
+          "Flat editorial food illustration, a stainless bowl of cold-broth milmyeon on a simple restaurant table, clear broth, wheat noodles, cucumber and half egg, a small separate dish of red seasoning at the side, calm local Korean diner atmosphere. No seafood or seafood props.",
+          "Flat editorial food illustration, close-up of chopsticks lifting wheat noodles from a bowl of milmyeon while clear icy broth remains visible below, chilled condensation on bowl, cucumber garnish, no steam. No seafood or seafood props.",
+          "Flat editorial food illustration, neatly presented Busan milmyeon meal with a bowl of clear cold broth noodles, half egg and cucumber, restrained side dishes in small bowls, bright natural restaurant light, no steam. No seafood or seafood props."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5655,9 +5655,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z",
-        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -5669,14 +5669,14 @@
       "publish_at_utc": "2026-12-09T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1209-milmyeon",
+        "set": "ig-dec20-1209-milmyeon-v2",
         "stylized": true,
         "prompts": [
-          "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
-          "A close simplified view of pale noodles curling in a bowl.",
-          "Small condiment dishes beside a noodle bowl on a plain table.",
-          "A simplified kitchen scene with a bowl of noodles and utensils.",
-          "A tabletop meal scene with noodles and small side dishes."
+          "Flat editorial food illustration, overhead view of Busan milmyeon: thin wheat noodles submerged in clear, icy-cold beef-based broth, cucumber matchsticks and half a boiled egg, chilled bowl with subtle condensation, restrained winter-cool palette, simple clean shapes. No seafood or seafood props.",
+          "Flat editorial food illustration, close three-quarter view of a ceramic bowl of milmyeon with pale wheat noodles visible beneath transparent cold broth, cucumber garnish and sliced beef, crisp chilled presentation, uncluttered background. No seafood or seafood props.",
+          "Flat editorial food illustration, a stainless bowl of cold-broth milmyeon on a simple restaurant table, clear broth, wheat noodles, cucumber and half egg, a small separate dish of red seasoning at the side, calm local Korean diner atmosphere. No seafood or seafood props.",
+          "Flat editorial food illustration, close-up of chopsticks lifting wheat noodles from a bowl of milmyeon while clear icy broth remains visible below, chilled condensation on bowl, cucumber garnish, no steam. No seafood or seafood props.",
+          "Flat editorial food illustration, neatly presented Busan milmyeon meal with a bowl of clear cold broth noodles, half egg and cucumber, restrained side dishes in small bowls, bright natural restaurant light, no steam. No seafood or seafood props."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5723,9 +5723,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z",
-        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -5737,14 +5737,14 @@
       "publish_at_utc": "2026-12-09T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1209-milmyeon",
+        "set": "ig-dec20-1209-milmyeon-v2",
         "stylized": true,
         "prompts": [
-          "A simplified bowl of chilled wheat noodles with broth and abstract toppings.",
-          "A close simplified view of pale noodles curling in a bowl.",
-          "Small condiment dishes beside a noodle bowl on a plain table.",
-          "A simplified kitchen scene with a bowl of noodles and utensils.",
-          "A tabletop meal scene with noodles and small side dishes."
+          "Flat editorial food illustration, overhead view of Busan milmyeon: thin wheat noodles submerged in clear, icy-cold beef-based broth, cucumber matchsticks and half a boiled egg, chilled bowl with subtle condensation, restrained winter-cool palette, simple clean shapes. No seafood or seafood props.",
+          "Flat editorial food illustration, close three-quarter view of a ceramic bowl of milmyeon with pale wheat noodles visible beneath transparent cold broth, cucumber garnish and sliced beef, crisp chilled presentation, uncluttered background. No seafood or seafood props.",
+          "Flat editorial food illustration, a stainless bowl of cold-broth milmyeon on a simple restaurant table, clear broth, wheat noodles, cucumber and half egg, a small separate dish of red seasoning at the side, calm local Korean diner atmosphere. No seafood or seafood props.",
+          "Flat editorial food illustration, close-up of chopsticks lifting wheat noodles from a bowl of milmyeon while clear icy broth remains visible below, chilled condensation on bowl, cucumber garnish, no steam. No seafood or seafood props.",
+          "Flat editorial food illustration, neatly presented Busan milmyeon meal with a bowl of clear cold broth noodles, half egg and cucumber, restrained side dishes in small bowls, bright natural restaurant light, no steam. No seafood or seafood props."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -5791,9 +5791,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z",
-        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -7208,18 +7208,18 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-17T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1217-airport-seomyeon",
+        "set": "ig-dec20-1217-airport-seomyeon-v2",
         "stylized": true,
         "prompts": [
-          "A bright airport arrivals hall with large windows and a traveller pulling a suitcase, seen from behind.",
-          "A small light-rail train on an elevated track crossing green riverside fields.",
-          "A clean transfer corridor between two train platforms with directional arrows only as plain shapes.",
-          "A city subway train arriving at an underground platform with warm platform lights.",
-          "A taxi waiting at a kerb at night with a large suitcase beside it."
+          "Flat editorial illustration of Gimhae Airport arrivals hall in winter, traveller in a padded coat pulling a suitcase, cool daylight through terminal windows, winter clothing and muted seasonal palette, no readable signs or text.",
+          "Flat editorial illustration of the Busan–Gimhae Light Rail in winter, train crossing an elevated track above leafless riverside trees and muted winter ground, cold-season sky, no spring foliage or blossoms.",
+          "Flat editorial illustration of a winter transfer corridor at Sasang Station, travellers in coats moving between platforms, cool neutral light, subtle winter clothing details, no readable signs or text.",
+          "Flat editorial illustration of a Busan subway train arriving at an underground platform in winter, commuters wearing coats, cool-season palette, warm platform lights, no spring motifs.",
+          "Flat editorial illustration of a taxi waiting at the airport kerb on a cold winter evening, bundled-up traveller with suitcase, bare winter trees or evergreen planting, muted winter sky and realistic airport access context, no blossoms."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -7266,8 +7266,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -7275,18 +7276,18 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-17T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1217-airport-seomyeon",
+        "set": "ig-dec20-1217-airport-seomyeon-v2",
         "stylized": true,
         "prompts": [
-          "A bright airport arrivals hall with large windows and a traveller pulling a suitcase, seen from behind.",
-          "A small light-rail train on an elevated track crossing green riverside fields.",
-          "A clean transfer corridor between two train platforms with directional arrows only as plain shapes.",
-          "A city subway train arriving at an underground platform with warm platform lights.",
-          "A taxi waiting at a kerb at night with a large suitcase beside it."
+          "Flat editorial illustration of Gimhae Airport arrivals hall in winter, traveller in a padded coat pulling a suitcase, cool daylight through terminal windows, winter clothing and muted seasonal palette, no readable signs or text.",
+          "Flat editorial illustration of the Busan–Gimhae Light Rail in winter, train crossing an elevated track above leafless riverside trees and muted winter ground, cold-season sky, no spring foliage or blossoms.",
+          "Flat editorial illustration of a winter transfer corridor at Sasang Station, travellers in coats moving between platforms, cool neutral light, subtle winter clothing details, no readable signs or text.",
+          "Flat editorial illustration of a Busan subway train arriving at an underground platform in winter, commuters wearing coats, cool-season palette, warm platform lights, no spring motifs.",
+          "Flat editorial illustration of a taxi waiting at the airport kerb on a cold winter evening, bundled-up traveller with suitcase, bare winter trees or evergreen planting, muted winter sky and realistic airport access context, no blossoms."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -7333,8 +7334,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -7342,18 +7344,18 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-17T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1217-airport-seomyeon",
+        "set": "ig-dec20-1217-airport-seomyeon-v2",
         "stylized": true,
         "prompts": [
-          "A bright airport arrivals hall with large windows and a traveller pulling a suitcase, seen from behind.",
-          "A small light-rail train on an elevated track crossing green riverside fields.",
-          "A clean transfer corridor between two train platforms with directional arrows only as plain shapes.",
-          "A city subway train arriving at an underground platform with warm platform lights.",
-          "A taxi waiting at a kerb at night with a large suitcase beside it."
+          "Flat editorial illustration of Gimhae Airport arrivals hall in winter, traveller in a padded coat pulling a suitcase, cool daylight through terminal windows, winter clothing and muted seasonal palette, no readable signs or text.",
+          "Flat editorial illustration of the Busan–Gimhae Light Rail in winter, train crossing an elevated track above leafless riverside trees and muted winter ground, cold-season sky, no spring foliage or blossoms.",
+          "Flat editorial illustration of a winter transfer corridor at Sasang Station, travellers in coats moving between platforms, cool neutral light, subtle winter clothing details, no readable signs or text.",
+          "Flat editorial illustration of a Busan subway train arriving at an underground platform in winter, commuters wearing coats, cool-season palette, warm platform lights, no spring motifs.",
+          "Flat editorial illustration of a taxi waiting at the airport kerb on a cold winter evening, bundled-up traveller with suitcase, bare winter trees or evergreen planting, muted winter sky and realistic airport access context, no blossoms."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -7400,8 +7402,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -7614,14 +7617,14 @@
       "publish_at_utc": "2026-12-19T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1219-night-views",
+        "set": "ig-dec20-1219-night-views-v2",
         "stylized": true,
         "prompts": [
-          "A long suspension bridge lit up over a dark bay with city lights along the shore.",
-          "A hilltop viewing deck overlooking a dense coastal city glowing at night.",
-          "A subway entrance and a bus stop glowing on a quiet night street near the sea.",
-          "A warm-coated figure from behind on a breezy seaside path at night, safe and well lit.",
-          "Harbour cranes and ships with lights reflecting on calm night water."
+          "Flat editorial illustration of a Busan suspension bridge fully illuminated across a dark navy bay at night, city lights reflecting on black water, clearly after dark, no sunset or daylight.",
+          "Flat editorial illustration of a hilltop Busan night-view deck looking over a coastal city sparkling after dark, deep navy sky and illuminated buildings, no dusk or daylight.",
+          "Flat editorial illustration of a seaside street at night with a glowing subway entrance and bus stop, street lamps and shop windows illuminated against a dark sky, no daytime.",
+          "Flat editorial illustration of a bundled-up visitor seen from behind on a safely lit seaside promenade at night, dark sky, illuminated shoreline and reflections, no twilight or daylight.",
+          "Flat editorial illustration of harbour cranes and moored ships illuminated at night, lights reflecting across dark water beneath a black-blue sky, unmistakably nighttime."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -7668,9 +7671,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z",
-        "held": "2026-12-07 owner-approved hold: backgrounds 04-05 are daytime scenes on a night-views post. Replace art, re-review, then re-approve."
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
@@ -7749,14 +7752,14 @@
       "publish_at_utc": "2026-12-19T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1219-night-views",
+        "set": "ig-dec20-1219-night-views-v2",
         "stylized": true,
         "prompts": [
-          "A long suspension bridge lit up over a dark bay with city lights along the shore.",
-          "A hilltop viewing deck overlooking a dense coastal city glowing at night.",
-          "A subway entrance and a bus stop glowing on a quiet night street near the sea.",
-          "A warm-coated figure from behind on a breezy seaside path at night, safe and well lit.",
-          "Harbour cranes and ships with lights reflecting on calm night water."
+          "Flat editorial illustration of a Busan suspension bridge fully illuminated across a dark navy bay at night, city lights reflecting on black water, clearly after dark, no sunset or daylight.",
+          "Flat editorial illustration of a hilltop Busan night-view deck looking over a coastal city sparkling after dark, deep navy sky and illuminated buildings, no dusk or daylight.",
+          "Flat editorial illustration of a seaside street at night with a glowing subway entrance and bus stop, street lamps and shop windows illuminated against a dark sky, no daytime.",
+          "Flat editorial illustration of a bundled-up visitor seen from behind on a safely lit seaside promenade at night, dark sky, illuminated shoreline and reflections, no twilight or daylight.",
+          "Flat editorial illustration of harbour cranes and moored ships illuminated at night, lights reflecting across dark water beneath a black-blue sky, unmistakably nighttime."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -7803,9 +7806,9 @@
         "verified_at": "2026-11-30T06:00:00.000Z"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z",
-        "held": "2026-12-07 owner-approved hold: backgrounds 04-05 are daytime scenes on a night-views post. Replace art, re-review, then re-approve."
+        "approved_by": null,
+        "approved_at": null,
+        "held": "2026-12-07 owner hold: replace all five seasonal/topic-matched illustrations, regenerate and visually review before re-approval."
       }
     },
     {
