@@ -161,9 +161,9 @@
 ## 12. Instagram 이미지 저장소 실물 재점검 — 2026-12-07 후속
 
 - `instagram-state` 브랜치 최신 커밋 `de140024cf2293048b35587cc53866092fdb8327`의 Git tree를 직접 조회했다.
-- 12월 7~21일 대상 45개 게시물의 카드별 AI 배경 이미지 5장씩, 총 225개 파일은 모두 `instagram-state/art/`에 존재한다(45/45 세트 완비). 이미지 파일을 schedule의 `art.set` 및 카드별 프롬프트 순서와 대조했다.
+- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했으나, 시각 검수 후 12월 7일 북항 2개 아트 세트(영어·번체 공용 / 일본어 별도)와 12월 8일 크리스마스 빌리지 1개 공용 세트를 새 버전으로 교체했다. 현재는 3개 새 아트 세트(각 5장)가 아직 생성 대기이므로 39/45 게시물의 배경만 현행 프롬프트와 일치하는 파일로 확인된다.
 - 같은 기간 45개 게시물 중 12개(12월 7·8·10·12일, 각 3개 시장)는 카드 JPEG 5장과 `qa.json`이 존재한다. 12개 모두 QA 파일의 `ok=true`, `problems=[]`, `card_count=5`로 기록돼 있다.
-- 나머지 33개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일은 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
+- 기존 아트 파일이 있는 6개 게시물(12월 7일 US/JP/TW, 12월 8일 US/JP/TW)은 교체된 아트 세트 생성과 카드 재렌더링이 필요하다. 나머지 27개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일이 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
 - 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 외부 SNS 게시 여부는 이 로그 기준 0건이며, 이번 점검에서 예약·발행 상태를 변경하지 않았다.
 - 자동 QA는 렌더러의 글자 넘침·안전영역·타이틀/본문 줄 수·브랜드·마지막 CTA 검사를 뜻한다. 사람의 이미지 적합성·색감·카드 간 통일성·실제 휴대전화 화면 시각 검수는 별도이며 아직 완료로 간주하지 않는다.
 - 렌더러 워크플로는 `INSTAGRAM_LIVE=true` 조건 아래 카드 생성 및 발행 단계까지 연결돼 있다. 이번 PR 브랜치에서 실발행을 유발할 수 있는 워크플로를 실행하지 않았다.
@@ -176,3 +176,8 @@
 - Dec 8 set: one generated frame showed cherry-blossom-like spring foliage in a winter event carousel; another had a high-contrast horizontal image artifact crossing the ticket-price text area. The set was renamed to `ig-dec20-1208-xmas-village-v2` and prompts now explicitly require winter foliage, evergreen decorations, no blossoms, a clear ticket illustration and no lines crossing the lower text area.
 - Updated all three language variants for both dates and added both replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing the stale `instagram-state/art` files.
 - Replacement JPEGs have not yet been generated or visually approved. They must be produced by the controlled Instagram art workflow after the revised schedule is merged; this work did not enable LIVE, run a publisher, or post anything.
+
+
+### 후속 프롬프트 세트 추가
+- 일본어 북항 게시물도 기존 별도 이미지 세트를 `ig-dec20-1207-northport-jp-v2`로 교체해 새 그림이 반드시 생성되도록 했다.
+- 새로 생성해야 할 아트 세트는 총 3개(북항 EN/zh-TW 공용, 북항 JA, 크리스마스 빌리지 EN/JA/zh-TW 공용), 배경 이미지 15장이다.
