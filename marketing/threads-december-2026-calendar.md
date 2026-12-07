@@ -27,7 +27,7 @@ Lights are on 5:30–10:30 p.m. Take Metro Line 1 to Nampo Station and walk towa
 Pair it with a market snack walk rather than a cross-city dash.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 5): the Gwangalli drone show, "Secrets of the Deep," with a laser show—7 and 9 p.m. local time. The Gwangbok-ro Street Festa runs 3–10 p.m.; admission is free, though some activity booths may charge. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.
+Today in Busan (Sat, Dec 5): the Gwangalli drone show, "Secrets of the Deep," with a laser show—7 and 9 p.m. local time. The Gwangbok-ro Street Festa runs 3–9 p.m.; admission is free, though some activity booths may charge. They're on opposite sides of the city, so pick one. Weather can change the drone show; check the organiser's notice.
 
 ## Day 32 — Saturday night: drones and a street festa
 
@@ -154,7 +154,7 @@ Picking a Busan night view? Solve the ride home first.
 Hwangnyeongsan has wide city-and-harbour views, but the simplest way up is a taxi from Geumnyeonsan Station; public transport ends with an uphill walk. No sure ride back? Choose a waterfront viewpoint near a metro station.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–10 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.
+Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–9 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.
 
 ## Day 39 — Frozen Kingdom over Gwangalli
 
@@ -163,7 +163,7 @@ Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom:
 海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。
 
 ### Japan · Post 2 (20:00 JST)
-12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜22:00に開催。観覧無料（一部体験は有料）です。
+12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜21:00に開催。観覧無料（一部体験は有料）です。
 12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。
 
 ### USA · Post 1 (08:00 ET)
@@ -577,8 +577,8 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 36 — Taejongdae, honestly
 
 ### Taiwan · Post 1 (08:00 TST)
-去太宗台前請注意：我們找到的最新公告（7 月 10 日）表示，Danubi 列車因緊急安全檢查停駛，尚未公布恢復日期。
-有臨時接駁車的資訊，但也有報導提到營運日改變了，出發前請向營運單位確認。
+去太宗台前，請先確認Danubi列車的營運狀況。7月10日曾有停駛公告，但釜山市觀光網頁仍列出一般營運時間。
+列車與臨時接駁車目前是否運行，出發前請直接向營運單位確認。步道本身仍可步行遊覽。
 
 ### Taiwan · Post 2 (20:00 TST)
 影島很適合安排半天：海岸道路、山坡上的咖啡廳和開闊的港口景色。
@@ -600,7 +600,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。
-光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–22:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。
+光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–21:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。
 
 ### Taiwan · Post 2 (20:00 TST)
 光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。免費觀賞，部分活動體驗可能收費。
