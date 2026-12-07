@@ -5198,14 +5198,14 @@
       "publish_at_utc": "2026-12-07T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1207-northport",
+        "set": "ig-dec20-1207-northport-v2",
         "stylized": true,
         "prompts": [
-          "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
-          "A simplified waterfront park walkway beside a harbor, without animals or signage.",
-          "A broad harbor view with boats represented as simple abstract shapes.",
-          "A calm harbor scene with rippling water and distant skyline."
+          "A clearly stylised editorial illustration of a quiet urban commercial harbor in Busan, viewed across calm water toward a modern East Asian port skyline; concrete quay edges and distant working-port details, no recognisable landmark, no text, no people, no animal.",
+          "A single unmistakable dark shark silhouette beneath calm open harbor water, viewed from above; flat editorial illustration, clearly symbolic and not photorealistic, no people, boats, signs or text; keep the silhouette in the upper half.",
+          "A temporary safety barrier along an empty harbor pedestrian walkway beside calm water, viewed at a slight angle; modern East Asian port city in the distance, no people, no readable signs or text.",
+          "A broad commercial harbor with abstract cargo vessels and distant cranes, calm water and a modern East Asian coastal skyline; no recognisable landmark, no people, no text.",
+          "A quiet waterfront promenade with open empty water, low quay wall and distant city shapes; calm, uneventful atmosphere, no animals, no people, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5332,14 +5332,14 @@
       "publish_at_utc": "2026-12-07T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1207-northport",
+        "set": "ig-dec20-1207-northport-v2",
         "stylized": true,
         "prompts": [
-          "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
-          "A simplified waterfront park walkway beside a harbor, without animals or signage.",
-          "A broad harbor view with boats represented as simple abstract shapes.",
-          "A calm harbor scene with rippling water and distant skyline."
+          "A clearly stylised editorial illustration of a quiet urban commercial harbor in Busan, viewed across calm water toward a modern East Asian port skyline; concrete quay edges and distant working-port details, no recognisable landmark, no text, no people, no animal.",
+          "A single unmistakable dark shark silhouette beneath calm open harbor water, viewed from above; flat editorial illustration, clearly symbolic and not photorealistic, no people, boats, signs or text; keep the silhouette in the upper half.",
+          "A temporary safety barrier along an empty harbor pedestrian walkway beside calm water, viewed at a slight angle; modern East Asian port city in the distance, no people, no readable signs or text.",
+          "A broad commercial harbor with abstract cargo vessels and distant cranes, calm water and a modern East Asian coastal skyline; no recognisable landmark, no people, no text.",
+          "A quiet waterfront promenade with open empty water, low quay wall and distant city shapes; calm, uneventful atmosphere, no animals, no people, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -5399,14 +5399,14 @@
       "publish_at_utc": "2026-12-08T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5466,14 +5466,14 @@
       "publish_at_utc": "2026-12-08T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5533,14 +5533,14 @@
       "publish_at_utc": "2026-12-08T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
