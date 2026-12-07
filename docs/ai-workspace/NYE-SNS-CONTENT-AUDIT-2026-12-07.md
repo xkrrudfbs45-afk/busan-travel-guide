@@ -196,3 +196,24 @@
 ### 최종 렌더 상태 정정
 - 12월 10일 Taejongdae 프롬프트 세트 변경 및 12월 12일 Hamilton EN/JA/zh-TW 가격 문구 수정으로 기존 12개 렌더는 모두 현재 스펙 해시와 불일치한다. 따라서 최신 사양에 맞는 카드 JPEG·QA는 현재 0/45개다.
 - 전체 45개 카드 세트는 새 스펙 기준으로 렌더링해야 한다. 배경이 새로 필요한 것은 3개 공용 아트 세트(15장), 나머지 36개 게시물은 기존 배경을 쓰되 카드 재렌더링과 검수가 필요하다.
+
+
+## 15. Production deployment and safe artwork-generation follow-up — 2026-12-07
+
+- PR #857 was merged into `main` at commit `4ddb43e3f7f07a0e20feb94cfaa913324c36ee8e`.
+- Render static-site deployment `dep-dcb19n7lk1mc73buis90` for that exact commit is `live` (completed 2026-12-07 02:07:36 UTC). This verifies the guide and editorial updates are deployed; it does not mean Instagram images were regenerated or published.
+- The per-image human approval gate and empty `instagram-state/art-review.json` are present. The empty approvals object intentionally blocks every unreviewed AI image.
+- A separate follow-up PR #863 proposes a manual `generate_art_only` workflow input. It will generate backgrounds and render previews while explicitly skipping the publish step and publish-log writes. It remains a draft pending checks/review; no workflow was dispatched and no image API spend was initiated.
+- The Instagram art regeneration and 45-carousel QA queue remains open. The three replacement background sets (15 images) and all 45 latest-spec card renders still require generation and visual inspection. No image is approved by inference or by passing layout QA alone.
+
+
+## 16. Full existing-render visual review across three markets — 2026-12-07
+
+- Opened all 60 existing JPEG cards for the 12 rendered Dec 7, 8, 10 and 12 posts (four dates × US/JP/TW × five cards). This is a visual review of every existing render in the Dec 7–21 batch; it does not imply the remaining 33 posts have renders.
+- **North Port (US/TW): reject all 10 cards.** The shark-status and safety-barrier cards show generic city skyline, bridges, towers and waterfront scenes rather than the promised shark silhouette, barrier and commercial harbour. The Japanese set is also wrong for its Busan Station–Choryang walking guide. The US/TW posts keep the new North Port set; JP is split into a station-neighbourhood set.
+- **Christmas Village (JP/TW): reject all 10 cards.** Multiple cards contain pink cherry-blossom-like spring foliage and generic urban skyline/bridge scenes rather than a winter Christmas event plaza. The ticket-price cards also show a strike-through-like rendering across the won currency line. The shared winter replacement set and text-only price fix are in the schedule, but all cards need regeneration/rerendering.
+- **Taejongdae (JP/TW): reject all 10 cards.** Natural coastal-park copy is paired with generic apartment towers, bridges and urban waterfront scenes; no convincing sea-cliff, pine-forest or park-trail imagery. All three locale variants now use the new shared Taejongdae prompt set, which explicitly excludes city skyline, bridge and rail imagery.
+- **Hamilton (JP/TW): background imagery is contextually appropriate** (theatre exterior, curtain, lobby/stairs, stage lights and evening street). However, both existing price cards still visibly render the won symbol/amount with a strike-through-like line. The source schedule has been changed to spell out the currency in Japanese and Traditional Chinese; all 15 cards in the three-language set must be rerendered before review.
+- Card text, language labels, CTA and brand placement remained legible in these 60 previews; no separate text overflow was observed in this spot check. This does not replace the automated 1280/390/360px site-layout check or the per-card render QA.
+- **Current regeneration queue:** four replacement art sets × five backgrounds = 20 new background images; all 45 scheduled posts require current-spec card rendering and QA (225 cards total). The existing 60 renders are stale or rejected and cannot be approved. The other 33 posts have no rendered cards yet.
+- The empty `instagram-state/art-review.json` remains intentional. No image has been approved, no Instagram post was published, and no image-generation workflow was dispatched during this review.

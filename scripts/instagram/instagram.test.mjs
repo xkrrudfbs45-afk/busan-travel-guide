@@ -109,8 +109,9 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
     // Keep the original set's remaining locales together and require each split set to be registered.
     const expectedCount = set === "ig-fresh15-14-bright" ? 2
       : set === "ig-fresh15-14-jp-locality-v2" ? 1
-      // December series: on days where the JP account covers a different guide, JP gets its own "-jp" art set.
-      : /^ig-dec20-\d{4}-.+-jp$/.test(set) ? 1
+      // Locale-specific art splits can leave two matching locales on the original topic set.
+      : set.startsWith("ig-dec20-") && set.endsWith("-jp") ? 1
+      : set.startsWith("ig-dec20-") && Object.keys(bySet).some((k) => k.startsWith(set.split("-").slice(0, 3).join("-") + "-") && k.endsWith("-jp")) ? 2
       : bySet[`${set}-jp`] ? 2
       : 3;
     assert.equal(ps.length, expectedCount, set);
@@ -336,4 +337,27 @@ test("AI art approval gate blocks publishing before any Instagram API or network
   assert.equal(s.blocked_art.length, 1);
   assert.equal(calls, 0);
   assert.equal(log.posts[p.id]?.attempts ?? 0, 0);
+});
+
+
+test("workflow: art-only preview generates and renders candidates but cannot publish or save publish logs", () => {
+  const workflow = readFileSync(".github/workflows/instagram-publisher.yml", "utf8");
+  assert.ok(workflow.includes("generate_art_only:"));
+  assert.ok(workflow.includes("type: boolean"));
+  assert.ok(workflow.includes("Generate and render reviewed-art candidates without publishing"));
+  assert.ok(workflow.includes("inputs.generate_art_only == true"));
+  assert.ok(workflow.includes("if: inputs.generate_art_only != true"));
+  assert.ok(workflow.includes("if: always() && vars.INSTAGRAM_LIVE == 'true' && inputs.generate_art_only != true"));
+  assert.ok(workflow.includes("github.event_name == 'workflow_dispatch' && inputs.generate_art_only != true"));
+});
+
+test("art styles never force generic Busan skyline, coastline or landmark imagery", async () => {
+  const { STYLE_PLACE, STYLE_PLACE_BRIGHT } = await import("./art.mjs");
+  for (const style of [STYLE_PLACE, STYLE_PLACE_BRIGHT]) {
+    assert.match(style, /Depict only the exact subject, setting, season and transport mode/);
+    assert.match(style, /Do not add a generic Busan skyline, coastline, harbour, bridge, train, station, venue or landmark/);
+    assert.match(style, /Do not substitute a nearby or famous location/);
+    assert.match(style, /no duplicated, merged or malformed objects/);
+    assert.match(style, /lower 40%/);
+  }
 });
