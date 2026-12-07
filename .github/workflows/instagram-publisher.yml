@@ -118,7 +118,7 @@ jobs:
           INSTAGRAM_US_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_US_ACCESS_TOKEN }}
           INSTAGRAM_JP_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_JP_ACCESS_TOKEN }}
           INSTAGRAM_TW_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_TW_ACCESS_TOKEN }}
-        run: node scripts/instagram/publish.mjs --log state/publish-log.json
+        run: node scripts/instagram/publish.mjs --log state/publish-log.json --cards state/cards --art state/art --art-review state/art-review.json
 
       - name: Save publish log
         if: always() && vars.INSTAGRAM_LIVE == 'true'

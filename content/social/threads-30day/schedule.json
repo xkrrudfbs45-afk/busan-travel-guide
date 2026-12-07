@@ -6125,7 +6125,7 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-07T23:00:00.000Z",
-      "text": "「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。\n12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。\n入場時間：木・金16:00〜22:00、週末および12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。",
+      "text": "「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。\n12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。\n入場時間：木・金16:00〜22:00、週末11:00〜15:00・16:00〜22:00（15:00〜16:00は入場不可）、12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6135,7 +6135,7 @@
         ],
         "verified_by": "Go2Busan audit",
         "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "note": "Opening days, prices and split entry windows checked against Busan City / YES24 notice: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10."
       },
       "approval": {
         "approved_by": null,
@@ -6187,7 +6187,7 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-08T13:00:00.000Z",
-      "text": "Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.",
+      "text": "Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends 11 a.m.–3 p.m. and 4–10 p.m. (no entry 3–4 p.m.); Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6197,7 +6197,7 @@
         ],
         "verified_by": "Go2Busan audit",
         "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "note": "Opening days, prices and split entry windows checked against Busan City / YES24 notice: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10."
       },
       "approval": {
         "approved_by": null,
@@ -6574,17 +6574,18 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-11T23:00:00.000Z",
-      "text": "Today in Busan (Sat, Dec 12): the Gwangalli drone show, \"Frozen Kingdom: The Lost Sun\"—7 and 9 p.m. local time, about 12 minutes. In Nampo, the Balcony Music Show runs 5–8 p.m. on Gwangbok-ro; watching is free, though some festival activities may be paid. The beach gets cold after dark: gloves and a warm drink help.",
+      "text": "Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–10 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.",
       "verification": {
-        "status": "verified",
-        "issues": [],
-        "flags": [
-          "duration / travel time",
-          "specific date / event"
+        "status": "needs_check",
+        "issues": [
+          "Corrected the Dec 12 Gwangbok-ro event window to 15:00–22:00; Dec 19 Balcony Music Show is a separate 17:00–20:00 event."
         ],
-        "verified_by": "Go2Busan audit",
-        "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "flags": [
+          "time-sensitive event"
+        ],
+        "verified_by": null,
+        "verified_at": null,
+        "note": "Recheck the Visit Busan event notice before the scheduled post."
       },
       "approval": {
         "approved_by": null,
@@ -8806,22 +8807,21 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-30T23:00:00.000Z",
-      "text": "大みそかの夜に出かける方へ：スマホを充電、海風に備えた服装、0時前に帰り道を確認。\n龍頭山公園の打鐘式に行く場合は、開始時間と交通の発表を当日も確認してください。",
+      "text": "大みそかの広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演が1回予定されています。約12分・無料で、レーザーショーを含みます。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があります。\n\n龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。2026年大晦日の地下鉄延長運行は未確認です。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。",
       "verification": {
-        "status": "verified",
-        "issues": [],
-        "flags": [
-          "clock time / opening hours"
+        "status": "needs_check",
+        "issues": [
+          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "flags": [
+          "time-sensitive event",
+          "transport schedule"
+        ],
+        "verified_by": null,
+        "verified_at": null,
+        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
       },
-      "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
-      },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/ja/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day58",
         "text": "詳しくはGo2Busanの釜山ガイドで👇\nhttps://go2busan.com/ja/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_jp&utm_content=day58"
@@ -8863,19 +8863,21 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-31T13:00:00.000Z",
-      "text": "Out on New Year's Eve in Busan? Charge your phone, dress for the sea wind and confirm your route home before midnight.\nHeading to the Yongdusan Park bell ceremony? Check the organiser's start time and transit notices on the day.",
+      "text": "On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one special “2027 Countdown” performance scheduled for 11:50 p.m. KST on Dec 31. It is free, includes a laser show and lasts about 12 minutes. This is not the regular Saturday 7 p.m. and 9 p.m. schedule. Rain or strong winds may cancel or delay it.\n\nFor the Yongdusan Park bell ceremony, check the organiser's running order separately. A 2026–27 late-night subway extension has not been confirmed. Check the last train for your station and direction, bus notices and a safe, permitted pickup point. Save your hotel's Korean address before heading out.",
       "verification": {
-        "status": "evergreen",
-        "issues": [],
-        "flags": [],
+        "status": "needs_check",
+        "issues": [
+          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
+        ],
+        "flags": [
+          "time-sensitive event",
+          "transport schedule"
+        ],
         "verified_by": null,
-        "verified_at": null
+        "verified_at": null,
+        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
       },
-      "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
-      },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day58",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day58"
@@ -9095,7 +9097,7 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-08T00:00:00.000Z",
-      "text": "釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。",
+      "text": "釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時段：週四、週五16:00–22:00；週末11:00–15:00、16:00–22:00（15:00–16:00暫停入場）；12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -9104,7 +9106,7 @@
         ],
         "verified_by": "Go2Busan audit",
         "verified_at": "2026-12-02T23:07:31Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "note": "Opening days, prices and split entry windows checked against Busan City / YES24 notice: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10."
       },
       "approval": {
         "approved_by": null,
@@ -10424,19 +10426,21 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-31T00:00:00.000Z",
-      "text": "跨年夜要出門的話：手機充飽電、穿上擋海風的衣服、午夜前確認好回程路線。\n要去龍頭山公園敲鐘儀式的話，當天也請確認主辦單位公布的開始時間與交通資訊。",
+      "text": "跨年夜在釜山，廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同；下雨或強風可能取消或延後。\n\n龍頭山公園的市民之鐘活動請另外確認主辦單位流程。釜山2026–27年跨年夜地鐵延長營運尚未確認，出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。",
       "verification": {
-        "status": "evergreen",
-        "issues": [],
-        "flags": [],
+        "status": "needs_check",
+        "issues": [
+          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
+        ],
+        "flags": [
+          "time-sensitive event",
+          "transport schedule"
+        ],
         "verified_by": null,
-        "verified_at": null
+        "verified_at": null,
+        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
       },
-      "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
-      },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day57",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day57"
