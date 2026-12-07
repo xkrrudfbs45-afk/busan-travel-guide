@@ -18,6 +18,12 @@ on:
     - cron: "23 3,4,5,17,18 * * *"
     - cron: "23 6,16,21 * * *"
   workflow_dispatch:
+    inputs:
+      generate_art_only:
+        description: "Generate and render reviewed-art candidates without publishing any posts"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -70,7 +76,7 @@ jobs:
           echo "count=$((a + r))" >> "$GITHUB_OUTPUT"
 
       - name: Generate AI illustrations (OpenAI)
-        if: steps.plan.outputs.count != '0' && vars.INSTAGRAM_LIVE == 'true'
+        if: steps.plan.outputs.count != '0' && (vars.INSTAGRAM_LIVE == 'true' || vars.INSTAGRAM_ART_GENERATION == 'true' || inputs.generate_art_only == true)
         # A failed image must not block rendering/publishing of posts whose art already exists.
         continue-on-error: true
         env:
@@ -79,7 +85,7 @@ jobs:
         run: node scripts/instagram/art.mjs --art state/art --budget-sec 600 --concurrency 4
 
       - name: Save generated art right away (kept even if a later step fails)
-        if: always() && steps.plan.outputs.count != '0' && vars.INSTAGRAM_LIVE == 'true'
+        if: always() && steps.plan.outputs.count != '0' && (vars.INSTAGRAM_LIVE == 'true' || vars.INSTAGRAM_ART_GENERATION == 'true' || inputs.generate_art_only == true)
         run: |
           cd state
           git add -A art
@@ -113,6 +119,7 @@ jobs:
           git push -q origin HEAD:refs/heads/instagram-state
 
       - name: Publish due posts
+        if: inputs.generate_art_only != true
         env:
           INSTAGRAM_LIVE: ${{ vars.INSTAGRAM_LIVE }}
           INSTAGRAM_US_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_US_ACCESS_TOKEN }}
@@ -121,7 +128,7 @@ jobs:
         run: node scripts/instagram/publish.mjs --log state/publish-log.json --cards state/cards --art state/art --art-review state/art-review.json
 
       - name: Save publish log
-        if: always() && vars.INSTAGRAM_LIVE == 'true'
+        if: always() && vars.INSTAGRAM_LIVE == 'true' && inputs.generate_art_only != true
         run: |
           cd state
           [ -f publish-log.json ] || exit 0
