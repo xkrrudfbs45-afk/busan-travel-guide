@@ -71,6 +71,17 @@ test("live: publishes carousel in order and logs it", async () => {
 
 import { generateArt, artTodo } from "./art.mjs";
 const aiPost = { ...post, id: "ig-us-art-test", art: { type: "ai", prompt: "A bowl of fish cake soup on a table, steam rising", credit: "Illustration: AI-generated · Go2Busan" }, photo: undefined };
+
+test("Japanese and Traditional Chinese price cards use localized KRW words, not the won symbol", () => {
+  for (const [id, lang] of [["ig-dec20-1208-jp", "ja"], ["ig-dec20-1208-tw", "zh-TW"]]) {
+    const scheduled = realSchedule.posts.find((p) => p.id === id);
+    assert.ok(scheduled, `missing scheduled post ${id}`);
+    assert.equal(scheduled.lang, lang);
+    assert.ok(!scheduled.cards.some((card) => /₩/.test([card.cat, card.title, card.body, card.cta].filter(Boolean).join(" "))));
+    const bad = { ...scheduled, cards: scheduled.cards.map((card, i) => i === 2 ? { ...card, body: "₩5,900–₩14,900" } : card) };
+    assert.ok(checkPost(bad).some((issue) => /spell out KRW/.test(issue)), `${id} must reject the won glyph`);
+  }
+});
 test("AI art post passes; real place names in the prompt are refused", () => {
   assert.deepEqual(checkPost(aiPost), []);
   assert.ok(checkPost({ ...aiPost, art: { ...aiPost.art, prompt: "Gwangan Bridge at night" } }).some((i) => /real place/.test(i)));
