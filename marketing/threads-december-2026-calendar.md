@@ -91,14 +91,14 @@ It's casual and often used as a friendly reaction in conversation. Treat it as a
 ### Japan · Post 1 (08:00 JST)
 「クリスマスビレッジ釜山」は12月25日まで、映画の殿堂の屋外広場で開催（地下鉄2号線センタムシティ駅）。
 12月8日（火）は休業、次の営業日は12月10日（木）。12月20日までは木〜日曜、12月21〜25日は毎日開催。
-入場時間：木・金16:00〜22:00、週末および12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。
+入場時間：木・金16:00〜22:00、週末11:00〜15:00・16:00〜22:00（15:00〜16:00は入場不可）、12月24・25日は11:00〜22:00。料金5,900〜14,900ウォン。36か月未満無料（年齢証明が必要）。
 
 ### Japan · Post 2 (20:00 JST)
 釜山の「ミルミョン（小麦麺）」は、朝鮮戦争の時代、避難民が集まった釜山で生まれた麺料理として知られています。
 小麦粉を使った麺はそば粉の冷麺より柔らかく弾力があるのが特徴。冬でも食べる地元の人は多いですよ。
 
 ### USA · Post 1 (08:00 ET)
-Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends and Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.
+Christmas Village Busan is closed today (Tue, Dec 8); next open Thu, Dec 10. It runs Thu–Sun through Dec 20, then daily Dec 21–25. Entry: Thu–Fri 4–10 p.m.; weekends 11 a.m.–3 p.m. and 4–10 p.m. (no entry 3–4 p.m.); Dec 24–25, 11 a.m.–10 p.m. Tickets ₩5,900–₩14,900; under 36 months free with proof.
 
 ### USA · Post 2 (18:00 ET)
 Busan milmyeon is a chilled wheat-noodle dish that emerged after 1950, when Busan became a temporary capital and refuge during the Korean War.
@@ -154,7 +154,7 @@ Picking a Busan night view? Solve the ride home first.
 Hwangnyeongsan has wide city-and-harbour views, but the simplest way up is a taxi from Geumnyeonsan Station; public transport ends with an uphill walk. No sure ride back? Choose a waterfront viewpoint near a metro station.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 12): the Gwangalli drone show, "Frozen Kingdom: The Lost Sun"—7 and 9 p.m. local time, about 12 minutes. In Nampo, the Balcony Music Show runs 5–8 p.m. on Gwangbok-ro; watching is free, though some festival activities may be paid. The beach gets cold after dark: gloves and a warm drink help.
+Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–10 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.
 
 ## Day 39 — Frozen Kingdom over Gwangalli
 
@@ -163,8 +163,8 @@ Today in Busan (Sat, Dec 12): the Gwangalli drone show, "Frozen Kingdom: The Los
 海辺は夜になるとぐっと冷えます。手袋と温かい飲み物があると快適に見られますよ。
 
 ### Japan · Post 2 (20:00 JST)
-今日の光復路では「バルコニー・ミュージックショー」（17:00〜20:00）。観覧無料（一部体験は有料）です。
-建物のバルコニーからの演奏を、通りを歩きながら楽しめる冬の南浦らしいイベントです。次回は12月19日も17:00〜20:00です。
+12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜22:00に開催。観覧無料（一部体験は有料）です。
+12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。
 
 ### USA · Post 1 (08:00 ET)
 Hamilton's Korean premiere plays Busan's Dream Theatre in English. Preview performances are Dec 15–16; the main run is Dec 17–Jan 16. Tue–Fri shows start at 7:30 p.m.; weekends at 2 and 7 p.m. The show runs about 170 minutes. Seats range from ₩70,000 (B) to ₩220,000 (VIP).
@@ -505,16 +505,18 @@ What should we cover more in 2027—local food, neighbourhood walks, transit or 
 ## Day 58 — New Year's Eve
 
 ### Japan · Post 1 (08:00 JST)
-大みそかの夜に出かける方へ：スマホを充電、海風に備えた服装、0時前に帰り道を確認。
-龍頭山公園の打鐘式に行く場合は、開始時間と交通の発表を当日も確認してください。
+大みそかの広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演が1回予定されています。約12分・無料で、レーザーショーを含みます。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があります。
+
+龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。2026年大晦日の地下鉄延長運行は未確認です。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。
 
 ### Japan · Post 2 (20:00 JST)
 よいお年を。
 新しい一年も、釜山の街と人と、ちょっとした寄り道を楽しめますように。
 
 ### USA · Post 1 (08:00 ET)
-Out on New Year's Eve in Busan? Charge your phone, dress for the sea wind and confirm your route home before midnight.
-Heading to the Yongdusan Park bell ceremony? Check the organiser's start time and transit notices on the day.
+On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one special “2027 Countdown” performance scheduled for 11:50 p.m. KST on Dec 31. It is free, includes a laser show and lasts about 12 minutes. This is not the regular Saturday 7 p.m. and 9 p.m. schedule. Rain or strong winds may cancel or delay it.
+
+For the Yongdusan Park bell ceremony, check the organiser's running order separately. A 2026–27 late-night subway extension has not been confirmed. Check the last train for your station and direction, bus notices and a safe, permitted pickup point. Save your hotel's Korean address before heading out.
 
 ### USA · Post 2 (18:00 ET)
 Happy New Year from Busan 🎉
@@ -556,7 +558,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 34 — Christmas Village and a noodle story
 
 ### Taiwan · Post 1 (08:00 TST)
-釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。
+釜山聖誕村今天（12/8，週二）休館，下一個開放日是12/10（週四）。12/20前每週四至週日開放；12/21–25每日開放。入場時段：週四、週五16:00–22:00；週末11:00–15:00、16:00–22:00（15:00–16:00暫停入場）；12/24–25為11:00–22:00。票價₩5,900–₩14,900；未滿36個月免費（需年齡證明）。
 
 ### Taiwan · Post 2 (20:00 TST)
 釜山的「小麥冷麵（밀면）」一般認為是韓戰時期、大量避難民來到釜山後出現的麵食。
@@ -598,7 +600,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。
-南浦的光復路今天也有「陽台音樂秀」（17:00–20:00），免費觀賞（部分活動體驗可能收費）。入夜後海邊很冷，帶手套和熱飲會舒服很多。
+光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–22:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。
 
 ### Taiwan · Post 2 (20:00 TST)
 光復路的陽台音樂秀，就是樂手在步行街上方的陽台演奏，大家在下面邊走邊聽。免費觀賞，部分活動體驗可能收費。
@@ -792,8 +794,9 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 57 — New Year's Eve
 
 ### Taiwan · Post 1 (08:00 TST)
-跨年夜要出門的話：手機充飽電、穿上擋海風的衣服、午夜前確認好回程路線。
-要去龍頭山公園敲鐘儀式的話，當天也請確認主辦單位公布的開始時間與交通資訊。
+跨年夜在釜山，廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同；下雨或強風可能取消或延後。
+
+龍頭山公園的市民之鐘活動請另外確認主辦單位流程。釜山2026–27年跨年夜地鐵延長營運尚未確認，出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。
 
 ### Taiwan · Post 2 (20:00 TST)
 今年的最後一晚，祝大家跨年快樂。
