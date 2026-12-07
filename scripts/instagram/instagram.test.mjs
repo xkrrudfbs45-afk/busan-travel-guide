@@ -288,3 +288,44 @@ test("Instagram cron provides three opportunities inside the six-hour late windo
     assert.ok(lateMin <= 360, `${iso}: third opportunity only after ${lateMin} min`);
   }
 });
+
+
+test("AI art publish gate requires human approval for exact image bytes and prompt", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import("node:fs");
+  const { createHash } = await import("node:crypto");
+  const { artFiles } = await import("./art.mjs");
+  const { artReviewBlockReason } = await import("./publish.mjs");
+  const dir = mkdtempSync("/tmp/ig-art-review-");
+  const p = { ...post, id: "ig-art-review-test", art: { type: "ai", prompt: "A bowl of fish cake soup on a table", credit: "Illustration: AI-generated · Go2Busan" }, photo: undefined };
+  const item = artFiles(p)[0];
+  mkdirSync(dir, { recursive: true });
+  const bytes = Buffer.from("fake image bytes for deterministic gate test");
+  writeFileSync(`${dir}/${item.file}`, bytes);
+  const sha256 = createHash("sha256").update(bytes).digest("hex");
+  const prompt_sha256 = createHash("sha256").update(item.prompt).digest("hex");
+  const approval = { status: "approved", sha256, prompt_sha256, reviewer: "human-reviewer", reviewed_at: "2026-12-07T00:00:00Z" };
+  assert.match(artReviewBlockReason(p, dir, { approvals: {} }), /human art review missing/);
+  assert.equal(artReviewBlockReason(p, dir, { approvals: { [item.file]: approval } }), null);
+  assert.match(artReviewBlockReason(p, dir, { approvals: { [item.file]: { ...approval, sha256: "0".repeat(64) } } }), /art changed after review/);
+  assert.match(artReviewBlockReason(p, dir, { approvals: { [item.file]: { ...approval, prompt_sha256: "0".repeat(64) } } }), /art prompt changed after review/);
+  assert.match(artReviewBlockReason(p, dir, { approvals: { [item.file]: { ...approval, reviewer: "" } } }), /metadata incomplete/);
+});
+
+test("AI art approval gate blocks publishing before any Instagram API or network call", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import("node:fs");
+  const { artFiles } = await import("./art.mjs");
+  const dir = mkdtempSync("/tmp/ig-art-block-");
+  const p = { ...post, id: "ig-art-block-test", art: { type: "ai", prompt: "A bowl of fish cake soup", credit: "Illustration: AI-generated · Go2Busan" }, photo: undefined };
+  mkdirSync(dir, { recursive: true });
+  for (const item of artFiles(p)) writeFileSync(`${dir}/${item.file}`, Buffer.from("image"));
+  let calls = 0;
+  const s = await run({ now: after, schedule: { posts: [p] }, log: { posts: {} },
+    env: { INSTAGRAM_LIVE: "true", INSTAGRAM_US_ACCESS_TOKEN: "t" }, baseUrl: "https://x",
+    artDir: dir, artReview: { approvals: {} }, qaFor: qaOk, renderFor: renderOk,
+    mkClient: () => { calls++; throw new Error("must not call Instagram API"); },
+    fetchImpl: async () => { calls++; throw new Error("must not fetch images"); } });
+  assert.equal(s.published.length, 0);
+  assert.equal(s.blocked_art.length, 1);
+  assert.equal(calls, 0);
+  assert.equal(log.posts[p.id]?.attempts ?? 0, 0);
+});
