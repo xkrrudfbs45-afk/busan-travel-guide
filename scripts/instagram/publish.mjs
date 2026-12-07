@@ -1,6 +1,8 @@
 // Publishes due, approved Instagram carousels. Dry run unless INSTAGRAM_LIVE=true.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { specHash } from "./render.mjs";
+import { artFiles } from "./art.mjs";
 import { SCHEDULE_FILE, ACCOUNTS, LATE_WINDOW_MIN, MAX_ATTEMPTS, checkPost, client, redact } from "./lib.mjs";
 
 export const localQa = (cardsDir) => (id) => {
@@ -18,6 +20,25 @@ export const localRender = (cardsDir) => (id) => {
 };
 
 // Returns why a post's rendered cards may not be published, or null when QA, hashes and files all match the current spec.
+// AI art requires an explicit human approval tied to both the exact image bytes and exact prompt.
+// Missing manifest, missing image, changed image or changed prompt all fail closed.
+export function artReviewBlockReason(p, artDir, manifest = { approvals: {} }) {
+  if (!p.art) return null; // licensed/owned photography follows its separate source-credit checks
+  const approvals = manifest?.approvals || {};
+  for (const item of artFiles(p)) {
+    const path = `${artDir}/${item.file}`;
+    if (!existsSync(path)) return `art missing: ${item.file}`;
+    const imageHash = createHash("sha256").update(readFileSync(path)).digest("hex");
+    const promptHash = createHash("sha256").update(item.prompt).digest("hex");
+    const approval = approvals[item.file];
+    if (!approval || approval.status !== "approved") return `human art review missing: ${item.file}`;
+    if (approval.sha256 !== imageHash) return `art changed after review: ${item.file}`;
+    if (approval.prompt_sha256 !== promptHash) return `art prompt changed after review: ${item.file}`;
+    if (!approval.reviewed_at || !Number.isFinite(Date.parse(approval.reviewed_at)) || !String(approval.reviewer || "").trim()) return `art review metadata incomplete: ${item.file}`;
+  }
+  return null;
+}
+
 export function renderBlockReason(p, qa, render) {
   if (!qa) return "qa.json missing";
   if (qa.ok !== true) return (qa.problems || []).slice(0, 3).join("; ") || "qa.ok is not true";
@@ -38,9 +59,9 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const norm = (s) => String(s || "").replace(/\s+/g, " ").trim().slice(0, 80);
 
 export async function run({ now = new Date(), schedule, log, env = process.env, fetchImpl = fetch, mkClient = client,
-  baseUrl, waitMs = 5000, save = () => {}, qaFor = localQa("state/cards"), renderFor = localRender("state/cards") }) {
+  baseUrl, waitMs = 5000, save = () => {}, qaFor = localQa("state/cards"), renderFor = localRender("state/cards"), artDir = "state/art", artReview = { approvals: {} } }) {
   const live = env.INSTAGRAM_LIVE === "true";
-  const out = { live, published: [], dry_run: [], waiting: [], failed: [], missed: [], not_configured: [], blocked_qa: [] };
+  const out = { live, published: [], dry_run: [], waiting: [], failed: [], missed: [], not_configured: [], blocked_qa: [], blocked_art: [] };
   log.posts ||= {};
   const entry = (id) => (log.posts[id] ||= { status: "pending", attempts: 0 });
   for (const p of schedule.posts) {
@@ -53,6 +74,14 @@ export async function run({ now = new Date(), schedule, log, env = process.env, 
     if ((now - new Date(p.publish_at_utc)) / 60000 > LATE_WINDOW_MIN) {
       if (live) { Object.assign(entry(p.id), { status: "missed", missed_at: now.toISOString() }); save(log); }
       out.missed.push(p.id); continue;
+    }
+    // Fail-closed image review gate: AI art is never published until a human has approved the exact image bytes
+    // and prompt. This runs before QA/account lookup/network calls and resets automatically when either changes.
+    const artWhy = artReviewBlockReason(p, artDir, artReview);
+    if (artWhy) {
+      out.blocked_art.push(`${p.id}: ${artWhy}`);
+      if (live) { Object.assign(entry(p.id), { art_blocked_at: now.toISOString(), art_error: redact(artWhy) }); save(log); }
+      continue;
     }
     // Fail-closed QA gate: publish only cards whose render QA passed for the exact current spec (qa.json ok, spec_hash,
     // card_count, stored .hash and every NN.jpg). Runs before any account lookup or API call and never uses an attempt,
@@ -118,6 +147,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const repo = process.env.GITHUB_REPOSITORY || "xkrrudfbs45-afk/busan-travel-guide";
   const baseUrl = process.env.INSTAGRAM_CARDS_BASE_URL || `https://raw.githubusercontent.com/${repo}/instagram-state/cards`;
   const cardsDir = opt("--cards") || "state/cards";
-  const s = await run({ schedule, log, baseUrl, qaFor: localQa(cardsDir), renderFor: localRender(cardsDir), save: (l) => writeFileSync(logPath, JSON.stringify(l, null, 2)) });
-  if (s.failed.length || s.blocked_qa.length || (s.live && s.not_configured.length)) process.exit(1);
+  const artDir = opt("--art") || "state/art";
+  const reviewPath = opt("--art-review") || "state/art-review.json";
+  const artReview = existsSync(reviewPath) ? JSON.parse(readFileSync(reviewPath, "utf8")) : { approvals: {} };
+  const s = await run({ schedule, log, baseUrl, artDir, artReview, qaFor: localQa(cardsDir), renderFor: localRender(cardsDir), save: (l) => writeFileSync(logPath, JSON.stringify(l, null, 2)) });
+  if (s.failed.length || s.blocked_qa.length || s.blocked_art.length || (s.live && s.not_configured.length)) process.exit(1);
 }

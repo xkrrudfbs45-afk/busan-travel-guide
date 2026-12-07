@@ -5198,14 +5198,14 @@
       "publish_at_utc": "2026-12-07T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1207-northport",
+        "set": "ig-dec20-1207-northport-v2",
         "stylized": true,
         "prompts": [
-          "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
-          "A simplified waterfront park walkway beside a harbor, without animals or signage.",
-          "A broad harbor view with boats represented as simple abstract shapes.",
-          "A calm harbor scene with rippling water and distant skyline."
+          "A clearly stylised editorial illustration of a quiet urban commercial harbor in Busan, viewed across calm water toward a modern East Asian port skyline; concrete quay edges and distant working-port details, no recognisable landmark, no text, no people, no animal.",
+          "A single unmistakable dark shark silhouette beneath calm open harbor water, viewed from above; flat editorial illustration, clearly symbolic and not photorealistic, no people, boats, signs or text; keep the silhouette in the upper half.",
+          "A temporary safety barrier along an empty harbor pedestrian walkway beside calm water, viewed at a slight angle; modern East Asian port city in the distance, no people, no readable signs or text.",
+          "A broad commercial harbor with abstract cargo vessels and distant cranes, calm water and a modern East Asian coastal skyline; no recognisable landmark, no people, no text.",
+          "A quiet waterfront promenade with open empty water, low quay wall and distant city shapes; calm, uneventful atmosphere, no animals, no people, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5265,14 +5265,14 @@
       "publish_at_utc": "2026-12-07T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1207-northport-jp",
+        "set": "ig-dec20-1207-northport-v2",
         "stylized": true,
         "prompts": [
-          "A simplified railway station plaza with abstract architecture and no lettering.",
-          "A narrow urban walking street with simple building shapes and trees.",
-          "A traveler represented as a tiny anonymous silhouette walking with a small bag.",
-          "A simplified city block with pedestrian paths and low-rise buildings.",
-          "A railway station approach with abstract city buildings in the background."
+          "A clearly stylised editorial illustration of a quiet urban commercial harbor in Busan, viewed across calm water toward a modern East Asian port skyline; concrete quay edges and distant working-port details, no recognisable landmark, no text, no people, no animal.",
+          "A single unmistakable dark shark silhouette beneath calm open harbor water, viewed from above; flat editorial illustration, clearly symbolic and not photorealistic, no people, boats, signs or text; keep the silhouette in the upper half.",
+          "A temporary safety barrier along an empty harbor pedestrian walkway beside calm water, viewed at a slight angle; modern East Asian port city in the distance, no people, no readable signs or text.",
+          "A broad commercial harbor with abstract cargo vessels and distant cranes, calm water and a modern East Asian coastal skyline; no recognisable landmark, no people, no text.",
+          "A quiet waterfront promenade with open empty water, low quay wall and distant city shapes; calm, uneventful atmosphere, no animals, no people, no text."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5332,14 +5332,14 @@
       "publish_at_utc": "2026-12-07T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1207-northport",
+        "set": "ig-dec20-1207-northport-v2",
         "stylized": true,
         "prompts": [
-          "A simplified harbor waterway with broad concrete edges and distant city shapes.",
-          "A symbolic editorial illustration of a shark silhouette in abstract open water, clearly not a real photograph or live-sighting depiction; no identifiable location, signage or people.",
-          "A simplified waterfront park walkway beside a harbor, without animals or signage.",
-          "A broad harbor view with boats represented as simple abstract shapes.",
-          "A calm harbor scene with rippling water and distant skyline."
+          "A clearly stylised editorial illustration of a quiet urban commercial harbor in Busan, viewed across calm water toward a modern East Asian port skyline; concrete quay edges and distant working-port details, no recognisable landmark, no text, no people, no animal.",
+          "A single unmistakable dark shark silhouette beneath calm open harbor water, viewed from above; flat editorial illustration, clearly symbolic and not photorealistic, no people, boats, signs or text; keep the silhouette in the upper half.",
+          "A temporary safety barrier along an empty harbor pedestrian walkway beside calm water, viewed at a slight angle; modern East Asian port city in the distance, no people, no readable signs or text.",
+          "A broad commercial harbor with abstract cargo vessels and distant cranes, calm water and a modern East Asian coastal skyline; no recognisable landmark, no people, no text.",
+          "A quiet waterfront promenade with open empty water, low quay wall and distant city shapes; calm, uneventful atmosphere, no animals, no people, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -5399,14 +5399,14 @@
       "publish_at_utc": "2026-12-08T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5438,7 +5438,7 @@
           "cta": "Save · Full guide in profile"
         }
       ],
-      "caption": "• Dates — Nov 26–Dec 25 (selected dates)\n• Open Days — Thu–Sun through Dec 20; daily Dec 21–25. Closed Tue Dec 8; next open Thu Dec 10.\n• Entry — Thu–Fri 4–10 PM; weekends and Dec 24–25 11 AM–10 PM.\n• Tickets — ₩5,900–₩14,900; under 36 months free with proof.\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #KoreaTravel #ChristmasVillage #BusanChristmas #Go2Busan",
+      "caption": "• Dates — Nov 26–Dec 25 (selected dates)\n• Open Days — Thu–Sun through Dec 20; daily Dec 21–25. Closed Tue Dec 8; next open Thu Dec 10.\n• Entry — Thu–Fri 4–10 PM; weekends 11 AM–3 PM and 4–10 PM (no entry 3–4 PM); Dec 24–25 11 AM–10 PM.\n• Tickets — ₩5,900–₩14,900; under 36 months free with proof.\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #KoreaTravel #ChristmasVillage #BusanChristmas #Go2Busan",
       "guide_url": "https://go2busan.com/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_us&utm_content=20261208",
       "theme": "bright",
@@ -5446,7 +5446,7 @@
         "status": "verified",
         "register": "ig-dec20-1208",
         "checked_on": "2026-12-03",
-        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
+        "note": "Operating days, ticket prices and entry windows rechecked Dec 3 against Busan City and YES24: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10.",
         "issues": [],
         "flags": [],
         "verified_by": "Go2Busan audit",
@@ -5466,14 +5466,14 @@
       "publish_at_utc": "2026-12-08T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5505,7 +5505,7 @@
           "cta": "保存 · 詳細ガイドはプロフィールへ"
         }
       ],
-      "caption": "・開催期間：11/26〜12/25（指定日）\n・営業日：12/20までは木〜日曜、12/21〜25は毎日。12/8（火）は休業、次回営業は12/10（木）。\n・入場時間：木・金16:00〜22:00、週末および12/24〜25は11:00〜22:00。\n・料金：₩5,900〜₩14,900、36か月未満無料（年齢証明が必要）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #クリスマスマーケット #釜山クリスマス #Go2Busan",
+      "caption": "・開催期間：11/26〜12/25（指定日）\n・営業日：12/20までは木〜日曜、12/21〜25は毎日。12/8（火）は休業、次回営業は12/10（木）。\n・入場時間：木・金16:00〜22:00、週末11:00〜15:00・16:00〜22:00（15:00〜16:00は入場不可）、12/24〜25は11:00〜22:00。\n・料金：₩5,900〜₩14,900、36か月未満無料（年齢証明が必要）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #クリスマスマーケット #釜山クリスマス #Go2Busan",
       "guide_url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/ja/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_jp&utm_content=20261208",
       "theme": "bright",
@@ -5513,7 +5513,7 @@
         "status": "verified",
         "register": "ig-dec20-1208",
         "checked_on": "2026-12-03",
-        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
+        "note": "Operating days, ticket prices and entry windows rechecked Dec 3 against Busan City and YES24: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10.",
         "issues": [],
         "flags": [],
         "verified_by": "Go2Busan audit",
@@ -5533,14 +5533,14 @@
       "publish_at_utc": "2026-12-08T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1208-xmas-village",
+        "set": "ig-dec20-1208-xmas-village-v2",
         "stylized": true,
         "prompts": [
-          "A simplified festive plaza with abstract holiday decorations and warm lights.",
-          "A simplified village walkway with decorative trees and glowing shapes.",
-          "A winter visitor taking a photo of abstract festive lights, with no identifiable features.",
-          "A simplified outdoor seasonal event space with pathways and decorative elements.",
-          "A cozy winter street scene with glowing windows and abstract holiday ornaments."
+          "A festive winter village beside the sea at dusk, evergreen Christmas tree, warm white string lights and simple seasonal stalls; clear winter atmosphere, no cherry blossoms, no spring flowers, no text.",
+          "A winter pedestrian walkway leading toward a warmly illuminated seasonal event plaza, evergreen decorations and subtle wayfinding shapes, modern East Asian city setting; no readable signs, no cherry blossoms, no text.",
+          "A clean editorial illustration of a simple admission ticket booth and two blank ticket shapes with warm festive lights in the background; no writing, no numbers, no price, no horizontal stripes or lines crossing the lower half.",
+          "A winter outdoor festival plaza with evergreen pines, bare deciduous branches, warm string lights and small seasonal stalls; no flowers, no cherry blossoms, no spring foliage, no text.",
+          "A cozy winter night street with warm shop windows, evergreen decorations, subtle falling snow and seasonal lights; no blossoms, no spring colours, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -5572,7 +5572,7 @@
           "cta": "收藏 · 完整指南見個人檔案"
         }
       ],
-      "caption": "・日期：11/26–12/25（指定日期）\n・開放日：12/20前每週四至週日；12/21–25每日開放。12/8（二）休館，下一個開放日為12/10（四）。\n・入場時間：週四、週五16:00–22:00；週末及12/24–25為11:00–22:00。\n・票價：₩5,900–₩14,900；未滿36個月免費（需出示年齡證明）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #聖誕村 #釜山聖誕 #Go2Busan",
+      "caption": "・日期：11/26–12/25（指定日期）\n・開放日：12/20前每週四至週日；12/21–25每日開放。12/8（二）休館，下一個開放日為12/10（四）。\n・入場時段：週四、週五16:00–22:00；週末11:00–15:00、16:00–22:00（15:00–16:00暫停入場）；12/24–25為11:00–22:00。\n・票價：₩5,900–₩14,900；未滿36個月免費（需出示年齡證明）。\n\nSource: Busan City / YES24 official ticket notice (checked Dec 3, 2026).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #聖誕村 #釜山聖誕 #Go2Busan",
       "guide_url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/",
       "bio_link_url": "https://go2busan.com/zh-tw/guides/christmas-village-busan-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec02_21_tw&utm_content=20261208",
       "theme": "bright",
@@ -5580,7 +5580,7 @@
         "status": "verified",
         "register": "ig-dec20-1208",
         "checked_on": "2026-12-03",
-        "note": "Operating days and ticket windows rechecked Dec 3 against Busan City and YES24: open Thu–Sun through Dec 20, daily Dec 21–25; Dec 8 Tuesday is closed; weekend entry windows are split 11:00–15:00 and 16:00–22:00, with no new entry 15:00–16:00; Dec 24–25 11:00–22:00.",
+        "note": "Operating days, ticket prices and entry windows rechecked Dec 3 against Busan City and YES24: Thu–Fri 16:00–22:00; weekends 11:00–15:00 and 16:00–22:00 (no entry 15:00–16:00); Dec 24–25 11:00–22:00. Dec 8 Tuesday closed; next open Dec 10.",
         "issues": [],
         "flags": [],
         "verified_by": "Go2Busan audit",
@@ -5801,14 +5801,14 @@
       "publish_at_utc": "2026-12-10T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5868,14 +5868,14 @@
       "publish_at_utc": "2026-12-10T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5935,14 +5935,14 @@
       "publish_at_utc": "2026-12-10T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -6233,7 +6233,7 @@
         {
           "cat": "TRAVEL TIP",
           "title": "TICKET PRICES",
-          "body": "VIP ₩220,000 · R ₩180,000"
+          "body": "VIP: KRW 220,000 · R: KRW 180,000"
         },
         {
           "cat": "LOCAL CONTEXT",
@@ -6300,7 +6300,7 @@
         {
           "cat": "旅のヒント",
           "title": "料金",
-          "body": "VIP ₩220,000・R ₩180,000"
+          "body": "VIP：220,000ウォン・R：180,000ウォン"
         },
         {
           "cat": "現地目線",
@@ -6367,7 +6367,7 @@
         {
           "cat": "旅行提醒",
           "title": "票價",
-          "body": "VIP ₩220,000 · R ₩180,000"
+          "body": "VIP：220,000韓元 · R：180,000韓元"
         },
         {
           "cat": "在地視角",
@@ -8202,6 +8202,225 @@
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
         "approved_at": "2026-11-30T06:56:09.000Z"
+      }
+    },
+    {
+      "id": "ig-ny2027-1231-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2026-12-31T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-ny2027-gwangalli",
+        "stylized": true,
+        "prompts": [
+          "A stylised winter night view of a broad sandy bay and an illuminated suspension bridge in a Korean coastal city, a small drone light formation above the water, no fireworks, no lettering.",
+          "A closer editorial illustration of a coordinated drone light formation above dark seawater with a restrained laser light effect, no text.",
+          "A clear visual contrast between a regular Saturday evening performance and a single late New Year's Eve show using two simple clock faces with no numbers or words.",
+          "A windy winter beach scene with coats and scarves, dark clouds moving over the water, subtle rain and strong wind cues, no identifiable people.",
+          "A traveller checking a phone map beside a subway entrance at night, with a small suitcase and Korean address card represented by abstract unreadable lines, no legible text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "NEW YEAR'S EVE",
+          "title": "Busan, Dec 31",
+          "body": "Plan your countdown and your journey home."
+        },
+        {
+          "cat": "ONE SPECIAL SHOW",
+          "title": "Gwangalli · 11:50 PM",
+          "body": "One free 2027 Countdown show · about 12 minutes"
+        },
+        {
+          "cat": "NOT THE USUAL TIME",
+          "title": "A one-off schedule",
+          "body": "Dec 31 at 11:50 PM · not the Saturday 7 & 9 PM shows"
+        },
+        {
+          "cat": "WEATHER CHECK",
+          "title": "Rain or strong wind?",
+          "body": "The show may be cancelled or delayed. Check updates."
+        },
+        {
+          "cat": "GETTING HOME",
+          "title": "Check before you go",
+          "body": "Last train · bus interval · Korean hotel address",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "Planning New Year's Eve in Busan? Gwangalli's M Drone Light Show has one special “2027 Countdown” performance scheduled for 11:50 p.m. KST on Dec 31. It is free, includes a laser show and lasts about 12 minutes. This is not the regular Saturday 7 p.m. and 9 p.m. schedule. Rain or strong winds may cancel or delay it, so check the operator's update on the day.\n\nDon't assume the subway will run later: a 2026–27 New Year's Eve extension has not been confirmed. Check the last train for your station and direction, bus notices and the final walk to your accommodation. Save your hotel's Korean address and plan a safe, permitted taxi pickup point.\n\nSource: Busan City (checked Dec 7, 2026).\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #NewYearsEve #Gwangalli #DroneShow #KoreaTravel #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-new-year-countdown-2027/",
+      "bio_link_url": "https://go2busan.com/guides/busan-new-year-countdown-2027/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_jan05_us&utm_content=20261231",
+      "theme": "new-year-countdown",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-ny2027-1231",
+        "checked_on": "2026-12-07",
+        "note": "Busan City notice dated Dec 3 confirms the one-off 23:50 show, free entry, laser show and approximate 12-minute duration. Recheck weather cancellation/delay and 2026–27 transport extension notices before publishing.",
+        "issues": [
+          "Time-sensitive event; recheck weather and transport notices on Dec 30–31."
+        ],
+        "flags": [
+          "event time",
+          "weather",
+          "late-night transport"
+        ],
+        "verified_by": "Go2Busan editorial review",
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-ny2027-1231-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2026-12-31T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-ny2027-gwangalli",
+        "stylized": true,
+        "prompts": [
+          "A stylised winter night view of a broad sandy bay and an illuminated suspension bridge in a Korean coastal city, a small drone light formation above the water, no fireworks, no lettering.",
+          "A closer editorial illustration of a coordinated drone light formation above dark seawater with a restrained laser light effect, no text.",
+          "A clear visual contrast between a regular Saturday evening performance and a single late New Year's Eve show using two simple clock faces with no numbers or words.",
+          "A windy winter beach scene with coats and scarves, dark clouds moving over the water, subtle rain and strong wind cues, no identifiable people.",
+          "A traveller checking a phone map beside a subway entrance at night, with a small suitcase and Korean address card represented by abstract unreadable lines, no legible text."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "大晦日の釜山",
+          "title": "12月31日の計画",
+          "body": "カウントダウンと帰り道を先に確認。"
+        },
+        {
+          "cat": "特別公演は1回",
+          "title": "広安里 · 23:50",
+          "body": "無料の2027 Countdown · 約12分"
+        },
+        {
+          "cat": "通常の土曜と別",
+          "title": "大晦日だけの時間",
+          "body": "12月31日23:50 · 土曜19:00・21:00とは別"
+        },
+        {
+          "cat": "天候を確認",
+          "title": "雨・強風に注意",
+          "body": "中止・延期の可能性。最新案内を確認。"
+        },
+        {
+          "cat": "帰りの交通",
+          "title": "出発前に確認",
+          "body": "終電 · バス間隔 · ホテルの韓国語住所",
+          "cta": "保存 · プロフィールのガイド"
+        }
+      ],
+      "caption": "釜山で大晦日を過ごす予定ですか？広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演を1回予定しています。無料で、レーザーショーを含み、約12分間です。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があるため、当日の運営者発表を確認してください。\n\n地下鉄が深夜まで運行するとは限りません。2026–27年の大晦日延長運行は未確認です。利用駅・方面の終電、バスの運行間隔、宿泊先までの最後の徒歩区間を確認し、ホテルの韓国語住所と安全なタクシー乗車場所を保存しましょう。\n\nSource: Busan City (checked Dec 7, 2026).\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #大晦日 #広安里 #ドローンショー #韓国旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-new-year-countdown-2027/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-new-year-countdown-2027/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_jan05_jp&utm_content=20261231",
+      "theme": "new-year-countdown",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-ny2027-1231",
+        "checked_on": "2026-12-07",
+        "note": "Busan City notice dated Dec 3 confirms the one-off 23:50 show, free entry, laser show and approximate 12-minute duration. Recheck weather cancellation/delay and 2026–27 transport extension notices before publishing.",
+        "issues": [
+          "Time-sensitive event; recheck weather and transport notices on Dec 30–31."
+        ],
+        "flags": [
+          "event time",
+          "weather",
+          "late-night transport"
+        ],
+        "verified_by": "Go2Busan editorial review",
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-ny2027-1231-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2026-12-31T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-ny2027-gwangalli",
+        "stylized": true,
+        "prompts": [
+          "A stylised winter night view of a broad sandy bay and an illuminated suspension bridge in a Korean coastal city, a small drone light formation above the water, no fireworks, no lettering.",
+          "A closer editorial illustration of a coordinated drone light formation above dark seawater with a restrained laser light effect, no text.",
+          "A clear visual contrast between a regular Saturday evening performance and a single late New Year's Eve show using two simple clock faces with no numbers or words.",
+          "A windy winter beach scene with coats and scarves, dark clouds moving over the water, subtle rain and strong wind cues, no identifiable people.",
+          "A traveller checking a phone map beside a subway entrance at night, with a small suitcase and Korean address card represented by abstract unreadable lines, no legible text."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "釜山跨年夜",
+          "title": "12月31日行程",
+          "body": "倒數活動和返程方式都要先安排。"
+        },
+        {
+          "cat": "跨年特別場",
+          "title": "廣安里 · 23:50",
+          "body": "免費2027 Countdown · 約12分鐘"
+        },
+        {
+          "cat": "不同於週六例行場",
+          "title": "只有一場特別演出",
+          "body": "12月31日23:50 · 非週六19:00、21:00場次"
+        },
+        {
+          "cat": "留意天候",
+          "title": "下雨或強風？",
+          "body": "可能取消或延後，請查看最新公告。"
+        },
+        {
+          "cat": "返程交通",
+          "title": "出發前先確認",
+          "body": "末班車 · 公車班距 · 韓文住宿地址",
+          "cta": "收藏 · 個人檔案看完整指南"
+        }
+      ],
+      "caption": "計畫在釜山跨年嗎？廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同。下雨或強風可能取消或延後，請在活動當天查看主辦單位公告。\n\n不要假設地鐵會延長營運：2026–27年跨年夜的延長班次尚未確認。請查詢搭乘車站與方向的末班車、公車班距，以及下車後走回住宿處的路線。先保存住宿處的韓文地址，並規劃安全且允許上下車的計程車位置。\n\nSource: Busan City (checked Dec 7, 2026).\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #跨年夜 #廣安里 #無人機燈光秀 #韓國旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-new-year-countdown-2027/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_jan05_tw&utm_content=20261231",
+      "theme": "new-year-countdown",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-ny2027-1231",
+        "checked_on": "2026-12-07",
+        "note": "Busan City notice dated Dec 3 confirms the one-off 23:50 show, free entry, laser show and approximate 12-minute duration. Recheck weather cancellation/delay and 2026–27 transport extension notices before publishing.",
+        "issues": [
+          "Time-sensitive event; recheck weather and transport notices on Dec 30–31."
+        ],
+        "flags": [
+          "event time",
+          "weather",
+          "late-night transport"
+        ],
+        "verified_by": "Go2Busan editorial review",
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
       }
     }
   ]
