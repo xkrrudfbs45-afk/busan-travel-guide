@@ -330,3 +330,16 @@ test("AI art approval gate blocks publishing before any Instagram API or network
   assert.equal(calls, 0);
   assert.equal(log.posts[p.id]?.attempts ?? 0, 0);
 });
+
+
+test("workflow: art-only preview generates and renders candidates but cannot publish or save publish logs", () => {
+  const workflow = readFileSync(".github/workflows/instagram-publisher.yml", "utf8");
+  assert.match(workflow, /generate_art_only:[\\s\\S]*?type: boolean/);
+  assert.match(workflow, /Generate and render reviewed-art candidates without publishing/);
+  assert.match(workflow, /Generate AI illustrations[\\s\\S]*?inputs\\.generate_art_only == true/);
+  assert.match(workflow, /Render cards[\\s\\S]*?inputs\\.generate_art_only == true/);
+  assert.match(workflow, /Push cards[\\s\\S]*?inputs\\.generate_art_only == true/);
+  assert.match(workflow, /Publish due posts\\n\\s+if: inputs\\.generate_art_only != true/);
+  assert.match(workflow, /Save publish log\\n\\s+if: always\\(\\) && vars\\.INSTAGRAM_LIVE == 'true' && inputs\\.generate_art_only != true/);
+  assert.match(workflow, /Check Instagram tokens[\\s\\S]*?inputs\\.generate_art_only != true/);
+});
