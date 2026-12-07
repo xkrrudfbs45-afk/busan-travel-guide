@@ -1,6 +1,6 @@
 # Instagram artwork release standard — Go2Busan
 
-**Effective with PR #856 after merge.** AI-generated artwork is a draft asset, never a publish-ready asset.
+**Effective in production from PR #857 (merged and deployed 2026-12-07).** AI-generated artwork is a draft asset, never a publish-ready asset.
 
 ## Non-negotiable release gates
 
