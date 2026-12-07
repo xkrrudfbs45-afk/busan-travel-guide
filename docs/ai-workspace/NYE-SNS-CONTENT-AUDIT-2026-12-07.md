@@ -196,3 +196,10 @@
 ### 최종 렌더 상태 정정
 - 12월 10일 Taejongdae 프롬프트 세트 변경 및 12월 12일 Hamilton EN/JA/zh-TW 가격 문구 수정으로 기존 12개 렌더는 모두 현재 스펙 해시와 불일치한다. 따라서 최신 사양에 맞는 카드 JPEG·QA는 현재 0/45개다.
 - 전체 45개 카드 세트는 새 스펙 기준으로 렌더링해야 한다. 배경이 새로 필요한 것은 3개 공용 아트 세트(15장), 나머지 36개 게시물은 기존 배경을 쓰되 카드 재렌더링과 검수가 필요하다.
+
+
+### 15. Locale-topic mismatch caught in full schedule review
+- The Dec 7 Japanese Instagram carousel is a Busan Station–Choryang neighbourhood walking guide, but it had been assigned the North Port shark-status artwork set shared with the US and Taiwan posts. This is a real topic mismatch, not a translation variant.
+- Split the Japanese post into its own `ig-dec20-1207-busan-station-jp` art set and wrote five station-neighbourhood prompts (station forecourt, nearby local street, luggage-friendly walk, everyday neighbourhood, subway return access). Prompts explicitly avoid harbour/shark/bridge imagery, invented signs and landmark-specific depictions.
+- Added the new set to `art-gate.json`. This adds five more backgrounds to the regeneration queue; total now 20 backgrounds across four sets (North Port, Christmas Village, Taejongdae and Busan Station JP).
+- The US and Taiwan North Port posts continue sharing the North Port set; the Japanese post no longer inherits it merely to satisfy locale-sharing rules. Backgrounds are shared only when the three posts genuinely cover the same topic.
