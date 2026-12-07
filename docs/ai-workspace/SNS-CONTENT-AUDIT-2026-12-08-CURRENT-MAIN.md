@@ -123,3 +123,13 @@ https://www.korail.com/global/eng/main
 - PR will be opened as Draft.
 - CI must be read separately after PR creation.
 - No merge or production deployment is authorized or performed.
+
+
+## 7. PR submission status — 2026-12-08
+
+- Draft PR #878 opened: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/878
+- Head: `ac7bcaa9fc644e6aef92a28e28db64e957afc53f`; base: `c62ffac619b38576869ade5ceaf3b00e34c4a424`.
+- Changed files: 3 (Threads schedule, December source calendar, this report).
+- PR comparison: 3 commits ahead, 0 behind.
+- At the first post-creation check, no PR workflow runs or combined status checks had appeared yet; CI is pending/not reported as passed.
+- PR remains Draft, unmerged; no production deployment.
