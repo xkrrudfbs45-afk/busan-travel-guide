@@ -51,7 +51,7 @@ The publisher reads `instagram-state/art-review.json`. Each image file needs an 
 }
 ```
 
-Only an explicit `status: "approved"` entry with matching hashes and complete reviewer metadata passes. Rejected or pending images must not receive an approval entry. Any edit or prompt change invalidates the approval automatically.
+Only an explicit `status: "approved"` entry with matching hashes and complete reviewer metadata passes. Rejected or pending images must not receive an approval entry. Any edit or prompt change invalidates the approval automatically. The `instagram-state/art-review.json` file has been initialized with an empty `approvals` object, so every existing and newly generated AI image is blocked until individually reviewed.
 
 ## Batch review order
 
