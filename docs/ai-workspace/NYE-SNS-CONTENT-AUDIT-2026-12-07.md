@@ -161,7 +161,7 @@
 ## 12. Instagram 이미지 저장소 실물 재점검 — 2026-12-07 후속
 
 - `instagram-state` 브랜치 최신 커밋 `de140024cf2293048b35587cc53866092fdb8327`의 Git tree를 직접 조회했다.
-- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했다. 시각 검수 후 12월 7일 북항과 12월 8일 크리스마스 빌리지 아트 세트 2개를 새 버전으로 교체했다. 현재 세 세트는 각 5장으로, 총 15개 새 배경 이미지가 생성 대기다. 현재 36/45 게시물의 배경이 현행 프롬프트와 일치하는 파일로 확인된다.
+- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했다. 시각 검수 후 12월 7일 북항, 12월 8일 크리스마스 빌리지, 12월 10일 태종대 아트 세트 3개를 새 버전으로 교체했다. 세 세트는 각 5장으로, 총 15개 새 배경 이미지가 생성 대기다. 현재 36/45 게시물의 배경이 현행 프롬프트와 일치하는 파일로 확인된다.
 - 기존 렌더 기록은 12개 게시물에 존재했으나, 12월 7·8일 6개 게시물은 아트 세트 ID 변경으로 기존 `spec_hash`가 낡았다. 이 6개는 기존 JPEG와 QA를 최신 결과로 인정하지 않는다. 12월 10일 Taejongdae 아트 세트와 12월 12일 Hamilton 가격 문구도 변경해, 기존 렌더 12개 모두 현재 명세와 불일치한다. 따라서 현재 프롬프트 기준 유효한 렌더·자동 QA는 0/45개다.
 - 12월 7·8일 북항·크리스마스 빌리지, 12월 10일 Taejongdae의 9개 게시물은 새 배경 이미지 15장 생성과 카드 재렌더링이 필요하다. 나머지 36개 게시물은 기존 배경은 있으나 카드 JPEG와 QA 파일이 아직 없다. 전체 45개 모두 현재 명세 기준 카드 렌더링·QA를 다시 완료해야 한다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
 - 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 이번 점검에서 예약·발행 상태를 변경하지 않았다.
@@ -175,13 +175,13 @@
 - Dec 7 set: the rendered background for the shark-status card did not visibly match the schedule's shark-silhouette prompt; several frames read as generic coastal skyline imagery. The set was renamed to `ig-dec20-1207-northport-v2` so the stale images cannot be silently reused. New prompts distinguish harbor, symbolic shark silhouette, temporary barrier, commercial port and empty waterfront scenes.
 - Dec 8 set: one generated frame showed cherry-blossom-like spring foliage in a winter event carousel; another had a high-contrast horizontal image artifact crossing the ticket-price text area. The set was renamed to `ig-dec20-1208-xmas-village-v2`; prompts require winter foliage, evergreen decorations, no blossoms, a clear ticket illustration and no lines crossing the lower text area.
 - Both replacement sets are shared across EN/JA/zh-TW, matching the regression test's same-topic art-sharing rule.
-- Updated all six language variants across the two dates and added both replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing stale `instagram-state/art` files.
+- Updated all nine language variants across the three dates and added all three replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing stale `instagram-state/art` files.
 - Replacement JPEGs have not yet been generated or visually approved. They must be produced by the controlled Instagram art workflow after the revised schedule is merged; this work did not enable LIVE, run a publisher, or post anything.
 
 
 ### 후속 프롬프트 세트 추가
 - 일본어 북항 게시물은 영어·번체중문과 동일한 `ig-dec20-1207-northport-v2` 세트를 공유하도록 맞췄다. 기존 회귀 테스트가 3개 언어 버전의 공통 배경 공유를 요구해 이를 유지했다.
-- 새로 생성해야 할 아트 세트는 총 2개(북항 EN/JA/zh-TW 공용, 크리스마스 빌리지 EN/JA/zh-TW 공용), 배경 이미지 10장이다.
+- 새로 생성해야 할 아트 세트는 총 3개(북항·크리스마스 빌리지·태종대, 각 EN/JA/zh-TW 공용), 배경 이미지 15장이다.
 
 
 ## 14. Additional rendered-card spot check — 2026-12-07
