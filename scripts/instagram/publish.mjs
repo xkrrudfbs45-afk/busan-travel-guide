@@ -31,10 +31,14 @@ export function artMissingReason(p, artDir) {
 export function artReviewBlockReason(p, artDir, manifest = { approvals: {} }) {
   if (!p.art) return null; // licensed/owned photography follows its separate source-credit checks
   const approvals = manifest?.approvals || {};
+  const seenImages = new Map();
   for (const item of artFiles(p)) {
     const path = `${artDir}/${item.file}`;
     if (!existsSync(path)) return `art missing: ${item.file}`;
     const imageHash = createHash("sha256").update(readFileSync(path)).digest("hex");
+    const duplicate = seenImages.get(imageHash);
+    if (duplicate) return `duplicate art image reused: ${duplicate} and ${item.file}`;
+    seenImages.set(imageHash, item.file);
     const promptHash = createHash("sha256").update(item.prompt).digest("hex");
     const approval = approvals[item.file];
     if (!approval || approval.status !== "approved") return `human art review missing: ${item.file}`;
