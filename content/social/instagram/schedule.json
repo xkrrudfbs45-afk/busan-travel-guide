@@ -8431,6 +8431,1815 @@
         "approved_by": null,
         "approved_at": null
       }
+    },
+    {
+      "id": "ig-dec20-1222-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-22T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1222-winter-lights",
+        "stylized": true,
+        "prompts": [
+          "A seaside promenade at night decorated with warm string lights and glowing light sculptures, winter evening, calm sea beyond.",
+          "A tunnel of warm white festive lights over a pedestrian street at night, winter atmosphere, no people's faces.",
+          "A tall illuminated Christmas tree in the middle of a pedestrian shopping street at night, soft glowing shopfronts, winter.",
+          "A waterside park at night with colourful light installations reflected in calm water, winter evening.",
+          "A traveller in a warm winter coat seen from behind, walking slowly under glowing festive lights at night."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Busan's Holiday Lights",
+          "body": "Free light festivals run across Busan through holiday week."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Beach Light Festival",
+          "body": "Haeundae: Nov 28–Jan 10, lit 6–11 p.m., free."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Light Tree Street",
+          "body": "Gwangbok-ro lights glow daily 5:30–10:30 p.m. to Jan 31."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Waterside Light Walk",
+          "body": "Millak Luce Festa: daily 6–11:30 p.m. to Jan 10, free."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "One Area Per Night",
+          "body": "The festivals sit far apart, so pick one area each evening.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Busan's Holiday Lights — Free light festivals run across Busan through holiday week.\n• Beach Light Festival — Haeundae: Nov 28–Jan 10, lit 6–11 p.m., free.\n• Light Tree Street — Gwangbok-ro lights glow daily 5:30–10:30 p.m. to Jan 31.\n• Waterside Light Walk — Millak Luce Festa: daily 6–11:30 p.m. to Jan 10, free.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #WinterLights #ChristmasInKorea #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-winter-lights-christmas-2026/",
+      "bio_link_url": "https://go2busan.com/guides/busan-winter-lights-christmas-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261222",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1222",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1222-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-22T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1222-winter-lights",
+        "stylized": true,
+        "prompts": [
+          "A seaside promenade at night decorated with warm string lights and glowing light sculptures, winter evening, calm sea beyond.",
+          "A tunnel of warm white festive lights over a pedestrian street at night, winter atmosphere, no people's faces.",
+          "A tall illuminated Christmas tree in the middle of a pedestrian shopping street at night, soft glowing shopfronts, winter.",
+          "A waterside park at night with colourful light installations reflected in calm water, winter evening.",
+          "A traveller in a warm winter coat seen from behind, walking slowly under glowing festive lights at night."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山の冬の光",
+          "body": "年末の釜山では無料の光のイベントが各地で開催中。"
+        },
+        {
+          "cat": "海雲台",
+          "title": "海辺の光祭り",
+          "body": "海雲台：11/28〜1/10、18:00〜23:00点灯、無料。"
+        },
+        {
+          "cat": "南浦",
+          "title": "光のツリー通り",
+          "body": "光復路：毎日17:30〜22:30点灯、1/31まで。"
+        },
+        {
+          "cat": "水辺",
+          "title": "水辺の光の散歩道",
+          "body": "ミルラク・ルーチェ：毎日18:00〜23:30、1/10まで無料。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "一晩に一エリア",
+          "body": "会場同士は離れているので、一晩一エリアがおすすめ。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山の冬の光：年末の釜山では無料の光のイベントが各地で開催中。\n・海辺の光祭り：海雲台：11/28〜1/10、18:00〜23:00点灯、無料。\n・光のツリー通り：光復路：毎日17:30〜22:30点灯、1/31まで。\n・水辺の光の散歩道：ミルラク・ルーチェ：毎日18:00〜23:30、1/10まで無料。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #イルミネーション #クリスマス #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261222",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1222",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1222-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-22T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1222-winter-lights",
+        "stylized": true,
+        "prompts": [
+          "A seaside promenade at night decorated with warm string lights and glowing light sculptures, winter evening, calm sea beyond.",
+          "A tunnel of warm white festive lights over a pedestrian street at night, winter atmosphere, no people's faces.",
+          "A tall illuminated Christmas tree in the middle of a pedestrian shopping street at night, soft glowing shopfronts, winter.",
+          "A waterside park at night with colourful light installations reflected in calm water, winter evening.",
+          "A traveller in a warm winter coat seen from behind, walking slowly under glowing festive lights at night."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山冬季燈光",
+          "body": "年末釜山各地都有免費燈光活動。"
+        },
+        {
+          "cat": "海雲台",
+          "title": "海邊燈光節",
+          "body": "海雲台：11/28–1/10，18:00–23:00點燈，免費。"
+        },
+        {
+          "cat": "南浦",
+          "title": "光之樹街道",
+          "body": "光復路：每日17:30–22:30點燈，至1/31。"
+        },
+        {
+          "cat": "水岸",
+          "title": "水岸燈光散步",
+          "body": "民樂Luce Festa：每日18:00–23:30，至1/10免費。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "一晚逛一區",
+          "body": "各會場距離較遠，建議一晚選一區。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・釜山冬季燈光：年末釜山各地都有免費燈光活動。\n・海邊燈光節：海雲台：11/28–1/10，18:00–23:00點燈，免費。\n・光之樹街道：光復路：每日17:30–22:30點燈，至1/31。\n・水岸燈光散步：民樂Luce Festa：每日18:00–23:30，至1/10免費。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #燈節 #聖誕節 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-winter-lights-christmas-2026/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-winter-lights-christmas-2026/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261222",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1222",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1223-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-23T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1223-where-to-stay",
+        "stylized": true,
+        "prompts": [
+          "A cosy hotel room with a large window looking out over a coastal city at dusk, suitcase by the bed.",
+          "A busy downtown street with low shopfronts and a subway entrance at early evening, no readable signs.",
+          "A wide sandy beach lined with modern high-rise hotels on a clear winter day.",
+          "A beachfront promenade at blue hour with a long suspension bridge lit up across the bay.",
+          "A traveller pulling a suitcase along a level city pavement toward a hotel entrance, seen from behind."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Pick Your Busan Base",
+          "body": "Choose a hotel area by your itinerary, not just price."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Seomyeon",
+          "body": "A central base for food, shopping and subway connections."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Haeundae",
+          "body": "Best when beach time and the east coast are the focus."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Gwangalli",
+          "body": "Beachfront stays with bridge views and evening dining."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Check The Walk",
+          "body": "Check the walk to the station and to your main stops.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Pick Your Busan Base — Choose a hotel area by your itinerary, not just price.\n• Seomyeon — A central base for food, shopping and subway connections.\n• Haeundae — Best when beach time and the east coast are the focus.\n• Gwangalli — Beachfront stays with bridge views and evening dining.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #BusanHotel #WhereToStay #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/where-to-stay-busan/",
+      "bio_link_url": "https://go2busan.com/guides/where-to-stay-busan/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261223",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1223",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1223-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-23T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1223-where-to-stay",
+        "stylized": true,
+        "prompts": [
+          "A cosy hotel room with a large window looking out over a coastal city at dusk, suitcase by the bed.",
+          "A busy downtown street with low shopfronts and a subway entrance at early evening, no readable signs.",
+          "A wide sandy beach lined with modern high-rise hotels on a clear winter day.",
+          "A beachfront promenade at blue hour with a long suspension bridge lit up across the bay.",
+          "A traveller pulling a suitcase along a level city pavement toward a hotel entrance, seen from behind."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山の宿エリア選び",
+          "body": "価格だけでなく、旅程に合わせてエリアを選ぼう。"
+        },
+        {
+          "cat": "都心",
+          "title": "西面",
+          "body": "グルメ・買い物・地下鉄の乗換に便利な中心エリア。"
+        },
+        {
+          "cat": "ビーチ",
+          "title": "海雲台",
+          "body": "ビーチや東海岸を中心に回るならここ。"
+        },
+        {
+          "cat": "夜景",
+          "title": "広安里",
+          "body": "橋の夜景と夕食を楽しめる海辺の滞在。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "徒歩ルートを確認",
+          "body": "駅や主な目的地までの徒歩距離を事前に確認。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山の宿エリア選び：価格だけでなく、旅程に合わせてエリアを選ぼう。\n・西面：グルメ・買い物・地下鉄の乗換に便利な中心エリア。\n・海雲台：ビーチや東海岸を中心に回るならここ。\n・広安里：橋の夜景と夕食を楽しめる海辺の滞在。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #釜山ホテル #宿選び #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/where-to-stay-busan/",
+      "bio_link_url": "https://go2busan.com/ja/guides/where-to-stay-busan/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261223",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1223",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1223-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-23T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1223-where-to-stay",
+        "stylized": true,
+        "prompts": [
+          "A cosy hotel room with a large window looking out over a coastal city at dusk, suitcase by the bed.",
+          "A busy downtown street with low shopfronts and a subway entrance at early evening, no readable signs.",
+          "A wide sandy beach lined with modern high-rise hotels on a clear winter day.",
+          "A beachfront promenade at blue hour with a long suspension bridge lit up across the bay.",
+          "A traveller pulling a suitcase along a level city pavement toward a hotel entrance, seen from behind."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "選擇釜山住宿區",
+          "body": "依行程選區域，不只看房價。"
+        },
+        {
+          "cat": "市中心",
+          "title": "西面",
+          "body": "美食、購物、地鐵轉乘都方便的市中心。"
+        },
+        {
+          "cat": "海灘",
+          "title": "海雲台",
+          "body": "以海灘和東海岸行程為主時最適合。"
+        },
+        {
+          "cat": "夜景",
+          "title": "廣安里",
+          "body": "可看大橋夜景、享用晚餐的海邊住宿。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "確認步行距離",
+          "body": "先確認到車站和主要景點的步行路線。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・選擇釜山住宿區：依行程選區域，不只看房價。\n・西面：美食、購物、地鐵轉乘都方便的市中心。\n・海雲台：以海灘和東海岸行程為主時最適合。\n・廣安里：可看大橋夜景、享用晚餐的海邊住宿。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #釜山住宿 #住宿推薦 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/where-to-stay-busan/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/where-to-stay-busan/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261223",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1223",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1224-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-24T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1224-cash-card",
+        "stylized": true,
+        "prompts": [
+          "A small wallet with a payment card and a few folded banknotes on a café table, no readable text or numbers.",
+          "A bright department-store counter with a card payment terminal, no readable screen text.",
+          "A steaming street-food stall at a traditional market in winter, vendor seen from behind.",
+          "A clean bank ATM lobby with two machines and soft light, no readable signs or numbers.",
+          "A traveller's coat pocket with a slim card holder and a small coin purse, winter scarf nearby."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Cash Or Card In Busan?",
+          "body": "Cards work widely, but a little cash still helps."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Where Cards Work",
+          "body": "Department stores, chain cafés, hotels and larger restaurants."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "When Cash Helps",
+          "body": "Market stalls and street-food stands."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Withdraw Korean Won",
+          "body": "Use an ATM that accepts overseas travel cards."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Carry A Little",
+          "body": "You won't need much cash—keep a small amount on you.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Cash Or Card In Busan? — Cards work widely, but a little cash still helps.\n• Where Cards Work — Department stores, chain cafés, hotels and larger restaurants.\n• When Cash Helps — Market stalls and street-food stands.\n• Withdraw Korean Won — Use an ATM that accepts overseas travel cards.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #TravelMoney #KoreaTips #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-cash-card-payment-guide/",
+      "bio_link_url": "https://go2busan.com/guides/busan-cash-card-payment-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261224",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1224",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1224-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-24T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1224-cash-card",
+        "stylized": true,
+        "prompts": [
+          "A small wallet with a payment card and a few folded banknotes on a café table, no readable text or numbers.",
+          "A bright department-store counter with a card payment terminal, no readable screen text.",
+          "A steaming street-food stall at a traditional market in winter, vendor seen from behind.",
+          "A clean bank ATM lobby with two machines and soft light, no readable signs or numbers.",
+          "A traveller's coat pocket with a slim card holder and a small coin purse, winter scarf nearby."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山は現金？カード？",
+          "body": "カードが広く使えるが、少しの現金もあると安心。"
+        },
+        {
+          "cat": "カード",
+          "title": "カードが便利な場所",
+          "body": "百貨店、チェーンカフェ、ホテル、大きめの飲食店。"
+        },
+        {
+          "cat": "現金",
+          "title": "現金が役立つ場所",
+          "body": "市場の屋台や露店。"
+        },
+        {
+          "cat": "ATM",
+          "title": "ウォンを引き出す",
+          "body": "海外カード対応のATMを利用しよう。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "現金は少しだけ",
+          "body": "多くは不要。少額を持っておけば十分。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山は現金？カード？：カードが広く使えるが、少しの現金もあると安心。\n・カードが便利な場所：百貨店、チェーンカフェ、ホテル、大きめの飲食店。\n・現金が役立つ場所：市場の屋台や露店。\n・ウォンを引き出す：海外カード対応のATMを利用しよう。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #両替 #キャッシュレス #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-cash-card-payment-guide/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-cash-card-payment-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261224",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1224",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1224-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-24T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1224-cash-card",
+        "stylized": true,
+        "prompts": [
+          "A small wallet with a payment card and a few folded banknotes on a café table, no readable text or numbers.",
+          "A bright department-store counter with a card payment terminal, no readable screen text.",
+          "A steaming street-food stall at a traditional market in winter, vendor seen from behind.",
+          "A clean bank ATM lobby with two machines and soft light, no readable signs or numbers.",
+          "A traveller's coat pocket with a slim card holder and a small coin purse, winter scarf nearby."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山要帶現金嗎？",
+          "body": "刷卡很普遍，但帶一點現金更安心。"
+        },
+        {
+          "cat": "刷卡",
+          "title": "刷卡方便的地方",
+          "body": "百貨公司、連鎖咖啡店、飯店和較大的餐廳。"
+        },
+        {
+          "cat": "現金",
+          "title": "現金派上用場",
+          "body": "市場攤位和路邊小吃。"
+        },
+        {
+          "cat": "ATM",
+          "title": "提領韓元",
+          "body": "使用可接受海外卡的ATM。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "帶一點就好",
+          "body": "不需要太多，身上留少量現金即可。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・釜山要帶現金嗎？：刷卡很普遍，但帶一點現金更安心。\n・刷卡方便的地方：百貨公司、連鎖咖啡店、飯店和較大的餐廳。\n・現金派上用場：市場攤位和路邊小吃。\n・提領韓元：使用可接受海外卡的ATM。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #換錢 #刷卡 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-cash-card-payment-guide/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-cash-card-payment-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261224",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1224",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1225-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-25T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1225-drone-santa",
+        "stylized": true,
+        "prompts": [
+          "Hundreds of glowing drones forming an abstract star shape over a dark bay at night, no text or logos.",
+          "Glowing drones forming a simple gift-box shape in the night sky above calm water, playful and festive.",
+          "A wide sandy beach at night with small groups of people seen from behind watching the sky, warm winter coats.",
+          "A quiet subway entrance on a city street at night with soft street lamps, no signs or text.",
+          "Bright fireworks-coloured drone lights forming a burst pattern above a coastal city at midnight."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Gwangalli Drone Show",
+          "body": "Winter shows run Saturdays at 7 and 9 p.m."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Santa And Friends",
+          "body": "Sat, Dec 26 theme: 'Santa and Friends: Mission Clear!'"
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Find Your Spot",
+          "body": "The beach is the classic view—arrive early and dress warm."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Plan Your Return",
+          "body": "Weather can cancel shows. Check the notice and your way home."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Dec 31 Countdown",
+          "body": "A one-off 2027 countdown show starts at 11:50 p.m.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Gwangalli Drone Show — Winter shows run Saturdays at 7 and 9 p.m.\n• Santa And Friends — Sat, Dec 26 theme: 'Santa and Friends: Mission Clear!'\n• Find Your Spot — The beach is the classic view—arrive early and dress warm.\n• Plan Your Return — Weather can cancel shows. Check the notice and your way home.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #DroneShow #ChristmasInKorea #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/",
+      "bio_link_url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261225",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1225",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1225-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-25T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1225-drone-santa",
+        "stylized": true,
+        "prompts": [
+          "Hundreds of glowing drones forming an abstract star shape over a dark bay at night, no text or logos.",
+          "Glowing drones forming a simple gift-box shape in the night sky above calm water, playful and festive.",
+          "A wide sandy beach at night with small groups of people seen from behind watching the sky, warm winter coats.",
+          "A quiet subway entrance on a city street at night with soft street lamps, no signs or text.",
+          "Bright fireworks-coloured drone lights forming a burst pattern above a coastal city at midnight."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "広安里ドローンショー",
+          "body": "冬は毎週土曜19:00と21:00に上演。"
+        },
+        {
+          "cat": "12/26",
+          "title": "サンタと仲間たち",
+          "body": "12/26（土）のテーマ「サンタと仲間たち」。"
+        },
+        {
+          "cat": "観覧",
+          "title": "観覧場所を決める",
+          "body": "定番はビーチ。早めに着いて防寒を。"
+        },
+        {
+          "cat": "帰り道",
+          "title": "帰り道を準備",
+          "body": "天候で中止も。告知と帰りの交通を確認。"
+        },
+        {
+          "cat": "大みそか",
+          "title": "12/31カウントダウン",
+          "body": "2027カウントダウン特別公演は23:50開始。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・広安里ドローンショー：冬は毎週土曜19:00と21:00に上演。\n・サンタと仲間たち：12/26（土）のテーマ「サンタと仲間たち」。\n・観覧場所を決める：定番はビーチ。早めに着いて防寒を。\n・帰り道を準備：天候で中止も。告知と帰りの交通を確認。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #ドローンショー #広安里 #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/",
+      "bio_link_url": "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261225",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1225",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1225-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-25T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1225-drone-santa",
+        "stylized": true,
+        "prompts": [
+          "Hundreds of glowing drones forming an abstract star shape over a dark bay at night, no text or logos.",
+          "Glowing drones forming a simple gift-box shape in the night sky above calm water, playful and festive.",
+          "A wide sandy beach at night with small groups of people seen from behind watching the sky, warm winter coats.",
+          "A quiet subway entrance on a city street at night with soft street lamps, no signs or text.",
+          "Bright fireworks-coloured drone lights forming a burst pattern above a coastal city at midnight."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "廣安里無人機表演",
+          "body": "冬季每週六19:00和21:00演出。"
+        },
+        {
+          "cat": "12/26",
+          "title": "聖誕老人與朋友們",
+          "body": "12/26（六）主題「聖誕老人與朋友們」。"
+        },
+        {
+          "cat": "觀賞",
+          "title": "選好觀賞位置",
+          "body": "海灘是經典視角，早點到並注意保暖。"
+        },
+        {
+          "cat": "回程",
+          "title": "規劃回程",
+          "body": "天候可能取消，先確認公告與回程交通。"
+        },
+        {
+          "cat": "跨年",
+          "title": "12/31跨年場",
+          "body": "2027跨年特別場23:50開始。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・廣安里無人機表演：冬季每週六19:00和21:00演出。\n・聖誕老人與朋友們：12/26（六）主題「聖誕老人與朋友們」。\n・選好觀賞位置：海灘是經典視角，早點到並注意保暖。\n・規劃回程：天候可能取消，先確認公告與回程交通。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #無人機表演 #廣安里 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261225",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1225",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1226-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-26T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1226-taxi",
+        "stylized": true,
+        "prompts": [
+          "A clean city taxi waiting at a kerb on a winter evening, no readable text, logos or plate numbers.",
+          "A close view of a taxi dashboard with a simple glowing meter shape, no readable numbers.",
+          "A city street at night with a single taxi driving under warm street lamps, quiet and calm.",
+          "A hand holding a small blank paper receipt in the back seat of a car, soft light, no text.",
+          "A smartphone on a café table beside a cup of tea, screen showing only a simple phone icon, no text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Busan Taxis Made Easy",
+          "body": "Use metered taxis and keep the receipt."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Check The Meter",
+          "body": "Make sure the meter is running when you set off."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Late-Night Surcharge",
+          "body": "A surcharge applies at set late-night hours."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Keep The Details",
+          "body": "Note the taxi details and keep your receipt."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Call 1330",
+          "body": "Report an unfair fare to Korea's 1330 tourist line.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Busan Taxis Made Easy — Use metered taxis and keep the receipt.\n• Check The Meter — Make sure the meter is running when you set off.\n• Late-Night Surcharge — A surcharge applies at set late-night hours.\n• Keep The Details — Note the taxi details and keep your receipt.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #BusanTaxi #KoreaTips #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-taxi-overcharge-guide/",
+      "bio_link_url": "https://go2busan.com/guides/busan-taxi-overcharge-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261226",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1226",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1226-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-26T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1226-taxi",
+        "stylized": true,
+        "prompts": [
+          "A clean city taxi waiting at a kerb on a winter evening, no readable text, logos or plate numbers.",
+          "A close view of a taxi dashboard with a simple glowing meter shape, no readable numbers.",
+          "A city street at night with a single taxi driving under warm street lamps, quiet and calm.",
+          "A hand holding a small blank paper receipt in the back seat of a car, soft light, no text.",
+          "A smartphone on a café table beside a cup of tea, screen showing only a simple phone icon, no text."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山のタクシー基本",
+          "body": "メーター制タクシーを使い、領収書を受け取ろう。"
+        },
+        {
+          "cat": "メーター",
+          "title": "メーターを確認",
+          "body": "出発時にメーターが動いているか確認。"
+        },
+        {
+          "cat": "深夜",
+          "title": "深夜割増",
+          "body": "決まった深夜時間帯は割増料金。"
+        },
+        {
+          "cat": "記録",
+          "title": "情報を残す",
+          "body": "車両情報を控え、領収書を保管。"
+        },
+        {
+          "cat": "相談",
+          "title": "1330に相談",
+          "body": "不当な料金は観光案内1330へ。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山のタクシー基本：メーター制タクシーを使い、領収書を受け取ろう。\n・メーターを確認：出発時にメーターが動いているか確認。\n・深夜割増：決まった深夜時間帯は割増料金。\n・情報を残す：車両情報を控え、領収書を保管。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #タクシー #旅のヒント #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-taxi-overcharge-guide/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-taxi-overcharge-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261226",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1226",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1226-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-26T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1226-taxi",
+        "stylized": true,
+        "prompts": [
+          "A clean city taxi waiting at a kerb on a winter evening, no readable text, logos or plate numbers.",
+          "A close view of a taxi dashboard with a simple glowing meter shape, no readable numbers.",
+          "A city street at night with a single taxi driving under warm street lamps, quiet and calm.",
+          "A hand holding a small blank paper receipt in the back seat of a car, soft light, no text.",
+          "A smartphone on a café table beside a cup of tea, screen showing only a simple phone icon, no text."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山搭計程車",
+          "body": "搭跳表計程車，並索取收據。"
+        },
+        {
+          "cat": "跳表",
+          "title": "確認跳表",
+          "body": "出發時確認計程表有在跳。"
+        },
+        {
+          "cat": "深夜",
+          "title": "深夜加成",
+          "body": "特定深夜時段會加收費用。"
+        },
+        {
+          "cat": "留存",
+          "title": "留下紀錄",
+          "body": "記下車輛資訊並保留收據。"
+        },
+        {
+          "cat": "求助",
+          "title": "撥打1330",
+          "body": "遇到不合理車資可向1330觀光諮詢反映。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・釜山搭計程車：搭跳表計程車，並索取收據。\n・確認跳表：出發時確認計程表有在跳。\n・深夜加成：特定深夜時段會加收費用。\n・留下紀錄：記下車輛資訊並保留收據。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #計程車 #旅遊小技巧 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-taxi-overcharge-guide/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-taxi-overcharge-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261226",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1226",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1227-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-27T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1227-temples",
+        "stylized": true,
+        "prompts": [
+          "A traditional Korean temple roofline with curved eaves on rocks beside a calm winter sea, stylised, no signs.",
+          "A traditional mountain temple gate surrounded by bare winter trees and pine forest, quiet morning.",
+          "Rows of colourful paper lanterns strung above a hillside temple courtyard, winter daylight, no text.",
+          "A small stone pagoda in a quiet temple garden with pine trees and soft winter light.",
+          "A pair of shoes neatly placed outside a wooden temple hall door, calm and respectful atmosphere."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Five Busan Temples",
+          "body": "Choose by view, walk and the time you have."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Temple On The Rocks",
+          "body": "Haedong Yonggungsa sits on rocks by the sea."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Mountain Temple",
+          "body": "Beomeosa is Busan's great mountain temple."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Lantern Temple",
+          "body": "Samgwangsa's lanterns sit on the hill above Seomyeon."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Visit Respectfully",
+          "body": "Keep voices low and respect places of worship.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Five Busan Temples — Choose by view, walk and the time you have.\n• Temple On The Rocks — Haedong Yonggungsa sits on rocks by the sea.\n• Mountain Temple — Beomeosa is Busan's great mountain temple.\n• Lantern Temple — Samgwangsa's lanterns sit on the hill above Seomyeon.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #KoreanTemple #Temple #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-temples-top-five/",
+      "bio_link_url": "https://go2busan.com/guides/busan-temples-top-five/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261227",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1227",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1227-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-27T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1227-temples",
+        "stylized": true,
+        "prompts": [
+          "A traditional Korean temple roofline with curved eaves on rocks beside a calm winter sea, stylised, no signs.",
+          "A traditional mountain temple gate surrounded by bare winter trees and pine forest, quiet morning.",
+          "Rows of colourful paper lanterns strung above a hillside temple courtyard, winter daylight, no text.",
+          "A small stone pagoda in a quiet temple garden with pine trees and soft winter light.",
+          "A pair of shoes neatly placed outside a wooden temple hall door, calm and respectful atmosphere."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山の寺院5選",
+          "body": "景色・歩く距離・所要時間で選ぼう。"
+        },
+        {
+          "cat": "海辺",
+          "title": "海辺の岩の寺",
+          "body": "海東龍宮寺は海辺の岩場に建つ寺。"
+        },
+        {
+          "cat": "山寺",
+          "title": "山の名刹",
+          "body": "梵魚寺は釜山を代表する山寺。"
+        },
+        {
+          "cat": "提灯",
+          "title": "提灯の寺",
+          "body": "三光寺は西面の上の丘に提灯が並ぶ寺。"
+        },
+        {
+          "cat": "マナー",
+          "title": "静かに参拝",
+          "body": "声を抑え、礼拝の場を尊重しよう。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山の寺院5選：景色・歩く距離・所要時間で選ぼう。\n・海辺の岩の寺：海東龍宮寺は海辺の岩場に建つ寺。\n・山の名刹：梵魚寺は釜山を代表する山寺。\n・提灯の寺：三光寺は西面の上の丘に提灯が並ぶ寺。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #韓国のお寺 #寺院巡り #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-temples-top-five/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-temples-top-five/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261227",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1227",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1227-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-27T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1227-temples",
+        "stylized": true,
+        "prompts": [
+          "A traditional Korean temple roofline with curved eaves on rocks beside a calm winter sea, stylised, no signs.",
+          "A traditional mountain temple gate surrounded by bare winter trees and pine forest, quiet morning.",
+          "Rows of colourful paper lanterns strung above a hillside temple courtyard, winter daylight, no text.",
+          "A small stone pagoda in a quiet temple garden with pine trees and soft winter light.",
+          "A pair of shoes neatly placed outside a wooden temple hall door, calm and respectful atmosphere."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山五大寺廟",
+          "body": "依景色、步行量和時間來選。"
+        },
+        {
+          "cat": "海邊",
+          "title": "海邊岩石上的寺",
+          "body": "海東龍宮寺建在海邊岩石上。"
+        },
+        {
+          "cat": "山寺",
+          "title": "山中古剎",
+          "body": "梵魚寺是釜山代表性的山寺。"
+        },
+        {
+          "cat": "燈籠",
+          "title": "燈籠寺",
+          "body": "三光寺位於西面上方山坡，燈籠成排。"
+        },
+        {
+          "cat": "禮儀",
+          "title": "安靜參訪",
+          "body": "放低音量，尊重禮拜空間。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・釜山五大寺廟：依景色、步行量和時間來選。\n・海邊岩石上的寺：海東龍宮寺建在海邊岩石上。\n・山中古剎：梵魚寺是釜山代表性的山寺。\n・燈籠寺：三光寺位於西面上方山坡，燈籠成排。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #韓國寺廟 #寺廟巡禮 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-temples-top-five/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-temples-top-five/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261227",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1227",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1228-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-28T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1228-catchtable",
+        "stylized": true,
+        "prompts": [
+          "A smartphone on a restaurant table showing only abstract calendar blocks, no readable text, warm light.",
+          "A cosy small restaurant interior with empty wooden tables set for dinner, no signs.",
+          "A short queue of people in winter coats outside a small restaurant door, seen from behind, no readable signs.",
+          "A neatly set dining table with small side dishes and a reserved table card with no writing.",
+          "A traveller looking at a phone on a lively food street at night, seen from behind, no text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Book Busan Tables",
+          "body": "Catchtable Global lets visitors reserve or join waitlists."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Use The Global Version",
+          "body": "Pick the international version made for overseas visitors."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Booking Or Waitlist",
+          "body": "Each restaurant sets its own option."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Know The Deposit",
+          "body": "Some bookings need a deposit—read the terms first."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Have A Backup",
+          "body": "Not every restaurant takes part, so keep a plan B.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Book Busan Tables — Catchtable Global lets visitors reserve or join waitlists.\n• Use The Global Version — Pick the international version made for overseas visitors.\n• Booking Or Waitlist — Each restaurant sets its own option.\n• Know The Deposit — Some bookings need a deposit—read the terms first.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanFood #KoreaTravel #BusanRestaurants #Catchtable #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/catchtable-global-busan-guide/",
+      "bio_link_url": "https://go2busan.com/guides/catchtable-global-busan-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261228",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1228",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1228-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-28T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1228-catchtable",
+        "stylized": true,
+        "prompts": [
+          "A smartphone on a restaurant table showing only abstract calendar blocks, no readable text, warm light.",
+          "A cosy small restaurant interior with empty wooden tables set for dinner, no signs.",
+          "A short queue of people in winter coats outside a small restaurant door, seen from behind, no readable signs.",
+          "A neatly set dining table with small side dishes and a reserved table card with no writing.",
+          "A traveller looking at a phone on a lively food street at night, seen from behind, no text."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山の店を予約",
+          "body": "キャッチテーブル・グローバルで予約や順番待ち。"
+        },
+        {
+          "cat": "アプリ",
+          "title": "グローバル版を使う",
+          "body": "海外旅行者向けのグローバル版を選ぼう。"
+        },
+        {
+          "cat": "予約",
+          "title": "予約か順番待ちか",
+          "body": "選べる方法は店ごとに異なる。"
+        },
+        {
+          "cat": "デポジット",
+          "title": "デポジットを確認",
+          "body": "一部の予約は保証金が必要。規約を確認。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "代案も用意",
+          "body": "未参加の店もあるので、第二候補を。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山の店を予約：キャッチテーブル・グローバルで予約や順番待ち。\n・グローバル版を使う：海外旅行者向けのグローバル版を選ぼう。\n・予約か順番待ちか：選べる方法は店ごとに異なる。\n・デポジットを確認：一部の予約は保証金が必要。規約を確認。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山グルメ #韓国旅行 #レストラン予約 #キャッチテーブル #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/catchtable-global-busan-guide/",
+      "bio_link_url": "https://go2busan.com/ja/guides/catchtable-global-busan-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261228",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1228",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1228-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-28T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1228-catchtable",
+        "stylized": true,
+        "prompts": [
+          "A smartphone on a restaurant table showing only abstract calendar blocks, no readable text, warm light.",
+          "A cosy small restaurant interior with empty wooden tables set for dinner, no signs.",
+          "A short queue of people in winter coats outside a small restaurant door, seen from behind, no readable signs.",
+          "A neatly set dining table with small side dishes and a reserved table card with no writing.",
+          "A traveller looking at a phone on a lively food street at night, seen from behind, no text."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "預訂釜山餐廳",
+          "body": "用Catchtable Global訂位或遠端候位。"
+        },
+        {
+          "cat": "App",
+          "title": "使用國際版",
+          "body": "選擇給海外旅客的國際版。"
+        },
+        {
+          "cat": "訂位",
+          "title": "訂位或候位",
+          "body": "每家餐廳提供的方式不同。"
+        },
+        {
+          "cat": "訂金",
+          "title": "確認訂金",
+          "body": "部分訂位需付訂金，先看規定。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "準備備案",
+          "body": "並非所有餐廳都有加入，留個備案。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・預訂釜山餐廳：用Catchtable Global訂位或遠端候位。\n・使用國際版：選擇給海外旅客的國際版。\n・訂位或候位：每家餐廳提供的方式不同。\n・確認訂金：部分訂位需付訂金，先看規定。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山美食 #韓國旅行 #餐廳訂位 #Catchtable #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/catchtable-global-busan-guide/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/catchtable-global-busan-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261228",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1228",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1229-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-29T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1229-station-late",
+        "stylized": true,
+        "prompts": [
+          "A modern rail station concourse at night with a few travellers and suitcases, no readable signs or logos.",
+          "A quiet subway platform at night with a train arriving, cool light, no signs or numbers.",
+          "A city bus at a lit bus shelter on a winter night, no readable route numbers or text.",
+          "A taxi rank outside a station at night with a traveller and suitcase, seen from behind.",
+          "A wall clock shape and a phone on a train seat table, night window reflections, no numbers or text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Late At Busan Station?",
+          "body": "Plan your hotel transfer before your KTX arrives."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Subway Via Seomyeon",
+          "body": "Transfer at Seomyeon for Haeundae and the east."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Bus 1003",
+          "body": "A city bus option toward the east coast."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Taxi From The Station",
+          "body": "The simplest choice with luggage late at night."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Check The Last Train",
+          "body": "Confirm last-train times for your exact route.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Late At Busan Station? — Plan your hotel transfer before your KTX arrives.\n• Subway Via Seomyeon — Transfer at Seomyeon for Haeundae and the east.\n• Bus 1003 — A city bus option toward the east coast.\n• Taxi From The Station — The simplest choice with luggage late at night.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #KTX #BusanStation #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-station-late-arrival/",
+      "bio_link_url": "https://go2busan.com/guides/busan-station-late-arrival/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261229",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1229",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1229-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-29T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1229-station-late",
+        "stylized": true,
+        "prompts": [
+          "A modern rail station concourse at night with a few travellers and suitcases, no readable signs or logos.",
+          "A quiet subway platform at night with a train arriving, cool light, no signs or numbers.",
+          "A city bus at a lit bus shelter on a winter night, no readable route numbers or text.",
+          "A taxi rank outside a station at night with a traveller and suitcase, seen from behind.",
+          "A wall clock shape and a phone on a train seat table, night window reflections, no numbers or text."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "釜山駅に夜着く",
+          "body": "KTX到着前にホテルまでの移動を決めておこう。"
+        },
+        {
+          "cat": "地下鉄",
+          "title": "地下鉄は西面乗換",
+          "body": "海雲台など東側へは西面で乗り換え。"
+        },
+        {
+          "cat": "バス",
+          "title": "1003番バス",
+          "body": "東海岸方面へ向かう市内バスの選択肢。"
+        },
+        {
+          "cat": "タクシー",
+          "title": "駅からタクシー",
+          "body": "深夜に荷物が多いなら一番シンプル。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "終電を確認",
+          "body": "自分の路線の終電時刻を確認しよう。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・釜山駅に夜着く：KTX到着前にホテルまでの移動を決めておこう。\n・地下鉄は西面乗換：海雲台など東側へは西面で乗り換え。\n・1003番バス：東海岸方面へ向かう市内バスの選択肢。\n・駅からタクシー：深夜に荷物が多いなら一番シンプル。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #KTX #釜山駅 #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-station-late-arrival/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-station-late-arrival/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261229",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1229",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1229-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-29T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1229-station-late",
+        "stylized": true,
+        "prompts": [
+          "A modern rail station concourse at night with a few travellers and suitcases, no readable signs or logos.",
+          "A quiet subway platform at night with a train arriving, cool light, no signs or numbers.",
+          "A city bus at a lit bus shelter on a winter night, no readable route numbers or text.",
+          "A taxi rank outside a station at night with a traveller and suitcase, seen from behind.",
+          "A wall clock shape and a phone on a train seat table, night window reflections, no numbers or text."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "深夜抵達釜山站",
+          "body": "KTX抵達前先規劃到飯店的交通。"
+        },
+        {
+          "cat": "地鐵",
+          "title": "地鐵在西面轉乘",
+          "body": "前往海雲台等東邊請在西面轉乘。"
+        },
+        {
+          "cat": "公車",
+          "title": "1003號公車",
+          "body": "前往東海岸方向的市區公車選項。"
+        },
+        {
+          "cat": "計程車",
+          "title": "站前搭計程車",
+          "body": "深夜帶行李時最簡單。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "確認末班車",
+          "body": "確認你路線的末班車時間。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・深夜抵達釜山站：KTX抵達前先規劃到飯店的交通。\n・地鐵在西面轉乘：前往海雲台等東邊請在西面轉乘。\n・1003號公車：前往東海岸方向的市區公車選項。\n・站前搭計程車：深夜帶行李時最簡單。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #KTX #釜山站 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-station-late-arrival/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-station-late-arrival/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261229",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1229",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1230-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-30T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1230-nampo",
+        "stylized": true,
+        "prompts": [
+          "A lively old-downtown shopping street in winter with low buildings and street-food carts, no readable signs.",
+          "A subway train arriving at a clean underground platform, cool light, no signs or numbers.",
+          "A traditional fish market hall in the morning with fresh seafood on ice, vendor seen from behind, no text.",
+          "A night market alley with glowing food stalls and steam rising, winter evening, no readable signs.",
+          "A hillside neighbourhood of small colourful houses above a harbour on a clear winter afternoon."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Nampo-dong Half Day",
+          "body": "Markets, street snacks and Busan's old downtown."
+        },
+        {
+          "cat": "DISCOVER",
+          "title": "Metro Line 1",
+          "body": "Nampo and Jagalchi stations, a short ride from Busan Station."
+        },
+        {
+          "cat": "PLANNING",
+          "title": "Jagalchi In The Morning",
+          "body": "Visit the fish market early when it's at its liveliest."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Kkangtong After Dark",
+          "body": "Head to the night market for evening snacks."
+        },
+        {
+          "cat": "LOCAL CONTEXT",
+          "title": "Pair It Nearby",
+          "body": "Combine with Yeongdo, Songdo or Gamcheon, not Haeundae.",
+          "cta": "Save · Full guide in profile"
+        }
+      ],
+      "caption": "• Nampo-dong Half Day — Markets, street snacks and Busan's old downtown.\n• Metro Line 1 — Nampo and Jagalchi stations, a short ride from Busan Station.\n• Jagalchi In The Morning — Visit the fish market early when it's at its liveliest.\n• Kkangtong After Dark — Head to the night market for evening snacks.\n\nFull guide: link in bio (go2busan.com).\n\nIllustration: AI-generated.\n\n#Busan #BusanTravel #KoreaTravel #Nampo #BusanFood #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/nampo-neighborhood-guide/",
+      "bio_link_url": "https://go2busan.com/guides/nampo-neighborhood-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_us&utm_content=20261230",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1230",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1230-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-30T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1230-nampo",
+        "stylized": true,
+        "prompts": [
+          "A lively old-downtown shopping street in winter with low buildings and street-food carts, no readable signs.",
+          "A subway train arriving at a clean underground platform, cool light, no signs or numbers.",
+          "A traditional fish market hall in the morning with fresh seafood on ice, vendor seen from behind, no text.",
+          "A night market alley with glowing food stalls and steam rising, winter evening, no readable signs.",
+          "A hillside neighbourhood of small colourful houses above a harbour on a clear winter afternoon."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "南浦洞で半日",
+          "body": "市場、屋台グルメ、釜山の旧市街。"
+        },
+        {
+          "cat": "アクセス",
+          "title": "地下鉄1号線",
+          "body": "南浦駅・チャガルチ駅は釜山駅からすぐ。"
+        },
+        {
+          "cat": "朝",
+          "title": "朝のチャガルチ",
+          "body": "魚市場は朝早めが一番にぎやか。"
+        },
+        {
+          "cat": "夜",
+          "title": "夜はカントン市場",
+          "body": "夜市で軽食を楽しもう。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "近場と組み合わせ",
+          "body": "海雲台より影島・松島・甘川と組むのが◎。",
+          "cta": "保存 · 詳細ガイドはプロフィールへ"
+        }
+      ],
+      "caption": "・南浦洞で半日：市場、屋台グルメ、釜山の旧市街。\n・地下鉄1号線：南浦駅・チャガルチ駅は釜山駅からすぐ。\n・朝のチャガルチ：魚市場は朝早めが一番にぎやか。\n・夜はカントン市場：夜市で軽食を楽しもう。\n\n詳しいガイドはプロフィールのリンクから（go2busan.com）。\n\nイラスト：AI生成\n\n#釜山 #釜山旅行 #韓国旅行 #南浦洞 #釜山グルメ #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/nampo-neighborhood-guide/",
+      "bio_link_url": "https://go2busan.com/ja/guides/nampo-neighborhood-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_jp&utm_content=20261230",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1230",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
+    },
+    {
+      "id": "ig-dec20-1230-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "approved",
+      "publish_at_utc": "2026-12-30T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-dec20-1230-nampo",
+        "stylized": true,
+        "prompts": [
+          "A lively old-downtown shopping street in winter with low buildings and street-food carts, no readable signs.",
+          "A subway train arriving at a clean underground platform, cool light, no signs or numbers.",
+          "A traditional fish market hall in the morning with fresh seafood on ice, vendor seen from behind, no text.",
+          "A night market alley with glowing food stalls and steam rising, winter evening, no readable signs.",
+          "A hillside neighbourhood of small colourful houses above a harbour on a clear winter afternoon."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "南浦洞半日遊",
+          "body": "市場、街頭小吃與釜山舊城區。"
+        },
+        {
+          "cat": "交通",
+          "title": "地鐵1號線",
+          "body": "南浦站、札嘎其站離釜山站很近。"
+        },
+        {
+          "cat": "早上",
+          "title": "早上的札嘎其",
+          "body": "魚市場早上最熱鬧。"
+        },
+        {
+          "cat": "夜晚",
+          "title": "晚上逛富平罐頭夜市",
+          "body": "傍晚去夜市吃小吃。"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "搭配附近景點",
+          "body": "比起海雲台，更適合搭配影島、松島或甘川。",
+          "cta": "收藏 · 完整指南見個人檔案"
+        }
+      ],
+      "caption": "・南浦洞半日遊：市場、街頭小吃與釜山舊城區。\n・地鐵1號線：南浦站、札嘎其站離釜山站很近。\n・早上的札嘎其：魚市場早上最熱鬧。\n・晚上逛富平罐頭夜市：傍晚去夜市吃小吃。\n\n完整指南請見個人檔案連結（go2busan.com）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓國旅行 #南浦洞 #釜山美食 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/nampo-neighborhood-guide/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/nampo-neighborhood-guide/?utm_source=instagram&utm_medium=social&utm_campaign=dec22_30_tw&utm_content=20261230",
+      "theme": "bright",
+      "verification": {
+        "status": "verified",
+        "register": "ig-dec20-1230",
+        "checked_on": "2026-12-07",
+        "note": "Card facts written by Claude on 2026-12-07 from the linked Go2Busan guide (which cites the official sources); dated event facts listed in source-register. Recheck event status the day before publishing.",
+        "issues": [],
+        "flags": [],
+        "verified_by": "Claude (Go2Busan session, guide-page cross-check)",
+        "verified_at": "2026-12-07T05:30:00.000Z"
+      },
+      "approval": {
+        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
+        "approved_at": "2026-12-07T05:30:00.000Z"
+      }
     }
   ]
 }

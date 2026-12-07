@@ -841,6 +841,191 @@
       "recheck": "2026-12-30 and 2026-12-31 before publication",
       "checked_on": "2026-12-07",
       "note": "Three localized Instagram carousel drafts. Keep status draft / needs_check until weather and transport notices are rechecked. AI illustrations are symbolic; they must not be represented as actual event photographs."
+    },
+    "ig-dec20-1222": {
+      "facts": [
+        "Haeundae Light Festival: Nov 28, 2026-Jan 10, 2027, 18:00-23:00, free (Busan City event calendar, checked Dec 2)",
+        "Gwangbok-ro Winter Light Tree Festival: Dec 4, 2026-Jan 31, 2027, daily lighting 17:30-22:30 (Visit Busan listing)",
+        "3rd Millak Luce Festa: Nov 14, 2026-Jan 10, 2027, daily 18:00-23:30, free"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-winter-lights-christmas-2026/",
+        "https://go2busan.com/ja/guides/busan-winter-lights-christmas-2026/",
+        "https://go2busan.com/zh-tw/guides/busan-winter-lights-christmas-2026/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1223": {
+      "facts": [
+        "Seomyeon: practical central base for varied plans, dining and connections",
+        "Haeundae: better fit when beach time and the east coast are central",
+        "Gwangalli: beachfront urban stay, bridge views and evening dining",
+        "Before booking: check walking distance to the station and route to main stops"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/where-to-stay-busan/",
+        "https://go2busan.com/ja/guides/where-to-stay-busan/",
+        "https://go2busan.com/zh-tw/guides/where-to-stay-busan/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1224": {
+      "facts": [
+        "Cards are usually convenient at department stores, supermarkets, chain cafes, hotels and larger restaurants",
+        "Carrying some cash helps at market and street-food stalls",
+        "Korean won can be withdrawn with an overseas travel card at ATMs that accept foreign cards",
+        "Carry a little, not a lot"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-cash-card-payment-guide/",
+        "https://go2busan.com/ja/guides/busan-cash-card-payment-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-cash-card-payment-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1225": {
+      "facts": [
+        "Winter regular shows are Saturdays at 7 p.m. and 9 p.m.",
+        "Dec 26, 2026 (Sat) theme: 'Santa and Friends: Mission Clear!' 19:00 and 21:00 (Suyeong-gu December programme, reported 2026-11-28)",
+        "Dec 31 (Thu): one-off '2027 Countdown' special starting 23:50",
+        "Weather and other conditions may affect the event; check the notice before travelling"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/",
+        "https://go2busan.com/ja/guides/gwangalli-drone-show-viewing-tips/",
+        "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1226": {
+      "facts": [
+        "Use a metered taxi, check the vehicle type and keep the receipt",
+        "Check that the meter is running; know when a late-night surcharge applies",
+        "Record the taxi details; report unfair fares to Korea's 1330 Tourist Complaint Center"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-taxi-overcharge-guide/",
+        "https://go2busan.com/ja/guides/busan-taxi-overcharge-guide/",
+        "https://go2busan.com/zh-tw/guides/busan-taxi-overcharge-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1227": {
+      "facts": [
+        "Haedong Yonggungsa: the temple on the sea rocks",
+        "Beomeosa: Busan's great mountain temple",
+        "Samgwangsa: the lantern temple above Seomyeon",
+        "Guide compares five temples by what each is best for, routes and time needed; includes temple etiquette"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-temples-top-five/",
+        "https://go2busan.com/ja/guides/busan-temples-top-five/",
+        "https://go2busan.com/zh-tw/guides/busan-temples-top-five/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1228": {
+      "facts": [
+        "International visitors can use Catchtable Global to book Busan restaurants and join remote waitlists",
+        "Each restaurant offers its own option (reservation or waitlist)",
+        "A deposit may apply to some bookings",
+        "Not every restaurant participates"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/catchtable-global-busan-guide/",
+        "https://go2busan.com/ja/guides/catchtable-global-busan-guide/",
+        "https://go2busan.com/zh-tw/guides/catchtable-global-busan-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1229": {
+      "facts": [
+        "Late arrival options at Busan Station: subway via Seomyeon, bus 1003 and other city buses, taxi from the station",
+        "Choose by actual arrival time; check last-train times for your exact route before the KTX arrives"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-station-late-arrival/",
+        "https://go2busan.com/ja/guides/busan-station-late-arrival/",
+        "https://go2busan.com/zh-tw/guides/busan-station-late-arrival/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-dec20-1230": {
+      "facts": [
+        "Nampo-dong: markets, street snacks, shopping streets and Busan's old downtown",
+        "Nampo and Jagalchi stations are on Metro Line 1, a short ride from Busan Station",
+        "Jagalchi in the morning, Kkangtong after dark",
+        "Pair Nampo with Yeongdo, Songdo or Gamcheon rather than Haeundae"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/nampo-neighborhood-guide/",
+        "https://go2busan.com/ja/guides/nampo-neighborhood-guide/",
+        "https://go2busan.com/zh-tw/guides/nampo-neighborhood-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "prices",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-07",
+      "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
     }
   }
 }
