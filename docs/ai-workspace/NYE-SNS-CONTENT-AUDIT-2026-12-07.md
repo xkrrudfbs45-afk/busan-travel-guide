@@ -156,3 +156,14 @@
 - Clarify that KTO lists 24-hour English, Japanese and Chinese support, while some additional language services have limited hours; no blanket claim that all supported languages are 24/7.
 - Add practical location-sharing fallback: map pin, accommodation's Korean address, or nearby landmark.
 - Avoided the unsupported utility-pole / streetlight asset-number tip because a current authoritative primary source was not verified.
+
+
+## 12. Instagram 이미지 저장소 실물 재점검 — 2026-12-07 후속
+
+- `instagram-state` 브랜치 최신 커밋 `de140024cf2293048b35587cc53866092fdb8327`의 Git tree를 직접 조회했다.
+- 12월 7~21일 대상 45개 게시물의 카드별 AI 배경 이미지 5장씩, 총 225개 파일은 모두 `instagram-state/art/`에 존재한다(45/45 세트 완비). 이미지 파일을 schedule의 `art.set` 및 카드별 프롬프트 순서와 대조했다.
+- 같은 기간 45개 게시물 중 12개(12월 7·8·10·12일, 각 3개 시장)는 카드 JPEG 5장과 `qa.json`이 존재한다. 12개 모두 QA 파일의 `ok=true`, `problems=[]`, `card_count=5`로 기록돼 있다.
+- 나머지 33개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일은 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
+- 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 외부 SNS 게시 여부는 이 로그 기준 0건이며, 이번 점검에서 예약·발행 상태를 변경하지 않았다.
+- 자동 QA는 렌더러의 글자 넘침·안전영역·타이틀/본문 줄 수·브랜드·마지막 CTA 검사를 뜻한다. 사람의 이미지 적합성·색감·카드 간 통일성·실제 휴대전화 화면 시각 검수는 별도이며 아직 완료로 간주하지 않는다.
+- 렌더러 워크플로는 `INSTAGRAM_LIVE=true` 조건 아래 카드 생성 및 발행 단계까지 연결돼 있다. 이번 PR 브랜치에서 실발행을 유발할 수 있는 워크플로를 실행하지 않았다.
