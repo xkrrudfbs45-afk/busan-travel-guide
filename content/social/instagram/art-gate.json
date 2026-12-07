@@ -55,9 +55,6 @@
     "ig-dec20-1206-spaland",
     "ig-dec20-1207-northport",
     "ig-dec20-1207-northport-jp",
-    "ig-dec20-1208-xmas-village",
-    "ig-dec20-1209-milmyeon",
-    "ig-dec20-1210-danubi",
     "ig-dec20-1211-esim",
     "ig-dec20-1212-hamilton",
     "ig-dec20-1213-dialect",
@@ -65,16 +62,16 @@
     "ig-dec20-1214-eomuk",
     "ig-dec20-1215-winter",
     "ig-dec20-1216-gamcheon",
-    "ig-dec20-1217-airport-seomyeon",
     "ig-dec20-1218-solo-dining",
-    "ig-dec20-1219-night-views",
-    "ig-dec20-1219-night-views-jp",
     "ig-dec20-1220-dongnae",
     "ig-dec20-1221-newyear",
     "ig-dec20-1207-northport-v2",
     "ig-dec20-1208-xmas-village-v2",
     "ig-dec20-1210-taejongdae-v2",
     "ig-ny2027-gwangalli",
-    "ig-dec20-1207-busan-station-jp"
+    "ig-dec20-1207-busan-station-jp",
+    "milmyeon-v2",
+    "night-views-v2",
+    "ig-dec20-1217-airport-seomyeon-v2"
   ]
 }
