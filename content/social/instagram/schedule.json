@@ -5801,14 +5801,14 @@
       "publish_at_utc": "2026-12-10T17:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "Illustration: AI-generated · Go2Busan"
       },
@@ -5868,14 +5868,14 @@
       "publish_at_utc": "2026-12-10T03:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "イラスト：AI生成 · Go2Busan"
       },
@@ -5935,14 +5935,14 @@
       "publish_at_utc": "2026-12-10T04:00:00.000Z",
       "art": {
         "type": "ai",
-        "set": "ig-dec20-1210-danubi",
+        "set": "ig-dec20-1210-taejongdae-v2",
         "stylized": true,
         "prompts": [
-          "A simplified coastal park landscape with cliffs and open sea.",
-          "A small shuttle stop with a waiting bench beside a coastal park entrance, cliffs and sea in the distance.",
-          "A simplified cliffside viewpoint above a calm ocean.",
-          "A quiet coastal park footpath with low railing and native vegetation above the sea cliffs; no railway tracks, train or rail vehicle.",
-          "A broad ocean viewpoint from a pedestrian trail with cliffs and wind-shaped plants; no train, tracks or rail vehicles."
+          "Busan Taejongdae coastal park scenery: rugged sea cliffs, deep blue open ocean, wind-shaped pine trees and a quiet natural headland, flat editorial illustration; no apartment towers, no city skyline, no bridge, no train, no railway, no text.",
+          "An empty visitor shuttle waiting area at a natural coastal park entrance, a simple bench and blank unlettered shelter, forested slopes and sea visible beyond, flat editorial illustration; no vehicle, no readable sign, no city buildings, no bridge.",
+          "A dramatic but peaceful cliffside ocean viewpoint with a low safety railing, pine trees and waves below, clearly a natural park rather than an urban waterfront, flat editorial illustration; no city skyline, no bridge, no train, no text.",
+          "A quiet pedestrian access path through a coastal nature park, gentle slope, simple handrail, evergreen vegetation and sea glimpses, flat editorial illustration; no rail tracks, no tram, no shuttle vehicle, no high-rise buildings, no text.",
+          "A scenic walking trail along a wooded sea cliff with open horizon and native coastal plants, calm natural park atmosphere, flat editorial illustration; no urban towers, no bridge, no train, no railway, no text."
         ],
         "credit": "插畫：AI 生成 · Go2Busan"
       },
@@ -6233,7 +6233,7 @@
         {
           "cat": "TRAVEL TIP",
           "title": "TICKET PRICES",
-          "body": "VIP ₩220,000 · R ₩180,000"
+          "body": "VIP: KRW 220,000 · R: KRW 180,000"
         },
         {
           "cat": "LOCAL CONTEXT",
@@ -6367,7 +6367,7 @@
         {
           "cat": "旅行提醒",
           "title": "票價",
-          "body": "VIP ₩220,000 · R ₩180,000"
+          "body": "VIP：220,000韓元 · R：180,000韓元"
         },
         {
           "cat": "在地視角",
