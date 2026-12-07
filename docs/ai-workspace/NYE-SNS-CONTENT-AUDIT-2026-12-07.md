@@ -5,7 +5,7 @@
 - 기준 main SHA: `4e2a0ae6a251212162dce203b176599251be419d`
 - 작업 브랜치: `content/new-year-drone-time-and-return-guide-20261207`
 - 확인일: 2026-12-07 (KST)
-- 웹 콘텐츠: `busan-new-year-countdown-2027` EN / JA / zh-TW 3개 페이지
+- 웹 콘텐츠: `busan-new-year-countdown-2027` 및 `busan-winter-travel-guide` EN / JA / zh-TW 총 6개 페이지
 - Instagram: 2026-12-07~12-21 현지 날짜 기준 45개 게시물(3개 시장 × 15일)
 - Threads: 2026-12-07~12-21 현지 날짜 기준 90개 게시물(3개 시장 × 15일), 별도로 12월 31일 연말 게시물 점검
 - 게시물 예약, publish-log, LIVE 변수, 계정 인증정보, 외부 계정은 변경하지 않음. schedule 변경은 Draft PR 제안으로만 반영.
@@ -23,6 +23,9 @@
 ## 3. 웹 가이드 수정
 
 수정 페이지:
+- `guides/busan-winter-travel-guide/index.html`
+- `ja/guides/busan-winter-travel-guide/index.html`
+- `zh-tw/guides/busan-winter-travel-guide/index.html`
 - `guides/busan-new-year-countdown-2027/index.html`
 - `ja/guides/busan-new-year-countdown-2027/index.html`
 - `zh-tw/guides/busan-new-year-countdown-2027/index.html`
@@ -37,7 +40,8 @@
 7. 귀가 안내에 실제 출발 예정 시각 기준 막차, 버스 배차 간격, 환승, 마지막 도보 구간 확인법을 추가.
 8. 행사장 출구 바로 앞 택시 승차를 가정하지 말고, 안전하고 승하차가 허용된 위치를 이용하며 현장 경찰·운영요원 안내를 따르도록 안내.
 9. 한국어 숙소 주소, 지도 위치 저장과 휴대전화 배터리 준비를 강조.
-10. 새 URL은 만들지 않고 기존 연말 가이드 안에서 보강. 기존 대표 이미지와 사진 크레딧은 변경하지 않음.
+10. 겨울 여행 가이드의 ‘연말 특별 공연 미확인’ 문구도 3개 언어에서 정정하고, 새해 카운트다운 가이드와 연결.
+11. 새 URL은 만들지 않고 기존 연말·겨울 가이드 안에서 보강. 기존 대표 이미지와 사진 크레딧은 변경하지 않음.
 
 ## 4. Instagram 전수 점검
 
@@ -53,7 +57,7 @@
   - 주말 11:00–15:00 및 16:00–22:00 (15:00–16:00 신규 입장 불가)
   - 12월 24~25일 11:00–22:00
   - 12월 8일 휴관, 다음 운영일 12월 10일
-- 12월 31일 연말용 Instagram 캐러셀 3개(US/JP/TW)를 추가했으나 모두 draft / needs_check. 현지 시간 정오 예약 시각만 제안했고 승인하지 않음.
+- 12월 31일 연말용 Instagram 캐러셀 3개(US/JP/TW)를 추가했으나 모두 draft / needs_check. 세 언어의 공통 배경 아트 세트로 등록하고, 출처 레지스터에 부산시 공지 및 재확인 시점을 추가. Instagram 회귀 테스트의 게시물 수 기준도 129→132로 갱신. 현지 시간 정오 예약 시각만 제안했고 승인하지 않음.
 - 연말 캐러셀은 각 5장, 5개 장면 프롬프트. 광안리 해변·광안대교·드론·레이저·겨울 바람·귀가 지도 장면을 각 시장 언어에 맞게 구성. 불꽃놀이를 그리거나 확정 프로그램으로 표현하지 않음.
 
 ### 이미지 검수 한계
@@ -73,6 +77,7 @@
   - 12월 12일 광복로 행사 관련 3개(TW/JP/US)
 - 12월 12일 미국 계정 `d38-us-2`의 광복로 행사를 17:00–20:00으로 잘못 적은 부분을 수정. 12월 12일 Street Festa & Balcony Music Show는 15:00–22:00, 12월 19일 Balcony Music Show는 별도 행사로 17:00–20:00로 구분. 해당 원고는 draft / needs_check 유지.
 - 크리스마스 빌리지 12월 8일 원고 3개(JP/US/TW)의 주말 입장시간을 위와 같이 분리해 수정.
+- 수정된 Threads 문안 9개는 원본 `marketing/threads-december-2026-calendar.md`에도 반영. 예약 JSON과 원본 캘린더의 미기록 문안 차이 0건.
 
 ### 12월 31일 원고
 - 일본어 `d58-jp-1`, 영어 `d58-us-1`, 번체 `d57-tw-1`을 23:50 단독 공연 안내로 갱신.
