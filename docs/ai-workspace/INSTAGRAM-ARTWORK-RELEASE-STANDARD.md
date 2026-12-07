@@ -25,6 +25,7 @@ Review the source background and the final 1080×1350 card together. Reject the 
 - **No visual defects:** reject malformed buildings, duplicated/merged objects, broken hands/faces, stray lines, watermarks, artefacts, odd borders, unexpected crops or visual elements crossing text.
 - **Text-safe composition:** important subject stays in the upper visual field; lower text-safe area remains uncluttered; no high-contrast edges or objects behind copy.
 - **Carousel consistency:** all cards share one coherent illustration style, palette, season, light direction and level of detail; each card still has a distinct composition matching its own message.
+- **No duplicate cards:** each card must use a distinct image composition and distinct image file; exact byte-identical background files reused within one carousel are automatically blocked, even if both filenames have approval records.
 - **Final-card integrity:** CTA, brand, AI credit and page count are unobstructed. Verify all cards at phone-size preview, not only desktop.
 - **Localization:** the same topic background can be shared across EN/JA/zh-TW only if it remains culturally neutral and suitable for all three copy versions.
 
