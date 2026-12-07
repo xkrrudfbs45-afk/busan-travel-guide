@@ -334,7 +334,7 @@ test("AI art approval gate blocks publishing before any Instagram API or network
 
 test("workflow: art-only preview generates and renders candidates but cannot publish or save publish logs", () => {
   const workflow = readFileSync(".github/workflows/instagram-publisher.yml", "utf8");
-  assert.ok(workflow.includes("generate_art_only:\\n"));
+  assert.ok(workflow.includes("generate_art_only:"));
   assert.ok(workflow.includes("type: boolean"));
   assert.ok(workflow.includes("Generate and render reviewed-art candidates without publishing"));
   assert.ok(workflow.includes("inputs.generate_art_only == true"));
