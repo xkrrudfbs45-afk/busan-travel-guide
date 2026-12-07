@@ -196,3 +196,12 @@
 ### 최종 렌더 상태 정정
 - 12월 10일 Taejongdae 프롬프트 세트 변경 및 12월 12일 Hamilton EN/JA/zh-TW 가격 문구 수정으로 기존 12개 렌더는 모두 현재 스펙 해시와 불일치한다. 따라서 최신 사양에 맞는 카드 JPEG·QA는 현재 0/45개다.
 - 전체 45개 카드 세트는 새 스펙 기준으로 렌더링해야 한다. 배경이 새로 필요한 것은 3개 공용 아트 세트(15장), 나머지 36개 게시물은 기존 배경을 쓰되 카드 재렌더링과 검수가 필요하다.
+
+
+## 15. Production deployment and safe artwork-generation follow-up — 2026-12-07
+
+- PR #857 was merged into `main` at commit `4ddb43e3f7f07a0e20feb94cfaa913324c36ee8e`.
+- Render static-site deployment `dep-dcb19n7lk1mc73buis90` for that exact commit is `live` (completed 2026-12-07 02:07:36 UTC). This verifies the guide and editorial updates are deployed; it does not mean Instagram images were regenerated or published.
+- The per-image human approval gate and empty `instagram-state/art-review.json` are present. The empty approvals object intentionally blocks every unreviewed AI image.
+- A separate follow-up PR #863 proposes a manual `generate_art_only` workflow input. It will generate backgrounds and render previews while explicitly skipping the publish step and publish-log writes. It remains a draft pending checks/review; no workflow was dispatched and no image API spend was initiated.
+- The Instagram art regeneration and 45-carousel QA queue remains open. The three replacement background sets (15 images) and all 45 latest-spec card renders still require generation and visual inspection. No image is approved by inference or by passing layout QA alone.
