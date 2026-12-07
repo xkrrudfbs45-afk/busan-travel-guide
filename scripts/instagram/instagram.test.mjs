@@ -122,6 +122,13 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
   assert.equal(bySet["ig-fresh15-14-jp-locality-v2"][0].id, "ig-fresh15-1125-jp");
 });
 
+test("AI art posts have one background per card, and held posts stay unpublishable", () => {
+  for (const p of realSchedule.posts) {
+    if (p.art?.prompts && p.cards) assert.equal(p.art.prompts.length, p.cards.length, `${p.id}: art prompts vs cards`);
+    if (p.approval?.held) assert.notEqual(p.status, "approved", `${p.id}: held post must not be approved`);
+  }
+});
+
 test("art gate limits generation to listed sets", () => {
   const all = artTodo(realSchedule, "/nonexistent", null).filter((t) => /^d\d\d-/.test(t.file)).length;
   const one = artTodo(realSchedule, "/nonexistent", ["d01-fireworks-v2"]).filter((t) => /^d\d\d-/.test(t.file));
