@@ -49,7 +49,7 @@ jobs:
         run: node --test scripts/instagram/instagram.test.mjs
 
       - name: Check Instagram tokens (read-only, manual runs only)
-        if: github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'workflow_dispatch' && inputs.generate_art_only != true
         continue-on-error: true
         env:
           INSTAGRAM_US_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_US_ACCESS_TOKEN }}
