@@ -161,10 +161,10 @@
 ## 12. Instagram 이미지 저장소 실물 재점검 — 2026-12-07 후속
 
 - `instagram-state` 브랜치 최신 커밋 `de140024cf2293048b35587cc53866092fdb8327`의 Git tree를 직접 조회했다.
-- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했으나, 시각 검수 후 12월 7일 북항 2개 아트 세트(영어·번체 공용 / 일본어 별도)와 12월 8일 크리스마스 빌리지 1개 공용 세트를 새 버전으로 교체했다. 현재는 2개 새 아트 세트(각 5장)가 아직 생성 대기이므로 39/45 게시물의 배경만 현행 프롬프트와 일치하는 파일로 확인된다.
-- 같은 기간 45개 게시물 중 12개(12월 7·8·10·12일, 각 3개 시장)는 카드 JPEG 5장과 `qa.json`이 존재한다. 12개 모두 QA 파일의 `ok=true`, `problems=[]`, `card_count=5`로 기록돼 있다.
-- 12월 7·8일 6개 게시물은 교체된 3개 아트 세트(15장) 생성과 카드 재렌더링이 필요하다. 나머지 27개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일이 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
-- 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 외부 SNS 게시 여부는 이 로그 기준 0건이며, 이번 점검에서 예약·발행 상태를 변경하지 않았다.
+- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했다. 시각 검수 후 12월 7일 북항과 12월 8일 크리스마스 빌리지 아트 세트 2개를 새 버전으로 교체했다. 두 세트는 각 5장으로, 총 10개 새 배경 이미지가 생성 대기다. 현재 39/45 게시물의 배경이 현행 프롬프트와 일치하는 파일로 확인된다.
+- 기존 렌더 기록은 12개 게시물에 존재했으나, 12월 7·8일 6개 게시물은 아트 세트 ID 변경으로 기존 `spec_hash`가 낡았다. 이 6개는 기존 JPEG와 QA를 최신 결과로 인정하지 않는다. 현재 프롬프트 기준 유효한 기존 렌더·자동 QA는 12월 10일·12일의 6개 게시물뿐이다.
+- 12월 7·8일 6개 게시물은 새 배경 10장 생성과 카드 재렌더링이 필요하다. 나머지 27개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일이 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
+- 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 이번 점검에서 예약·발행 상태를 변경하지 않았다.
 - 자동 QA는 렌더러의 글자 넘침·안전영역·타이틀/본문 줄 수·브랜드·마지막 CTA 검사를 뜻한다. 사람의 이미지 적합성·색감·카드 간 통일성·실제 휴대전화 화면 시각 검수는 별도이며 아직 완료로 간주하지 않는다.
 - 렌더러 워크플로는 `INSTAGRAM_LIVE=true` 조건 아래 카드 생성 및 발행 단계까지 연결돼 있다. 이번 PR 브랜치에서 실발행을 유발할 수 있는 워크플로를 실행하지 않았다.
 
@@ -172,9 +172,10 @@
 ## 13. Rendered-card visual spot check and art-prompt remediation — 2026-12-07
 
 - Opened the actual five-card JPEG sets for the Dec 7 US North Port post and Dec 8 US Christmas Village post from `instagram-state`; this is a visual spot check, not a full 60-card human review.
-- Dec 7 set: the rendered background for the shark-status card did not visibly match the schedule's shark-silhouette prompt; several frames read as generic coastal skyline imagery. The set was renamed to `ig-dec20-1207-northport-v2` so the stale images cannot be silently reused. New prompts now distinguish harbor, symbolic shark silhouette, temporary barrier, commercial port and empty waterfront scenes.
-- Dec 8 set: one generated frame showed cherry-blossom-like spring foliage in a winter event carousel; another had a high-contrast horizontal image artifact crossing the ticket-price text area. The set was renamed to `ig-dec20-1208-xmas-village-v2` and prompts now explicitly require winter foliage, evergreen decorations, no blossoms, a clear ticket illustration and no lines crossing the lower text area.
-- Updated all three language variants for both dates and added both replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing the stale `instagram-state/art` files.
+- Dec 7 set: the rendered background for the shark-status card did not visibly match the schedule's shark-silhouette prompt; several frames read as generic coastal skyline imagery. The set was renamed to `ig-dec20-1207-northport-v2` so the stale images cannot be silently reused. New prompts distinguish harbor, symbolic shark silhouette, temporary barrier, commercial port and empty waterfront scenes.
+- Dec 8 set: one generated frame showed cherry-blossom-like spring foliage in a winter event carousel; another had a high-contrast horizontal image artifact crossing the ticket-price text area. The set was renamed to `ig-dec20-1208-xmas-village-v2`; prompts require winter foliage, evergreen decorations, no blossoms, a clear ticket illustration and no lines crossing the lower text area.
+- Both replacement sets are shared across EN/JA/zh-TW, matching the regression test's same-topic art-sharing rule.
+- Updated all six language variants across the two dates and added both replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing stale `instagram-state/art` files.
 - Replacement JPEGs have not yet been generated or visually approved. They must be produced by the controlled Instagram art workflow after the revised schedule is merged; this work did not enable LIVE, run a publisher, or post anything.
 
 
