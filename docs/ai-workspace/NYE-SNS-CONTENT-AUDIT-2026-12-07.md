@@ -148,3 +148,11 @@
 - 영문·일본어·번체중문 Instagram 캐러셀 및 Threads 문안을 작성.
 - 모두 draft only. 기존 승인 게시물, 예약 시각, publish-log, state 브랜치, LIVE 설정, 외부 계정은 변경하지 않았다.
 - 게시 전에는 실제 캘린더의 빈 슬롯 확인, 최신 사실 재검증, Instagram 4:5 JPEG 렌더링과 모바일 시각 QA가 필요하다.
+
+
+## 11. First-trip emergency guidance clarification — 2026-12-07
+- Updated EN `guides/busan-first-time-guide`, JA `ja/guides/first-trip`, zh-TW `zh-tw/guides/first-trip`.
+- Explicitly distinguish 112 (police) and 119 (fire / ambulance) from 1330 (tourism information and interpretation, not an emergency number).
+- Clarify that KTO lists 24-hour English, Japanese and Chinese support, while some additional language services have limited hours; no blanket claim that all supported languages are 24/7.
+- Add practical location-sharing fallback: map pin, accommodation's Korean address, or nearby landmark.
+- Avoided the unsupported utility-pole / streetlight asset-number tip because a current authoritative primary source was not verified.
