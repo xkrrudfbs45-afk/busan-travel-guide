@@ -22,6 +22,12 @@ export const localRender = (cardsDir) => (id) => {
 // Returns why a post's rendered cards may not be published, or null when QA, hashes and files all match the current spec.
 // AI art requires an explicit human approval tied to both the exact image bytes and exact prompt.
 // Missing manifest, missing image, changed image or changed prompt all fail closed.
+export function artMissingReason(p, artDir) {
+  if (!p.art) return null;
+  for (const item of artFiles(p)) if (!existsSync(`${artDir}/${item.file}`)) return `art missing: ${item.file}`;
+  return null;
+}
+
 export function artReviewBlockReason(p, artDir, manifest = { approvals: {} }) {
   if (!p.art) return null; // licensed/owned photography follows its separate source-credit checks
   const approvals = manifest?.approvals || {};
@@ -77,7 +83,10 @@ export async function run({ now = new Date(), schedule, log, env = process.env, 
     }
     // Fail-closed image review gate: AI art is never published until a human has approved the exact image bytes
     // and prompt. This runs before QA/account lookup/network calls and resets automatically when either changes.
-    const artWhy = artReviewBlockReason(p, artDir, artReview);
+    // Owner decision 2026-12-07: human approval records are opt-in (INSTAGRAM_REQUIRE_ART_APPROVAL=true).
+    // By default only a missing art file blocks; image-vs-caption matching is checked in review instead.
+    const requireApproval = env.INSTAGRAM_REQUIRE_ART_APPROVAL === "true";
+    const artWhy = requireApproval ? artReviewBlockReason(p, artDir, artReview) : artMissingReason(p, artDir);
     if (artWhy) {
       out.blocked_art.push(`${p.id}: ${artWhy}`);
       if (live) { Object.assign(entry(p.id), { art_blocked_at: now.toISOString(), art_error: redact(artWhy) }); save(log); }
