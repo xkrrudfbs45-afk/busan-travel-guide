@@ -159,3 +159,56 @@ Link reply: /zh-tw/guides/busan-night-views-local-tips/
 - For rainy-day venues, the Busan Museum of Art Monday closure is confirmed by its official site. F1963's daily listing and facility-specific hours are from Visit Busan. Museum One's current show and ticket details must be checked on its own site; do not claim it closes every Monday.
 - For night-view copy, do not state taxi availability, exact journey times or a guaranteed pickup point.
 - Instagram art must be rendered to 4:5 and visually checked at 320/360/390 px before approval. No draft is visually approved by this file.
+
+
+---
+
+## Topic D — Emergency and translation contacts
+
+Guide destinations:
+- EN: https://go2busan.com/guides/busan-first-time-guide/
+- JA: https://go2busan.com/ja/guides/first-trip/
+- zh-TW: https://go2busan.com/zh-tw/guides/first-trip/
+
+Editorial rule: 1330 is a tourism information / interpretation hotline, not a replacement for emergency numbers. Call 112 for police and 119 for fire or ambulance. KTO's official page lists English, Japanese and Chinese support 24/7; some additional language services have limited hours. Do not claim a single total language count or use the unverified utility-pole ID tip.
+
+### Instagram carousel — EN
+1. **NEED HELP IN BUSAN?** Save these numbers before you go.
+2. **POLICE: 112** Use for urgent police assistance.
+3. **FIRE OR AMBULANCE: 119** Give your location and the type of help needed.
+4. **TRAVEL HOTLINE: 1330** Tourism information and interpretation; it can connect travellers to emergency services.
+5. **MAKE YOUR LOCATION CLEAR** Share a map pin, Korean address, nearby building or cross street.
+
+Caption: Save these Korea contacts before your Busan trip: 112 for police, 119 for fire or ambulance, and 1330 for tourism information and interpretation. 1330 is not an emergency number, but the Korea Tourism Organization says it can connect travellers to related services. English, Japanese and Chinese support are listed as 24/7; some additional language services have limited hours. Full first-trip guide: link in bio (go2busan.com). Illustration, not a photo.
+
+### Instagram carousel — JA
+1. **釜山で困ったときに** 出発前に連絡先を保存。
+2. **警察：112** 緊急の警察対応が必要なとき。
+3. **消防・救急：119** 場所と必要な支援を伝える。
+4. **観光通訳：1330** 観光案内・通訳。必要に応じて関係機関につないでもらえます。
+5. **場所を伝える準備** 地図のピン、韓国語住所、近くの建物や交差点を共有。
+
+Caption: 釜山旅行の前に、韓国の連絡先を保存しましょう。警察は112、消防・救急は119、1330は観光案内・通訳の窓口です。1330自体は緊急通報番号ではありませんが、韓国観光公社は関係機関への接続を案内しています。英語・日本語・中国語は24時間対応と案内されています。詳しいガイドはプロフィールのリンクから（go2busan.com）。イラスト：AI生成。
+
+### Instagram carousel — zh-TW
+1. **在釜山需要協助？** 出發前先把電話存起來。
+2. **警察：112** 需要緊急警察協助時使用。
+3. **消防／救護車：119** 說明所在位置與需要的協助。
+4. **旅遊諮詢：1330** 提供旅遊資訊與口譯，也可協助轉接相關單位。
+5. **清楚提供位置** 分享地圖定位、韓文地址、附近建築或路口。
+
+Caption: 到釜山旅行前，先存好韓國聯絡電話：警察 112、消防與救護車 119、旅遊諮詢與口譯 1330。1330 不是緊急電話，但韓國觀光公社說明可協助轉接相關服務。官方列出的英語、日語、中文服務為 24 小時；其他部分語言有服務時段限制。完整初訪指南請見個人檔案連結（go2busan.com）。插畫：AI 生成。
+
+### Threads — EN
+Save these before visiting Busan: 112 = police, 119 = fire or ambulance, 1330 = tourism information and interpretation. 1330 is not an emergency number, but it can connect travellers to related services. If you need help, share a map pin, Korean address or nearby landmark.  
+Link reply: /guides/busan-first-time-guide/
+
+### Threads — JA
+釜山旅行の前に連絡先を保存：112は警察、119は消防・救急、1330は観光案内・通訳です。1330は緊急通報番号ではありませんが、関係機関への接続を案内しています。困ったときは地図のピン、韓国語住所、近くの建物名を伝えましょう。  
+Link reply: /ja/guides/first-trip/
+
+### Threads — zh-TW
+到釜山前先存好：112 警察、119 消防／救護車、1330 旅遊資訊與口譯。1330 不是緊急電話，但可協助轉接相關服務。需要協助時，盡量提供地圖定位、韓文地址或附近地標。  
+Link reply: /zh-tw/guides/first-trip/
+
+Official source: https://english.visitkorea.or.kr/enu/TRV/TV_ENG_3_1.jsp
