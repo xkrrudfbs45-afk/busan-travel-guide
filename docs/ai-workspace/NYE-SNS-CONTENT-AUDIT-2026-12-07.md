@@ -182,3 +182,12 @@
 ### 후속 프롬프트 세트 추가
 - 일본어 북항 게시물은 영어·번체중문과 동일한 `ig-dec20-1207-northport-v2` 세트를 공유하도록 맞췄다. 기존 회귀 테스트가 3개 언어 버전의 공통 배경 공유를 요구해 이를 유지했다.
 - 새로 생성해야 할 아트 세트는 총 2개(북항 EN/JA/zh-TW 공용, 크리스마스 빌리지 EN/JA/zh-TW 공용), 배경 이미지 10장이다.
+
+
+## 14. Additional rendered-card spot check — 2026-12-07
+
+- Reviewed all five rendered US cards for the Dec 10 Danubi/Taejongdae set and the Dec 12 Hamilton set.
+- **Danubi/Taejongdae rejected:** the images repeatedly depict a generic urban Busan skyline, Gwangan Bridge and a rail vehicle, while the copy concerns the natural cliffs and walking access at Taejongdae and a suspended park shuttle. The background is materially off-topic and could mislead visitors about the location. All three language variants now point to a new shared set `ig-dec20-1210-taejongdae-v2`; prompts explicitly require natural sea cliffs, park paths and an empty shuttle stop, and prohibit city towers, bridges and train/rail imagery. Existing cards are stale and must be regenerated.
+- **Hamilton price card rejected pending rerender:** the rendered won symbol/price line appears struck through, making the ticket price look crossed out. Updated EN/JA/zh-TW card copy to spell out KRW/won/韓元 rather than use the won glyph. The entire three-language carousel must be rerendered and checked again before approval.
+- The other Hamilton cards are contextually relevant (theatre exterior, auditorium, lobby and stage); however, the full set remains unapproved until the price-card fix is rendered and visually checked.
+- This expands the regeneration queue to three shared art sets: North Port, Christmas Village and Taejongdae. Hamilton requires text-only rerendering across three languages (15 cards) but no new art set at this point.
