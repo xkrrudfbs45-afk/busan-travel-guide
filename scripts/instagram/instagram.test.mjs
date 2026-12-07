@@ -109,8 +109,9 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
     // Keep the original set's remaining locales together and require each split set to be registered.
     const expectedCount = set === "ig-fresh15-14-bright" ? 2
       : set === "ig-fresh15-14-jp-locality-v2" ? 1
-      // December series: on days where the JP account covers a different guide, JP gets its own "-jp" art set.
-      : /^ig-dec20-\d{4}-.+-jp$/.test(set) ? 1
+      // Locale-specific art splits can leave two matching locales on the original topic set.
+      : /^ig-dec20-\\d{4}-.+-jp$/.test(set) ? 1
+      : set.startsWith("ig-dec20-") && Object.keys(bySet).some((k) => k.startsWith(set.split("-").slice(0, 3).join("-") + "-") && k.endsWith("-jp")) ? 2
       : bySet[`${set}-jp`] ? 2
       : 3;
     assert.equal(ps.length, expectedCount, set);
