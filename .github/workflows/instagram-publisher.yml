@@ -122,6 +122,7 @@ jobs:
         if: inputs.generate_art_only != true
         env:
           INSTAGRAM_LIVE: ${{ vars.INSTAGRAM_LIVE }}
+          INSTAGRAM_REQUIRE_ART_APPROVAL: "true"
           INSTAGRAM_US_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_US_ACCESS_TOKEN }}
           INSTAGRAM_JP_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_JP_ACCESS_TOKEN }}
           INSTAGRAM_TW_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_TW_ACCESS_TOKEN }}
