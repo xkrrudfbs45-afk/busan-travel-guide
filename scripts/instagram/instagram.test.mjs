@@ -343,3 +343,15 @@ test("workflow: art-only preview generates and renders candidates but cannot pub
   assert.match(workflow, /Save publish log\\n\\s+if: always\\(\\) && vars\\.INSTAGRAM_LIVE == 'true' && inputs\\.generate_art_only != true/);
   assert.match(workflow, /Check Instagram tokens[\\s\\S]*?inputs\\.generate_art_only != true/);
 });
+
+
+test("art styles never force generic Busan skyline, coastline or landmark imagery", async () => {
+  const { STYLE_PLACE, STYLE_PLACE_BRIGHT } = await import("./art.mjs");
+  for (const style of [STYLE_PLACE, STYLE_PLACE_BRIGHT]) {
+    assert.match(style, /Depict only the exact subject, setting, season and transport mode/);
+    assert.match(style, /Do not add a generic Busan skyline, coastline, harbour, bridge, train, station, venue or landmark/);
+    assert.match(style, /Do not substitute a nearby or famous location/);
+    assert.match(style, /no duplicated, merged or malformed objects/);
+    assert.match(style, /lower 40%/);
+  }
+});
