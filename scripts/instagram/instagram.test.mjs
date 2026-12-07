@@ -321,7 +321,7 @@ test("AI art approval gate blocks publishing before any Instagram API or network
   let calls = 0;
   const log = { posts: {} };
   const s = await run({ now: after, schedule: { posts: [p] }, log,
-    env: { INSTAGRAM_LIVE: "true", INSTAGRAM_US_ACCESS_TOKEN: "t" }, baseUrl: "https://x",
+    env: { INSTAGRAM_LIVE: "true", INSTAGRAM_US_ACCESS_TOKEN: "t", INSTAGRAM_REQUIRE_ART_APPROVAL: "true" }, baseUrl: "https://x",
     artDir: dir, artReview: { approvals: {} }, qaFor: qaOk, renderFor: renderOk,
     mkClient: () => { calls++; throw new Error("must not call Instagram API"); },
     fetchImpl: async () => { calls++; throw new Error("must not fetch images"); } });
