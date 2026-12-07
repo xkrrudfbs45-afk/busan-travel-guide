@@ -5261,7 +5261,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-07T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5320,7 +5320,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: card text is a Busan Station walk but art prompts describe a harbor/shark scene; publish window passed."
       }
     },
     {
@@ -5596,7 +5597,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-09T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5655,7 +5656,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
       }
     },
     {
@@ -5663,7 +5665,7 @@
       "account": "JP",
       "lang": "ja",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-09T03:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5722,7 +5724,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
       }
     },
     {
@@ -5730,7 +5733,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-09T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -5789,7 +5792,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: background 03 shows mussel noodles and 05 a seafood stew, not milmyeon. Replace art, re-review, then re-approve."
       }
     },
     {
@@ -7606,7 +7610,7 @@
       "account": "US",
       "lang": "en",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-19T17:00:00.000Z",
       "art": {
         "type": "ai",
@@ -7665,7 +7669,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: backgrounds 04-05 are daytime scenes on a night-views post. Replace art, re-review, then re-approve."
       }
     },
     {
@@ -7740,7 +7745,7 @@
       "account": "TW",
       "lang": "zh-TW",
       "design": "v2",
-      "status": "approved",
+      "status": "draft",
       "publish_at_utc": "2026-12-19T04:00:00.000Z",
       "art": {
         "type": "ai",
@@ -7799,7 +7804,8 @@
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.000Z"
+        "approved_at": "2026-11-30T06:56:09.000Z",
+        "held": "2026-12-07 owner-approved hold: backgrounds 04-05 are daytime scenes on a night-views post. Replace art, re-review, then re-approve."
       }
     },
     {
