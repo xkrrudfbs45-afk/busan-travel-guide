@@ -21,7 +21,7 @@ export const localRender = (cardsDir) => (id) => {
 
 // Returns why a post's rendered cards may not be published, or null when QA, hashes and files all match the current spec.
 // AI art requires an explicit human approval tied to both the exact image bytes and exact prompt.
- // Missing manifest, missing image, changed image or changed prompt all fail closed.
+// Missing manifest, missing image, changed image or changed prompt all fail closed.
 export function artReviewBlockReason(p, artDir, manifest = { approvals: {} }) {
   if (!p.art) return null; // licensed/owned photography follows its separate source-credit checks
   const approvals = manifest?.approvals || {};
@@ -34,7 +34,7 @@ export function artReviewBlockReason(p, artDir, manifest = { approvals: {} }) {
     if (!approval || approval.status !== "approved") return `human art review missing: ${item.file}`;
     if (approval.sha256 !== imageHash) return `art changed after review: ${item.file}`;
     if (approval.prompt_sha256 !== promptHash) return `art prompt changed after review: ${item.file}`;
-    if (!approval.reviewed_at || !approval.reviewer) return `art review metadata incomplete: ${item.file}`;
+    if (!approval.reviewed_at || !Number.isFinite(Date.parse(approval.reviewed_at)) || !String(approval.reviewer || "").trim()) return `art review metadata incomplete: ${item.file}`;
   }
   return null;
 }
