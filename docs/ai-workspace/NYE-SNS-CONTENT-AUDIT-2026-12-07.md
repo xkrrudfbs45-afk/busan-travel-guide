@@ -161,9 +161,9 @@
 ## 12. Instagram 이미지 저장소 실물 재점검 — 2026-12-07 후속
 
 - `instagram-state` 브랜치 최신 커밋 `de140024cf2293048b35587cc53866092fdb8327`의 Git tree를 직접 조회했다.
-- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했다. 시각 검수 후 12월 7일 북항과 12월 8일 크리스마스 빌리지 아트 세트 2개를 새 버전으로 교체했다. 두 세트는 각 5장으로, 총 10개 새 배경 이미지가 생성 대기다. 현재 39/45 게시물의 배경이 현행 프롬프트와 일치하는 파일로 확인된다.
-- 기존 렌더 기록은 12개 게시물에 존재했으나, 12월 7·8일 6개 게시물은 아트 세트 ID 변경으로 기존 `spec_hash`가 낡았다. 이 6개는 기존 JPEG와 QA를 최신 결과로 인정하지 않는다. 현재 프롬프트 기준 유효한 기존 렌더·자동 QA는 12월 10일·12일의 6개 게시물뿐이다.
-- 12월 7·8일 6개 게시물은 새 배경 10장 생성과 카드 재렌더링이 필요하다. 나머지 27개 게시물은 배경 이미지 5장은 존재하지만 카드 JPEG와 QA 파일이 아직 없다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
+- 최초 점검 시 45개 게시물의 배경 이미지 225개가 모두 존재했다. 시각 검수 후 12월 7일 북항과 12월 8일 크리스마스 빌리지 아트 세트 2개를 새 버전으로 교체했다. 현재 세 세트는 각 5장으로, 총 15개 새 배경 이미지가 생성 대기다. 현재 36/45 게시물의 배경이 현행 프롬프트와 일치하는 파일로 확인된다.
+- 기존 렌더 기록은 12개 게시물에 존재했으나, 12월 7·8일 6개 게시물은 아트 세트 ID 변경으로 기존 `spec_hash`가 낡았다. 이 6개는 기존 JPEG와 QA를 최신 결과로 인정하지 않는다. 12월 10일 Taejongdae 아트 세트와 12월 12일 Hamilton 가격 문구도 변경해, 기존 렌더 12개 모두 현재 명세와 불일치한다. 따라서 현재 프롬프트 기준 유효한 렌더·자동 QA는 0/45개다.
+- 12월 7·8일 북항·크리스마스 빌리지, 12월 10일 Taejongdae의 9개 게시물은 새 배경 이미지 15장 생성과 카드 재렌더링이 필요하다. 나머지 36개 게시물은 기존 배경은 있으나 카드 JPEG와 QA 파일이 아직 없다. 전체 45개 모두 현재 명세 기준 카드 렌더링·QA를 다시 완료해야 한다. 따라서 45개 전체의 렌더링·자동 레이아웃 QA가 완료됐다고 표현하지 않는다.
 - 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 이번 점검에서 예약·발행 상태를 변경하지 않았다.
 - 자동 QA는 렌더러의 글자 넘침·안전영역·타이틀/본문 줄 수·브랜드·마지막 CTA 검사를 뜻한다. 사람의 이미지 적합성·색감·카드 간 통일성·실제 휴대전화 화면 시각 검수는 별도이며 아직 완료로 간주하지 않는다.
 - 렌더러 워크플로는 `INSTAGRAM_LIVE=true` 조건 아래 카드 생성 및 발행 단계까지 연결돼 있다. 이번 PR 브랜치에서 실발행을 유발할 수 있는 워크플로를 실행하지 않았다.
@@ -191,3 +191,8 @@
 - **Hamilton price card rejected pending rerender:** the rendered won symbol/price line appears struck through, making the ticket price look crossed out. Updated EN/JA/zh-TW card copy to spell out KRW/won/韓元 rather than use the won glyph. The entire three-language carousel must be rerendered and checked again before approval.
 - The other Hamilton cards are contextually relevant (theatre exterior, auditorium, lobby and stage); however, the full set remains unapproved until the price-card fix is rendered and visually checked.
 - This expands the regeneration queue to three shared art sets: North Port, Christmas Village and Taejongdae. Hamilton requires text-only rerendering across three languages (15 cards) but no new art set at this point.
+
+
+### 최종 렌더 상태 정정
+- 12월 10일 Taejongdae 프롬프트 세트 변경 및 12월 12일 Hamilton EN/JA/zh-TW 가격 문구 수정으로 기존 12개 렌더는 모두 현재 스펙 해시와 불일치한다. 따라서 최신 사양에 맞는 카드 JPEG·QA는 현재 0/45개다.
+- 전체 45개 카드 세트는 새 스펙 기준으로 렌더링해야 한다. 배경이 새로 필요한 것은 3개 공용 아트 세트(15장), 나머지 36개 게시물은 기존 배경을 쓰되 카드 재렌더링과 검수가 필요하다.
