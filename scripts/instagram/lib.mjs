@@ -45,6 +45,9 @@ export function checkPost(p) {
   if (!/^\d{4}-\d\d-\d\dT/.test(p.publish_at_utc || "")) issues.push("publish_at_utc invalid");
   if (p.design === "v2") {
     if (!["en", "ja", "zh-TW"].includes(p.lang)) issues.push("v2 post needs lang en|ja|zh-TW");
+    if (["ja", "zh-TW"].includes(p.lang) && p.cards.some((c) => /₩/.test([c.cat, c.title, c.body, c.cta].filter(Boolean).join(" ")))) {
+      issues.push("Japanese and Traditional Chinese card text must spell out KRW (ウォン/韓元), not use the ₩ symbol");
+    }
     if (p.cards.length < 5 || p.cards.length > 6) issues.push("v2 carousel needs 5-6 cards");
     const tags = (p.caption.match(/#[^\s#]+/g) || []).length;
     if (tags < 3 || tags > 8) issues.push("v2 caption needs 3-8 hashtags");
