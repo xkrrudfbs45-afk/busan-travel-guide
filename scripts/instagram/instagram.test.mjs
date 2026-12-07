@@ -319,7 +319,8 @@ test("AI art approval gate blocks publishing before any Instagram API or network
   mkdirSync(dir, { recursive: true });
   for (const item of artFiles(p)) writeFileSync(`${dir}/${item.file}`, Buffer.from("image"));
   let calls = 0;
-  const s = await run({ now: after, schedule: { posts: [p] }, log: { posts: {} },
+  const log = { posts: {} };
+  const s = await run({ now: after, schedule: { posts: [p] }, log,
     env: { INSTAGRAM_LIVE: "true", INSTAGRAM_US_ACCESS_TOKEN: "t" }, baseUrl: "https://x",
     artDir: dir, artReview: { approvals: {} }, qaFor: qaOk, renderFor: renderOk,
     mkClient: () => { calls++; throw new Error("must not call Instagram API"); },
