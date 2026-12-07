@@ -167,3 +167,12 @@
 - 대상 45개 모두 `publish-log.json`에 발행 기록이 없다. 외부 SNS 게시 여부는 이 로그 기준 0건이며, 이번 점검에서 예약·발행 상태를 변경하지 않았다.
 - 자동 QA는 렌더러의 글자 넘침·안전영역·타이틀/본문 줄 수·브랜드·마지막 CTA 검사를 뜻한다. 사람의 이미지 적합성·색감·카드 간 통일성·실제 휴대전화 화면 시각 검수는 별도이며 아직 완료로 간주하지 않는다.
 - 렌더러 워크플로는 `INSTAGRAM_LIVE=true` 조건 아래 카드 생성 및 발행 단계까지 연결돼 있다. 이번 PR 브랜치에서 실발행을 유발할 수 있는 워크플로를 실행하지 않았다.
+
+
+## 13. Rendered-card visual spot check and art-prompt remediation — 2026-12-07
+
+- Opened the actual five-card JPEG sets for the Dec 7 US North Port post and Dec 8 US Christmas Village post from `instagram-state`; this is a visual spot check, not a full 60-card human review.
+- Dec 7 set: the rendered background for the shark-status card did not visibly match the schedule's shark-silhouette prompt; several frames read as generic coastal skyline imagery. The set was renamed to `ig-dec20-1207-northport-v2` so the stale images cannot be silently reused. New prompts now distinguish harbor, symbolic shark silhouette, temporary barrier, commercial port and empty waterfront scenes.
+- Dec 8 set: one generated frame showed cherry-blossom-like spring foliage in a winter event carousel; another had a high-contrast horizontal image artifact crossing the ticket-price text area. The set was renamed to `ig-dec20-1208-xmas-village-v2` and prompts now explicitly require winter foliage, evergreen decorations, no blossoms, a clear ticket illustration and no lines crossing the lower text area.
+- Updated all three language variants for both dates and added both replacement sets to `art-gate.json`. This forces fresh background generation rather than reusing the stale `instagram-state/art` files.
+- Replacement JPEGs have not yet been generated or visually approved. They must be produced by the controlled Instagram art workflow after the revised schedule is merged; this work did not enable LIVE, run a publisher, or post anything.
