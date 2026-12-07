@@ -312,6 +312,31 @@ test("AI art publish gate requires human approval for exact image bytes and prom
   assert.match(artReviewBlockReason(p, dir, { approvals: { [item.file]: { ...approval, reviewer: "" } } }), /metadata incomplete/);
 });
 
+test("AI art publish gate rejects one identical image reused across multiple carousel cards", async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync } = await import("node:fs");
+  const { createHash } = await import("node:crypto");
+  const { artFiles } = await import("./art.mjs");
+  const { artReviewBlockReason } = await import("./publish.mjs");
+  const dir = mkdtempSync("/tmp/ig-art-duplicate-");
+  const p = { ...post, id: "ig-art-duplicate-test",
+    art: { type: "ai", set: "duplicate-test", stylized: true,
+      prompts: ["A steaming bowl of fish cake soup", "A market vendor weighing fresh fish"],
+      credit: "Illustration: AI-generated · Go2Busan" }, photo: undefined };
+  const files = artFiles(p);
+  assert.equal(files.length, 2);
+  mkdirSync(dir, { recursive: true });
+  const identicalBytes = Buffer.from("same image bytes");
+  const sha256 = createHash("sha256").update(identicalBytes).digest("hex");
+  const approvals = {};
+  for (const item of files) {
+    writeFileSync(`${dir}/${item.file}`, identicalBytes);
+    approvals[item.file] = { status: "approved", sha256,
+      prompt_sha256: createHash("sha256").update(item.prompt).digest("hex"),
+      reviewer: "human-reviewer", reviewed_at: "2026-12-07T00:00:00Z" };
+  }
+  assert.match(artReviewBlockReason(p, dir, { approvals }), /duplicate art image reused/);
+});
+
 test("AI art approval gate blocks publishing before any Instagram API or network call", async () => {
   const { mkdtempSync, mkdirSync, writeFileSync } = await import("node:fs");
   const { artFiles } = await import("./art.mjs");
