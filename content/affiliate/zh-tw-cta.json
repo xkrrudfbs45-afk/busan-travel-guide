@@ -377,6 +377,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/3298-east-coast-cultural-day-tour-busan/",
       "button": "在 Klook 比較釜山一日遊 ↗"
+    },
+    {
+      "path": "zh-tw/guides/bukangi-busan-north-port-shark/index.html",
+      "before": "<h2 id=\"visit\">",
+      "id": "cta-bukangi-aquarium",
+      "kicker": "想看鯊魚・海雲台水族館",
+      "title": "北港看不到부캉이，想確實看到鯊魚嗎？",
+      "body": "海雲台海水浴場旁的 SEA LIFE 釜山水族館，有鯊魚等海洋生物展示，下雨天也能安排。Klook 有販售門票；購買前請確認使用日期、開放時間、入場方式與退款條款。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/1251-sea-life-aquarium-busan/",
+      "button": "在 Klook 查看 SEA LIFE 水族館門票 ↗"
     }
   ]
 }
