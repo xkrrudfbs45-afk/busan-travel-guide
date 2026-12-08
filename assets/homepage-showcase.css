@@ -747,3 +747,19 @@ body .busan-now-credit a{color:#fff;text-decoration:underline}
 
 /* Functional fix: the 16/10 aspect-ratio plus a fixed height made the event photo a fixed 328px wide, covering the card copy on mobile and leaving a gap on desktop. */
 .home-refresh .seasonal-event-photo{width:100%}
+
+/* Now in Busan (2026-12-08 redesign): light dated cards matching Editor's Picks */
+.home-refresh .now-busan{margin:0 auto;padding-top:64px;padding-bottom:8px}
+.home-refresh .now-busan .now-busan__head{display:flex;align-items:end;margin-bottom:22px}
+.home-refresh .now-busan__grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.home-refresh .now-busan__card{position:relative;display:flex;flex-direction:column;gap:3px;min-height:176px;padding:18px 20px 16px;border:1px solid var(--show-line,#e9e4dc);border-radius:16px;background:#fff;color:var(--show-ink,#17243a);text-decoration:none;line-height:1.5;box-shadow:0 6px 20px rgba(23,36,58,.05);transition:border-color .2s,box-shadow .2s,transform .2s}
+.home-refresh .now-busan__card:hover{border-color:#d9b9ad;box-shadow:0 14px 32px rgba(23,36,58,.1);transform:translateY(-2px)}
+.home-refresh .now-busan__card:focus-visible{outline:3px solid var(--show-coral,#c4492f);outline-offset:3px}
+.home-refresh .now-busan__date{align-self:flex-start;padding:4px 10px;border-radius:999px;background:#fbeee9;color:#a8412c;font-size:12px;font-weight:800;letter-spacing:.01em}
+.home-refresh .now-busan__place{margin-top:11px;color:var(--show-muted,#687487);font-size:12px;font-weight:600}
+.home-refresh .now-busan__title{color:var(--show-ink,#17243a);font-size:18px;font-weight:800;line-height:1.3;letter-spacing:-.02em}
+.home-refresh .now-busan__text{color:#4a5568;font-size:14px;line-height:1.6}
+.home-refresh .now-busan__more{margin-top:auto;padding-top:12px;color:var(--show-coral,#c4492f);font-size:13px;font-weight:700}
+@media(max-width:900px){.home-refresh .now-busan__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.home-refresh .now-busan{padding-top:44px}.home-refresh .now-busan__grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;margin-inline:-2px;scrollbar-width:thin}.home-refresh .now-busan__card{scroll-snap-align:start;min-height:190px}}
+@media(prefers-reduced-motion:reduce){.home-refresh .now-busan__card{transition:none}.home-refresh .now-busan__card:hover{transform:none}}
