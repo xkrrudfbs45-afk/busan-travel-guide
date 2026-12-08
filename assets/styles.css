@@ -1865,3 +1865,9 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
 .now-busan__tag{font-size:.75rem;font-weight:700;letter-spacing:.04em;color:#ffd7a8;text-transform:uppercase}
 .now-busan__text{font-size:.95rem;font-weight:600}
 @media(max-width:560px){.now-busan__grid{grid-template-columns:1fr}}
+
+
+/* Saveable transit navigation checklist */
+.article-body ul.check-list{list-style:none;padding-left:0}
+.article-body ul.check-list li{position:relative;padding-left:1.7rem}
+.article-body ul.check-list li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
