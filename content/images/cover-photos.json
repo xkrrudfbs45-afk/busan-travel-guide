@@ -44,6 +44,10 @@
     "Cliffs of Taejongdae 1.jpg": {
       "w": 3941,
       "h": 2955
+    },
+    "Line_1_Bujeon_station_Busan_Exit_1_June_25,_2024.jpg": {
+      "w": 4032,
+      "h": 3024
     }
   },
   "pages": [
@@ -258,6 +262,13 @@
       "file": "Cliffs of Taejongdae 1.jpg",
       "alt": "釜山影島太宗臺的層狀海岸峭壁與外海景色。",
       "caption": "太宗臺海岸峭壁，攝於2018年9月28日。此為園區景觀照片，並非目前停駛中的 Danubi 列車。",
+      "og": true
+    },
+    {
+      "path": "guides/busan-transit-navigation/index.html",
+      "file": "Line_1_Bujeon_station_Busan_Exit_1_June_25,_2024.jpg",
+      "alt": "Exit 1 of Bujeon Station on Busan Metro Line 1 in Busan, South Korea",
+      "caption": "Exit 1 at Bujeon Station, where Busan Metro Line 1 connects with the Donghae Line; this photograph shows the Line 1 exit, not every station's layout",
       "og": true
     }
   ]
