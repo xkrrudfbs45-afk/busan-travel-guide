@@ -6574,24 +6574,22 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-11T23:00:00.000Z",
-      "text": "Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–9 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.",
+      "text": "Today in Busan (Sat, Dec 12): Gwangalli's M Drone Light Show, “Frozen Kingdom: The Lost Sun,” is scheduled for 7 and 9 p.m. (about 12 minutes). In Nampo, the Gwangbok-ro Street Festa & Balcony Music Show runs 3–10 p.m.; watching is free, while some activities may be paid. The Dec 19 Balcony Music Show is a separate 5–8 p.m. event. Check the latest event notice before travelling; the beach gets cold after dark.",
       "verification": {
         "status": "verified",
-        "issues": [
-          "Corrected the Dec 12 Gwangbok-ro event window to 15:00–22:00; Dec 19 Balcony Music Show is a separate 17:00–20:00 event."
-        ],
+        "issues": [],
         "flags": [
           "time-sensitive event"
         ],
-        "verified_by": "Claude (web recheck 2026-12-07)",
-        "verified_at": "2026-12-07T05:01:45.850Z",
-        "note": "Claude 2026-12-07: Dec 12 drone show 'Frozen Kingdom: The Lost Sun' 19:00/21:00 per Suyeong-gu release (newstnt 2026-11-28). Gwangbok-ro '2026 Balcony Music Show & Street Festa' Dec 12 15:00-21:00 per Busan City release reported 2026-12-07 (wbcb.co.kr, jkn.co.kr); Dec 19 17:00-20:00 per Visit Busan listing in the linked guide."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
-        "approved_at": "2026-12-07T05:01:45.850Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day38",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day38"
@@ -6641,7 +6639,7 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-12T11:00:00.000Z",
-      "text": "12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜21:00に開催。観覧無料（一部体験は有料）です。\n12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。",
+      "text": "12月12日（土）の光復路では「ストリートフェスタ＆バルコニー・ミュージックショー」を15:00〜22:00に開催。観覧無料（一部体験は有料）です。\n12月19日（土）のバルコニー・ミュージックショーは17:00〜20:00。建物のバルコニーやパレードカーからの演奏を、通りを歩きながら楽しめます。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -6649,15 +6647,15 @@
           "specific date / event",
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (web recheck 2026-12-07)",
-        "verified_at": "2026-12-07T05:01:45.850Z",
-        "note": "Claude 2026-12-07: Dec 12 drone show 'Frozen Kingdom: The Lost Sun' 19:00/21:00 per Suyeong-gu release (newstnt 2026-11-28). Gwangbok-ro '2026 Balcony Music Show & Street Festa' Dec 12 15:00-21:00 per Busan City release reported 2026-12-07 (wbcb.co.kr, jkn.co.kr); Dec 19 17:00-20:00 per Visit Busan listing in the linked guide."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
-        "approved_at": "2026-12-07T05:01:45.850Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d39-us-1",
@@ -7406,22 +7404,22 @@
       "local_time": "18:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-18T23:00:00.000Z",
-      "text": "Today in Busan (Sat, Dec 19): the Gwangalli drone show, \"Anpanman's Winter Vacation in Gwangalli,\" with a laser show—7 and 9 p.m. local time, free.\nIt's also the last Balcony Music Show of the year on Gwangbok-ro, 6–9 p.m. With kids at the beach, pick a spot near the edge of the crowd with an easy way out.",
+      "text": "Today in Busan (Sat, Dec 19): the Gwangalli drone show, \"Anpanman's Winter Vacation in Gwangalli,\" with a laser show—7 and 9 p.m. local time, free.\nIt's also the last Balcony Music Show of the year on Gwangbok-ro, 5–8 p.m. With kids at the beach, pick a spot near the edge of the crowd with an easy way out.",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day45",
         "text": "More detail in our local Busan guide 👇\nhttps://go2busan.com/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_us&utm_content=day45"
@@ -7471,22 +7469,22 @@
       "local_time": "20:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-19T11:00:00.000Z",
-      "text": "今日は光復路のバルコニー・ミュージックショー、今年最後の回（18:00〜21:00、無料）。\n冬の光ツリーと一緒に楽しめるので、南浦で夕食をとってから歩くのにちょうどいい夜です。",
+      "text": "今日は光復路のバルコニー・ミュージックショー、今年最後の回（17:00〜20:00、無料）。\n冬の光ツリーと一緒に楽しめるので、南浦で夕食をとってから歩くのにちょうどいい夜です。",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved"
+      "status": "draft"
     },
     {
       "id": "d46-us-1",
@@ -9341,7 +9339,7 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-12T00:00:00.000Z",
-      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。\n光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–21:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
+      "text": "今晚（12月12日·六）廣安里無人機表演主題是「Frozen Kingdom: The Lost Sun」。19:00和21:00，每場約12分鐘。\n光復路同日舉辦「Street Festa & Balcony Music Show」，活動時間15:00–22:00，免費觀賞（部分體驗活動可能收費）。12月19日另有陽台音樂秀，17:00–20:00。入夜後海邊很冷，帶手套和熱飲會舒服很多。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -9349,15 +9347,15 @@
           "specific date / event",
           "clock time / opening hours"
         ],
-        "verified_by": "Claude (web recheck 2026-12-07)",
-        "verified_at": "2026-12-07T05:01:45.850Z",
-        "note": "Claude 2026-12-07: Dec 12 drone show 'Frozen Kingdom: The Lost Sun' 19:00/21:00 per Suyeong-gu release (newstnt 2026-11-28). Gwangbok-ro '2026 Balcony Music Show & Street Festa' Dec 12 15:00-21:00 per Busan City release reported 2026-12-07 (wbcb.co.kr, jkn.co.kr); Dec 19 17:00-20:00 per Visit Busan listing in the linked guide."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
-        "approved_at": "2026-12-07T05:01:45.850Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day38",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day38"
@@ -9755,7 +9753,7 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-19T00:00:00.000Z",
-      "text": "今晚（12月19日·六）廣安里無人機表演主題是「Anpanman's Winter Vacation in Gwangalli」，有雷射秀。\n19:00 和 21:00，免費。今天也是光復路陽台音樂秀今年最後一場（18:00–21:00）。\n帶小孩去看無人機的話，選人群邊緣、方便離開的位置。",
+      "text": "今晚（12月19日·六）廣安里無人機表演主題是「Anpanman's Winter Vacation in Gwangalli」，有雷射秀。\n19:00 和 21:00，免費。今天也是光復路陽台音樂秀今年最後一場（17:00–20:00）。\n帶小孩去看無人機的話，選人群邊緣、方便離開的位置。",
       "verification": {
         "status": "verified",
         "issues": [],
@@ -9763,15 +9761,15 @@
           "clock time / opening hours",
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": "Go2Busan SNS audit — official Visit Busan recheck",
+        "verified_at": "2026-12-07T23:25:50Z",
+        "note": "Corrected against Visit Busan official event detail, checked 2026-12-08: Dec 12 Street Festa & Balcony Music Show 15:00–22:00; Dec 19 Balcony Music Show 17:00–20:00. Owner reapproval required before publication. Source: https://www.visitbusan.net/schedule/view.do?boardId=BBS_0000010&dataSid=6525&menuCd=DOM_000000304010000000"
       },
       "approval": {
-        "approved_by": "Tak (chat approval 2026-11-30)",
-        "approved_at": "2026-11-30T06:56:09.352Z"
+        "approved_by": null,
+        "approved_at": null
       },
-      "status": "approved",
+      "status": "draft",
       "link_reply": {
         "url": "https://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day45",
         "text": "更多細節請看 Go2Busan 釜山在地指南👇\nhttps://go2busan.com/zh-tw/guides/gwangalli-drone-show-viewing-tips/?utm_source=threads&utm_medium=social&utm_campaign=threads30_tw&utm_content=day45"
