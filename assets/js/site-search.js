@@ -93,6 +93,7 @@
               { label: 'Pusan National University Food Guide', url: '/guides/pusan-national-university-food-guide/' },
               { label: 'Busan Spa Land Guide', url: '/guides/busan-spa-land-guide/' },
               { label: 'Public Transportation & Transit Cards', url: '/guides/busan-transit-card/' },
+              { label: 'Busan Transit Navigation: Exits & Transfers', url: '/guides/busan-transit-navigation/' },
               { label: 'Visit Busan Pass Guide', url: '/guides/visit-busan-pass-guide/' }
             ]);
       const suggestionList = document.createElement('ul');
