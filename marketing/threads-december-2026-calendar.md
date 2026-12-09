@@ -452,7 +452,7 @@ A view, a meal, a conversation you didn't expect—share your 2026 Busan.
 
 ### Japan · Post 1 (08:00 JST)
 大みそかの釜山で、現時点で公式に確定しているのは龍頭山公園の「釜山市民の鐘 打鐘式」（12月31日〜1月1日）。
-年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。開始時間と交通の延長はまだ発表されていません（11月18日時点）。
+年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。広安里では12月31日23:50から「2027カウントダウン」ドローン特別公演が1回。深夜の交通延長はまだ発表されていないので、帰り方を先に決めておきましょう。
 
 ### Japan · Post 2 (20:00 JST)
 釜山のおみやげは、観光地の最初のお店で決めなくても大丈夫。
@@ -460,7 +460,7 @@ A view, a meal, a conversation you didn't expect—share your 2026 Busan.
 
 ### USA · Post 1 (08:00 ET)
 New Year's Eve in Busan—what's confirmed so far: the Busan Citizen's Bell-tolling Ceremony at Yongdusan Park (Dec 31–Jan 1), with a year-end concert and countdown, the bell ringing and a New Year's address.
-Start times and late-night transit hadn't been announced as of Nov 18. Don't assume other countdowns.
+On Gwangalli Beach, a one-off "2027 Countdown" drone show starts at 11:50 p.m. Late-night transit hasn't been announced yet—plan your way back.
 
 ### USA · Post 2 (18:00 ET)
 A good Busan souvenir doesn't have to come from the first tourist shop.
@@ -765,7 +765,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 釜山跨年目前官方確定的活動，是龍頭山公園的「釜山市民之鐘 敲鐘儀式」（12/31–1/1）。
-內容包括年末音樂會與倒數、敲鐘和新年致詞。開始時間和交通延長在 11 月 18 日時尚未公布。其他倒數活動請不要先假設會舉辦。
+內容包括年末音樂會與倒數、敲鐘和新年致詞。廣安里海灘另有 12/31 23:50 開始的「2027 跨年倒數」無人機特別場（僅一場）。深夜交通延長尚未公布，請先規劃回程。
 
 ### Taiwan · Post 2 (20:00 TST)
 釜山的伴手禮，不一定要在觀光區的第一家店決定。
