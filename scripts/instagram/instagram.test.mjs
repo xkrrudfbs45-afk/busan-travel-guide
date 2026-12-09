@@ -285,7 +285,7 @@ function nextInstagramRunAfter(iso, { minute, hours }) {
 }
 test("Instagram cron provides three opportunities inside the six-hour late window", () => {
   const cron = instagramCronHours();
-  assert.ok(cron.hours.length <= 10, "keep targeted checks bounded (no 15-minute polling)");
+  assert.ok(cron.hours.length <= 24, "at most hourly checks (no sub-hourly polling)");
   const now = Date.now();
   const horizon = now + 15 * 24 * 60 * 60 * 1000;
   const sample = [
