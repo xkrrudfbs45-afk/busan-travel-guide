@@ -8470,16 +8470,16 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-27T23:00:00.000Z",
-      "text": "大みそかの釜山で、現時点で公式に確定しているのは龍頭山公園の「釜山市民の鐘 打鐘式」（12月31日〜1月1日）。\n年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。開始時間と交通の延長はまだ発表されていません（11月18日時点）。",
+      "text": "大みそかの釜山で、現時点で公式に確定しているのは龍頭山公園の「釜山市民の鐘 打鐘式」（12月31日〜1月1日）。\n年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。広安里では12月31日23:50から「2027カウントダウン」ドローン特別公演が1回。深夜の交通延長はまだ発表されていないので、帰り方を先に決めておきましょう。",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": "Claude (web recheck 2026-12-09)",
+        "verified_at": "2026-12-09T00:10:00Z",
+        "note": "Gwangalli '2027 Countdown' drone show 23:50 Dec 31 per Suyeong-gu December programme (newstnt 2026-11-28) and the linked guide; Yongdusan bell ceremony per Busan Festivals Organization (Nov 18). Late-night transit not announced as of 2026-12-09."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
@@ -8531,16 +8531,16 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-28T13:00:00.000Z",
-      "text": "New Year's Eve in Busan—what's confirmed so far: the Busan Citizen's Bell-tolling Ceremony at Yongdusan Park (Dec 31–Jan 1), with a year-end concert and countdown, the bell ringing and a New Year's address.\nStart times and late-night transit hadn't been announced as of Nov 18. Don't assume other countdowns.",
+      "text": "New Year's Eve in Busan—what's confirmed so far: the Busan Citizen's Bell-tolling Ceremony at Yongdusan Park (Dec 31–Jan 1), with a year-end concert and countdown, the bell ringing and a New Year's address.\nOn Gwangalli Beach, a one-off \"2027 Countdown\" drone show starts at 11:50 p.m. Late-night transit hasn't been announced yet—plan your way back.",
       "verification": {
         "status": "verified",
         "issues": [],
         "flags": [
           "specific date / event"
         ],
-        "verified_by": "Claude (Go2Busan session)",
-        "verified_at": "2026-11-30T07:00:00.000Z",
-        "note": "Dates, times and prices checked 2026-11-30 against the linked Go2Busan guide, which cites the official source. Recheck event posts on the day."
+        "verified_by": "Claude (web recheck 2026-12-09)",
+        "verified_at": "2026-12-09T00:10:00Z",
+        "note": "Gwangalli '2027 Countdown' drone show 23:50 Dec 31 per Suyeong-gu December programme (newstnt 2026-11-28) and the linked guide; Yongdusan bell ceremony per Busan Festivals Organization (Nov 18). Late-night transit not announced as of 2026-12-09."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
@@ -10263,13 +10263,14 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-28T00:00:00.000Z",
-      "text": "釜山跨年目前官方確定的活動，是龍頭山公園的「釜山市民之鐘 敲鐘儀式」（12/31–1/1）。\n內容包括年末音樂會與倒數、敲鐘和新年致詞。開始時間和交通延長在 11 月 18 日時尚未公布。其他倒數活動請不要先假設會舉辦。",
+      "text": "釜山跨年目前官方確定的活動，是龍頭山公園的「釜山市民之鐘 敲鐘儀式」（12/31–1/1）。\n內容包括年末音樂會與倒數、敲鐘和新年致詞。廣安里海灘另有 12/31 23:50 開始的「2027 跨年倒數」無人機特別場（僅一場）。深夜交通延長尚未公布，請先規劃回程。",
       "verification": {
-        "status": "evergreen",
+        "status": "verified",
         "issues": [],
         "flags": [],
-        "verified_by": null,
-        "verified_at": null
+        "verified_by": "Claude (web recheck 2026-12-09)",
+        "verified_at": "2026-12-09T00:10:00Z",
+        "note": "Gwangalli '2027 Countdown' drone show 23:50 Dec 31 per Suyeong-gu December programme (newstnt 2026-11-28) and the linked guide; Yongdusan bell ceremony per Busan Festivals Organization (Nov 18). Late-night transit not announced as of 2026-12-09."
       },
       "approval": {
         "approved_by": "Tak (chat approval 2026-11-30)",
