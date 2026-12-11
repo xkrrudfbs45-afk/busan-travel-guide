@@ -595,6 +595,26 @@
       "status": "missed",
       "attempts": 0,
       "missed_at": "2026-12-09T23:32:33.174Z"
+    },
+    "ig-dec20-1211-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T05:56:26.401Z",
+      "creation_id": "18162838396516320",
+      "media_id": "17978859339175390",
+      "permalink": "https://www.instagram.com/p/DgzB3A9kbW3/",
+      "published_at": "2026-12-11T05:56:26.401Z",
+      "last_error": null
+    },
+    "ig-dec20-1211-tw": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-11T05:56:26.401Z",
+      "creation_id": "18121525564946342",
+      "media_id": "17948015802382976",
+      "permalink": "https://www.instagram.com/p/DgzB67fEez7/",
+      "published_at": "2026-12-11T05:56:26.401Z",
+      "last_error": null
     }
   }
 }
