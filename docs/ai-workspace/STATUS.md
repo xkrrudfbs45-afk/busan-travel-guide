@@ -1,3 +1,12 @@
+## 2026-12-11 KST — Weekly shows Dec 12–20 (Claude, scheduled run)
+
+- Branch `weekly-shows-20261211` from main `9a4a678`. Rolled `/guides/this-week-in-busan/` EN/JA/zh-TW to Dec 12–20: removed past Dec 3–11 items (BICBF, BIAF, Dec 5 Street Festa, Dec 6 marathon traffic, Dec 8–9 recitals, Dec 11 choir); updated titles, descriptions, JSON-LD, search-index and sitemap lastmod.
+- Correction: Busan City's Dec 7 release and Visit Busan list the Gwangbok-ro Street Festa on **Dec 12** (city: 15:00–21:00, parade 20:00–21:00; Visit Busan: 15:00–22:00). Page and homepage 'Now in Busan' cards now say "from 15:00; parade 20:00–21:00".
+- Added (checked on NOL / Busan City pages): Son Yeol-eum & Going Home Project Dec 17 19:30 and Richard Yong-jae O'Neill Dec 19 17:00 (both Busan Citizens Hall), Busan Museum of Art "Still We Are Borne on These Waves: 1945–1953" (free, to Feb 14), "Gagya Geogyeo Go!" at KT&G Sangsang Madang Busan (₩15,000, to Feb 14). Leads from Busan Ilbo's Dec exhibition roundup.
+- Hamilton guide EN/JA/zh-TW: Busan Museum item (ends Dec 13) replaced by Busan Museum of Art; added the two Citizens Hall concerts.
+- Not added (unverified on a primary page): GoEun photo show details, Museum One, Ghibli/Disney OST Dec 22–23.
+- Checks: build-static, every seo-audit.yml audit command, busan-map determinism, JS syntax, visual-overlap (17×3, 0 problems), 360/390 overflow on 9 changed pages — all passed. Not merged or deployed.
+
 ## 2026-12-02 KST — Wave31 food archive recovery + Japanese food-guide deepening (ChatGPT)
 
 - Verified main baseline at branch creation: `3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc`, after PR #818 and #819 merged.

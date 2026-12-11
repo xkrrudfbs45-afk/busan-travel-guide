@@ -1,3 +1,8 @@
+## 2026-12-11 KST — weekly shows handoff
+
+- Review the weekly-shows-20261211 PR; owner approval needed to merge. Next weekly run should roll the window to Dec 19–27 and drop Dec 12–13 items (Street Festa, Gardens of Joseon, BEXCO fairs, weekend supplement).
+- Philharmonix Dec 19 start time still conflicts (17:00 vs 19:00) in Busan City's own notice; keep the caveat until the ticket page is confirmed.
+
 ## 2026-12-02 KST — next contributor handoff
 
 - Review Draft PR #826: https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/826 (branch `food-culture-wave31-ushulang-complete-ja-food-depth-20261202`). It recovers Wave28 candidates 202–211, adds final U슐랭 Busan leads 232–234 and a 24-entry source map, and deepens the existing Japanese neighborhood food guide without creating a new URL.
