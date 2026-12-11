@@ -42,3 +42,36 @@ Visit Busan's official Guidebooks & Maps catalogue lists a dedicated item titled
 - Internal research note only; no public guide HTML, metadata, URL, sitemap, image asset, affiliate or analytics changes.
 - No restaurant candidate is promoted from HOLD.
 - No merge, production deployment or SNS publication is performed by this change.
+
+
+## Separate official publication discovered — Busan Gourmet Guide (Chinese PDF)
+
+Checked: 2026-12-11 KST. This is a separate municipal publication and must not be conflated with the 2026 Busan Taste 146-restaurant guidebook.
+
+- Official PDF: https://www.busan.go.kr/resource/ebook/Busan%20Gourmet%20Guide_CN.pdf
+- Official English Food & Dining catalogue: https://www.busan.go.kr/eng/food-and-dining
+- Chinese-language municipal e-book catalogue: https://www.busan.go.kr/zht/bsview03
+- The PDF identifies its source basis as Michelin Guide 2026, Taste of Busan 2026 and Taxchelin 2025.
+- Its opening material organizes restaurant discovery by district; the extracted text includes a numbered list for Geumjeong-gu and Dongnae-gu, with Korean/translated names, categories and some addresses/phone numbers in subsequent venue entries.
+- The PDF itself warns that venue operation can change, including temporary suspension or closure. Treat it as a dated discovery source, not live operating confirmation.
+- The Chinese PDF is text-readable through the official Busan City resource URL. It is not the same artifact as the 146-restaurant Taste of Busan book. The 146 figure belongs to the latter, as confirmed separately by the 2026-04-07 Busan City press release.
+
+### How to use it in the candidate audit
+
+1. Maintain a distinct source field: `Busan Gourmet Guide (Chinese PDF)`; do not merge its entries into the 146-name Taste of Busan list without an explicit cross-reference.
+2. Extract Korean shop names from the guide where present; Chinese transliterations alone are not sufficient for a candidate match.
+3. Record the PDF page number, district, category, displayed address and phone as guide-snapshot fields only.
+4. Cross-match to existing candidate IDs only after Korean-name and branch identity agree. Do not create a new ID from a translated name alone.
+5. Recheck current operation, branch, menu, price, hours and contact independently before publication.
+6. The PDF's presence on a municipal website does not establish permission to reuse its restaurant photography, layout, map or translated prose. No PDF artwork or restaurant image is copied into Go2Busan by this research update.
+
+### Initial extraction boundary
+
+- The PDF's introductory list and district sections are readable, but this update does not claim a complete restaurant extraction or a count of all entries.
+- Searches for 탐복, 금수복국, 동래할매파전 and 부산약콩밀면 in the extracted text returned no exact Korean-name match. This is not proof of exclusion: some entries may be represented only in translated text or may not appear in this particular guide.
+- No candidate status changes, public-page edits, menu claims, image reuse or recommendations result from this source discovery.
+
+### Separate editorial reference
+
+Busan Ilbo's 박종호 article on old restaurants (2026-01-16) is useful for a distinct cultural angle: it discusses the difficulty of documenting long-running restaurant histories and the need to distinguish the local use of “노포” from formal “백년가게” designation. Use the reporting approach—history, records, succession and neighborhood context—not copied wording or unsupported age claims:
+https://v.daum.net/v/20260116070008945
