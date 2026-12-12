@@ -12,11 +12,17 @@ name: Instagram publisher (Go2Busan)
 # approved 12/9 03:00/04:00 UTC posts sat unpublished (earlier: 5 December posts missed on 12/2-12/4).
 # Threads has been reliable with hourly checks, so Instagram now checks hourly too.
 # Runs with nothing due stop at the plan step; publish-log idempotency prevents duplicates.
+# 2026-12-12: GitHub still ran the hourly cron only 1-2 times a day (12/11: 05:56 and 15:24 UTC), so
+# ig-dec20-1211-us (17:00 UTC) was never attempted. The Threads publisher is dispatched every 30 min by
+# an external trigger and has been on time, so each completed Threads run also starts this workflow.
 
 on:
   schedule:
     - cron: "23 0,1,2,3,4,5,6,7,8,9,10,11 * * *"  # hourly; see note above
     - cron: "23 12,13,14,15,16,17,18,19,20,21,22,23 * * *"
+  workflow_run:
+    workflows: ["Threads publisher (Go2Busan JP/US)"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       generate_art_only:
