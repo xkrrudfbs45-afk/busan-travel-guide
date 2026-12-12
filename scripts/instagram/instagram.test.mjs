@@ -376,6 +376,15 @@ test("AI art approval gate blocks publishing before any Instagram API or network
 });
 
 
+test("workflow: also runs after each Threads publisher run (reliable external trigger)", () => {
+  const workflow = readFileSync(".github/workflows/instagram-publisher.yml", "utf8");
+  const threads = readFileSync(".github/workflows/threads-publisher.yml", "utf8");
+  const name = threads.match(/^name:\s*(.+)$/m)[1].trim();
+  assert.ok(workflow.includes("workflow_run:"));
+  assert.ok(workflow.includes(`workflows: ["${name}"]`), "workflow_run must name the Threads publisher exactly");
+  assert.ok(workflow.includes("types: [completed]"));
+});
+
 test("workflow: art-only preview generates and renders candidates but cannot publish or save publish logs", () => {
   const workflow = readFileSync(".github/workflows/instagram-publisher.yml", "utf8");
   assert.ok(workflow.includes("generate_art_only:"));
