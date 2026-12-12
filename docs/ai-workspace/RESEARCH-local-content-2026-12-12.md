@@ -88,3 +88,13 @@ The images remain to be produced. Prompts request generic, unbranded vector illu
 3. Recheck the 1号선 동매–다대포 and 4호선 overseas-card ticket rollout from Busan Transportation Corporation.
 4. Recheck metro restroom hot-water installation after the stated year-end completion target.
 5. Continue to avoid unsupported claims about K-Tour Pass attraction eligibility, taxi app refund guarantees, and exact cross-district travel times.
+
+
+### 7) Visitor mix and direct port arrivals — strategy signal, not yet a standalone page
+- Busan City's December 4, 2026 Korean press release reports 4,441,778 foreign visitors in Jan–Oct 2026 (+47.1% year over year); 44.3% of Taiwanese visitors to Korea visited Busan; October arrivals from China rose 101.4% and from the United States 90.6%.
+- Busan City's November 17, 2026 English release reports 96,493 foreign visitors arriving through Busan Port in September (+147.8% year over year), with direct arrivals to Busan increasing as a share of total visitors.
+- These figures support the Taiwan-first localization strategy and justify researching a cruise/ferry port-to-hotel guide. They have not been added as evergreen visitor claims to the travel pages because the port arrival journey still needs terminal-specific research.
+- Sources:
+  - Busan City (Korean, Dec 4): https://www.busan.go.kr/nbtnewsBU/1766189
+  - Busan City English (Nov 17): https://www.busan.go.kr/eng/bsnews01/1764018
+- Next guide research must distinguish Busan Port International Passenger Terminal, cruise terminal and ferry terminal; verify current terminal maps, pedestrian access, bus/metro/taxi options, luggage constraints and official taxi queues before writing.
