@@ -636,7 +636,7 @@
   {
     "title": "Busan Public Transport and Transit Cards",
     "url": "/guides/busan-transit-card/",
-    "summary": "Understand transit cards and the basics of getting around Busan.",
+    "summary": "Understand Busan transit cards, foreign-card single-journey ticket coverage and the difference between K-Tour Pass, Visit Busan Pass and pay-as-you-go transport.",
     "tags": [
       "transport",
       "subway",
@@ -653,7 +653,13 @@
       "korea transport card",
       "tmoney busan",
       "busan subway fare",
-      "how to pay busan bus"
+      "how to pay busan bus",
+      "K-Tour Pass",
+      "K-Tour Pass Busan",
+      "foreign card metro ticket",
+      "Dongmae Dadaepo",
+      "Line 4 metro ticket",
+      "Busan transit card"
     ]
   },
   {
@@ -785,7 +791,7 @@
   {
     "title": "Visit Busan Pass Guide",
     "url": "/guides/visit-busan-pass-guide/",
-    "summary": "Compare Visit Busan Pass prices and rules, including the Haeundae Beach Train benefit and the separately paid Sky Capsule.",
+    "summary": "Compare Visit Busan Pass attraction access with the time-limited K-Tour Pass and a regular transit card. Includes the K-Tour Pass terms listed through Dec 31, 2026.",
     "tags": [
       "pass",
       "tickets",
@@ -804,7 +810,13 @@
       "Sky Capsule not included",
       "Beach Train Pass benefit",
       "Busan pass attractions",
-      "ticket exchange"
+      "ticket exchange",
+      "K-Tour Pass",
+      "K-Tour Pass vs Visit Busan Pass",
+      "Busan pass comparison",
+      "foreign tourist pass",
+      "Korail Pass discount",
+      "Busan attraction pass"
     ]
   },
   {
@@ -925,7 +937,7 @@
   {
     "title": "Busan in Winter: Local Tips & What to Pack",
     "url": "/guides/busan-winter-travel-guide/",
-    "summary": "Plan a flexible winter visit with clothing tips, warm local food, transport checks and indoor alternatives.",
+    "summary": "Plan a flexible Busan winter trip with clothing, warm local food, transport checks and indoor backups, plus Oncheoncheon Light Festival near Dongnae from Dec 18, 2026 to Feb 10, 2027.",
     "tags": [
       "winter",
       "busan winter",
@@ -957,7 +969,11 @@
       "christmas",
       "light festival",
       "haeundae light festival",
-      "gwangbok-ro"
+      "gwangbok-ro",
+      "Oncheoncheon Light Festival",
+      "Dongnae winter lights",
+      "Dongnae hot springs",
+      "Busan winter events 2026"
     ]
   },
   {
@@ -985,7 +1001,7 @@
   {
     "title": "冬の釜山旅行ガイド：服装・グルメ・3日間の回り方",
     "url": "/ja/guides/busan-winter-travel-guide/",
-    "summary": "冬の釜山旅行に役立つ服装、地元グルメ、交通、雨や風の日の屋内プランを紹介。",
+    "summary": "冬の釜山旅行に役立つ服装、地元グルメ、交通、屋内プランに加え、2026年12月18日〜2027年2月10日の東莱・オンチョンチョン光祭りを紹介。",
     "tags": [
       "冬",
       "釜山 冬",
@@ -1002,13 +1018,16 @@
       "クリスマス",
       "光祭り",
       "海雲台光祭り",
-      "光復路"
+      "光復路",
+      "温泉川光祭り",
+      "東莱 冬 ライトアップ",
+      "釜山 冬イベント"
     ]
   },
   {
     "title": "釜山冬季旅遊攻略：穿搭、在地美食與三日行程",
     "url": "/zh-tw/guides/busan-winter-travel-guide/",
-    "summary": "從在地視角整理釜山冬季穿搭、在地美食、交通安排與雨天室內備案。",
+    "summary": "整理釜山冬季穿搭、在地美食、交通與室內備案，新增 2026 年 12 月 18 日至 2027 年 2 月 10 日的東萊溫泉川燈光節。",
     "tags": [
       "冬季",
       "釜山冬天",
@@ -1024,7 +1043,10 @@
       "聖誕節",
       "燈光節",
       "海雲台燈光節",
-      "光復路"
+      "光復路",
+      "溫泉川燈光節",
+      "東萊冬季燈飾",
+      "釜山冬季活動"
     ]
   },
   {
@@ -1302,7 +1324,7 @@
   {
     "title": "釜山の交通カード・地下鉄・バスの使い方",
     "url": "/ja/guides/transit-card/",
-    "summary": "釜山旅行で使う交通カードを解説。地下鉄・バスの移動前に知りたい購入場所、チャージ、使い方と、旅行スタイルに合わせた選び方を紹介します。",
+    "summary": "釜山の交通カード、海外発行カードで買える地下鉄1回券の対応範囲、K-Tour Passと通常の交通カードの違いを解説。",
     "tags": [
       "釜山の交通カード・地下鉄・バスの使い方",
       "釜山旅行で使う交通カードを解説。地下鉄・バスの移動前に知りたい購入場所、チャージ、使い方と、旅行スタイルに合わせた選び方を紹介します。",
@@ -1311,7 +1333,12 @@
       "バス",
       "交通カード 購入",
       "チャージ",
-      "釜山 交通"
+      "釜山 交通",
+      "K-Tour Pass",
+      "海外発行カード",
+      "東梅",
+      "多大浦",
+      "地下鉄4号線"
     ]
   },
   {
@@ -1534,7 +1561,7 @@
   {
     "title": "釜山交通卡、地鐵與公車搭乘指南",
     "url": "/zh-tw/guides/transit-card/",
-    "summary": "釜山交通卡怎麼選、去哪裡買與如何加值？整理搭乘地鐵和公車前必知的使用方式，幫助自由行旅客更順利移動。",
+    "summary": "整理釜山交通卡、海外信用卡購買地鐵單程票的適用範圍，以及 K-Tour Pass 與一般交通卡的差異。",
     "tags": [
       "釜山交通卡、地鐵與公車搭乘指南",
       "釜山交通卡怎麼選、去哪裡買與如何加值？整理搭乘地鐵和公車前必知的使用方式，幫助自由行旅客更順利移動。",
@@ -1543,7 +1570,12 @@
       "釜山公車",
       "交通卡購買",
       "交通卡加值",
-      "釜山交通"
+      "釜山交通",
+      "K-Tour Pass",
+      "海外信用卡",
+      "東梅站",
+      "多大浦",
+      "釜山地鐵4號線"
     ]
   },
   {
@@ -2469,21 +2501,29 @@
   {
     "title": "初めての釜山旅行でありがちな5つの失敗と、地元目線のコツ",
     "url": "/ja/guides/travel-mistakes/",
-    "summary": "海雲台ブルーラインパーク、スパランド、海鮮市場、荷物の移動、夜景スポットで初めての旅行者がつまずきやすい点と、事前にできる対策をまとめました。",
+    "summary": "釜山旅行で困りやすいゴミ箱・公衆トイレ、交通、タクシー料金、買い物と観光地の注意点を、少人数調査の限界も含めて紹介。",
     "tags": [
       "first trip",
       "mistakes",
-      "tips"
+      "tips",
+      "釜山 ゴミ箱",
+      "釜山 公衆トイレ",
+      "釜山 タクシー 料金",
+      "旅行者 不便"
     ]
   },
   {
     "title": "第一次去釜山常犯的5個錯誤，以及在地人的建議",
     "url": "/zh-tw/guides/travel-mistakes/",
-    "summary": "整理第一次去釜山容易在海雲臺藍線公園、Spa Land、海鮮市場、行李移動與夜景景點踩雷的地方，以及出發前可以先做的準備。",
+    "summary": "整理釜山旅遊常見問題：垃圾桶與公共廁所、交通、計程車收費及市場消費提醒，並註明外國旅客訪談樣本限制。",
     "tags": [
       "first trip",
       "mistakes",
-      "tips"
+      "tips",
+      "釜山垃圾桶",
+      "釜山公共廁所",
+      "釜山計程車車資",
+      "外國旅客不便"
     ]
   },
   {
@@ -2744,14 +2784,19 @@
   {
     "title": "Busan Winter Lights & Christmas 2026–27",
     "url": "/guides/busan-winter-lights-christmas-2026/",
-    "summary": "Plan Busan winter nights with Haeundae Light Festival, Gwangalli drone shows, Christmas Village and the planned Gwangbok-ro lights. Check dates, local routes and weather changes.",
+    "summary": "Plan Busan winter nights with Haeundae, Gwangalli, Christmas Village, Gwangbok-ro and the newly added Oncheoncheon Light Festival near Dongnae. Check official dates, hours and local routes.",
     "tags": [
       "Busan",
       "winter",
       "lights",
       "christmas",
       "travel guide",
-      "travel planning"
+      "travel planning",
+      "Oncheoncheon Light Festival",
+      "Oncheoncheon Stream Light Festival",
+      "Dongnae winter lights",
+      "Dongnae winter walk",
+      "2026 Busan light festivals"
     ]
   },
   {
@@ -2851,7 +2896,7 @@
   {
     "title": "釜山東萊半日遊｜虛心廳溫泉、東萊邑城與在地美食",
     "url": "/zh-tw/guides/dongnae-hot-spring-half-day/",
-    "summary": "安排釜山東萊半日行程：體驗大型溫泉設施虛心廳、走訪東萊邑城與東萊市場，並依口味選擇韓式、中式或泰式料理。",
+    "summary": "安排東萊溫泉、東萊邑城與在地美食半日遊，冬季可加上 2026 年 12 月 18 日至 2027 年 2 月 10 日的溫泉川燈光節夜間散步。",
     "tags": [
       "釜山東萊一日遊",
       "東萊半日遊",
@@ -2859,7 +2904,10 @@
       "釜山溫泉",
       "東萊邑城",
       "東萊市場美食",
-      "釜山自由行"
+      "釜山自由行",
+      "溫泉川燈光節",
+      "東萊夜間散步",
+      "東萊冬季行程"
     ]
   },
   {
@@ -2943,7 +2991,7 @@
   {
     "title": "Visit Busan Pass 釜山通行證攻略：票價、BIG3/BIG5與交通卡功能",
     "url": "/zh-tw/guides/visit-busan-pass-guide/",
-    "summary": "比較 Visit Busan Pass 方案與景點福利，釐清海雲台海岸列車包含在內、天空膠囊需另購。",
+    "summary": "比較 Visit Busan Pass、限期至 2026 年 12 月 31 日的 K-Tour Pass，以及一般交通卡，釐清景點福利與交通餘額差異。",
     "tags": [
       "釜山通行證",
       "Visit Busan Pass",
@@ -2961,7 +3009,12 @@
       "海岸列車全站票",
       "Pass福利",
       "車票兌換",
-      "指定上車時間"
+      "指定上車時間",
+      "K-Tour Pass",
+      "K-Tour Pass 比較",
+      "釜山通行證比較",
+      "外國旅客通行證",
+      "Korail Pass 折扣"
     ]
   },
   {
@@ -3420,7 +3473,7 @@
   {
     "title": "Busan Taxi Tips: How to Avoid Overcharging",
     "url": "/guides/busan-taxi-overcharge-guide/",
-    "summary": "Check Busan's standard taxi fare, late-night surcharge bands and meter rules. Learn what to keep on a receipt and how to report a taxi problem through Korea's 1330 Tourist Complaint Center.",
+    "summary": "Check Busan taxi meter rules, official fare and surcharge bands, reported foreign-visitor complaint cases, receipts, app payment reviews and the 1330 tourist complaint channel.",
     "tags": [
       "Busan taxi fare",
       "Busan taxi surcharge",
@@ -3428,33 +3481,43 @@
       "Busan taxi overcharging",
       "Busan taxi receipt",
       "1330 tourist complaint",
-      "Korea taxi tips"
+      "Korea taxi tips",
+      "Busan taxi scam",
+      "Busan taxi overcharge",
+      "Busan taxi refund",
+      "Haeundae Gwangalli taxi"
     ]
   },
   {
     "title": "釜山のタクシー料金トラブルを防ぐには",
     "url": "/ja/guides/busan-taxi-overcharge-guide/",
-    "summary": "釜山の一般タクシー料金と深夜割増、メーターの確認方法を解説。領収書や車両情報の残し方、料金トラブル時に相談できる1330観光苦情窓口も紹介します。",
+    "summary": "釜山のタクシー運賃・深夜割増、外国人旅行者から報告された苦情事例、領収書の保管、アプリ決済の確認方法、1330観光苦情窓口を紹介。",
     "tags": [
       "釜山 タクシー 料金",
       "釜山 タクシー 深夜割増",
       "釜山 タクシー メーター",
       "釜山 タクシー ぼったくり",
       "釜山 タクシー 領収書",
-      "韓国 1330 観光苦情"
+      "韓国 1330 観光苦情",
+      "釜山 タクシー 苦情",
+      "釜山 タクシー 返金",
+      "海雲台 広安里 タクシー"
     ]
   },
   {
     "title": "釜山搭計程車，如何避免被多收車資？",
     "url": "/zh-tw/guides/busan-taxi-overcharge-guide/",
-    "summary": "整理釜山一般計程車費率、深夜加成與跳表確認方式，並說明收據和車輛資訊如何保存，以及遇到收費爭議時如何透過 1330 旅遊申訴中心反映。",
+    "summary": "整理釜山計程車官方費率、深夜與跨區加成、外國旅客申訴案例、收據保存、App 付款查核與 1330 旅遊申訴管道。",
     "tags": [
       "釜山計程車",
       "釜山計程車費率",
       "釜山計程車深夜加成",
       "釜山計程車跳表",
       "釜山計程車多收車資",
-      "韓國旅遊申訴 1330"
+      "韓國旅遊申訴 1330",
+      "釜山計程車申訴",
+      "釜山計程車退款",
+      "海雲台廣安里計程車"
     ]
   },
   {
