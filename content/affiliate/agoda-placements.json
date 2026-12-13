@@ -26,8 +26,8 @@
       "id": "agoda-stay-haeundae",
       "locale": "en",
       "title": "Looking for a stay near Haeundae Beach?",
-      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination before comparing the actual walk to the beach and subway station, room type, total price and cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination before comparing the actual walk to the beach and subway station, room type, total price and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach.",
+      "button": "See stays near Haeundae on Trip.com"
     },
     {
       "path": "guides/seomyeon-neighborhood-guide/index.html",
@@ -35,8 +35,8 @@
       "id": "agoda-stay-seomyeon",
       "locale": "en",
       "title": "Looking for a hotel near Seomyeon?",
-      "body": "This link opens Trip.com's Busan-wide hotel search, not Seomyeon-only results. Set Seomyeon as your destination before comparing the walk from each property to the subway exit, luggage access, total price and cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "This link opens Trip.com's Busan-wide hotel search, not Seomyeon-only results. Set Seomyeon as your destination before comparing the walk from each property to the subway exit, luggage access, total price and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Seomyeon.",
+      "button": "See stays near Seomyeon on Trip.com"
     },
     {
       "path": "ja/guides/where-to-stay-busan/index.html",
@@ -62,8 +62,8 @@
       "id": "agoda-stay-haeundae",
       "locale": "ja",
       "title": "海雲台周辺の宿を探している方へ",
-      "body": "このリンクは釜山市内全体の宿泊検索を開き、海雲台限定の検索結果ではありません。目的地を海雲台に設定してから、ビーチや地下鉄駅までの実際の徒歩距離、部屋タイプ、合計料金、キャンセル条件を比較してください。",
-      "button": "Trip.comで釜山のホテルを検索"
+      "body": "このリンクは釜山市内全体の宿泊検索を開き、海雲台限定の検索結果ではありません。目的地を海雲台に設定してから、ビーチや地下鉄駅までの実際の徒歩距離、部屋タイプ、合計料金、キャンセル条件を比較してください。検索結果の左側にある位置（Location）フィルターで海雲台を選ぶと絞り込めます。",
+      "button": "海雲台周辺の宿を見る（Trip.com）"
     },
     {
       "path": "ja/guides/seomyeon-neighborhood-guide/index.html",
@@ -71,8 +71,8 @@
       "id": "agoda-stay-seomyeon",
       "locale": "ja",
       "title": "西面周辺の宿を探している方へ",
-      "body": "このリンクは釜山市内全体の宿泊検索を開き、西面限定の検索結果ではありません。目的地を西面に設定してから、地下鉄出口までの徒歩ルート、荷物の運びやすさ、合計料金、キャンセル条件を比較してください。",
-      "button": "Trip.comで釜山のホテルを検索"
+      "body": "このリンクは釜山市内全体の宿泊検索を開き、西面限定の検索結果ではありません。目的地を西面に設定してから、地下鉄出口までの徒歩ルート、荷物の運びやすさ、合計料金、キャンセル条件を比較してください。検索結果の左側にある位置（Location）フィルターで西面を選ぶと絞り込めます。",
+      "button": "西面周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/where-to-stay-busan/index.html",
@@ -98,8 +98,8 @@
       "id": "agoda-stay-haeundae",
       "locale": "zh-tw",
       "title": "想住在海雲台海灘附近嗎？",
-      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較到海灘與地鐵站的實際步行距離、房型、含稅總價和取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較到海灘與地鐵站的實際步行距離、房型、含稅總價和取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台，即可縮小範圍。",
+      "button": "查看海雲台附近住宿（Trip.com）"
     },
     {
       "path": "zh-tw/guides/seomyeon-neighborhood-guide/index.html",
@@ -107,8 +107,8 @@
       "id": "agoda-stay-seomyeon",
       "locale": "zh-tw",
       "title": "想住在西面附近嗎？",
-      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示西面。請先將目的地設為西面，再比較到地鐵出口的步行路線、行李移動是否方便、含稅總價與取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示西面。請先將目的地設為西面，再比較到地鐵出口的步行路線、行李移動是否方便、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇西面，即可縮小範圍。",
+      "button": "查看西面附近住宿（Trip.com）"
     },
     {
       "path": "guides/gwangalli-neighborhood-guide/index.html",
@@ -116,8 +116,8 @@
       "id": "agoda-stay-gwangalli",
       "locale": "en",
       "title": "Looking for a stay near Gwangalli Beach?",
-      "body": "This link opens Trip.com's Busan-wide hotel search, not Gwangalli-only results. Set Gwangalli as your destination before comparing the actual walk to the beach, bridge viewpoints and nearest subway station, plus total price and cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "This link opens Trip.com's Busan-wide hotel search, not Gwangalli-only results. Set Gwangalli as your destination before comparing the actual walk to the beach, bridge viewpoints and nearest subway station, plus total price and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach.",
+      "button": "See stays near Gwangalli on Trip.com"
     },
     {
       "path": "ja/guides/gwangalli-neighborhood-guide/index.html",
@@ -125,8 +125,8 @@
       "id": "agoda-stay-gwangalli",
       "locale": "ja",
       "title": "広安里周辺の宿を探している方へ",
-      "body": "このリンクは釜山市内全体の宿泊検索を開き、広安里限定の検索結果ではありません。目的地を広安里に設定してから、ビーチや広安大橋の眺望スポット、最寄り駅までの実際の徒歩距離、部屋タイプ、合計料金、キャンセル条件を比較してください。",
-      "button": "Trip.comで釜山のホテルを検索"
+      "body": "このリンクは釜山市内全体の宿泊検索を開き、広安里限定の検索結果ではありません。目的地を広安里に設定してから、ビーチや広安大橋の眺望スポット、最寄り駅までの実際の徒歩距離、部屋タイプ、合計料金、キャンセル条件を比較してください。検索結果の左側にある位置（Location）フィルターで広安里を選ぶと絞り込めます。",
+      "button": "広安里周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/gwangalli-neighborhood-guide/index.html",
@@ -134,8 +134,8 @@
       "id": "agoda-stay-gwangalli",
       "locale": "zh-tw",
       "title": "想住在廣安里海灘附近嗎？",
-      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里。請先將目的地設為廣安里，再比較到海灘、廣安大橋觀景點與最近地鐵站的實際步行距離、房型、含稅總價和取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里。請先將目的地設為廣安里，再比較到海灘、廣安大橋觀景點與最近地鐵站的實際步行距離、房型、含稅總價和取消規定。在搜尋結果左側的位置（Location）篩選中選擇廣安里，即可縮小範圍。",
+      "button": "查看廣安里附近住宿（Trip.com）"
     },
     {
       "path": "guides/nampo-neighborhood-guide/index.html",
@@ -144,7 +144,7 @@
       "locale": "en",
       "title": "Looking for a stay near Nampo and Jagalchi?",
       "body": "This link opens Trip.com's Busan-wide hotel search, not Nampo-only results. Set Nampo or Jagalchi as your destination before comparing the walk to the nearest subway exit, late-night arrival options, luggage access, total price and cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "button": "See stays near Nampo on Trip.com"
     },
     {
       "path": "ja/guides/nampo-neighborhood-guide/index.html",
@@ -153,7 +153,7 @@
       "locale": "ja",
       "title": "南浦洞・チャガルチ周辺の宿を探している方へ",
       "body": "このリンクは釜山市内全体の宿泊検索を開き、南浦洞限定の検索結果ではありません。目的地を南浦洞またはチャガルチに設定してから、最寄り駅出口までの徒歩ルート、夜遅い到着時の移動、荷物の運びやすさ、合計料金、キャンセル条件を比較してください。",
-      "button": "Trip.comで釜山のホテルを検索"
+      "button": "南浦洞周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/nampo-neighborhood-guide/index.html",
@@ -162,7 +162,7 @@
       "locale": "zh-tw",
       "title": "想住在南浦洞或札嘎其附近嗎？",
       "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示南浦洞。請先將目的地設為南浦洞或札嘎其，再比較到地鐵出口的步行路線、深夜抵達時的交通、行李移動是否方便、含稅總價與取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "button": "查看南浦洞附近住宿（Trip.com）"
     },
     {
       "path": "guides/things-to-do-in-busan/index.html",
@@ -197,8 +197,8 @@
       "id": "agoda-stay-haeundae-food",
       "locale": "en",
       "title": "Looking for a hotel for your Haeundae food route?",
-      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination before comparing each hotel's actual walk to the station, beach and food stops, total price and cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination before comparing each hotel's actual walk to the station, beach and food stops, total price and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach.",
+      "button": "See stays near Haeundae on Trip.com"
     },
     {
       "path": "ja/guides/haeundae-food-guide/index.html",
@@ -206,8 +206,8 @@
       "id": "agoda-stay-haeundae-food",
       "locale": "ja",
       "title": "海雲台の食べ歩きに便利な宿を探すなら",
-      "body": "このリンクは海雲台限定ではなく、釜山市内全体の宿泊検索を開きます。目的地を海雲台に設定してから、駅・ビーチ・掲載店までの実際の徒歩距離、合計料金、キャンセル条件を比べてください。",
-      "button": "Trip.comで釜山のホテルを検索"
+      "body": "このリンクは海雲台限定ではなく、釜山市内全体の宿泊検索を開きます。目的地を海雲台に設定してから、駅・ビーチ・掲載店までの実際の徒歩距離、合計料金、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで海雲台を選ぶと絞り込めます。",
+      "button": "海雲台周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/haeundae-food-guide/index.html",
@@ -215,8 +215,8 @@
       "id": "agoda-stay-haeundae-food",
       "locale": "zh-tw",
       "title": "想安排海雲台美食行程，正在找住宿嗎？",
-      "body": "此連結會開啟釜山市區的住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較到地鐵站、海灘與餐廳的實際步行距離、含稅總價和取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "此連結會開啟釜山市區的住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較到地鐵站、海灘與餐廳的實際步行距離、含稅總價和取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台，即可縮小範圍。",
+      "button": "查看海雲台附近住宿（Trip.com）"
     },
     {
       "path": "guides/gimhae-airport-to-haeundae/index.html",
@@ -224,8 +224,8 @@
       "id": "agoda-stay-airport-haeundae",
       "locale": "en",
       "title": "Need a place to stay in Haeundae?",
-      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination, then compare the actual walk to your nearest station or beach, room details, total price and cancellation terms.",
-      "button": "Compare Busan hotels on Trip.com"
+      "body": "This link opens Trip.com's Busan-wide hotel search, not Haeundae-only results. Set Haeundae as your destination, then compare the actual walk to your nearest station or beach, room details, total price and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach.",
+      "button": "See stays near Haeundae on Trip.com"
     },
     {
       "path": "ja/guides/airport-to-haeundae/index.html",
@@ -233,8 +233,8 @@
       "id": "agoda-stay-airport-haeundae",
       "locale": "ja",
       "title": "海雲台に泊まる予定ですか？",
-      "body": "このリンクは海雲台限定ではなく、釜山市内全体の宿泊検索を開きます。目的地を海雲台に設定し、ホテルから最寄り駅やビーチまでの実際の徒歩距離、部屋の条件、合計料金、キャンセル条件を比較してください。",
-      "button": "Trip.comで釜山のホテルを比較"
+      "body": "このリンクは海雲台限定ではなく、釜山市内全体の宿泊検索を開きます。目的地を海雲台に設定し、ホテルから最寄り駅やビーチまでの実際の徒歩距離、部屋の条件、合計料金、キャンセル条件を比較してください。検索結果の左側にある位置（Location）フィルターで海雲台を選ぶと絞り込めます。",
+      "button": "海雲台周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/airport-to-haeundae/index.html",
@@ -242,8 +242,8 @@
       "id": "agoda-stay-airport-haeundae",
       "locale": "zh-tw",
       "title": "打算住在海雲台嗎？",
-      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較住宿到最近地鐵站或海灘的實際步行距離、房型、含稅總價與取消規定。",
-      "button": "前往 Trip.com 比較釜山住宿"
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示海雲台。請先將目的地設為海雲台，再比較住宿到最近地鐵站或海灘的實際步行距離、房型、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台，即可縮小範圍。",
+      "button": "查看海雲台附近住宿（Trip.com）"
     },
     {
       "path": "guides/busan-three-days/index.html",
@@ -278,8 +278,8 @@
       "id": "agoda-stay-drone-show",
       "locale": "en",
       "title": "Staying for the 9 p.m. show?",
-      "body": "If you plan to watch the later show, staying within walking distance of Gwangalli Beach removes the crowded late journey back. This link opens a Busan hotel search, not a Gwangalli-only list: set the area to Gwangalli, then compare the walk to the beach, the room type, the total price with taxes and the cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "If you plan to watch the later show, staying within walking distance of Gwangalli Beach removes the crowded late journey back. This link opens a Busan hotel search, not a Gwangalli-only list: set the area to Gwangalli, then compare the walk to the beach, the room type, the total price with taxes and the cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach.",
+      "button": "See stays near Gwangalli on Trip.com"
     },
     {
       "path": "ja/guides/gwangalli-drone-show-viewing-tips/index.html",
@@ -287,8 +287,8 @@
       "id": "agoda-stay-drone-show",
       "locale": "ja",
       "title": "21時の回まで見るなら",
-      "body": "遅い回まで見る予定なら、広安里ビーチまで歩ける宿にすると、混雑した夜の帰り道を避けられます。このリンクは釜山全体のホテル検索です。エリアを広安里に絞り、ビーチまでの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
-      "button": "Trip.comで釜山のホテルを探す"
+      "body": "遅い回まで見る予定なら、広安里ビーチまで歩ける宿にすると、混雑した夜の帰り道を避けられます。このリンクは釜山全体のホテル検索です。エリアを広安里に絞り、ビーチまでの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで広安里を選ぶと絞り込めます。",
+      "button": "広安里周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/gwangalli-drone-show-viewing-tips/index.html",
@@ -296,8 +296,8 @@
       "id": "agoda-stay-drone-show",
       "locale": "zh-tw",
       "title": "想看完 21:00 場次再回住宿？",
-      "body": "如果打算看較晚的場次，住在步行可到廣安里海灘的地方，就能避開散場後擁擠的返程。此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里；請先把區域設為廣安里，再比較到海灘的步行距離、房型、含稅總價與取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "如果打算看較晚的場次，住在步行可到廣安里海灘的地方，就能避開散場後擁擠的返程。此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里；請先把區域設為廣安里，再比較到海灘的步行距離、房型、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇廣安里，即可縮小範圍。",
+      "button": "查看廣安里附近住宿（Trip.com）"
     },
     {
       "path": "guides/this-week-in-busan/index.html",
@@ -332,8 +332,8 @@
       "id": "agoda-stay-winter-lights",
       "locale": "en",
       "title": "Staying near the lights?",
-      "body": "Haeundae stays lit until 23:00, so a hotel near Haeundae or Gwangalli means a short walk back instead of watching the last-train clock. This link opens a general Busan hotel search: set your area first, then compare walking time to the metro, the total price with tax and the cancellation terms.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "Haeundae stays lit until 23:00, so a hotel near Haeundae or Gwangalli means a short walk back instead of watching the last-train clock. This link opens a general Busan hotel search: set your area first, then compare walking time to the metro, the total price with tax and the cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach or Gwangalli Beach.",
+      "button": "See stays near Haeundae or Gwangalli on Trip.com"
     },
     {
       "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
@@ -341,8 +341,8 @@
       "id": "agoda-stay-winter-lights",
       "locale": "ja",
       "title": "光イベントの近くに泊まるなら",
-      "body": "海雲台の点灯は23:00まで。海雲台や広安里の近くに泊まれば、終電を気にせず歩いて帰れます。このリンクは釜山全体のホテル検索が開きます。先にエリアを設定し、駅までの徒歩時間、税込総額、キャンセル条件を比べてください。",
-      "button": "Trip.comで釜山のホテルを探す"
+      "body": "海雲台の点灯は23:00まで。海雲台や広安里の近くに泊まれば、終電を気にせず歩いて帰れます。このリンクは釜山全体のホテル検索が開きます。先にエリアを設定し、駅までの徒歩時間、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで海雲台・広安里を選ぶと絞り込めます。",
+      "button": "海雲台・広安里周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/busan-winter-lights-christmas-2026/index.html",
@@ -350,8 +350,8 @@
       "id": "agoda-stay-winter-lights",
       "locale": "zh-tw",
       "title": "想住在燈光活動附近？",
-      "body": "海雲台燈光亮到 23:00，住在海雲台或廣安里一帶，看完走回飯店就好，不必趕末班地鐵。此連結會開啟釜山市區住宿搜尋，請先設定想住的區域，再比較到地鐵站的步行距離、含稅總價與取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "海雲台燈光亮到 23:00，住在海雲台或廣安里一帶，看完走回飯店就好，不必趕末班地鐵。此連結會開啟釜山市區住宿搜尋，請先設定想住的區域，再比較到地鐵站的步行距離、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台、廣安里，即可縮小範圍。",
+      "button": "查看海雲台、廣安里附近住宿（Trip.com）"
     },
     {
       "path": "guides/christmas-village-busan-2026/index.html",
@@ -413,8 +413,8 @@
       "id": "agoda-stay-new-year",
       "locale": "en",
       "title": "Booking a room for New Year’s Eve?",
-      "body": "Rooms near the countdown venue tend to go first, and a short walk back avoids crowded late-night transport. This link opens a general Busan hotel search: set the area you chose above, then compare walking time, total price with tax and cancellation terms before you pay.",
-      "button": "Search Busan hotels on Trip.com"
+      "body": "Rooms near the countdown venue tend to go first, and a short walk back avoids crowded late-night transport. This link opens a general Busan hotel search: set the area you chose above, then compare walking time, total price with tax and cancellation terms before you pay. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach.",
+      "button": "See stays near Gwangalli or Nampo on Trip.com"
     },
     {
       "path": "ja/guides/busan-new-year-countdown-2027/index.html",
@@ -422,8 +422,8 @@
       "id": "agoda-stay-new-year",
       "locale": "ja",
       "title": "年越しの宿を探すなら",
-      "body": "会場の近くは早めに埋まりやすく、歩いて帰れる距離なら混雑した深夜の交通を避けられます。このリンクは釜山全体のホテル検索です。上で選んだエリアを設定し、徒歩時間、税込総額、キャンセル条件を比べてから予約してください。",
-      "button": "Trip.comで釜山のホテルを探す"
+      "body": "会場の近くは早めに埋まりやすく、歩いて帰れる距離なら混雑した深夜の交通を避けられます。このリンクは釜山全体のホテル検索です。上で選んだエリアを設定し、徒歩時間、税込総額、キャンセル条件を比べてから予約してください。検索結果の左側にある位置（Location）フィルターで広安里・南浦洞を選ぶと絞り込めます。",
+      "button": "広安里・南浦洞周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/busan-new-year-countdown-2027/index.html",
@@ -431,8 +431,8 @@
       "id": "agoda-stay-new-year",
       "locale": "zh-tw",
       "title": "要訂跨年夜的住宿嗎？",
-      "body": "會場附近的房間通常較早訂滿，住在步行可到的地方也能避開深夜擁擠的交通。此連結會開啟釜山市區住宿搜尋，請設定上面選好的區域，再比較步行時間、含稅總價與取消規定。",
-      "button": "在 Trip.com 搜尋釜山住宿"
+      "body": "會場附近的房間通常較早訂滿，住在步行可到的地方也能避開深夜擁擠的交通。此連結會開啟釜山市區住宿搜尋，請設定上面選好的區域，再比較步行時間、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇廣安里、南浦洞，即可縮小範圍。",
+      "button": "查看廣安里、南浦洞附近住宿（Trip.com）"
     },
     {
       "path": "guides/busan-cherry-blossoms/index.html",
@@ -487,6 +487,33 @@
       "title": "看劇當晚要住釜山？",
       "body": "此連結開啟 Trip.com 釜山全區飯店搜尋。請把區域設為西面或門峴，再依演出日期比較到夢想劇場的交通、總價與取消規定。",
       "button": "在 Trip.com 搜尋釜山飯店"
+    },
+    {
+      "path": "guides/taejongdae-danubi-train-tips/index.html",
+      "before": "<h2 id=\"checklist\">",
+      "id": "agoda-stay-taejongdae",
+      "locale": "en",
+      "title": "Staying near Nampo for Taejongdae?",
+      "body": "Taejongdae is on Yeongdo island, across the bridges from Nampo, the nearest busy base with a subway station and Jagalchi Market. Check the bus or taxi time to Taejongdae before you book. This link opens Trip.com’s Busan-wide hotel search, not a Nampo-only list: set the area to Nampo first, then compare the walk to the subway exit, the total price with tax and the cancellation terms.",
+      "button": "See stays near Nampo on Trip.com"
+    },
+    {
+      "path": "ja/guides/taejongdae/index.html",
+      "before": "<h2 id=\"checklist\">",
+      "id": "agoda-stay-taejongdae",
+      "locale": "ja",
+      "title": "太宗台に行くなら南浦洞周辺の宿も候補に",
+      "body": "太宗台は影島にあり、橋を渡った対岸の南浦洞が、地下鉄駅とチャガルチ市場がある最も近い繁華街の拠点です。予約前に太宗台までのバスやタクシーの所要時間も確認してください。このリンクは釜山全体のホテル検索で、南浦洞限定ではありません。先にエリアを南浦洞に設定し、駅出口までの徒歩、税込総額、キャンセル条件を比べてください。",
+      "button": "南浦洞周辺の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/taejongdae/index.html",
+      "before": "<h2 id=\"checklist\">",
+      "id": "agoda-stay-taejongdae",
+      "locale": "zh-tw",
+      "title": "去太宗臺，可以考慮住南浦洞一帶",
+      "body": "太宗臺位於影島，過橋對岸的南浦洞是最近的熱鬧據點，有地鐵站與札嘎其市場。訂房前請先確認到太宗臺的公車或計程車時間。此連結會開啟釜山市區住宿搜尋，並非只顯示南浦洞；請先把區域設為南浦洞，再比較到地鐵出口的步行距離、含稅總價與取消規定。",
+      "button": "查看南浦洞附近住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
