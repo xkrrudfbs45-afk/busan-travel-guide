@@ -88,3 +88,34 @@ For each named venue, record separately:
 2. Reconcile the official 146-name guide only after the actual PDF is retrieved and parsed.
 3. Update the Taiwan page in a separate content PR only for fields that pass the evidence gates.
 4. Re-run EN/JA/zh-TW parity, link, structured-data, image-attribution and 360/390px mobile checks.
+
+
+## Dated follow-up — 2026-12-14
+
+### Separate candidate 78: 부산약콩밀면 이기대본점
+
+This is a separate research candidate and is **not one of the 37 venue cards** in the Taiwan local-food-picks page. Keep its candidate ID 78; do not merge it into a similarly named milmyeon row or create a duplicate.
+
+The official Visit Busan listing was reachable on 2026-12-14 and currently displays:
+
+- Korean name: 부산약콩밀면 이기대본점
+- Address: 부산광역시 남구 동명로145번길 80, 1층
+- Phone shown by Visit Busan: 051-611-1231
+- Listed hours: 11:00–15:30 and 17:00–19:30
+- Listed weekly closure: Monday
+- Listed menu prices: 물밀면 ₩8,000; 물비빔밀면 ₩9,000
+- Published ingredient/process description: the listing says the shop uses 약콩·함초·톳 to make natural brine and makes vinegar with Gijang kelp.
+
+Official listing: https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201002004001&uc_seq=1508
+
+**Status remains HOLD for public promotion.** This dated official listing is strong evidence for what Visit Busan currently publishes, but it does not by itself prove same-day operation, current menu availability, or that the phone conflict recorded in PR #896 is resolved. Keep the Visit Busan phone as the official listing value and preserve the separately recorded Busan Ilbo/older-snapshot discrepancy until direct confirmation. Do not overwrite the conflict silently.
+
+The dish description may be used as an attributed description of the official listing, not as a Go2Busan tasting note. The listed prices and hours must be labelled “Visit Busan listing checked 2026-12-14” rather than guaranteed current terms.
+
+Photo status: not cleared for reuse. The existence of an image on the Visit Busan listing is not a licence grant. Obtain a separate commercial-use permission/licence and attribution record before copying it.
+
+### Editorial handling
+
+- Candidate 78 remains outside the 37-card Taiwan page audit.
+- No public page, restaurant card, map pin, price claim, phone number or photo was changed by this research update.
+- Do not call the official 146-entry 「2026 부산의 맛」 roster reconciled: the full guide PDF has still not been extracted and matched.
