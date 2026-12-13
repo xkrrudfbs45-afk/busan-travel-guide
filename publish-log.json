@@ -620,6 +620,16 @@
       "status": "missed",
       "attempts": 0,
       "missed_at": "2026-12-12T03:02:42.020Z"
+    },
+    "ig-dec20-1213-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-13T03:01:09.971Z",
+      "creation_id": "18163212700516320",
+      "media_id": "18086674121342428",
+      "permalink": "https://www.instagram.com/p/Dg33YtxDORt/",
+      "published_at": "2026-12-13T03:01:09.971Z",
+      "last_error": null
     }
   }
 }
