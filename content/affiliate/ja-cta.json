@@ -227,6 +227,17 @@
       "button": "Klookでブルーラインパークのチケットを見る ↗"
     },
     {
+      "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
+      "before": "<h2 id=\"gwangbokro\">",
+      "id": "cta-christmas-village-ticket",
+      "kicker": "クリスマスビレッジ・入場券",
+      "title": "釜山クリスマスビレッジの入場券を先に確保",
+      "body": "クリスマスビレッジは日付を指定して購入し、チケットは指定日のみ有効です。Klookでは外国人観光客向けの指定日入場チケットが販売され、来場日の前日23:59までの無料キャンセル、土日15:00〜16:00は新規入場できない旨が案内されています。料金・残席・入場条件は購入画面で確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "Klookでクリスマスビレッジ入場券を見る ↗"
+    },
+    {
       "path": "ja/guides/haeundae-food-guide/index.html",
       "before": "<h2 id=\"plan\">食事の目的別にルートを組む</h2>",
       "id": "cta-haeundae-food-yacht",
@@ -236,6 +247,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
       "button": "Klookで海雲台のヨットクルーズを比較する ↗"
+    },
+    {
+      "path": "ja/guides/christmas-village-busan-2026/index.html",
+      "before": "<h2 id=\"what-to-expect\">",
+      "id": "cta-christmas-village-ticket-detail",
+      "kicker": "海外旅行者向け入場券",
+      "title": "釜山クリスマスビレッジ2026の指定日入場券",
+      "body": "このページの料金・営業日は告知内容で、当日の販売条件は変わることがあります。Klookでは外国人観光客向けに日付を指定する入場チケットを販売しており、来場日の前日23:59までの無料キャンセル、指定日のみ有効、土日15:00〜16:00は新規入場不可と案内されています。購入前に日付・残席・決済方法・入場時の確認条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "Klookで日付を選んで入場券を見る ↗"
     }
   ]
 }

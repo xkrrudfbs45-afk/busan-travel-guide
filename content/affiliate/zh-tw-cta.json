@@ -301,17 +301,6 @@
       "aff_adid": "1546323"
     },
     {
-      "path": "zh-tw/guides/bukangi-busan-north-port-shark/index.html",
-      "before": "<h2 id=\"related\">",
-      "id": "cta-bukangi-pass",
-      "kicker": "景點通票・順路規劃",
-      "title": "看完北港，當天還想多跑幾個景點嗎？",
-      "body": "北港離釜山站不遠，很多人會順路安排其他景點。釜山通行證（Visit Busan Pass）是可用於多個釜山景點的通票；合不合算取決於你實際會去哪些地方，購買前請核對適用設施、有效期限與使用規定。",
-      "aff_adid": "1546323",
-      "dest": "https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/",
-      "button": "在 Klook 查看釜山通行證 ↗"
-    },
-    {
       "path": "zh-tw/guides/busan-cash-card-payment-guide/index.html",
       "before": "<h2>出門前快速確認</h2>",
       "id": "cta-payment-esim",
@@ -344,6 +333,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/",
       "button": "在 Klook 查看藍線公園票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-winter-lights-christmas-2026/index.html",
+      "before": "<h2 id=\"gwangbokro\">",
+      "id": "cta-christmas-village-ticket",
+      "kicker": "聖誕村・入場券",
+      "title": "先確認釜山聖誕村的指定日門票",
+      "body": "聖誕村採指定日期入場，票券僅在選定日期當天有效。Klook 目前販售海外旅客專用的指定日入場券，頁面標示參觀日期前一天 23:59 前可免費取消，週末 15:00–16:00 不受理新遊客入場。實際票價、剩餘名額與入場條件請在購買頁面確認。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "在 Klook 查看聖誕村入場券 ↗"
     },
     {
       "path": "zh-tw/guides/haeundae-food-guide/index.html",
@@ -388,6 +388,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/1251-sea-life-aquarium-busan/",
       "button": "在 Klook 查看 SEA LIFE 水族館門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/christmas-village-busan-2026/index.html",
+      "before": "<h2 id=\"what-to-expect\">",
+      "id": "cta-christmas-village-ticket-detail",
+      "kicker": "海外旅客入場券",
+      "title": "釜山聖誕村 2026 指定日入場券",
+      "body": "本頁整理的票價與營業日來自公告內容，實際販售條件可能變動。Klook 針對海外旅客販售指定日入場券，頁面標示參觀日期前一天 23:59 前可免費取消、票券僅在選定日期當天有效，週末 15:00–16:00 不受理新遊客入場。購買前請確認日期、剩餘名額、付款方式與入場查驗條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "在 Klook 選日期購買入場券 ↗"
     }
   ]
 }

@@ -134,6 +134,17 @@
       "button": "Check Blueline Park tickets on Klook ↗"
     },
     {
+      "path": "guides/busan-winter-lights-christmas-2026/index.html",
+      "before": "<h2 id=\"gwangbokro\">",
+      "id": "cta-christmas-village-ticket",
+      "kicker": "Christmas Village · admission ticket",
+      "title": "Lock in your Christmas Village date first",
+      "body": "Christmas Village Busan is sold by date, and the ticket is valid only on the day you pick. Klook lists a date-specific admission ticket for international visitors, with free cancellation until 23:59 the day before your visit and no new entry on weekends between 15:00 and 16:00. Check the live price, remaining slots and entry conditions on the booking page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "See Christmas Village tickets on Klook ↗"
+    },
+    {
       "path": "guides/haeundae-food-guide/index.html",
       "before": "<h2 id=\"plan\">How to plan a Haeundae food outing</h2>",
       "id": "cta-haeundae-food-yacht",
@@ -143,6 +154,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/223315-busan-yacht-tour-haeundae-sunset-gwangan-bridge-catamaran-cruise/",
       "button": "Compare Haeundae yacht cruises on Klook ↗"
+    },
+    {
+      "path": "guides/christmas-village-busan-2026/index.html",
+      "before": "<h2 id=\"what-to-expect\">",
+      "id": "cta-christmas-village-ticket-detail",
+      "kicker": "International visitor ticket",
+      "title": "Christmas Village Busan 2026 dated admission",
+      "body": "The prices and operating days on this page come from published notices and can change. Klook sells a date-specific admission ticket for international visitors; its listing states free cancellation until 23:59 the day before the visit, validity only on the selected date, and no new entry on weekends from 15:00 to 16:00. Before paying, confirm the date, remaining slots, payment method and the check at entry.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/249277-christmas-village-busan-2026-admission-ticket/",
+      "button": "Pick a date on Klook ↗"
     }
   ]
 }
