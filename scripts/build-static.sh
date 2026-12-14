@@ -65,6 +65,8 @@ node scripts/enhance-images.mjs public
 # Complete share-preview tags (twitter:title/description/image:alt, localized og:image:alt, image size) after covers are set.
 node scripts/enhance-social-meta.mjs public
 node scripts/enhance-public-ux.mjs public
+# One header navigation, one language switcher and one footer link row per locale (audit PR D).
+node scripts/enhance-nav-footer.mjs public
 
 # Optional: add the referrer-restricted Google Maps Embed key from the environment.
 node scripts/inject-maps-key.mjs public
