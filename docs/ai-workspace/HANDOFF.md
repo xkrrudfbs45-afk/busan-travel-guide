@@ -1,3 +1,17 @@
+## 2026-12-14 KST — Copy and image polish (Pickle, background task)
+
+- Branch `polish/copy-image-details` from main `9ce2e43` (after #920/#921 merged and deployed). This is audit PR G; it does not touch headers, footers or the language switcher (that stays with PR D).
+- Home: `Explore Busan<br>by neighborhood` and `Fan stops and<br>local routes` now carry the same space after `<br>` as the other four tiles, so the accessible name/copy no longer reads "Busanby"/"andlocal".
+- Photo credit: `Photo credits:` was 9px (8px on small screens) and its colour rule assumed a dark background. The base rule is now 12px/11px with `#3f5064` ink and underlined links, and the white version is scoped to `.home-hero`, so the credit under the neighborhood photo grid is readable on the light section while the hero credit stays white.
+- Drone show guide (EN/JA/zh-TW): the November programme paragraph and the "until the organizer posts its December programme" sentence are gone; a "remaining December shows" paragraph replaces them, Dec 5/12 are marked `(ended)` in the EN table, and the stale November Busan City link is replaced with the December notice (1766064). Section numbering fixed where it skipped: EN now 1-5 (the 9 p.m. return section is 4), zh-TW is 1-6 (5 was missing). `content/affiliate/agoda-placements.json` anchor updated to the renumbered EN heading.
+- JA/zh-TW `catchtable-global-busan-guide` and `busan-suyuk-baekban-guide`: `Quick answer:` and its English body sentence, `In this guide`, the source heading (and its in-page link), `Related guides` plus its English link label, and both `aside-note`/`source-note` sentences are now Japanese/Chinese. Source-list link labels stay in English on purpose: they are the publisher's own page titles and translating them risks naming a source wrongly.
+- Titles over the 65-character rule cut to 55-64 with brand: taxi overcharge (75→64), Dongnae pajeon (72→63), rainy day (69→61), Seollal 2027 (67→60). `og:title`, `twitter:title`, JSON-LD `headline` and the search-index titles follow.
+- Christmas Village 2026 (3 locales): `og:image`/`twitter:image` no longer point at the unregistered 4.8MB `cdn.imweb.me` poster; they use the article's own licensed cover (`Busan_Cinema_Center.jpg`, registered in `image-credits.json`) with a matching `og:image:alt`.
+- `/guides/` hub now links `busan-1001-bus-crowded-alternatives` (the JA/zh-TW hubs already did).
+- Not done in this PR: the visitbusan.net archive hotlinks (10 files, 1.5-3MB each, used on 20+ pages) need owned copies plus registry records and captions per IMAGE_STANDARDS.md - a separate change; the 4 untouched `trend-credit` labels (7px) inside photo cards.
+- Checks: `sh scripts/build-static.sh`, public-quality (0 findings), seo-audit, sitemap-hreflang, outbound-link-image, homepage-food-image, image-credit --strict (0 errors), analytics-navigation, build-social-calendar --check, social-content + self-test, language-switch, guide-directory-hreflang, inject-affiliate-cta --check (73), inject-transfer-compare --check, inject-agoda-cta --check (57), inject-place-maps --check, enhance-images --check, enhance-social-meta --check, test-first-trip-checklist - all exit 0. Rendered-layout audit runs in CI (no local browser).
+
+
 ## 2026-12-14 KST — search index / lastmod / hreflang + Gamcheon hanbok CTA
 
 - Two owner-approved PRs land together: #920 `seo/sitemap-hreflang-search-index` (data + two new CI checks, no content or URL changes) and #921 `growth/affiliate-cta-gaps` (Gamcheon hanbok CTA in EN/JA/zh-TW, data only).
