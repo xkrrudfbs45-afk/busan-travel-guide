@@ -660,12 +660,6 @@
       "permalink": "https://www.instagram.com/p/Dg6cMcADb--/",
       "published_at": "2026-12-14T03:01:12.553Z",
       "last_error": null
-    },
-    "ig-dec20-1214-tw": {
-      "status": "failed",
-      "attempts": 3,
-      "last_attempt_at": "2026-12-14T05:01:40.620Z",
-      "last_error": "IG POST /17841428390236092/media 500: An unknown error has occurred."
     }
   }
 }
