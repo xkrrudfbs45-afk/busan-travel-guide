@@ -1,3 +1,14 @@
+## 2026-12-14 KST — One header, language switcher and footer per locale (Pickle, background task)
+
+- Branch `fix/nav-footer-language-consistency`, stacked on `polish/copy-image-details` (audit PR G) so the two do not fight over the same source files; retargets to `main` when G merges.
+- Audited scope: the deployed copy had 61 header-navigation patterns, 97 footer patterns, footers without Privacy or Disclosure, pills labelled `English` on 49 pages and `EN` on ~80, `/ja` and `/zh-tw` logo links without the trailing slash (duplicate URLs of the canonical `/ja/`).
+- New `scripts/enhance-nav-footer.mjs` (run from `scripts/build-static.sh` after `enhance-public-ux.mjs`): rewrites the header navigation, the language switcher and the footer link row of every built page to one template per locale. Source pages are untouched, so the change is one reviewable file and cannot drift page by page, and the search engine sees the same normalised markup as the reader.
+- Result on the built copy: header nav 61 → 4 patterns (EN/JA/zh-TW/zh-CN), footer link rows 97 → 4, every page with a footer now has one `footer-links` row (All guides · About · Disclosure · Privacy, localised), pills labelled `EN` only, and 12 breadcrumb/logo links to `/ja` `/zh-tw` `/zh-cn` now carry the trailing slash. The switcher is built from each page's own hreflang alternates, so 简体中文 appears only where a zh-CN counterpart exists.
+- Idempotent (a second run changes nothing) and safe on pages without a header or footer (404, offline, the Google verification file: 3 pages skipped).
+- Checks: `sh scripts/build-static.sh` plus every command from `seo-audit.yml` run locally on the built output — public-quality (0 findings), seo-audit, sitemap-hreflang, outbound-link-image, homepage-food-image, image-credit --strict, analytics-navigation, language-switch, guide-directory-hreflang, all five injectors in `--check` mode, enhance-images/enhance-social-meta `--check`, social-content + self-test, build-social-calendar --check, test-first-trip-checklist — all exit 0. Rendered layout at 1280/390/360 runs in CI only (no local browser).
+- Open follow-ups: source pages still carry their own 61/97 variants (intentional - new and edited pages should adopt the same template when they are next touched); the footer plan nav (7 links) is a separate component and was not part of this scope.
+
+
 ## 2026-12-14 KST — Copy and image polish (Pickle, background task)
 
 - Branch `polish/copy-image-details` from main `9ce2e43` (after #920/#921 merged and deployed). This is audit PR G; it does not touch headers, footers or the language switcher (that stays with PR D).
