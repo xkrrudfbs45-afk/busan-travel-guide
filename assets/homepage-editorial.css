@@ -178,7 +178,10 @@
  .home-refresh .home-hero .hero-intro{font-size:14px;line-height:1.65}
  .home-refresh .site-search{height:54px}
  .home-refresh .search-quick-links{gap:6px}
- .home-refresh .search-quick-links>span{width:100%}
+ /* The chip row scrolls sideways at this width (styles.css <=850px, homepage-showcase.css <=600px).
+    A full-width label inside that non-wrapping row pushed every chip past the visible strip, so the
+    label stays inline and the chips start where the reader can see them. */
+ .home-refresh .search-quick-links>span{width:auto;flex:0 0 auto;align-self:center}
  .home-refresh .search-quick-links button{font-size:9px;padding:6px 9px}
  .home-refresh .seasonal-events{padding-top:34px;padding-bottom:26px}
  .home-refresh .seasonal-events-grid{grid-template-columns:1fr;gap:12px}
