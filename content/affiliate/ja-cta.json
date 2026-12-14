@@ -258,6 +258,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/249277-christmas-village-busan-2026-admission-ticket/",
       "button": "Klookで日付を選んで入場券を見る ↗"
+    },
+    {
+      "path": "ja/guides/gamcheon-culture-village-guide/index.html",
+      "before": "<h2 id=\"walking-route\">",
+      "id": "cta-gamcheon-village-hanbok",
+      "kicker": "甘川・体験",
+      "title": "甘川文化村を韓服で歩いてみませんか？",
+      "body": "甘川文化村には韓服レンタル店があり、伝統衣装で路地を歩いて写真を撮れます。予約前に時間帯、レンタルに含まれる内容、キャンセル条件を確認してください。坂と階段が多いので時間に余裕を持ってください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
+      "button": "Klookで甘川の韓服レンタルを見る ↗"
     }
   ]
 }

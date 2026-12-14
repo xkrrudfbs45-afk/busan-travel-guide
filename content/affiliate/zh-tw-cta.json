@@ -399,6 +399,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/249277-christmas-village-busan-2026-admission-ticket/",
       "button": "在 Klook 選日期購買入場券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/gamcheon-culture-village-guide/index.html",
+      "before": "<h2 id=\"walking-route\">",
+      "id": "cta-gamcheon-village-hanbok",
+      "kicker": "甘川・體驗",
+      "title": "想穿韓服走逛甘川文化村嗎？",
+      "body": "甘川洞文化村內有韓服租借店，可以換上傳統服裝走逛巷弄、拍照留念。預訂前請確認可選時段、租借包含的內容與取消規定；村內坡道與階梯多，記得預留時間。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
+      "button": "在 Klook 查看甘川韓服租借 ↗"
     }
   ]
 }

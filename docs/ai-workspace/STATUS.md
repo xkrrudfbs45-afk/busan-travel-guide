@@ -4,9 +4,17 @@
 - `/guides/busan-transit-navigation/` had no hreflang tags while `/ja/` and `/zh-tw/` counterparts pointed at it: added en/ja/zh-TW/x-default to the English page so the cluster is reciprocal again. `/zh-cn/guides/gimhae-airport-to-city/` and `/partner.html` carry no translated counterparts, so no alternates were invented; the zh-CN gimhae page is a combined page the EN `gimhae-airport-to-haeundae` / `-seomyeon` pages are not translations of.
 - `assets/data/search-index.json`: 224 → 283 entries. The 59 missing sitemap guide pages (EN 21, JA 20, zh-TW 22, zh-CN 4 minus overlaps) now have entries built from each page's own title, meta description, breadcrumb section and H1. Existing curated entries are untouched.
 - New `scripts/search_index_coverage.py` (check/`--write`) fails the build when a sitemap guide page is not searchable, when an entry points at no page, or when an entry is incomplete. New `scripts/sitemap_lastmod.py` (check/`--write`) fails when a hand-written `<lastmod>` is older than the date its page prints; entries with no `<lastmod>` are left to `enhance-public.mjs`, which fills them from git history. Four entries were behind: gamcheon and gstar were raised to their git commit date (11-23, not the page's 11-20), christmas-village to 12-06 and cherry-blossoms to 11-26. Both checks run from `scripts/build-static.sh`, so CI and Render enforce them without a workflow change.
-- Both checks added to `.github/workflows/seo-audit.yml` before the build step.
+- Both checks are wired into `scripts/build-static.sh`, which the workflow already runs before the build step; `.github/workflows/seo-audit.yml` itself is unchanged (the GitHub App cannot modify workflow files).
 - Local: `sh scripts/build-static.sh` plus every audit in the workflow passed (public-quality 0 findings, seo-audit 3 pre-existing WARN on the intentional noindex `busan-december-winter-events`, image-credit --strict 0 errors, affiliate/transfer/agoda/place/enhance checks ok).
-- Not merged, not deployed.
+
+## 2026-12-14 KST — Affiliate CTA for the Gamcheon guide (Pickle, background task)
+
+- Branch `growth/affiliate-cta-gaps` from main `48d64be`. The 2026-12-14 audit found no affiliate CTA at all on `gamcheon-culture-village-guide` in any language, while the BTS page already carried one.
+- Added `cta-gamcheon-village-hanbok` to `content/affiliate/{en,ja,zh-tw}-cta.json` (Klook 44779, the same product and `aff_adid` the BTS entry uses), placed before the walking-route section. Data only: no HTML edit, injected at build by `inject-affiliate-cta.mjs` (70 → 73 entries).
+- Built copy checked in all three locales: one `cta-gamcheon-village-hanbok` block each, redirect `aid=141680&aff_adid=1546323` with the locale's own Klook URL, disclosure line and `/disclosure.html` link present.
+- Other gap pages deliberately left for a second pass: day-trip, Homigot, family and Dongnae pages have no product URL that matches both the page and the locale, and Klook blocks automated product-page checks (403), so a placement there would be a guess. Hotel CTAs for the fireworks and Seollal pages belong to the Trip.com/Agoda injector, not this JSON.
+- Checks: build-static, public-quality, seo-audit, sitemap-hreflang, analytics-navigation, image-credit --strict, language-switch, enhance-social-meta, `inject-affiliate-cta --check` (73 entries) — all pass.
+- Both entries above are owner-approved on 2026-12-14 and merged to `main` in that order (#920 then #921); the deploy to Render is verified separately.
 
 ## 2026-12-11 KST — Weekly shows Dec 12–20 (Claude, scheduled run)
 
