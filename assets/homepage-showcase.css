@@ -693,7 +693,7 @@ body .busan-now-credit a{color:#fff;text-decoration:underline}
 /* 3. Keep search suggestions usable without consuming the whole first screen on phones. */
 @media(max-width:600px){
  .home-refresh .search-quick-links{display:flex;flex-wrap:nowrap;gap:7px;overflow-x:auto;max-width:100%;padding:8px 1px 10px;scroll-snap-type:x proximity;overscroll-behavior-x:contain;scrollbar-width:thin}
- .home-refresh .search-quick-links>span{flex:0 0 auto;align-self:center}
+ .home-refresh .search-quick-links>span{flex:0 0 auto;align-self:center;scroll-snap-align:start}
  .home-refresh .search-quick-links button{flex:0 0 auto;min-height:34px;white-space:nowrap;scroll-snap-align:start}
 }
 /* 4. Make live search results distinct from the hero image and easy to scan. */
