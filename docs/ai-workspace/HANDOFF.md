@@ -1,8 +1,9 @@
-## 2026-12-14 KST — search index / lastmod / hreflang handoff
+## 2026-12-14 KST — search index / lastmod / hreflang + Gamcheon hanbok CTA
 
-- PR `seo/sitemap-hreflang-search-index` is open for owner approval; it is data + two new CI checks, no content or URL changes. Do not merge without approval.
+- Two owner-approved PRs land together: #920 `seo/sitemap-hreflang-search-index` (data + two new CI checks, no content or URL changes) and #921 `growth/affiliate-cta-gaps` (Gamcheon hanbok CTA in EN/JA/zh-TW, data only).
 - When a guide is added, run `python3 scripts/search_index_coverage.py --write` and `python3 scripts/sitemap_lastmod.py --write`; CI now fails if either is skipped.
-- Still open from the 2026-12-14 audit: affiliate CTA gaps (PR F) and the nav/footer template unification (PR D).
+- Remaining CTA gaps need a human look at the Klook product page first (Klook returns 403 to automated checks): `day-trips-from-busan-gyeongju-ulsan-tongyeong` and `homigot-sunrise-festival-2027` (does 3298 include Gyeongju/Homigot?), `busan-with-kids` (Lotte World 75094 and Sea Life 1251 exist only as zh-TW URLs here), `dongnae-hot-spring-half-day` (Spa Land 33180 is Centum City, not Dongnae). The fireworks and Seollal pages need a hotel CTA through the Agoda/Trip.com injector.
+- Still open from the 2026-12-14 audit: the nav/footer template unification (PR D) and the copy/image polish pass (PR G).
 
 ## 2026-12-11 KST — weekly shows handoff
 

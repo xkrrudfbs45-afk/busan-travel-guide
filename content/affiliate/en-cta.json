@@ -165,6 +165,17 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/249277-christmas-village-busan-2026-admission-ticket/",
       "button": "Pick a date on Klook ↗"
+    },
+    {
+      "path": "guides/gamcheon-culture-village-guide/index.html",
+      "before": "<h2 id=\"walking-route\">",
+      "id": "cta-gamcheon-village-hanbok",
+      "kicker": "Gamcheon · Experience",
+      "title": "Walk the village in hanbok?",
+      "body": "A hanbok rental shop in Gamcheon Culture Village lets you walk the lanes in traditional dress and take photos. Compare the time slot, what the rental includes and the cancellation terms before booking, and allow extra time for the slopes and stairs.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
+      "button": "See Gamcheon hanbok rental on Klook ↗"
     }
   ]
 }
