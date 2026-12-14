@@ -17,6 +17,13 @@ for (const file of pages) {
     if (d && d.datePublished && d.dateModified && d.dateModified < d.datePublished) f.push(`${rel}: dateModified before datePublished`);
   }
   if (!/name="theme-color"/.test(h)) f.push(`${rel}: missing theme-color`);
+  // One language switcher per page: a repeated pill label (two 日本語, two 繁體中文…) means the page
+  // kept its old inline pill container next to the template block, which is what shipped on 107
+  // pages after PR #923. Belt-and-braces for scripts/enhance-nav-footer.mjs.
+  const header = (h.match(/<header class="site-header">[\s\S]*?<\/header>/) || [""])[0];
+  const pills = [...header.matchAll(/<a class="language-pill"[^>]*>([^<]*)<\/a>/g)].map((m) => m[1].trim());
+  const repeated = [...new Set(pills.filter((label, i) => pills.indexOf(label) !== i))];
+  if (repeated.length) f.push(`${rel}: language switcher repeats ${repeated.join(", ")}`);
   if (!h.includes('rel="manifest"') || !h.includes("/assets/js/offline.js")) f.push(`${rel}: missing offline support (manifest/offline.js)`);
   const main = h.indexOf("<main");
   if (main !== -1) {

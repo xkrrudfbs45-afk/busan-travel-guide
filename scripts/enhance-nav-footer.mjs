@@ -159,7 +159,14 @@ function footerLinksHtml(locale) {
   return `<div class="footer-links">${links}</div>`;
 }
 
-const stats = { pages: 0, nav: 0, switcher: 0, footer: 0, brand: 0, noHeader: 0, slash: 0 };
+const stats = { pages: 0, nav: 0, switcher: 0, footer: 0, brand: 0, noHeader: 0, slash: 0, stale: 0 };
+
+// A source page often keeps the language pills in its own wrapper — an inline
+// style="display:flex;gap:8px;align-items:center" div, a bare div, a p or a span. The switcher
+// below writes one header-actions block, so a wrapper left in place prints 日本語 / 繁體中文 a
+// second time (107 pages after the first run). These match a wrapper whose whole content is pills.
+const PILL_ANCHOR = '<a class="language-pill"[^>]*>[^<]*</a>';
+const PILL_GROUP = new RegExp(`\\s*<(div|p|span|ul|li)([^>]*)>(?:\\s*${PILL_ANCHOR}\\s*)+</\\1>`, "g");
 
 for (const file of walk(ROOT)) {
   const rel = relative(ROOT, file).split("\\").join("/");
@@ -173,6 +180,15 @@ for (const file of walk(ROOT)) {
   const headerMatch = html.match(/<header class="site-header">([\s\S]*?)<\/header>/);
   if (headerMatch) {
     let inner = headerMatch[1];
+
+    // Drop leftover language-pill wrappers before anything else, so the nav and the switcher land
+    // in a header that no longer carries a second set of pills. The header-actions block is kept:
+    // the switcher step below replaces it with the template.
+    inner = inner.replace(PILL_GROUP, (group, tag, attrs) => {
+      if (/class="[^"]*header-actions/.test(attrs)) return group;
+      stats.stale++;
+      return "";
+    });
 
     // logo: /ja -> /ja/ (and the other locales), so the header never links to a duplicate URL
     const brandMatch = inner.match(/<a class="brand[^"]*"[^>]*>/);
@@ -211,6 +227,19 @@ for (const file of walk(ROOT)) {
     } else if (switcher) {
       inner = inner.replace(/<\/div>\s*$/, switcher + "</div>");
       stats.switcher++;
+    }
+
+    // Last guard: a pill anchor the page wrote outside any wrapper would still be a second
+    // switcher, so strip pills everywhere except the block just written.
+    if (switcher) {
+      const at = inner.indexOf(switcher);
+      if (at !== -1) {
+        const strip = (part) => part.replace(new RegExp(`\\s*${PILL_ANCHOR}`, "g"), "");
+        const head = strip(inner.slice(0, at));
+        const tail = strip(inner.slice(at + switcher.length));
+        if (head !== inner.slice(0, at) || tail !== inner.slice(at + switcher.length)) stats.stale++;
+        inner = head + switcher + tail;
+      }
     }
 
     html = html.replace(headerMatch[1], inner);
@@ -264,5 +293,6 @@ for (const file of walk(ROOT)) {
 console.log(
   `nav/footer normalised: ${stats.pages}/${stats.pages + (stats.pages ? 0 : 0)} pages changed ` +
     `(nav ${stats.nav}, switcher ${stats.switcher}, footer ${stats.footer}, logo ${stats.brand}, ` +
-    `pages without a header ${stats.noHeader}, slash-only language roots ${stats.slash})`
+    `pages without a header ${stats.noHeader}, slash-only language roots ${stats.slash}, ` +
+    `leftover pill wrappers removed ${stats.stale})`
 );
