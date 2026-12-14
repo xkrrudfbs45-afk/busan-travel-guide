@@ -6,6 +6,13 @@ set -eu
 ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
 cd "$ROOT"
 
+# Every sitemap guide page must be searchable, and a page that prints a newer update date must
+# not claim an older <lastmod>. Both checks also run in CI through this script.
+if command -v python3 >/dev/null 2>&1; then
+  python3 scripts/search_index_coverage.py
+  python3 scripts/sitemap_lastmod.py
+fi
+
 rm -rf public
 mkdir -p public
 

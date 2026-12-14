@@ -1,3 +1,13 @@
+## 2026-12-14 KST — Search index, sitemap lastmod and hreflang repair (Pickle, background task)
+
+- Branch `seo/sitemap-hreflang-search-index` from main `48d64be` (after #917/#918/#919 merged and deployed).
+- `/guides/busan-transit-navigation/` had no hreflang tags while `/ja/` and `/zh-tw/` counterparts pointed at it: added en/ja/zh-TW/x-default to the English page so the cluster is reciprocal again. `/zh-cn/guides/gimhae-airport-to-city/` and `/partner.html` carry no translated counterparts, so no alternates were invented; the zh-CN gimhae page is a combined page the EN `gimhae-airport-to-haeundae` / `-seomyeon` pages are not translations of.
+- `assets/data/search-index.json`: 224 → 283 entries. The 59 missing sitemap guide pages (EN 21, JA 20, zh-TW 22, zh-CN 4 minus overlaps) now have entries built from each page's own title, meta description, breadcrumb section and H1. Existing curated entries are untouched.
+- New `scripts/search_index_coverage.py` (check/`--write`) fails the build when a sitemap guide page is not searchable, when an entry points at no page, or when an entry is incomplete. New `scripts/sitemap_lastmod.py` (check/`--write`) fails when a hand-written `<lastmod>` is older than the date its page prints; entries with no `<lastmod>` are left to `enhance-public.mjs`, which fills them from git history. Four entries were behind: gamcheon and gstar were raised to their git commit date (11-23, not the page's 11-20), christmas-village to 12-06 and cherry-blossoms to 11-26. Both checks run from `scripts/build-static.sh`, so CI and Render enforce them without a workflow change.
+- Both checks added to `.github/workflows/seo-audit.yml` before the build step.
+- Local: `sh scripts/build-static.sh` plus every audit in the workflow passed (public-quality 0 findings, seo-audit 3 pre-existing WARN on the intentional noindex `busan-december-winter-events`, image-credit --strict 0 errors, affiliate/transfer/agoda/place/enhance checks ok).
+- Not merged, not deployed.
+
 ## 2026-12-11 KST — Weekly shows Dec 12–20 (Claude, scheduled run)
 
 - Branch `weekly-shows-20261211` from main `9a4a678`. Rolled `/guides/this-week-in-busan/` EN/JA/zh-TW to Dec 12–20: removed past Dec 3–11 items (BICBF, BIAF, Dec 5 Street Festa, Dec 6 marathon traffic, Dec 8–9 recitals, Dec 11 choir); updated titles, descriptions, JSON-LD, search-index and sitemap lastmod.

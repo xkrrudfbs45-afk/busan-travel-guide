@@ -3686,5 +3686,577 @@
       "釜山 冬イベント",
       "釜山 冬 観光"
     ]
+  },
+  {
+    "title": "韓国・釜山旅行の出発前チェックリスト｜Korea Arrival Kit",
+    "url": "/ja/guides/arrival-kit/",
+    "summary": "日本から釜山へ行く前に確認したい入国情報、金海空港アクセス、通信、交通カード、支払い、荷物の準備を整理。",
+    "tags": [
+      "韓国・釜山旅行の出発前チェックリスト｜Korea",
+      "Arrival",
+      "Kit"
+    ]
+  },
+  {
+    "title": "韓國入境與釜山行前準備清單｜Korea Arrival Kit",
+    "url": "/zh-tw/guides/arrival-kit/",
+    "summary": "從台灣前往釜山前，整理入境官方資訊、金海機場交通、網路、交通卡、付款與行李準備。",
+    "tags": [
+      "韓國入境與釜山行前準備清單｜Korea",
+      "Arrival",
+      "Kit"
+    ]
+  },
+  {
+    "title": "釜山のBTSゆかりのスポットとローカル旅行ガイド",
+    "url": "/ja/guides/bts-in-busan/",
+    "summary": "BTSファンも一般旅行者も楽しめる釜山ガイド。甘川文化村、ソドン市場、万徳洞、海岸スポットを地元グルメや移動のヒントと一緒に紹介します。",
+    "tags": [
+      "釜山のBTSゆかりのスポットとローカル旅行ガイド"
+    ]
+  },
+  {
+    "title": "Bus 1001 Full? Busan Station Alternatives",
+    "url": "/guides/busan-1001-bus-crowded-alternatives/",
+    "summary": "If Bus 1001 is full at Busan Station, compare Bus 40 to BEXCO, the metro to Haeundae Station, Bus 1003 to Haeundae Beach and the Donghae Line to Songjeong.",
+    "tags": [
+      "Bus",
+      "1001",
+      "Full",
+      "Station",
+      "Alternatives"
+    ]
+  },
+  {
+    "title": "釜山駅で1001番が満員なら？代替ルート",
+    "url": "/ja/guides/busan-1001-bus-crowded-alternatives/",
+    "summary": "釜山駅で1001番バスに乗れないときは？センタムシティへは40番、海雲台駅へは地下鉄、海雲台海水浴場へは1003番、松亭へは東海線を使う代替ルートを紹介。",
+    "tags": [
+      "釜山駅で1001番が満員なら？代替ルート"
+    ]
+  },
+  {
+    "title": "釜山站搭不到 1001 號公車？替代路線整理",
+    "url": "/zh-tw/guides/busan-1001-bus-crowded-alternatives/",
+    "summary": "從釜山站搭 1001 號公車遇到客滿時，可改搭 40 號前往 BEXCO、地鐵前往海雲台站，或搭 1003 號前往海雲台海水浴場，再轉乘東海線到松亭。",
+    "tags": [
+      "釜山站搭不到",
+      "1001",
+      "號公車？替代路線整理"
+    ]
+  },
+  {
+    "title": "Busan Arrival Checklist: Entry, Airport & SIM",
+    "url": "/guides/busan-arrival-kit/",
+    "summary": "Prepare for Busan: check Korea entry rules, Gimhae Airport transfers, mobile data, transit cards, payments and luggage.",
+    "tags": [
+      "Arrival",
+      "Checklist",
+      "Entry",
+      "Airport",
+      "SIM"
+    ]
+  },
+  {
+    "title": "Busan Autumn Foliage: Where to See Fall Colors",
+    "url": "/guides/busan-autumn-foliage/",
+    "summary": "Where to see autumn leaves in Busan: compare Hwangnyeongsan city views with Geumjeongsan, Beomeosa Temple and Geumgang Park. Seasonal timing and transport tips.",
+    "tags": [
+      "Autumn",
+      "Foliage",
+      "See",
+      "Fall",
+      "Colors"
+    ]
+  },
+  {
+    "title": "釜山賞楓攻略｜黃領山、金井山與梵魚寺秋日散步",
+    "url": "/zh-tw/guides/busan-autumn-foliage/",
+    "summary": "釜山賞楓去哪裡？比較黃領山城市展望、金井山與梵魚寺山林景色，以及金剛公園秋季步道，附上季節預估與交通提醒。",
+    "tags": [
+      "釜山賞楓攻略｜黃領山、金井山與梵魚寺秋日散步"
+    ]
+  },
+  {
+    "title": "Busan City Tour Bus: Route Map, Timetable & Fares",
+    "url": "/guides/busan-city-tour-bus-guide/",
+    "summary": "Busan City Tour Bus Red, Green and Orange route maps, timetable, day-ticket fare, boarding at Busan Station and weekly closure days.",
+    "tags": [
+      "City",
+      "Tour",
+      "Bus",
+      "Route",
+      "Map",
+      "Timetable"
+    ]
+  },
+  {
+    "title": "釜山シティツアーバス攻略｜路線・時刻表・料金",
+    "url": "/ja/guides/busan-city-tour-bus-guide/",
+    "summary": "釜山駅発のシティツアーバスを解説。レッド・グリーン・オレンジの3路線、始発時刻、料金、定休日、乗り場を紹介します。",
+    "tags": [
+      "釜山シティツアーバス攻略｜路線・時刻表・料金",
+      "釜山シティツアーバス：路線・時刻表・チケット"
+    ]
+  },
+  {
+    "title": "釜山城市觀光巴士攻略｜路線、時刻表與票價",
+    "url": "/zh-tw/guides/busan-city-tour-bus-guide/",
+    "summary": "從釜山站出發的城市觀光巴士攻略：比較紅線、綠線、橘線三條路線的沿途重點，整理搭車位置、首班車、票價與購票方式、固定休息日，並附官方資訊連結。",
+    "tags": [
+      "釜山城市觀光巴士攻略｜路線、時刻表與票價",
+      "釜山城市觀光巴士：路線、時刻表與票券"
+    ]
+  },
+  {
+    "title": "釜山親子自由行：景點選擇、交通與行程安排",
+    "url": "/zh-tw/guides/busan-family-travel/",
+    "summary": "帶孩子到釜山旅行怎麼安排？比較海雲台水族館、樂天世界冒險釜山、海洋自然史博物館與海邊散步，整理親子交通、休息與雨天備案。",
+    "tags": [
+      "釜山親子自由行：景點選擇、交通與行程安排"
+    ]
+  },
+  {
+    "title": "Japan–Busan Ferry: Port Arrival & Transfers",
+    "url": "/guides/busan-ferry-terminal-arrival/",
+    "summary": "Arrive in Busan from Japan by ferry: find the international terminal, walk to Busan Station, understand arrival floors and plan your first city transfer.",
+    "tags": [
+      "Japan",
+      "Ferry",
+      "Port",
+      "Arrival",
+      "Transfers"
+    ]
+  },
+  {
+    "title": "日本から釜山へ船で行く：釜山港国際旅客ターミナル到着ガイド",
+    "url": "/ja/guides/busan-ferry-terminal-arrival/",
+    "summary": "日本からフェリーで釜山に到着したら。国際旅客ターミナルの場所、釜山駅への徒歩ルート、到着・出発フロア、市内への移動方法を紹介します。",
+    "tags": []
+  },
+  {
+    "title": "從日本搭船到釜山：釜山港國際客運碼頭入境與交通指南",
+    "url": "/zh-tw/guides/busan-ferry-terminal-arrival/",
+    "summary": "從日本搭渡輪抵達釜山後，如何找到國際客運碼頭、步行前往釜山站、辨認入境與出境樓層，以及轉乘市區交通。",
+    "tags": []
+  },
+  {
+    "title": "釜山汗蒸幕推薦 3 選：Spa Land、虛心廳、Hill Spa 初訪指南｜Go2Busan",
+    "url": "/zh-tw/guides/busan-jjimjilbang-guide/",
+    "summary": "第一次到釜山體驗韓國汗蒸幕？比較 Spa Land、東萊虛心廳與海雲台 Hill Spa，整理特色、官方票價、營業時間、交通與入場禮儀。",
+    "tags": [
+      "釜山汗蒸幕推薦",
+      "選：Spa",
+      "Land、虛心廳、Hill",
+      "Spa",
+      "初訪指南｜Go2Busan"
+    ]
+  },
+  {
+    "title": "Busan Food Etiquette: Pork Soup & Seafood Tips",
+    "url": "/guides/busan-local-food-etiquette-tips/",
+    "summary": "A practical Busan food guide: how to season dwaeji gukbap, order solo, check Jagalchi seafood prices and plan a Gwangalli dinner.",
+    "tags": [
+      "Food",
+      "Etiquette",
+      "Pork",
+      "Soup",
+      "Seafood",
+      "Tips"
+    ]
+  },
+  {
+    "title": "釜山美食編輯選集：37家街區料理與市場小吃",
+    "url": "/zh-tw/guides/busan-newspaper-food-picks/",
+    "summary": "整理釜山冷麵、豬肉湯飯、完當與市場小吃等37個編輯候選，依料理與街區安排。不是排名、親訪評論或《釜山日報》官方推薦；營業、價格與照片權利需出發前確認。",
+    "tags": [
+      "釜山美食編輯選集：37家街區料理與市場小吃"
+    ]
+  },
+  {
+    "title": "Busan Night Views: Hwangnyeongsan Taxi & Return",
+    "url": "/guides/busan-night-views-local-tips/",
+    "summary": "Compare Busan night views, then check Hwangnyeongsan’s taxi and bus-plus-walk access before arranging a safe return after dark.",
+    "tags": [
+      "Night",
+      "Views",
+      "Hwangnyeongsan",
+      "Taxi",
+      "Return"
+    ]
+  },
+  {
+    "title": "Restaurant Booking Changes & Cancellations in Busan",
+    "url": "/guides/busan-restaurant-booking-cancellation-guide/",
+    "summary": "A practical guide to changing or cancelling Busan restaurant reservations, deposits, refunds, late arrivals and no-shows. Check each restaurant's own terms.",
+    "tags": [
+      "Restaurant",
+      "Booking",
+      "Changes",
+      "Cancellations"
+    ]
+  },
+  {
+    "title": "釜山の飲食店予約｜キャンセル・変更・無断キャンセルの注意点",
+    "url": "/ja/guides/busan-restaurant-booking-cancellation-guide/",
+    "summary": "釜山の飲食店予約をキャンセル・変更するときの確認事項。予約金、返金、遅刻、無断キャンセルの扱いを、店舗ごとの規約を前提に解説します。",
+    "tags": []
+  },
+  {
+    "title": "釜山餐廳訂位取消與改期攻略｜訂金、退款、遲到與 No-show",
+    "url": "/zh-tw/guides/busan-restaurant-booking-cancellation-guide/",
+    "summary": "釜山餐廳訂位後想取消或改期怎麼辦？整理訂金、退款、遲到與未到店注意事項，並提醒各店規定不同，務必以訂位頁面條款為準。",
+    "tags": [
+      "釜山餐廳訂位取消與改期攻略｜訂金、退款、遲到與",
+      "No-show",
+      "釜山餐廳訂位取消與改期攻略"
+    ]
+  },
+  {
+    "title": "Busan During Seollal 2027: Dates, Closures & Travel Tips",
+    "url": "/guides/busan-seollal-2027/",
+    "summary": "Visiting Busan during Seollal, February 6–9, 2027? See the confirmed holiday dates and what is not yet verified about markets, restaurants and transport.",
+    "tags": [
+      "During",
+      "Seollal",
+      "2027",
+      "Dates",
+      "Closures",
+      "Tips"
+    ]
+  },
+  {
+    "title": "釜山の旧正月（ソルラル）2027：日程・市場の営業・旅行準備",
+    "url": "/ja/guides/busan-seollal-2027/",
+    "summary": "韓国の2027年ソルラル連休は2月6日〜9日。確定した日程と、釜山の市場・飲食店・交通でまだ確認できていない情報を整理。",
+    "tags": []
+  },
+  {
+    "title": "2027釜山春節旅遊攻略：假期日期、市場營業與交通",
+    "url": "/zh-tw/guides/busan-seollal-2027/",
+    "summary": "2027年韓國春節假期為2月6日至9日。整理已確認日期，以及札嘎其市場、餐廳與交通尚待確認的資訊。",
+    "tags": []
+  },
+  {
+    "title": "釜山ショッピングガイド｜市場・地下街・お土産",
+    "url": "/ja/guides/busan-shopping-souvenirs/",
+    "summary": "釜山で買い物をするならどこへ行く？南浦洞の国際市場・富平カントン市場、西面地下街、センタムシティ、東釜山のアウトレットを比較し、お土産選びの注意点も紹介します。",
+    "tags": [
+      "旅行ガイド",
+      "釜山ショッピングガイド｜市場・地下街・お土産"
+    ]
+  },
+  {
+    "title": "釜山購物指南：傳統市場、商圈與伴手禮",
+    "url": "/zh-tw/guides/busan-shopping-souvenirs/",
+    "summary": "釜山購物地點怎麼選？整理南浦洞國際市場、富平깡통市場、西面地下街、Centum City與東釜山Outlet，並介紹適合帶回家的釜山伴手禮與購物注意事項。",
+    "tags": [
+      "釜山購物指南：傳統市場、商圈與伴手禮"
+    ]
+  },
+  {
+    "title": "Busan Souvenirs: Official Shops & Local Gift Ideas",
+    "url": "/guides/busan-souvenirs/",
+    "summary": "Find Busan-made gifts with the city's official Top 10 Busan Souvenirs program. Includes verified shop locations at Busan Station, Gwangalli and Haeundae.",
+    "tags": [
+      "Souvenirs",
+      "Official",
+      "Shops",
+      "Local",
+      "Gift",
+      "Ideas"
+    ]
+  },
+  {
+    "title": "釜山伴手禮推薦｜官方 10 大觀光紀念品與購買地點",
+    "url": "/zh-tw/guides/busan-souvenirs/",
+    "summary": "釜山伴手禮買什麼？整理釜山市官方「釜山代表觀光紀念品 10 選」計畫，以及釜山站、廣安里、海雲台的官方販售據點。",
+    "tags": [
+      "釜山伴手禮推薦｜官方",
+      "大觀光紀念品與購買地點"
+    ]
+  },
+  {
+    "title": "Busan Station to Nampo: Walk & Metro Tips",
+    "url": "/guides/busan-station-local-walk/",
+    "summary": "Plan a Busan Station, Choryang and Nampo walk with luggage storage, Line 1 elevator information and accessibility checks.",
+    "tags": [
+      "Station",
+      "Nampo",
+      "Walk",
+      "Metro",
+      "Tips"
+    ]
+  },
+  {
+    "title": "釜山駅から南浦洞へ：草梁散策と地下鉄エレベーター案内",
+    "url": "/ja/guides/busan-station-local-walk/",
+    "summary": "釜山駅、草梁、南浦洞の散策ルートに加え、地下鉄1号線のエレベーター情報とバリアフリー利用時の確認事項を紹介。",
+    "tags": [
+      "釜山駅から南浦洞へ：草梁を歩くローカルルート"
+    ]
+  },
+  {
+    "title": "Busan Suyuk Baekban Guide: Korean Boiled Pork Set Meal",
+    "url": "/guides/busan-suyuk-baekban-guide/",
+    "summary": "Learn what suyuk baekban is, how it differs from Busan pork soup, what comes with the set and how to order it.",
+    "tags": [
+      "Suyuk",
+      "Baekban",
+      "Korean",
+      "Boiled",
+      "Pork",
+      "Set"
+    ]
+  },
+  {
+    "title": "釜山のスユクペッパン（ゆで豚定食）ガイド",
+    "url": "/ja/guides/busan-suyuk-baekban-guide/",
+    "summary": "スユクペッパンとは？テジクッパとの違い、定食の内容、注文に使える韓国語を紹介します。",
+    "tags": [
+      "釜山のスユクペッパン（ゆで豚定食）ガイド"
+    ]
+  },
+  {
+    "title": "釜山水肉白飯套餐指南：韓式白切豬肉怎麼吃",
+    "url": "/zh-tw/guides/busan-suyuk-baekban-guide/",
+    "summary": "認識韓式水肉白飯套餐，了解它和豬肉湯飯的差異、常見配餐與實用韓語點餐方式。",
+    "tags": [
+      "釜山水肉白飯套餐指南：韓式白切豬肉怎麼吃"
+    ]
+  },
+  {
+    "title": "Busan Taxi vs Subway: Fares, Apps & Route Tips",
+    "url": "/guides/busan-taxi-vs-subway-motion-sickness/",
+    "summary": "Compare Busan taxi fares, late-night surcharges, ride-hailing apps and subway routes. Learn how to check the meter and report an unfair fare.",
+    "tags": [
+      "Taxi",
+      "Subway",
+      "Fares",
+      "Apps",
+      "Route",
+      "Tips"
+    ]
+  },
+  {
+    "title": "Busan Transit Navigation: Exits, Bus Stops & Transfers",
+    "url": "/guides/busan-transit-navigation/",
+    "summary": "A practical Busan transit guide to subway exits, bus-stop directions, transfer time, local map apps and checking the right destination pin.",
+    "tags": [
+      "Transit",
+      "Navigation",
+      "Exits",
+      "Bus",
+      "Stops",
+      "Transfers"
+    ]
+  },
+  {
+    "title": "Catchtable Global Busan Guide",
+    "url": "/guides/catchtable-global-busan-guide/",
+    "summary": "How international visitors can use Catchtable Global to book Busan restaurants, join remote waitlists and understand deposits.",
+    "tags": [
+      "Catchtable",
+      "Global"
+    ]
+  },
+  {
+    "title": "釜山のCatchtable Global予約ガイド｜韓国の電話番号なしで使う方法",
+    "url": "/ja/guides/catchtable-global-busan-guide/",
+    "summary": "海外旅行者向けCatchtable Globalで釜山の飲食店を予約する方法、遠隔ウェイティング、予約金、利用前の確認事項を紹介します。",
+    "tags": [
+      "釜山のCatchtable"
+    ]
+  },
+  {
+    "title": "釜山餐廳預約指南：Catchtable Global 海外旅客使用教學",
+    "url": "/zh-tw/guides/catchtable-global-busan-guide/",
+    "summary": "介紹海外旅客如何使用 Catchtable Global 預約釜山餐廳、加入遠端候位、了解訂位訂金與到店前注意事項。",
+    "tags": [
+      "釜山餐廳預約指南：Catchtable",
+      "Global",
+      "海外旅客使用教學"
+    ]
+  },
+  {
+    "title": "第一次到釜山旅行指南｜住宿区域、交通与行程",
+    "url": "/zh-cn/guides/first-trip/",
+    "summary": "第一次到釜山怎么规划？了解西面、海云台等住宿区域的差异，安排机场抵达与市内交通，并用分区方式规划一至三天行程。",
+    "tags": [
+      "第一次到釜山旅行指南｜住宿区域、交通与行程",
+      "第一次到釜山，先把这几件事安排好"
+    ]
+  },
+  {
+    "title": "金海机场到釜山市区：轻轨、机场巴士与出租车",
+    "url": "/zh-cn/guides/gimhae-airport-to-city/",
+    "summary": "从金海机场到西面、釜山站或海云台，比较轻轨、机场巴士与出租车。按酒店位置、抵达时间和行李选择路线。",
+    "tags": [
+      "金海机场到釜山市区：轻轨、机场巴士与出租车"
+    ]
+  },
+  {
+    "title": "Gwangalli Beach Parking: Lots & Rates",
+    "url": "/guides/gwangalli-parking-guide/",
+    "summary": "Find public parking near Gwangalli Beach. Compare seasonal rates, hours, capacity and nearby Millak alternatives using Suyeong-gu information.",
+    "tags": [
+      "Gwangalli",
+      "Beach",
+      "Parking",
+      "Lots",
+      "Rates"
+    ]
+  },
+  {
+    "title": "広安里海水浴場の駐車場｜公営駐車場・季節別料金",
+    "url": "/ja/guides/gwangalli-parking-guide/",
+    "summary": "広安里海水浴場周辺の公営駐車場を紹介。水営区の公式情報をもとに、季節別料金、営業時間、駐車台数、民楽エリアの代替駐車場を比較。",
+    "tags": [
+      "広安里海水浴場の駐車場｜公営駐車場・季節別料金",
+      "広安里海水浴場の駐車場：公営駐車場と季節別料金"
+    ]
+  },
+  {
+    "title": "廣安里海水浴場停車攻略｜公營停車場與季節費率",
+    "url": "/zh-tw/guides/gwangalli-parking-guide/",
+    "summary": "整理廣安里海水浴場周邊公營停車場資訊，依水營區官方資料比較季節費率、營業時間、車位數與民樂一帶替代選擇。",
+    "tags": [
+      "廣安里海水浴場停車攻略｜公營停車場與季節費率",
+      "廣安里海水浴場停車：公營停車場與季節費率"
+    ]
+  },
+  {
+    "title": "Haedong Yonggungsa Temple: When to Go & Local Tips",
+    "url": "/guides/haedong-yonggungsa-visit-tips/",
+    "summary": "Plan a visit to Haedong Yonggungsa in Busan with timing, crowd, stairs, weather and transport tips. Check current opening and access information.",
+    "tags": [
+      "Haedong",
+      "Yonggungsa",
+      "Temple",
+      "Local",
+      "Tips"
+    ]
+  },
+  {
+    "title": "Kkangtong Market Bath Shopping in Busan",
+    "url": "/guides/kkangtong-market-bath-shopping/",
+    "summary": "Looking for Korean bathhouse essentials in Busan? Find the bath-product shops around Bupyeong Kkangtong Market, what to look for and practical shopping tips.",
+    "tags": [
+      "Kkangtong",
+      "Market",
+      "Bath",
+      "Shopping"
+    ]
+  },
+  {
+    "title": "Korea eSIM for Busan: Compare Mobile Data Options",
+    "url": "/guides/korea-esim-busan/",
+    "summary": "Compare eSIM, physical SIM, pocket Wi-Fi and home-carrier roaming for a Busan trip, with device checks and activation tips.",
+    "tags": [
+      "Korea",
+      "eSIM",
+      "Compare",
+      "Mobile",
+      "Data",
+      "Options"
+    ]
+  },
+  {
+    "title": "韓国eSIMガイド｜釜山旅行の通信手段を比較",
+    "url": "/ja/guides/korea-esim/",
+    "summary": "釜山旅行の通信手段を比較。eSIM、物理SIM、Wi-Fiルーター、国際ローミングの違いと購入前の確認事項を紹介。",
+    "tags": [
+      "韓国eSIMガイド｜釜山旅行の通信手段を比較"
+    ]
+  },
+  {
+    "title": "韓國 eSIM 攻略：釜山旅遊網路怎麼選？",
+    "url": "/zh-tw/guides/korea-esim/",
+    "summary": "釜山自由行網路指南：比較 eSIM、實體 SIM、Wi-Fi 分享器與原門號漫遊，整理購買前的手機相容性與啟用檢查。",
+    "tags": [
+      "eSIM",
+      "攻略：釜山旅遊網路怎麼選？"
+    ]
+  },
+  {
+    "title": "釜山美食攻略：西面猪肉汤饭、南浦洞小吃与札嘎其海鲜",
+    "url": "/zh-cn/guides/local-food-by-neighborhood/",
+    "summary": "第一次去釜山吃什么？按西面、南浦洞、札嘎其、海云台等区域整理猪肉汤饭、小麦冷面、市场小吃与海鲜，附点餐、排队和价格确认建议。",
+    "tags": [
+      "釜山美食攻略：按街区安排一日三餐"
+    ]
+  },
+  {
+    "title": "OCHORYANG Busan: Historic House, Garden & Tips",
+    "url": "/guides/ochoryang-historic-house/",
+    "summary": "Plan a thoughtful visit to OCHORYANG in Choryang, Busan: what makes the historic house and garden special, how to get there, and why you should check reservations first.",
+    "tags": [
+      "OCHORYANG",
+      "Historic",
+      "House",
+      "Garden",
+      "Tips"
+    ]
+  },
+  {
+    "title": "釜山・草梁のオチョリャン｜歴史ある家屋と庭園",
+    "url": "/ja/guides/ochoryang/",
+    "summary": "釜山・草梁にあるオチョリャンを訪ねる前に。歴史ある家屋と庭園の見どころ、アクセス、予約や最新情報の確認方法を紹介します。",
+    "tags": [
+      "旅行ガイド",
+      "釜山・草梁のオチョリャン｜歴史ある家屋と庭園"
+    ]
+  },
+  {
+    "title": "Taejongdae Danubi Train: Latest Status and Access",
+    "url": "/guides/taejongdae-danubi-train-tips/",
+    "summary": "The latest notice found (10 July 2026) says the Taejongdae Danubi train is suspended for a safety inspection. Check for a restart notice before you go.",
+    "tags": [
+      "Taejongdae",
+      "Danubi",
+      "Train",
+      "Latest",
+      "Status",
+      "Access"
+    ]
+  },
+  {
+    "title": "釜山の地下鉄出口・バス停・乗り換え案内｜移動の実用ガイド",
+    "url": "/ja/guides/transit-navigation/",
+    "summary": "釜山旅行で迷いやすい地下鉄の出口番号、バス停の位置と進行方向、乗り換え時間、地図ピンの確認方法を日本語で解説。",
+    "tags": [
+      "釜山の地下鉄出口・バス停・乗り換え案内"
+    ]
+  },
+  {
+    "title": "釜山交通導航攻略｜地鐵出口、公車站方向與轉乘技巧｜Go2Busan",
+    "url": "/zh-tw/guides/transit-navigation/",
+    "summary": "釜山自由行交通導航指南：確認地鐵出口、公車站位置與行駛方向、轉乘步行時間及地圖目的地圖釘，避免走錯出口或搭錯方向。",
+    "tags": [
+      "釜山交通導航攻略：地鐵出口、公車站方向與轉乘技巧"
+    ]
+  },
+  {
+    "title": "釜山住宿住哪里？西面、海云台、广安里、南浦区域比较",
+    "url": "/zh-cn/guides/where-to-stay-busan/",
+    "summary": "第一次去釜山住哪里更方便？比较西面、海云台、广安里、南浦和釜山站的交通、海岸体验与行程特点，附订房前检查清单。",
+    "tags": []
+  },
+  {
+    "title": "影島半日モデルコース｜ヒンヨウル文化村・海岸散策・太宗台",
+    "url": "/ja/guides/yeongdo-half-day/",
+    "summary": "釜山・影島を半日で巡る実用ガイド。ヒンヨウル文化村、絶影海岸散策路、太宗台を無理のない移動順で紹介します。",
+    "tags": [
+      "影島半日モデルコース：文化村、海岸散策路、太宗台"
+    ]
+  },
+  {
+    "title": "影島半日路線：白淺灘文化村、海岸步道與太宗臺",
+    "url": "/zh-tw/guides/yeongdo-half-day/",
+    "summary": "規劃釜山影島半日遊：白淺灘文化村、絕影海岸散步路與太宗臺，附上交通、步行與天候注意事項。",
+    "tags": [
+      "影島半日路線：白淺灘文化村、海岸步道與太宗臺",
+      "影島半日路線：文化村、海岸步道與太宗臺"
+    ]
   }
 ]

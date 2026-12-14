@@ -1,3 +1,9 @@
+## 2026-12-14 KST — search index / lastmod / hreflang handoff
+
+- PR `seo/sitemap-hreflang-search-index` is open for owner approval; it is data + two new CI checks, no content or URL changes. Do not merge without approval.
+- When a guide is added, run `python3 scripts/search_index_coverage.py --write` and `python3 scripts/sitemap_lastmod.py --write`; CI now fails if either is skipped.
+- Still open from the 2026-12-14 audit: affiliate CTA gaps (PR F) and the nav/footer template unification (PR D).
+
 ## 2026-12-11 KST — weekly shows handoff
 
 - Review the weekly-shows-20261211 PR; owner approval needed to merge. Next weekly run should roll the window to Dec 19–27 and drop Dec 12–13 items (Street Festa, Gardens of Joseon, BEXCO fairs, weekend supplement).
