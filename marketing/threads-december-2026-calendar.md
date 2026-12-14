@@ -409,13 +409,13 @@ Beach lights, steam rising from market stalls, a tree on a narrow street. Wherev
 Holiday hours in Busan can differ from the usual, especially around Christmas and New Year. Check opening times before you head out.
 
 ### USA · Post 2 (18:00 ET)
-Today in Busan (Sat, Dec 26): the Gwangalli drone show, "Santa and Friends: Mission Clear!"—7 and 9 p.m. local time, free.
+Today in Busan (Sat, Dec 26): the Gwangalli drone show, "Santa & Friends: Mission Complete!"—7 and 9 p.m. local time, free.
 It's the last regular Saturday show of the year. Check the organiser's notice for weather changes.
 
 ## Day 53 — Santa over Gwangalli
 
 ### Japan · Post 1 (08:00 JST)
-今夜（12月26日・土）の広安里ドローンショーは「Santa and Friends: Mission Clear!」。19時と21時、無料。
+今夜（12月26日・土）の広安里ドローンショーは「Santa & Friends: Mission Complete!」。19時と21時、無料。
 年内最後の土曜の定期公演です。天候による変更があるので、出発前に公式発表を確認してください。
 
 ### Japan · Post 2 (20:00 JST)
@@ -744,7 +744,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 52 — Santa over Gwangalli
 
 ### Taiwan · Post 1 (08:00 TST)
-今晚（12月26日·六）廣安里無人機表演主題是「Santa and Friends: Mission Clear!」，19:00 和 21:00，免費。
+今晚（12月26日·六）廣安里無人機表演主題是「Santa & Friends: Mission Complete!」，19:00 和 21:00，免費。
 這是今年最後一個週六定期場次，出發前請看主辦單位的天候公告。
 
 ### Taiwan · Post 2 (20:00 TST)
