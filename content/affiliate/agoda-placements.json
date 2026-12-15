@@ -274,7 +274,7 @@
     },
     {
       "path": "guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h2 id=\"return\">4. Plan your journey home before the 9 p.m. show</h2>",
+      "before": "<h2 id=\"schedule\">1. Check the schedule before you leave</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "en",
       "title": "Staying for the 9 p.m. show?",
@@ -283,7 +283,7 @@
     },
     {
       "path": "ja/guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h2 id=\"return\">5. 終演後の帰り道を先に決める</h2>",
+      "before": "<h2 id=\"schedule\">1. 何時から？冬と夏で時間が変わる</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "ja",
       "title": "21時の回まで見るなら",
@@ -292,7 +292,7 @@
     },
     {
       "path": "zh-tw/guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h3>海灘其他位置：不要假設整條海岸都一樣</h3>",
+      "before": "<h2 id=\"schedule\">1. 每週六幾點開始？</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "zh-tw",
       "title": "想在房間看秀，或看完跨年 23:50 場次？",
@@ -328,7 +328,7 @@
     },
     {
       "path": "guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"practical\">",
+      "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "en",
       "title": "Staying near the lights?",
@@ -337,7 +337,7 @@
     },
     {
       "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"practical\">",
+      "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "ja",
       "title": "光イベントの近くに泊まるなら",
@@ -346,7 +346,7 @@
     },
     {
       "path": "zh-tw/guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"practical\">",
+      "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "zh-tw",
       "title": "想住在燈光活動附近？",
