@@ -426,3 +426,12 @@ _Last checked: 2026-11-18 13:50 KST_
 - PR #826 latest recorded head before this status append: 43d1ca707f67d8cc6364f61b54cc40ac2c8f9c2a; exact-head run #2959 was queued/in progress. Recheck the new head and CI after this commit.
 - PR #828 overlaps the JA page; merge coordination is recorded in both PR descriptions.
 - Main / latest Render live deploy SHA: 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc; Render auto-deploy is off. PR #826 remains Draft and has not been merged or deployed.
+
+## 2026-12-15 — LINE Pay Taiwan on Lines 1–4 and Jagalchi closure days (Draft PR)
+
+- Confirmed on the operator's own notice (humetro board 2612E6PBA0, 2026-12-03, page loaded 2026-12-15) and cross-checked with Yonhap and Newsis: from 3 December 2026 Busan Transportation Corporation accepts LINE Pay Taiwan at single-journey ticket machines at **all stations on Lines 1–4**, first in Korea. Mobile-ticket purchase inside the LINE Pay Taiwan app is a July 2027 target, not live.
+- The November 18 Busan City notice on overseas-issued Visa/Mastercard/JCB (Dongmae–Dadaepo Beach on Line 1 and all of Line 4 not yet enabled) is unchanged: no later notice confirms that card rollout, so EN/JA/zh-TW transit guides now separate the two announcements instead of implying the whole network is card-ready or card-blocked.
+- Jagalchi Market regular closure is now stated from the operator (Busan Infrastructure Corporation facility page, read 2026-12-15): 1st, 3rd and 5th Tuesday for the seafood market and the sashimi-centre/dried-fish sections, with closure dates through February 2027 listed. KTO's 1st/3rd listing is kept as a note, not as a "sources disagree" hedge.
+- Sitemap: hand-written `<lastmod>` raised to 2026-12-15 for the three transit URLs and to 2026-12-14 for the three winter-lights URLs, which already showed "UPDATED DECEMBER 14, 2026".
+- Merge gate run locally on the branch head: build-static, public-quality, seo-audit, sitemap-hreflang (3 known WARNs for the noindex `busan-december-winter-events` merge stubs), outbound-link-image, homepage-food-image, image-credit --strict, analytics-navigation, build-social-calendar --check, social-content (+self-test), language-switch, guide-directory-hreflang, the four inject --checks, enhance-images/enhance-social-meta --checks and the first-trip checklist test all pass. Rendered-layout (Playwright) is CI-only and was not run locally.
+- No merge, no deployment, no SNS change.
