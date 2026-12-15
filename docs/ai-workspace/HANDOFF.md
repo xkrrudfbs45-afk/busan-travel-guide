@@ -1091,3 +1091,10 @@ Use this file as the shared continuity point for the project owner, ChatGPT, and
 - PR #826 remains Draft / Open / Mergeable. PR #828 also changes the Japanese neighborhood-food page; coordinate the merge order and rebase/reapply one branch before merging both.
 - Render static site auto-deploy is off. Latest live deploy is status live at main SHA 3fdfc126170f1b5a0b1bb0e81fcd2a4fdd2f96dc. PR #826 is not live. The Render subdomain currently serves the pre-PR Japanese page; custom-domain and version.txt checks were inaccessible.
 - Exact-head CI must be checked after the latest documentation commits; earlier run #2956 does not validate subsequent commits.
+
+## Handoff — 2026-12-15 (LINE Pay Taiwan / Jagalchi closure)
+
+- Branch `content/line-pay-taiwan-and-jagalchi-closure-20261215`, Draft PR against main `0a7bb7a8` (live `version.txt` = `0a7bb7a866ccfcab8bf73e8a132342eb6f4205f3` at 11:00 KST).
+- Changed: EN `/guides/busan-transit-card/`, JA `/ja/guides/transit-card/`, zh-TW `/zh-tw/guides/transit-card/` (LINE Pay Taiwan at all Lines 1–4 ticket machines since 2026-12-03; gate tap and T-money/Cashbee cash top-up still excluded; July 2027 in-app mobile ticket is a target only; overseas bank-card coverage paragraph now dated 2026-12-15 and scoped to cards). EN `/guides/jagalchi-market-no-surprise-bill/` and the JA/zh-TW equivalents now give the operator's 1st/3rd/5th-Tuesday closure and the dates 15 & 29 Dec 2026, 5 & 19 Jan, 2 & 16 Feb 2027.
+- Next candidates from `research/daily-candidates.md` not in this PR: zh-TW food-card additions (Dammiok, Buda Myeonok; prices unpublished, photo rights uncleared) — coordinate with Draft PR #929, which edits `zh-tw/guides/busan-local-food-picks/`; a short Pyongyang-naengmyeon paragraph on the milmyeon pages.
+- Not touched: PR #914 (CONFLICTING, Gijang guides), #915, #916, #928, #929. #914 still needs a rebase or a refresh decision.
