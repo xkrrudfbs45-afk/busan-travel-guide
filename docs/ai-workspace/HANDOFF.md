@@ -1,3 +1,27 @@
+## 2026-12-16 17:15 KST — 피클: 새해 공지·스레드 문구·곰장어 JA/zh-TW·광복로 체험 PR 올림 (Claude 남은 일: ① #914 리베이스, ② 좋은날 운세 #195→#196 머지)
+
+- 기준: `main` `008917e6`. 오너가 채팅에서 선택한 3가지("3개 다해줘")를 피클이 아래 PR로 처리했다. **세 PR 모두 `main` 기준 별도 브랜치이고 서로 파일이 겹치지 않으며, `main` 머지·배포는 하지 않았다(오너 승인 대기).**
+- **Claude가 이어서 할 일은 아래 두 가지뿐이다 — 새해 공지·스레드 문구 수정·짚불곰장어 다국어·광복로 체험은 피클이 처리 완료했으므로 중복 작업하지 말 것.**
+  1. **#914 리베이스** — `fix(food): fact-check Gijang Kkeutjip guides and deduplicate social metadata`(#934 기장 끄트집 토요일 마감 안내 머지 후 현재 `OPEN`·`CONFLICTING`). 최신 `main` 위로 리베이스하고 남은 소셜 메타 중복 정리만 남길 것.
+  2. **좋은날 운세(`joeunnal`) #195 → #196 머지** — `#195`(`/ja/2027/yaku/`) → `#196`(`/move/2027/`) 순서로 CI 확인 후 머지, 라이브 200 확인. KST 07:00~09:40, 19:00~21:40, 22:00~23:40에는 머지 금지. `api/`·가격 코드 수정 금지. (12/16 17:10 확인: 둘 다 open·CI `test` pass, 라이브는 아직 404.)
+
+### Pickle 완료 — 머지 승인 대기 (중복 작업 금지)
+
+1. **PR [#938](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/938) 새해 공지(블루라인 1/1·오륙도·광안리) + SNS '심야 연장 미발표' 수정** — 브랜치 `content/new-year-notices-and-social-extension-20261216`, 커밋 `4951fb57`, `MERGEABLE`/`CLEAN`.
+   - `guides/haeundae-blueline-park-sold-out/` EN·JA·zh-TW: 12/14 운영자 공지 기준으로 `#new-year-2027-sunrise` 섹션 신설 — **2027-01-01 해맞이 특별 열차**(송정·미포 07:20 출발 → 07:25~07:35 일출 명소 정차·감상 → 07:50 도착), **스카이캡슐 조기 운행**(미포·청사포 첫 회차 07:00~07:30), 선착순 핫팩, 공식 예매 링크(미포 발 `GD2000441`, 송정 발 `GD2000456`), 일출 약 07:32·기상·상황에 따라 변경 가능 명시. **요금·잔여석 미표기.**
+   - `guides/busan-new-year-countdown-2027/` EN·JA·zh-TW(12/16 갱신): **오륙도 2027 해맞이 = 무대·프로그램·의전 없는 '시민 자율 해맞이'**(교통·주차는 12/14 기준 미공지 명시), **광안리 와이파이 중단 21:00~01:00·6개 외국어 안내방송·약 6만 명(예상)·안전인력 약 500명**, **드론쇼 종료 시각 표기 차이**(주최 시간표 24:00~00:20·종료 00:20 vs 수영구 00:10)를 본문·표·FAQ·FAQPage JSON-LD에 함께 표기. 도시철도는 **수영구 발표 기준 전 구간 90분 연장, 부산교통공사 역별 시각표는 미공고**로 정리. `sitemap.xml`의 카운트다운 3개 URL lastmod를 2026-12-16으로 올림.
+   - SNS 문구: Threads `d55-jp-1`·`d54-tw-1`·`d58-jp-1`·`d57-tw-1`·`d58-us-1`(d58-us-1은 Threads 500자 제한에 맞춰 499자로 정리, 기존 614자), Instagram `ig-ny2027-1231-{us,jp,tw}` 캡션을 "수영구 발표: 전 구간 90분 연장, 부산교통공사 역별 시각표 미공고"로 수정. `marketing/threads-december-2026-calendar.md`·`content/social/threads-30day/CHANGELOG.md`·`content/social/instagram/source-register.json` 동기화. 게시 상태(approved/draft)·승인 기록은 그대로. **`ig-dec20-1221-{us,jp,tw}`는 심야 교통 관련 문구가 없어 변경 없음**("HANDOFF 목록에 있었으나 해당 문구 없음" 확인).
+   - CI: `Crawl local SEO hygiene` pass(45s), `Rendered layout` pass(1m30s), `Validate Instagram schedule and publisher` pass(17s), `validate`(Threads) pass(8s) — **4/4 pass**.
+2. **PR [#939](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/939) 기장 짚불곰장어 JA/zh-TW 동기화 + 광복로 성탄 체험 보강** — 브랜치 `content/hagfish-ja-tw-gwangbok-experience-20261216`, 커밋 `c8644a1f`, `MERGEABLE`/`CLEAN`.
+   - `zh-tw/guides/busan-local-food-picks/`: 오늘 머지된 EN `#gijang-hagfish`를 옮긴 **7. 機張稻草火烤盲鰻** 섹션(기장해변짚불곰장어: 부산 기장군 기장읍 공수2길 11, 051-721-4539, 11:00–21:20 연중무휴, 2인 60,000원, 일반주차장, 부산관광공사 2026-12-16 기준, 일부 지도앱 22:00 표기 차이 각주, 사진 없음·미방문 명시). 뒤 섹션 번호 8~10 조정, 점프 내비·지역별 목록·사이드바 반영.
+   - JA: 요청된 `ja/guides/busan-local-food-picks/` 페이지가 저장소에 없어(#613 신규 URL 중단, EN·zh-TW만 존재) 같은 미식 추천을 담은 기존 **`ja/guides/local-food-by-neighborhood/`**의 「料理から選ぶ」목록과 `#gijang-hagfish` 섹션에 같은 내용을 반영.
+   - `guides/busan-winter-lights-christmas-2026/` EN·JA·zh-TW: 광복로 **12/25~26 크리스마스 체험 3종**(아크릴 종 오너먼트·LED 미니트리·모루 오너먼트 키링, 중구 축제 공식 안내) 명시. 시간·장소·참가비는 미확인 유지.
+   - PR #938과 파일 겹침 없음(`sitemap.xml`·페이지 갱신일 변경 없음). CI: `Crawl local SEO hygiene` pass(35s), `Rendered layout` pass(1m32s) — **2/2 pass**.
+3. **PR C(문서 전용)** — 이 `docs/ai-workspace/HANDOFF.md` 맨 위 섹션 추가. 사이트 파일 무변경.
+
+- 로컬 검증(938·939 각각): `sh scripts/build-static.sh` exit 0 + `.github/workflows/seo-audit.yml` 감사 전부 exit 0 + `node --check assets/js/*.js` + Threads 30/30·Instagram 29/29 테스트 통과.
+- 참고: `scripts/sitemap_lastmod.py`가 영문 `UPDATED ...` 표기를 읽어 sitemap `<lastmod>`를 검사한다. PR #938은 카운트다운 3개 URL의 표기 날짜(12/16)에 맞춰 lastmod를 올렸고, PR #939는 날짜 표기·sitemap을 건드리지 않아 두 PR이 `sitemap.xml`에서 겹치지 않는다.
+
 ## 2026-12-16 14:25 KST — 피클: 제휴 CTA 상단 배치·BTS 지민 PR 2건 올림 (머지 승인 대기)
 
 - 기준: `git fetch origin` → `main` `3170e645`(#933 머지 지점)에서 `gh pr list`로 먼저 확인했다. 두 브랜치 모두 이 지점 위로 리베이스했고 충돌은 없었다(그 사이 `main`에서 두 브랜치가 건드리는 6개 파일은 바뀌지 않았다).
