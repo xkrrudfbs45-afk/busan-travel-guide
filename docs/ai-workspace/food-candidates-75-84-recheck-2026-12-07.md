@@ -34,7 +34,17 @@ Editorial angle: explain the difference between clear broth-style bokjiri and sp
 
 ### 78 — 부산약콩밀면 이기대본점 (Nam-gu)
 
-The 2026-11-29 candidate file already records conflicting weekday/closure information and has no official venue listing. The current local search did not establish a stronger official source. Keep HOLD; do not upgrade hours or menu prices from the earlier third-party snapshots. Next verification target: current operator-controlled listing or direct confirmation, then update address/phone/menu/hours together.
+**Historical status on 2026-12-07:** the 2026-11-29 CSV held conflicting weekday/closure information and no official venue listing had been retrieved at that time.
+
+**Superseding official-source update checked 2026-12-14:** Visit Busan now provides an official venue listing for 부산약콩밀면 이기대본점:
+- Address: 부산 남구 동명로145번길 80 1층
+- Official listing phone: 051-611-1231
+- Listed hours: 11:00–15:30 / 17:00–19:30; Monday closed
+- Listed prices: 물밀면 8,000원; 물비빔밀면 9,000원
+- Official description: natural brine using 약콩·함초·톳 and vinegar made with 기장 다시마.
+- Source: https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201002004001&uc_seq=1508
+
+**Unresolved conflict:** Busan Ilbo TV's 2025-12-05 founder/business interview description lists 0507-1405-1231 for the same address. Preserve both values until the operator confirms the current number. The official hours and prices are dated directory snapshots, not live confirmation. No photo licence has been cleared. Keep candidate 78 on HOLD and do not publish a first-hand review or use tourism/YouTube imagery commercially without permission. The candidate CSV is updated on the 2026-12-14 research branch.
 
 ## Remaining IDs 76, 77, 80–84
 
