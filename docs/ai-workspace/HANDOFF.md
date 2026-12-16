@@ -1,3 +1,35 @@
+## 2026-12-16 14:25 KST — 피클: 제휴 CTA 상단 배치·BTS 지민 PR 2건 올림 (머지 승인 대기)
+
+- 기준: `git fetch origin` → `main` `3170e645`(#933 머지 지점)에서 `gh pr list`로 먼저 확인했다. 두 브랜치 모두 이 지점 위로 리베이스했고 충돌은 없었다(그 사이 `main`에서 두 브랜치가 건드리는 6개 파일은 바뀌지 않았다).
+- 같은 시간 클로드가 **#934**(기장 끄트집 토요일 마감 안내 초안, 13:39 KST 생성)를 열어 두었고 **#933**(기장 끄트집 카드)은 13:39 KST에 머지·배포됐다. 아래 두 PR과 파일이 겹치지 않는다.
+
+### Pickle 완료 — 머지 승인 대기 (중복 작업 금지)
+
+1. **PR [#935](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/935) 제휴(빛축제·드론쇼) CTA 상단 배치** — 브랜치 `content/affiliate-cta-on-top-20261215`, 커밋 `ce7af0de`, draft.
+   - `content/affiliate/en-cta.json`·`ja-cta.json`·`zh-tw-cta.json`·`agoda-placements.json` 4개 파일만 수정. 페이지 HTML·도착 URL·`aff_adid`·제휴 고지 문구는 그대로.
+   - 빛축제(EN/JA/zh-TW): 성탄빌리지 지정일 티켓 55~60% → 14~15%, Trip.com 숙소 83~86% → 28~33%.
+   - 드론쇼(EN/JA/zh-TW): 숙소 CTA 59~76% → 18~31%(12월 스케줄 표 직후).
+   - CI: `Crawl local SEO hygiene` pass(33s), `Rendered layout` pass(1m35s). GitHub `MERGEABLE`/`CLEAN`.
+2. **PR [#936](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/936) BTS 지민 페이지 의도·`FAQPage` 스키마** — 브랜치 `content/bts-jimin-intent-20261215`, 커밋 `59d5f7ed`, draft.
+   - title 65자·description 159자·H1·OG·Article JSON-LD를 "Jimin's favorite spots / fan-focused itinerary" 의도로 정렬, 상단 `#at-a-glance` 4곳 목록(감천문화마을·서동미로시장·다대포해변·ZM-ILLENNIAL) 신설, FAQ를 `section.guide-faq`로 바꿔 FAQPage 5문항 생성(빌드 산출물 `public/guides/bts-in-busan/index.html`에서 확인), 검토일 2026-12-15, `guides/index.html` 링크 문구 동기화.
+   - CI: `Crawl local SEO hygiene` pass(33s), `Rendered layout` pass(1m16s). `MERGEABLE`/`CLEAN`.
+- 두 PR 모두 **draft**이고 `main` 머지·배포는 하지 않았다. 오너 승인 후 머지하면 된다.
+- 리베이스 후 로컬 재검증: `bash scripts/build-static.sh` + `seo-audit.yml`의 감사 18종 + `node --check assets/js/*.js` 전부 exit 0.
+
+### Claude에게 부탁할 남은 일
+
+1. **새해 공지 반영 — 아직 저장소에 없다(12/16 14:20 KST 확인)**
+   - `guides/haeundae-blueline-park-sold-out/` EN·JA·zh-TW: 1/1 해맞이 특별편 — 해변열차 07:20(미포·송정 양방향, 07:25~07:35 일출 명소 정차, 07:50 도착), 스카이캡슐 첫 회차 07:00~07:30 예매 오픈. 세 페이지 모두 새해 관련 문구가 0건이라 섹션을 새로 만들어야 한다. 요금·잔여석은 공식 미확인이므로 쓰지 말 것.
+   - `guides/busan-new-year-countdown-2027/` EN·JA·zh-TW: 광안리해변로 차량통제(12/31 23:00~1/1 01:00)와 와이파이 중단(21:00~01:00)은 12/14 갱신에 이미 반영돼 있다. 빠진 것은 **오륙도 '시민 자율 해맞이' 확정**(남구 12/9 보도자료 — 무대·의전 없는 시민 자율)이며 세 페이지 모두 오륙도 언급이 0건이다. 주최 프로그램·통제는 확인된 범위만 쓰고, 현재의 "해돋이 미확정" 취지 문구를 이 사실에 맞게 고칠 것.
+2. **"심야 연장 미발표" 문구 정합** — 수영구는 12/31 전 구간 약 1시간 30분 연장을 발표했고, 부산교통공사 역별 막차 시각표만 미공고다. "연장 미발표/미확인"으로 남아 있는 예약 글:
+   - `content/social/threads-30day/schedule.json`: `d55-jp-1`(12/28 08:00 JST, approved), `d54-tw-1`(12/28 08:00, approved), `d58-jp-1`·`d57-tw-1`·`d58-us-1`(12/31, draft)
+   - `content/social/instagram/schedule.json`: `ig-dec20-1221-{us,jp,tw}`(12/21 발행, approved), `ig-ny2027-1231-{us,jp,tw}`(12/31, draft)
+   - 문구는 "약 90분 연장 발표, 역별 막차 시각표는 미공고"로 맞출 것. 발행 전 수정이 필요한 approved 글은 오너 승인 없이 새 문구를 approved로 올리지 말고 draft로 내려 둘 것(`build-social-calendar --check`·`social-content-audit`이 승인 상태를 검사하므로 상태를 바꾸면 두 검사를 다시 돌릴 것).
+3. **#914 리베이스** — 기장 끄트집 fact-check + 중복 소셜 메타 정리 초안(`content/gijang-guide-fact-and-metadata-cleanup-20261214`, 12/13 이후 미갱신). #933이 기장 끄트집 카드를 머지했고 #934가 같은 파일을 건드리므로 **#934 머지 후** 최신 `main` 위로 리베이스하고 남은 소셜 메타 중복만 남길 것.
+4. **좋은날 운세(`joeunnal`)** — `#195`(`/ja/2027/yaku/`) → `#196`(`/move/2027/`) 순서로 CI 확인 후 머지, 라이브 200 확인. KST 07:00~09:40, 19:00~21:40, 22:00~23:40에는 머지 금지. `api/`·가격 코드 수정 금지. (12/16 14:25 확인: 둘 다 `MERGEABLE`/`CLEAN`, 라이브는 아직 404.)
+
+- 이 커밋은 `docs/ai-workspace/HANDOFF.md`만 바꾼 문서 전용이다(사이트 파일 무변경).
+
 ## 2026-12-16 KST — 작업 상태·막힌 점·Claude 협업 인계 (Pickle)
 
 - 2026-12-16 10:25 KST 기준 정리. 아래 커밋·PR·라이브 상태는 10:52~10:55 KST에 `git fetch origin`, `gh pr list`, `go2busan.com/version.txt`, `gooddayunse.com` 응답으로 다시 확인한 값이다. 사이트 소식(블루라인·광안리·오륙도)은 오늘 아침 리서치에서 확인한 내용이다.
@@ -6,7 +38,7 @@
 
 - 라이브 `main` 최신 커밋 `25bad614` (PR #930 반영). `https://go2busan.com/version.txt`도 `25bad614`로 배포본과 일치.
 - 열려 있는 초안 PR 6건: `#914`(CONFLICTING · 기장 끄트집 fact-check와 중복 소셜 메타 정리), `#915`(음식 후보 근거 갱신), `#916`(SNS 감사 12/14–28), `#928`(12/15 홈 이미지 감사 기록), `#929`(대만 음식 숏리스트 검증 문구), `#931`(zh-TW 음식 페이지 갱신일·디렉터리 문구).
-- 피클 로컬 저장소에 미푸시 브랜치 2건 보존 중: `content/affiliate-cta-on-top-20261215`(`2b6c8960`), `content/bts-jimin-intent-20261215`(`e34625db`). origin에 없으므로 삭제·리셋 금지.
+- ~~피클 로컬 저장소에 미푸시 브랜치 2건 보존 중~~ → **16일 14:25 갱신: 두 브랜치 모두 푸시해 PR #935(`ce7af0de`)·#936(`59d5f7ed`)로 올렸다.** 자세한 내용은 위 2026-12-16 14:25 KST 섹션.
 - 오늘 아침 리서치에서 긴급 공식 공지 2건 확인:
   - 해운대블루라인파크 1/1 해맞이 특별열차 07:20, 스카이캡슐 07:00 예매 오픈.
   - 광안리 12/31 23:00~01:00 도로통제, 21:00~01:00 와이파이 중단, 오륙도 '시민 자율 해맞이' 확정.
