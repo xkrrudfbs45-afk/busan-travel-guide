@@ -452,7 +452,7 @@ A view, a meal, a conversation you didn't expect—share your 2026 Busan.
 
 ### Japan · Post 1 (08:00 JST)
 大みそかの釜山で、現時点で公式に確定しているのは龍頭山公園の「釜山市民の鐘 打鐘式」（12月31日〜1月1日）。
-年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。広安里では12月31日23:50から「2027カウントダウン」ドローン特別公演が1回。深夜の交通延長はまだ発表されていないので、帰り方を先に決めておきましょう。
+年末音楽会とカウントダウン、鐘つき、新年のあいさつが予定されています。広安里では12月31日23:50から「2027カウントダウン」ドローン特別公演が1回。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。帰り方を先に決めておきましょう。
 
 ### Japan · Post 2 (20:00 JST)
 釜山のおみやげは、観光地の最初のお店で決めなくても大丈夫。
@@ -507,16 +507,16 @@ What should we cover more in 2027—local food, neighbourhood walks, transit or 
 ### Japan · Post 1 (08:00 JST)
 大みそかの広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演が1回予定されています。約12分・無料で、レーザーショーを含みます。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があります。
 
-龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。2026年大晦日の地下鉄延長運行は未確認です。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。
+龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。
 
 ### Japan · Post 2 (20:00 JST)
 よいお年を。
 新しい一年も、釜山の街と人と、ちょっとした寄り道を楽しめますように。
 
 ### USA · Post 1 (08:00 ET)
-On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one special “2027 Countdown” performance scheduled for 11:50 p.m. KST on Dec 31. It is free, includes a laser show and lasts about 12 minutes. This is not the regular Saturday 7 p.m. and 9 p.m. schedule. Rain or strong winds may cancel or delay it.
+On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one “2027 Countdown” show at 11:50 p.m. KST on Dec 31: free, with lasers, about 12 minutes. Not the regular Saturday 7 and 9 p.m. schedule. Rain or strong winds may cancel it.
 
-For the Yongdusan Park bell ceremony, check the organiser's running order separately. A 2026–27 late-night subway extension has not been confirmed. Check the last train for your station and direction, bus notices and a safe, permitted pickup point. Save your hotel's Korean address before heading out.
+For Yongdusan Park's bell ceremony, check the organiser's running order. Suyeong-gu says metro runs 90 minutes longer on all lines that night; Busan Transportation Corporation has not published per-station times. Check your last train and a safe pickup point.
 
 ### USA · Post 2 (18:00 ET)
 Happy New Year from Busan 🎉
@@ -765,7 +765,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 
 ### Taiwan · Post 1 (08:00 TST)
 釜山跨年目前官方確定的活動，是龍頭山公園的「釜山市民之鐘 敲鐘儀式」（12/31–1/1）。
-內容包括年末音樂會與倒數、敲鐘和新年致詞。廣安里海灘另有 12/31 23:50 開始的「2027 跨年倒數」無人機特別場（僅一場）。深夜交通延長尚未公布，請先規劃回程。
+內容包括年末音樂會與倒數、敲鐘和新年致詞。廣安里海灘另有 12/31 23:50 開始的「2027 跨年倒數」無人機特別場（僅一場）。水營區表示跨年夜地鐵全線延長90分鐘（釜山交通公社各站時刻表尚未公布），請先規劃回程。
 
 ### Taiwan · Post 2 (20:00 TST)
 釜山的伴手禮，不一定要在觀光區的第一家店決定。
@@ -796,7 +796,7 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ### Taiwan · Post 1 (08:00 TST)
 跨年夜在釜山，廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同；下雨或強風可能取消或延後。
 
-龍頭山公園的市民之鐘活動請另外確認主辦單位流程。釜山2026–27年跨年夜地鐵延長營運尚未確認，出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。
+龍頭山公園的市民之鐘活動請另外確認主辦單位流程。水營區表示跨年夜地鐵全線延長90分鐘（釜山交通公社各站時刻表尚未公布），出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。
 
 ### Taiwan · Post 2 (20:00 TST)
 今年的最後一晚，祝大家跨年快樂。
