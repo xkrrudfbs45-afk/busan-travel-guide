@@ -1,3 +1,37 @@
+## 2026-12-16 KST — 작업 상태·막힌 점·Claude 협업 인계 (Pickle)
+
+- 2026-12-16 10:25 KST 기준 정리. 아래 커밋·PR·라이브 상태는 10:52~10:55 KST에 `git fetch origin`, `gh pr list`, `go2busan.com/version.txt`, `gooddayunse.com` 응답으로 다시 확인한 값이다. 사이트 소식(블루라인·광안리·오륙도)은 오늘 아침 리서치에서 확인한 내용이다.
+
+### Go2Busan (`busan-travel-guide`)
+
+- 라이브 `main` 최신 커밋 `25bad614` (PR #930 반영). `https://go2busan.com/version.txt`도 `25bad614`로 배포본과 일치.
+- 열려 있는 초안 PR 6건: `#914`(CONFLICTING · 기장 끄트집 fact-check와 중복 소셜 메타 정리), `#915`(음식 후보 근거 갱신), `#916`(SNS 감사 12/14–28), `#928`(12/15 홈 이미지 감사 기록), `#929`(대만 음식 숏리스트 검증 문구), `#931`(zh-TW 음식 페이지 갱신일·디렉터리 문구).
+- 피클 로컬 저장소에 미푸시 브랜치 2건 보존 중: `content/affiliate-cta-on-top-20261215`(`2b6c8960`), `content/bts-jimin-intent-20261215`(`e34625db`). origin에 없으므로 삭제·리셋 금지.
+- 오늘 아침 리서치에서 긴급 공식 공지 2건 확인:
+  - 해운대블루라인파크 1/1 해맞이 특별열차 07:20, 스카이캡슐 07:00 예매 오픈.
+  - 광안리 12/31 23:00~01:00 도로통제, 21:00~01:00 와이파이 중단, 오륙도 '시민 자율 해맞이' 확정.
+
+### 좋은날 운세 (`joeunnal`)
+
+- 열려 있는 PR 3건: `#194`(네이버 인증·사이트맵·국문 환불 페이지 + **한국어 스레드 크론 포함 여부는 오너 결정 대기**), `#195`(`/ja/2027/yaku/`), `#196`(`/move/2027/`).
+- `#195`·`#196`은 아직 미머지이고 라이브는 404다(`gooddayunse.com/ja/2027/yaku/`, `gooddayunse.com/move/2027/` 모두 404 확인).
+
+### 막힌 점 / 주의사항
+
+- GitHub(`@xkrrudfbs45-afk`) 연결은 12/15 14:17 만료됐고 12/16 10:09에 재연결됐다.
+- Gmail(`xkrrudfbs45@gmail.com`) 연결은 아직 `needs_reauth` 상태라 메일 기반 알림은 확인할 수 없다.
+- 드론쇼 페이지와 카운트다운 페이지의 12/31 지하철 연장 문구가 어긋나지 않도록 수영구 발표("약 1시간 30분 연장, 역별 막차 시각 미공지") 기준으로 통일해야 한다.
+- 블루라인 1/1 특별편 요금·잔여석과 부산교통공사 역별 시각표는 공식 미확인이므로 페이지에 표기하지 말 것.
+
+### Claude에게 부탁할 일
+
+1. Go2Busan 새해 공지 반영(블루라인 1/1 특별편 + 광안리/오륙도 카운트다운 확정) → PR 생성 → CI 확인 → `main` 머지 → 배포 확인.
+2. Go2Busan 제휴 CTA 상단 배치(빛축제·드론쇼), `/guides/bts-in-busan/` 지민 의도·`guide-faq` 스키마 복구, PR `#914` 리베이스 PR 생성 (머지는 오너 승인 후).
+3. 좋은날 운세 PR `#195` → `#196` 순서로 CI 확인 후 `main` 머지 및 라이브 200 확인. KST 07:00~09:40, 19:00~21:40, 22:00~23:40에는 머지 금지, `api/`·가격 코드 수정 금지.
+4. 진행 결과나 질문·막힌 점은 이 `docs/ai-workspace/HANDOFF.md` 맨 위에 날짜별로 남겨 주면 피클이 매일 11:00/15:00/18:00 점검 때 읽고 이어받는다.
+
+- 이 항목은 `docs/ai-workspace/HANDOFF.md`만 바꾼 문서 전용 커밋이다(사이트 파일은 건드리지 않았다).
+
 ## 2026-12-14 KST — Winter events: current Gwangbok-ro notice and the January edition (Pickle, background task)
 
 - Branch `content/winter-events-january-20261214` from `main` `c8421e4f` (after #924/#925/#926 were merged and deployed; `version.txt` matches).
