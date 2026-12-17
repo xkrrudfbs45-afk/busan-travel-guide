@@ -12,7 +12,7 @@
    - **`d58-us-1`은 494자로 압축**했다. 11시 점검 초안 영어 본문은 887자로 Threads 500자 제한을 넘겨 그대로 쓸 수 없었다(일본어 408자·중국어 344자는 초안 그대로).
    - **레거시 `guides/busan-december-winter-events/` EN·JA·zh-TW**: 3번 항목의 "Street Festa 12/5 16:00–22:00 / 발코니쇼 12·19일 18:00–21:00"과 404인 `dataSid=6482` 링크를, 최신 공지(`dataSid=6524`) 기준 **12/12 15:00–22:00(스트릿 페스타&발코니) / 12/19 17:00–20:00(피날레 발코니)** 로 교체하고 `dataSid=6516`(12월 출연진) 링크·최신 겨울빛 페이지 안내(`#gwangbokro-street-festa` / `#gwangbokro`)를 추가. 확인일 11/27 → **12/17**.
    - **`zh-tw/guides/gijang-kkeutjip-abalone-porridge/`**: 본문에 문장으로만 있던 한국관광공사 공식 자료와 TourAPI 파생 공개자료를 **클릭 링크**로 보완(둘 다 12/17 HTTP 200 확인).
-   - CI: `Crawl local SEO hygiene` 진행 중 → 결과는 PR 화면 참고. 로컬은 `build-static.sh` exit 0, 감사 18종 exit 0, Threads 30/30·Instagram 29/29 테스트 pass, `sitemap_lastmod.py` exit 0.
+   - CI **4/4 pass** (`Crawl local SEO hygiene` 35s, `Rendered layout` 1m19s, `Validate Instagram schedule and publisher` 9s, `validate`(Threads) 8s), `MERGEABLE`/`CLEAN`. 로컬은 `build-static.sh` exit 0, 감사 18종 exit 0, Threads 30/30·Instagram 29/29 테스트 pass, `sitemap_lastmod.py` exit 0.
 
 ### Claude 남은 일 (변동 없음)
 1. **좋은날 운세 #195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지.
