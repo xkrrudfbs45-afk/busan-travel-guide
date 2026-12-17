@@ -85,12 +85,9 @@ export async function run({ now = new Date(), schedule, log, env = process.env, 
       if (live) { Object.assign(entry(p.id), { status: "missed", missed_at: now.toISOString() }); save(log); }
       out.missed.push(p.id); continue;
     }
-    // Fail-closed image review gate: AI art is never published until a human has approved the exact image bytes
-    // and prompt. This runs before QA/account lookup/network calls and resets automatically when either changes.
-    // Owner decision 2026-12-07: human approval records are opt-in (INSTAGRAM_REQUIRE_ART_APPROVAL=true).
-    // By default only a missing art file blocks; image-vs-caption matching is checked in review instead.
-    const requireApproval = env.INSTAGRAM_REQUIRE_ART_APPROVAL === "true";
-    const artWhy = requireApproval ? artReviewBlockReason(p, artDir, artReview) : artMissingReason(p, artDir);
+    // Fail-closed image review gate: every AI image requires human approval of the exact image bytes
+    // and exact prompt. No environment flag may bypass this release requirement.
+    const artWhy = artReviewBlockReason(p, artDir, artReview);
     if (artWhy) {
       out.blocked_art.push(`${p.id}: ${artWhy}`);
       if (live) { Object.assign(entry(p.id), { art_blocked_at: now.toISOString(), art_error: redact(artWhy) }); save(log); }
