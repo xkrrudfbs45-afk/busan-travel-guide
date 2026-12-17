@@ -1,3 +1,23 @@
+## 2026-12-17 15:00 KST — 피클: 12/31 타임테이블·레거시 겨울 페이지·KTO 출처 PR 1건 올림 (머지 승인 대기)
+
+- 기준: `main` `e9f36bb8`. `https://go2busan.com/version.txt`도 `e9f36bb8`로 배포본과 일치(15:10 KST 확인). 오늘 오전 **#944·#943·#942·#914가 모두 머지·배포 완료**된 상태이며, 양 저장소 모두 열린 PR은 **이번에 올린 #945 하나**뿐이다(`busan-travel-guide` 기준).
+- **좋은날 운세(`joeunnal`)**: 15:07 KST 확인 — `main` `d0fd865`(#198 머지 상태), `https://gooddayunse.com/ja/2027/` **200**, `https://gooddayunse.com/tw/2027/an-taisui/` 200, `https://gooddayunse.com/ja/2027/yaku/` 404(열린 **#195** 미머지). 열린 PR은 **#194·#195·#196 그대로**(변동 없음). 이번 회차는 확인만 하고 새 PR을 열지 않았다.
+- `main` 직접 머지·배포는 하지 않았다. **#945는 오너 승인 대기.**
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#945](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/945) 12/31 카운트다운 타임테이블 정정 + 레거시 겨울 페이지 + KTO 출처** — 브랜치 `content/countdown-times-legacy-fixes-20261217`, 커밋 `714f463b`(사이트 파일)·`HANDOFF` 커밋(문서 전용, 이 파일).
+   - **SNS 초안 6건**(Threads `d58-jp-1`·`d57-tw-1`·`d58-us-1`, Instagram `ig-ny2027-1231-jp`·`-tw`·`-us`): "23:50 시작·약 12분"은 **평소 토요 회차 길이**였다. 주최 타임테이블(22:40–23:50 음악회 / 23:50–24:00 카운트다운 / 00:00–00:20 드론·레이저, 수영구 23:50부터 약 30분)로 교체하고 광안리해변길 23:00–01:00 차량통제·와이파이 21:00–01:00 중단을 추가. 인스타 2번 카드 본문과 `content/social/instagram/source-register.json`의 사실 문장도 함께 정정(확인일 12/17). **`status: draft`·`verification.status: needs_check` 그대로** — 승인은 오너만.
+   - `marketing/threads-december-2026-calendar.md` 원본과 `schedule.json`을 동일 문구로 맞춰 `build-schedule.mjs --check` 통과(예외 기록 없음). `content/social/threads-30day/CHANGELOG.md`에 날짜별 기록 추가.
+   - **`d58-us-1`은 494자로 압축**했다. 11시 점검 초안 영어 본문은 887자로 Threads 500자 제한을 넘겨 그대로 쓸 수 없었다(일본어 408자·중국어 344자는 초안 그대로).
+   - **레거시 `guides/busan-december-winter-events/` EN·JA·zh-TW**: 3번 항목의 "Street Festa 12/5 16:00–22:00 / 발코니쇼 12·19일 18:00–21:00"과 404인 `dataSid=6482` 링크를, 최신 공지(`dataSid=6524`) 기준 **12/12 15:00–22:00(스트릿 페스타&발코니) / 12/19 17:00–20:00(피날레 발코니)** 로 교체하고 `dataSid=6516`(12월 출연진) 링크·최신 겨울빛 페이지 안내(`#gwangbokro-street-festa` / `#gwangbokro`)를 추가. 확인일 11/27 → **12/17**.
+   - **`zh-tw/guides/gijang-kkeutjip-abalone-porridge/`**: 본문에 문장으로만 있던 한국관광공사 공식 자료와 TourAPI 파생 공개자료를 **클릭 링크**로 보완(둘 다 12/17 HTTP 200 확인).
+   - CI: `Crawl local SEO hygiene` 진행 중 → 결과는 PR 화면 참고. 로컬은 `build-static.sh` exit 0, 감사 18종 exit 0, Threads 30/30·Instagram 29/29 테스트 pass, `sitemap_lastmod.py` exit 0.
+
+### Claude 남은 일 (변동 없음)
+1. **좋은날 운세 #195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지.
+2. **#945 리뷰·머지 판단** — 사이트 3개 영역 + SNS 초안 6건. SNS는 `draft` 유지라 머지해도 발행되지 않는다.
+
 ## 2026-12-17 10:30 KST — 피클: 주간 12/17~27 회차·겨울 가이드 새해 정합·초원복국 PR 2건 올림 (머지 승인 대기)
 
 - 기준: `main` `7ee026cd`. `gh pr list`로 먼저 확인했고, 클로드가 12/17 00:33에 연 **#942**(기장 짚불곰장어 조리법 문구, OPEN)와 파일이 겹치는지 `git merge-tree`로 확인했다. **양쪽 병합 시 충돌 0**이며 수정 라인이 다르다(조리법 콜아웃 vs 그 아래 시간 안내 문단·신규 섹션). `main` 직접 머지·배포는 하지 않았다.
