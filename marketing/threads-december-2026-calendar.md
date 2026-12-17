@@ -505,18 +505,18 @@ What should we cover more in 2027—local food, neighbourhood walks, transit or 
 ## Day 58 — New Year's Eve
 
 ### Japan · Post 1 (08:00 JST)
-大みそかの広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演が1回予定されています。約12分・無料で、レーザーショーを含みます。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があります。
+大みそかの広安里は「2027 Countdown Busan」。主催者のタイムテーブルでは、22:40〜23:50が音楽コンサート、23:50〜24:00がカウントダウン、0:00〜0:20がドローンとマルチメディア・レーザーのショーです（水営区は23:50から約30分の特別公演と案内）。無料・予約不要で、会場入りは19:00から先着1,200人。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になることがあるので、当日の発表を確認してください。
 
-龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。
+龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。23:00〜1:00は広安里海水浴場通りの車両通行止め、21:00〜1:00は周辺の公衆・通信Wi-Fiが止まります。ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。
 
 ### Japan · Post 2 (20:00 JST)
 よいお年を。
 新しい一年も、釜山の街と人と、ちょっとした寄り道を楽しめますように。
 
 ### USA · Post 1 (08:00 ET)
-On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one “2027 Countdown” show at 11:50 p.m. KST on Dec 31: free, with lasers, about 12 minutes. Not the regular Saturday 7 and 9 p.m. schedule. Rain or strong winds may cancel it.
+New Year's Eve at Gwangalli: the organiser's timetable has the concert 22:40–23:50, the countdown 23:50–24:00 and the drone and laser show 00:00–00:20 (Suyeong-gu: about 30 minutes from 23:50). Free, no booking, entry from 19:00 for the first 1,200. Not the regular Saturday 7 and 9 p.m. slots. Wind or rain may cancel it.
 
-For Yongdusan Park's bell ceremony, check the organiser's running order. Suyeong-gu says metro runs 90 minutes longer on all lines that night; Busan Transportation Corporation has not published per-station times. Check your last train and a safe pickup point.
+Metro runs 90 minutes longer on all lines (Suyeong-gu); per-station times are not published. Gwangalli-haebyeon-ro is closed to cars 23:00–01:00, beach Wi-Fi 21:00–01:00.
 
 ### USA · Post 2 (18:00 ET)
 Happy New Year from Busan 🎉
@@ -794,9 +794,9 @@ Centum City 的 Spa Land 在新世界百貨 Centum City 店 1 樓，地鐵 2 號
 ## Day 57 — New Year's Eve
 
 ### Taiwan · Post 1 (08:00 TST)
-跨年夜在釜山，廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同；下雨或強風可能取消或延後。
+跨年夜在釜山，廣安里「2027 Countdown Busan」依主辦單位時間表：22:40–23:50 音樂會、23:50–24:00 倒數、00:00–00:20 無人機與多媒體雷射秀（水營區公告為 23:50 起約 30 分鐘的特別演出）。免費、免預約，19:00 開放入場，前 1,200 名。這與每週六 19:00、21:00 的例行場次時間不同；下雨或強風可能取消或延後，請看當天公告。
 
-龍頭山公園的市民之鐘活動請另外確認主辦單位流程。水營區表示跨年夜地鐵全線延長90分鐘（釜山交通公社各站時刻表尚未公布），出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。
+龍頭山公園的市民之鐘活動請另外確認主辦單位流程。水營區表示跨年夜地鐵全線延長 90 分鐘（釜山交通公社各站時刻表尚未公布）。23:00–01:00 廣安里海水浴場路禁止車輛通行，21:00–01:00 周邊公共與通訊 Wi-Fi 暫停。先存好韓文住宿地址，並規劃安全、允許上下車的地點。
 
 ### Taiwan · Post 2 (20:00 TST)
 今年的最後一晚，祝大家跨年快樂。

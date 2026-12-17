@@ -8805,11 +8805,11 @@
       "local_time": "08:00",
       "tz": "Asia/Tokyo",
       "publish_at_utc": "2026-12-30T23:00:00.000Z",
-      "text": "大みそかの広安里Mドローンライトショーは、12月31日23:50開始の「2027 Countdown」特別公演が1回予定されています。約12分・無料で、レーザーショーを含みます。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になる場合があります。\n\n龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。出発前に地下鉄・バスの公式案内を確認し、ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。",
+      "text": "大みそかの広安里は「2027 Countdown Busan」。主催者のタイムテーブルでは、22:40〜23:50が音楽コンサート、23:50〜24:00がカウントダウン、0:00〜0:20がドローンとマルチメディア・レーザーのショーです（水営区は23:50から約30分の特別公演と案内）。無料・予約不要で、会場入りは19:00から先着1,200人。毎週土曜の19:00・21:00公演とは時間が異なります。雨や強風で中止・延期になることがあるので、当日の発表を確認してください。\n\n龍頭山公園の市民の鐘つき行事は、主催者の進行案内を別途確認してください。水営区の発表では大晦日の地下鉄は全線90分延長（釜山交通公社の駅別時刻表は未発表）。23:00〜1:00は広安里海水浴場通りの車両通行止め、21:00〜1:00は周辺の公衆・通信Wi-Fiが止まります。ホテルの韓国語住所と安全な乗車場所を保存しておきましょう。",
       "verification": {
         "status": "needs_check",
         "issues": [
-          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
+          "Timetable corrected 2026-12-17 (previous copy said one 23:50 show of about 12 minutes, which is the regular Saturday length): organiser timetable runs the concert 22:40–23:50, the countdown 23:50–24:00 and the drone and laser show 00:00–00:20; Suyeong-gu describes a special show of about 30 minutes from 23:50. Recheck weather and the operator's notice before publication."
         ],
         "flags": [
           "time-sensitive event",
@@ -8817,7 +8817,7 @@
         ],
         "verified_by": null,
         "verified_at": null,
-        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
+        "note": "Organiser timetable, Busan City's 3 Dec 2026 notice and Suyeong-gu's 10 Dec 2026 announcement checked 2026-12-17. Busan Transportation Corporation's station-by-station late-night timetable is still unpublished; do not publish until rechecked."
       },
       "status": "draft",
       "link_reply": {
@@ -8861,11 +8861,11 @@
       "local_time": "08:00",
       "tz": "America/New_York",
       "publish_at_utc": "2026-12-31T13:00:00.000Z",
-      "text": "On New Year's Eve in Busan, Gwangalli's M Drone Light Show has one “2027 Countdown” show at 11:50 p.m. KST on Dec 31: free, with lasers, about 12 minutes. Not the regular Saturday 7 and 9 p.m. schedule. Rain or strong winds may cancel it.\n\nFor Yongdusan Park's bell ceremony, check the organiser's running order. Suyeong-gu says metro runs 90 minutes longer on all lines that night; Busan Transportation Corporation has not published per-station times. Check your last train and a safe pickup point.",
+      "text": "New Year's Eve at Gwangalli: the organiser's timetable has the concert 22:40–23:50, the countdown 23:50–24:00 and the drone and laser show 00:00–00:20 (Suyeong-gu: about 30 minutes from 23:50). Free, no booking, entry from 19:00 for the first 1,200. Not the regular Saturday 7 and 9 p.m. slots. Wind or rain may cancel it.\n\nMetro runs 90 minutes longer on all lines (Suyeong-gu); per-station times are not published. Gwangalli-haebyeon-ro is closed to cars 23:00–01:00, beach Wi-Fi 21:00–01:00.",
       "verification": {
         "status": "needs_check",
         "issues": [
-          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
+          "Timetable corrected 2026-12-17 (previous copy said one 23:50 show of about 12 minutes, which is the regular Saturday length): organiser timetable runs the concert 22:40–23:50, the countdown 23:50–24:00 and the drone and laser show 00:00–00:20; Suyeong-gu describes a special show of about 30 minutes from 23:50. Recheck weather and the operator's notice before publication."
         ],
         "flags": [
           "time-sensitive event",
@@ -8873,7 +8873,7 @@
         ],
         "verified_by": null,
         "verified_at": null,
-        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
+        "note": "Organiser timetable, Busan City's 3 Dec 2026 notice and Suyeong-gu's 10 Dec 2026 announcement checked 2026-12-17. Busan Transportation Corporation's station-by-station late-night timetable is still unpublished; do not publish until rechecked."
       },
       "status": "draft",
       "link_reply": {
@@ -10425,11 +10425,11 @@
       "local_time": "08:00",
       "tz": "Asia/Taipei",
       "publish_at_utc": "2026-12-31T00:00:00.000Z",
-      "text": "跨年夜在釜山，廣安里M無人機燈光秀的「2027 Countdown」特別場預定12月31日23:50開始，僅演出一場，免費、包含雷射秀，約12分鐘。這與每週六19:00、21:00的例行場次不同；下雨或強風可能取消或延後。\n\n龍頭山公園的市民之鐘活動請另外確認主辦單位流程。水營區表示跨年夜地鐵全線延長90分鐘（釜山交通公社各站時刻表尚未公布），出發前查釜山交通公社與公車公告。先存好韓文住宿地址，並規劃安全、允許上下車的地點。",
+      "text": "跨年夜在釜山，廣安里「2027 Countdown Busan」依主辦單位時間表：22:40–23:50 音樂會、23:50–24:00 倒數、00:00–00:20 無人機與多媒體雷射秀（水營區公告為 23:50 起約 30 分鐘的特別演出）。免費、免預約，19:00 開放入場，前 1,200 名。這與每週六 19:00、21:00 的例行場次時間不同；下雨或強風可能取消或延後，請看當天公告。\n\n龍頭山公園的市民之鐘活動請另外確認主辦單位流程。水營區表示跨年夜地鐵全線延長 90 分鐘（釜山交通公社各站時刻表尚未公布）。23:00–01:00 廣安里海水浴場路禁止車輛通行，21:00–01:00 周邊公共與通訊 Wi-Fi 暫停。先存好韓文住宿地址，並規劃安全、允許上下車的地點。",
       "verification": {
         "status": "needs_check",
         "issues": [
-          "Updated with Busan City's 3 Dec 2026 notice: one 23:50 show, about 12 minutes, free, laser included; recheck weather and year-specific transport notices before publication."
+          "Timetable corrected 2026-12-17 (previous copy said one 23:50 show of about 12 minutes, which is the regular Saturday length): organiser timetable runs the concert 22:40–23:50, the countdown 23:50–24:00 and the drone and laser show 00:00–00:20; Suyeong-gu describes a special show of about 30 minutes from 23:50. Recheck weather and the operator's notice before publication."
         ],
         "flags": [
           "time-sensitive event",
@@ -10437,7 +10437,7 @@
         ],
         "verified_by": null,
         "verified_at": null,
-        "note": "Official show time checked 2026-12-07. New Year's Eve subway extension and detailed traffic controls remain unconfirmed; do not publish until rechecked."
+        "note": "Organiser timetable, Busan City's 3 Dec 2026 notice and Suyeong-gu's 10 Dec 2026 announcement checked 2026-12-17. Busan Transportation Corporation's station-by-station late-night timetable is still unpublished; do not publish until rechecked."
       },
       "status": "draft",
       "link_reply": {
