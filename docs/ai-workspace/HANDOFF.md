@@ -1,3 +1,23 @@
+## 2026-12-18 22:45 KST — 피클: Google AdSense 심사 준비 — `ads.txt`·소유권 확인 메타 태그 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `662cf7d8`(#952 머지 지점). 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다.
+- 배경: 스미스님이 Go2Busan 구글 애드센스 심사를 진행하도록 승인. 브라우저로 `adsense.google.com`에서 확인한 소유권 확인값은 사이트 목록에 추가한 `go2busan.com`의 애드센스 계정 `pub-6014933023248071`(지급 프로필 완료). 광고 스크립트(`adsbygoogle.js`)는 아직 넣지 않았다.
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#953](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/953) Google AdSense 심사 준비 — `ads.txt` + `google-adsense-account` 메타 태그** — 브랜치 `seo/adsense-site-verification-20261218`, 커밋 `6a158146`(사이트 파일).
+   - `ads.txt` 신규(루트): `google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0` 1줄. `scripts/build-static.sh`가 `public/`으로 복사하고 필수 산출물 검사에 `public/ads.txt` 추가 → 배포 시 `https://go2busan.com/ads.txt`로 서빙.
+   - `scripts/enhance-public-ux.mjs`: 빌드 후 모든 공개 HTML `<head>`에 `<meta name="google-adsense-account" content="ca-pub-6014933023248071">`가 없으면 삽입(소스 HTML 미변경, 새 페이지에도 자동 적용).
+   - `scripts/public-quality-audit.mjs`: 모든 빌드 페이지의 AdSense 메타 태그와 `ads.txt` 라인을 검사하는 가드 추가.
+   - **검증**: `sh scripts/build-static.sh` exit 0(`enhance-public-ux: {"15 adsense meta":312}`). 빌드 HTML 313개 중 312개(EN·JA·zh-TW·zh-CN·404·offline 전부)에 메타 태그 1회씩, 남은 1개는 `<head>` 없는 Google 인증 파일(`googlec9cefb1fa4149979.html`). `public/ads.txt` 내용 일치. CI 감사 체인 전부 exit 0(`public-quality-audit public` 312 pages **0 findings**, `seo-audit` STRICT, `sitemap-hreflang`, `outbound-link-image`, `homepage-food-image`, `image-credit --strict`, `analytics-navigation`, `build-social-calendar --check`, `social-content`+self-test, `language-switch`, `guide-directory-hreflang`, 5개 인젝터 `--check`, `enhance-images`/`enhance-social-meta --check`, `test-first-trip-checklist`, `assets/js/*.js` `node --check`). GitHub CI: **2/2 pass** (`Crawl local SEO hygiene` 33s, `Rendered layout` 1m17s), `MERGEABLE`/`CLEAN`.
+   - **참고**: `.github/workflows/deploy.yml` 라이브 스모크 테스트에 `/ads.txt` 200 확인을 넣으려 했으나 GitHub App에 워크플로 파일 푸시 권한이 없어 되돌렸다. 머지·배포 후 `https://go2busan.com/ads.txt` 200과 홈 HTML 메타 태그를 직접 확인하면 된다. 애드센스 검토 제출은 머지·배포 후 스미스님이 `adsense.google.com`에서 진행.
+
+### Claude 남은 일 (변동 없음 + 1건)
+1. 이번 AdSense PR #953 리뷰·머지 판단 — 머지·배포 후 `https://go2busan.com/ads.txt` 200 및 `google-adsense-account` 메타 태그 라이브 확인, 이후 `adsense.google.com`에서 소유권 확인/심사 제출.
+2. **#195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지.
+3. **#946·#948** 리뷰·머지 판단(둘 다 Draft).
+4. **#952** CTR PR 머지·배포 후 2주 뒤 `affiliate_click`/`affiliate_cta_view` 추이 비교 권장.
+
 ## 2026-12-18 22:16 KST — 피클: 제휴 클릭률(CTR) 개선 — 추적 결함 수정 + 맥락 맞춤 CTA 재배치·신규 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `c85e2bd9`(#951 머지 지점). 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다.
