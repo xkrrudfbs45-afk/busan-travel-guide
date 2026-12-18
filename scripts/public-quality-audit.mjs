@@ -17,6 +17,7 @@ for (const file of pages) {
     if (d && d.datePublished && d.dateModified && d.dateModified < d.datePublished) f.push(`${rel}: dateModified before datePublished`);
   }
   if (!/name="theme-color"/.test(h)) f.push(`${rel}: missing theme-color`);
+  if (!/name="google-adsense-account" content="ca-pub-6014933023248071"/.test(h)) f.push(`${rel}: missing google-adsense-account meta`);
   // One language switcher per page: a repeated pill label (two 日本語, two 繁體中文…) means the page
   // kept its old inline pill container next to the template block, which is what shipped on 107
   // pages after PR #923. Belt-and-braces for scripts/enhance-nav-footer.mjs.
@@ -40,7 +41,8 @@ for (const file of pages) {
   }
   if (/^(ja|zh-tw)\/guides\/[^/]+\/index\.html$/.test(rel) && h.includes('class="breadcrumbs"') && !h.includes("BreadcrumbList")) f.push(`${rel}: breadcrumb without BreadcrumbList`);
 }
-for (const need of ["sw.js", "manifest.webmanifest", "offline.html", "assets/js/offline.js"]) if (!existsSync(join(PUB, need))) f.push(`missing ${need} in build`);
+for (const need of ["sw.js", "manifest.webmanifest", "offline.html", "assets/js/offline.js", "ads.txt"]) if (!existsSync(join(PUB, need))) f.push(`missing ${need} in build`);
+if (existsSync(join(PUB, "ads.txt")) && !readFileSync(join(PUB, "ads.txt"), "utf8").includes("google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0")) f.push("ads.txt: missing Google AdSense line");
 try { JSON.parse(readFileSync(join(PUB, "manifest.webmanifest"), "utf8")); } catch { f.push("manifest.webmanifest is not valid JSON"); }
 const sm = readFileSync(join(PUB, "sitemap.xml"), "utf8");
 if (!/^<\?xml/.test(sm.trim()) || !sm.includes("</urlset>")) f.push("sitemap.xml: not a urlset");

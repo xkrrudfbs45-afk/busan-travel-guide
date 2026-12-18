@@ -4,6 +4,7 @@
 //  2. Atom feeds per language (/feed.xml, /ja/feed.xml, /zh-tw/feed.xml) + autodiscovery links
 //  3. "Recently updated guides" block on the three homepages
 //  4. ux.css + ux.js (share, progress, anchors, jump menu, language hint, continue reading)
+//  5. Google AdSense site-ownership meta tag on every public page (no ad script)
 // Usage: node scripts/enhance-public-ux.mjs [publicDir=public]
 import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -276,6 +277,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     let h = readFileSync(file, "utf8");
     const before = h;
     const noindex = /<meta name="robots" content="[^"]*noindex/i.test(h);
+    // Google AdSense site ownership (adsense.google.com): verification meta tag on every public page.
+    // The account ID matches the ads.txt line at the site root; no ad script is loaded yet.
+    if (h.includes("</head>") && !h.includes('name="google-adsense-account"')) {
+      h = h.replace("</head>", '<meta name="google-adsense-account" content="ca-pub-6014933023248071"></head>');
+      bump("15 adsense meta");
+    }
     if (!noindex && !h.includes("/assets/ux.css") && h.includes("</head>")) {
       const feed = feedLocs.has(loc) ? `<link rel="alternate" type="application/atom+xml" title="${esc(T[loc].feed)}" href="${PREFIX[loc]}/feed.xml">` : "";
       h = h.replace("</head>", `${feed}<link rel="stylesheet" href="/assets/ux.css?v=${ASSET_VERSION}"></head>`); bump("4 ux.css linked");
