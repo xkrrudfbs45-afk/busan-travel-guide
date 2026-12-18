@@ -25,7 +25,7 @@ for dir in assets guides ja zh-tw zh-cn; do
   cp -R "$dir" public/
 done
 
-for file in 404.html about.html partner.html disclosure.html favicon.svg googlec9cefb1fa4149979.html a758829879725e06ae68f58149b9355b.txt index.html privacy.html robots.txt sitemap.xml manifest.webmanifest offline.html sw.js; do
+for file in 404.html about.html ads.txt partner.html disclosure.html favicon.svg googlec9cefb1fa4149979.html a758829879725e06ae68f58149b9355b.txt index.html privacy.html robots.txt sitemap.xml manifest.webmanifest offline.html sw.js; do
   if [ ! -f "$file" ]; then
     echo "Required public file missing: $file" >&2
     exit 1
@@ -42,7 +42,7 @@ for path in public/docs public/marketing public/render.yaml public/README.md; do
 done
 
 # Smoke-check the primary entry points and shared assets before deployment.
-for path in public/index.html public/ja/index.html public/zh-tw/index.html public/zh-cn/index.html public/zh-cn/guides/index.html public/zh-cn/guides/first-trip/index.html public/zh-cn/guides/gimhae-airport-to-city/index.html public/zh-cn/guides/where-to-stay-busan/index.html public/zh-cn/guides/local-food-by-neighborhood/index.html public/sitemap.xml public/assets/styles.css public/assets/js/analytics.js; do
+for path in public/index.html public/ja/index.html public/zh-tw/index.html public/zh-cn/index.html public/zh-cn/guides/index.html public/zh-cn/guides/first-trip/index.html public/zh-cn/guides/gimhae-airport-to-city/index.html public/zh-cn/guides/where-to-stay-busan/index.html public/zh-cn/guides/local-food-by-neighborhood/index.html public/sitemap.xml public/ads.txt public/assets/styles.css public/assets/js/analytics.js; do
   if [ ! -f "$path" ]; then
     echo "Required built file missing: $path" >&2
     exit 1
