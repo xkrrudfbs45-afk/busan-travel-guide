@@ -277,17 +277,17 @@
       "before": "<h2 id=\"schedule\">1. Check the schedule before you leave</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "en",
-      "title": "Staying for the 9 p.m. show?",
-      "body": "If you plan to watch the later show, staying within walking distance of Gwangalli Beach removes the crowded late journey back. This link opens a Busan hotel search, not a Gwangalli-only list: set the area to Gwangalli, then compare the walk to the beach, the room type, the total price with taxes and the cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach.",
-      "button": "See stays near Gwangalli on Trip.com"
+      "title": "Staying for the 9 p.m. show? Compare Gwangalli ocean-view rooms",
+      "body": "If you plan to watch the later show, a hotel within walking distance of Gwangalli Beach removes the crowded late journey back. This link opens a Busan hotel search, not a Gwangalli-only list: set the area to Gwangalli, then compare the walk to the beach, room type, view, total price with taxes and cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach. An ocean-view room does not guarantee a view of the drone show area — check the floor and window direction.",
+      "button": "See Gwangalli stays on Trip.com"
     },
     {
       "path": "ja/guides/gwangalli-drone-show-viewing-tips/index.html",
       "before": "<h2 id=\"schedule\">1. 何時から？冬と夏で時間が変わる</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "ja",
-      "title": "21時の回まで見るなら",
-      "body": "遅い回まで見る予定なら、広安里ビーチまで歩ける宿にすると、混雑した夜の帰り道を避けられます。このリンクは釜山全体のホテル検索です。エリアを広安里に絞り、ビーチまでの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで広安里を選ぶと絞り込めます。",
+      "title": "21時の回まで見るなら、広安里のオーシャンビュー宿を比較",
+      "body": "遅い回まで見る予定なら、広安里ビーチまで歩ける宿にすると、混雑した夜の帰り道を避けられます。このリンクは釜山全体のホテル検索です。エリアを広安里に絞り、ビーチまでの徒歩距離、部屋タイプ、眺望、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで広安里を選ぶと絞り込めます。オーシャンビューの部屋でもドローンショーの観覧エリアが見えるとは限らないため、階数と窓の向きも確認しましょう。",
       "button": "広安里周辺の宿を見る（Trip.com）"
     },
     {
@@ -295,8 +295,8 @@
       "before": "<h2 id=\"schedule\">1. 每週六幾點開始？</h2>",
       "id": "agoda-stay-drone-show",
       "locale": "zh-tw",
-      "title": "想在房間看秀，或看完跨年 23:50 場次？",
-      "body": "跨年倒數 23:50 場次結束時已過午夜，本頁已確認官方公告沒有提到地鐵加班；散場人潮也會讓走到車站、叫車變慢。若打算在房間或露台看表演，先確認窗戶方向、樓層與建築遮擋能不能看到表演區。此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里；請先把區域設為廣安里，再比較到海灘的步行距離、房型、含稅總價與取消規定。",
+      "title": "看完 21:00 場次，走路回廣安里的海景飯店？",
+      "body": "想看晚場，住在廣安里海灘步行可到的範圍，就能避開散場時擁擠的交通。此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里；請先把區域設為廣安里，再比較到海灘的步行距離、房型、景觀、含稅總價與取消規定。搜尋結果左側的位置（Location）篩選中選擇廣安里。海景房不保證一定看得到無人機表演區，訂房前請確認樓層與窗戶方向。",
       "button": "查看廣安里附近住宿（Trip.com）"
     },
     {
@@ -331,27 +331,27 @@
       "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "en",
-      "title": "Staying near the lights?",
-      "body": "Haeundae stays lit until 23:00, so a hotel near Haeundae or Gwangalli means a short walk back instead of watching the last-train clock. This link opens a general Busan hotel search: set your area first, then compare walking time to the metro, the total price with tax and the cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach or Gwangalli Beach.",
-      "button": "See stays near Haeundae or Gwangalli on Trip.com"
+      "title": "Staying near the lights? Set your area: Haeundae, Gwangalli or Nampo",
+      "body": "Haeundae’s lights run until 23:00 and Gwangbok-ro in Nampo until 22:30, so a hotel near either area means a short walk back instead of watching the last-train clock. This link opens a general Busan hotel search: set your area first, then compare walking time to the metro, the total price with tax and the cancellation terms. Tip: in Trip.com’s results, use the Location filter on the left and pick Haeundae Beach, Gwangalli Beach or Nampo-dong.",
+      "button": "See stays near Haeundae, Gwangalli or Nampo on Trip.com"
     },
     {
       "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
       "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "ja",
-      "title": "光イベントの近くに泊まるなら",
-      "body": "海雲台の点灯は23:00まで。海雲台や広安里の近くに泊まれば、終電を気にせず歩いて帰れます。このリンクは釜山全体のホテル検索が開きます。先にエリアを設定し、駅までの徒歩時間、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで海雲台・広安里を選ぶと絞り込めます。",
-      "button": "海雲台・広安里周辺の宿を見る（Trip.com）"
+      "title": "光イベントの近くに泊まるなら（海雲台・広安里・南浦）",
+      "body": "海雲台の点灯は23:00まで、南浦の光復路は17:30〜22:30です。海雲台・広安里・南浦のいずれかに泊まれば、終電を気にせず歩いて帰りやすくなります。このリンクは釜山全体のホテル検索が開きます。先にエリアを設定し、駅までの徒歩時間、税込総額、キャンセル条件を比べてください。検索結果の左側にある位置（Location）フィルターで海雲台・広安里・南浦洞を選ぶと絞り込めます。",
+      "button": "海雲台・広安里・南浦周辺の宿を見る（Trip.com）"
     },
     {
       "path": "zh-tw/guides/busan-winter-lights-christmas-2026/index.html",
       "before": "<h2 id=\"haeundae\">",
       "id": "agoda-stay-winter-lights",
       "locale": "zh-tw",
-      "title": "想住在燈光活動附近？",
-      "body": "海雲台燈光亮到 23:00，住在海雲台或廣安里一帶，看完走回飯店就好，不必趕末班地鐵。此連結會開啟釜山市區住宿搜尋，請先設定想住的區域，再比較到地鐵站的步行距離、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台、廣安里，即可縮小範圍。",
-      "button": "查看海雲台、廣安里附近住宿（Trip.com）"
+      "title": "想住在燈光活動附近？海雲台、廣安里或南浦",
+      "body": "海雲台燈光亮到 23:00，南浦的光復路冬季燈樹節則是 17:30–22:30；住在海雲台、廣安里或南浦一帶，看完走回飯店就好，不必趕末班地鐵。此連結會開啟釜山市區住宿搜尋，請先設定想住的區域，再比較到地鐵站的步行距離、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇海雲台、廣安里或南浦洞，即可縮小範圍。",
+      "button": "查看海雲台、廣安里、南浦附近住宿（Trip.com）"
     },
     {
       "path": "guides/christmas-village-busan-2026/index.html",
@@ -413,7 +413,7 @@
       "id": "agoda-stay-new-year",
       "locale": "en",
       "title": "Booking a room for New Year’s Eve?",
-      "body": "Rooms near the countdown venue tend to go first, and a short walk back avoids crowded late-night transport. This link opens a general Busan hotel search: set the area you chose above, then compare walking time, total price with tax and cancellation terms before you pay. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach.",
+      "body": "Rooms near the countdown venue tend to go first, and a short walk back avoids crowded late-night transport. This link opens a general Busan hotel search: set the area you chose above (Gwangalli, Nampo or Haeundae), then compare walking time, total price with tax and cancellation terms before you pay. Tip: in Trip.com’s results, use the Location filter on the left and pick Gwangalli Beach, Nampo-dong or Haeundae Beach.",
       "button": "See stays near Gwangalli or Nampo on Trip.com"
     },
     {
@@ -422,7 +422,7 @@
       "id": "agoda-stay-new-year",
       "locale": "ja",
       "title": "年越しの宿を探すなら",
-      "body": "会場の近くは早めに埋まりやすく、歩いて帰れる距離なら混雑した深夜の交通を避けられます。このリンクは釜山全体のホテル検索です。上で選んだエリアを設定し、徒歩時間、税込総額、キャンセル条件を比べてから予約してください。検索結果の左側にある位置（Location）フィルターで広安里・南浦洞を選ぶと絞り込めます。",
+      "body": "会場の近くは早めに埋まりやすく、歩いて帰れる距離なら混雑した深夜の交通を避けられます。このリンクは釜山全体のホテル検索です。上で選んだエリア（広安里・南浦洞・海雲台）を設定し、徒歩時間、税込総額、キャンセル条件を比べてから予約してください。検索結果の左側にある位置（Location）フィルターで広安里・南浦洞・海雲台を選ぶと絞り込めます。",
       "button": "広安里・南浦洞周辺の宿を見る（Trip.com）"
     },
     {
@@ -431,7 +431,7 @@
       "id": "agoda-stay-new-year",
       "locale": "zh-tw",
       "title": "要訂跨年夜的住宿嗎？",
-      "body": "會場附近的房間通常較早訂滿，住在步行可到的地方也能避開深夜擁擠的交通。此連結會開啟釜山市區住宿搜尋，請設定上面選好的區域，再比較步行時間、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇廣安里、南浦洞，即可縮小範圍。",
+      "body": "會場附近的房間通常較早訂滿，住在步行可到的地方也能避開深夜擁擠的交通。此連結會開啟釜山市區住宿搜尋，請設定上面選好的區域（廣安里、南浦洞或海雲台），再比較步行時間、含稅總價與取消規定。在搜尋結果左側的位置（Location）篩選中選擇廣安里、南浦洞或海雲台，即可縮小範圍。",
       "button": "查看廣安里、南浦洞附近住宿（Trip.com）"
     },
     {
@@ -514,6 +514,33 @@
       "title": "去太宗臺，可以考慮住南浦洞一帶",
       "body": "太宗臺位於影島，過橋對岸的南浦洞是最近的熱鬧據點，有地鐵站與札嘎其市場。訂房前請先確認到太宗臺的公車或計程車時間。此連結會開啟釜山市區住宿搜尋，並非只顯示南浦洞；請先把區域設為南浦洞，再比較到地鐵出口的步行距離、含稅總價與取消規定。",
       "button": "查看南浦洞附近住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"what-we-will-update\">What still needs confirmation</h2>",
+      "id": "agoda-stay-seollal",
+      "locale": "en",
+      "title": "Planning a Seollal stay in Busan?",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Seollal-only list. Set Seomyeon, Haeundae, Gwangalli or Nampo as the area, then compare the walk to the metro, the total price with taxes and the cancellation terms for your February dates. Check the cancellation policy before paying in case your holiday plan changes.",
+      "button": "Search Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"what-we-will-update\">今後確認する情報</h2>",
+      "id": "agoda-stay-seollal",
+      "locale": "ja",
+      "title": "ソルラル期間の釜山滞在を予約するなら",
+      "body": "このリンクは釜山全体のホテル検索で、ソルラル期間だけの一覧ではありません。西面・海雲台・広安里・南浦から希望のエリアを設定し、2月の日程で地下鉄までの徒歩距離、税込総額、キャンセル条件を比べてください。予定が変わる場合に備えて、支払い前にキャンセル規定も確認しましょう。",
+      "button": "Trip.comで釜山のホテルを探す"
+    },
+    {
+      "path": "zh-tw/guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"what-we-will-update\">仍待確認的資訊</h2>",
+      "id": "agoda-stay-seollal",
+      "locale": "zh-tw",
+      "title": "春節期間想住釜山，先比較住宿區域",
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示春節期間的住宿。請從西面、海雲台、廣安里或南浦設定想住的區域，再依 2 月出發日期比較到地鐵站的步行距離、含稅總價與取消規定。若行程可能變動，付款前也請確認取消條款。",
+      "button": "在 Trip.com 搜尋釜山住宿"
     }
   ],
   "allianceid": "11560207",

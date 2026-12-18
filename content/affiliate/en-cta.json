@@ -113,7 +113,7 @@
     },
     {
       "path": "guides/busan-city-tour-bus-guide/index.html",
-      "before": "<h2 id=\"official-sources\">",
+      "before": "<h2 id=\"live-info\">Live bus locations and getting off at stops</h2>",
       "id": "cta-citytour-daytour",
       "kicker": "Alternative · Guided day tour",
       "title": "Prefer a guide and fixed plan instead of hop-on, hop-off?",
@@ -124,7 +124,7 @@
     },
     {
       "path": "guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"choose\">Which winter event should you choose?</h2>",
+      "before": "<h2 id=\"millak-luce\">3rd Millak Luce Festa: another waterfront light walk</h2>",
       "id": "cta-lights-blueline",
       "kicker": "Haeundae · Before the lights",
       "title": "Spending the evening at Haeundae? Use the afternoon on Blueline Park",
@@ -157,7 +157,7 @@
     },
     {
       "path": "guides/christmas-village-busan-2026/index.html",
-      "before": "<h2 id=\"what-to-expect\">",
+      "before": "<h2 id=\"dates\">Dates and operating days</h2>",
       "id": "cta-christmas-village-ticket-detail",
       "kicker": "International visitor ticket",
       "title": "Christmas Village Busan 2026 dated admission",
@@ -176,6 +176,53 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
       "button": "See Gamcheon hanbok rental on Klook ↗"
+    },
+    {
+      "path": "guides/busan-new-year-countdown-2027/index.html",
+      "before": "<h2 id=\"new-years-day\">1 January: sunrise and opening hours</h2>",
+      "id": "cta-newyear-blueline",
+      "kicker": "1 January · Haeundae sunrise",
+      "title": "Catching the 1 January sunrise at Haeundae?",
+      "body": "Haeundae Blueline Park announced a special sunrise run for 1 January 2027: Beach Train departures from Mipo and Songjeong at 07:20, and the Sky Capsule opening early from 07:00 to 07:30. The park’s own notice lists the special departures and booking details. Klook sells date-and-time Blueline Park tickets for the Beach Train and Sky Capsule, so compare time slots, ticket types and cancellation terms for your date before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Check Blueline Park tickets on Klook ↗"
+    },
+    {
+      "path": "guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"itinerary\">How to keep your Busan itinerary flexible</h2>",
+      "id": "cta-seollal-ktx",
+      "product": "train",
+      "kicker": "Intercity · Korea train tickets",
+      "title": "Travelling to Busan by KTX over Seollal?",
+      "body": "Seollal is a major domestic travel period, so it is worth checking intercity tickets early. Klook offers Korea train tickets as a third-party booking platform: compare the train, seat, final price and refund terms with the Korail result before you pay. The Seoul–Busan KTX guide above covers booking and sold-out options.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/201665-korea-train-ticket/",
+      "button": "Compare Korea train tickets on Klook ↗"
+    },
+    {
+      "path": "guides/busan-cash-card-payment-guide/index.html",
+      "before": "<h2>When carrying cash helps</h2>",
+      "id": "cta-payment-esim",
+      "product": "esim",
+      "kicker": "BEFORE YOU GO · MOBILE DATA",
+      "title": "Card payments, maps and exchange rates need data",
+      "body": "Checking exchange rates, maps or mobile payment apps in Korea needs a mobile connection. This Klook Korea eSIM is data-only and does not include a Korean phone number. Before buying, confirm your phone is eSIM-ready and carrier-unlocked, and check the data plan and activation terms for your travel dates.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Compare Korea eSIM plans on Klook ↗"
+    },
+    {
+      "path": "guides/busan-local-food-picks/index.html",
+      "before": "<h2>Choose a dish before choosing a restaurant</h2>",
+      "id": "cta-food-esim-picks",
+      "product": "esim",
+      "kicker": "BEFORE YOU GO · MOBILE DATA",
+      "title": "Maps, menu photos and translation on the go",
+      "body": "A food route across Busan means looking up addresses in Naver Map or KakaoMap, checking opening hours and translating menus on the spot. A Korea eSIM gives you data from the moment you land; this Klook plan is data-only with no Korean phone number. Compare data allowances, validity and activation terms for your dates before buying.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Compare Korea eSIM plans on Klook ↗"
     }
   ]
 }

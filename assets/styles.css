@@ -743,18 +743,19 @@
 
 /* Contextual Visit Busan Pass conversion panel */
 .pass-conversion-cta{display:flex;align-items:center;justify-content:space-between;gap:28px;max-width:1120px;box-sizing:border-box;margin:40px auto;padding:26px 28px;border:1px solid #cddfe2;border-radius:12px;background:linear-gradient(120deg,#f0f8f7 0%,#f8fbfd 70%,#fff 100%)}
+section.pass-conversion-cta{border-left:5px solid #176b65;border-radius:14px;box-shadow:0 10px 26px rgba(16,78,74,.09)}
 .pass-cta-copy{max-width:700px}
-.pass-cta-kicker{font-size:10px!important;line-height:1.5!important;letter-spacing:.13em;font-weight:850;color:#176b65;margin:0 0 7px!important}
+.pass-cta-kicker{display:inline-block;background:#e2f1ef;border-radius:999px;padding:4px 10px;font-size:10px!important;line-height:1.5!important;letter-spacing:.12em;font-weight:850;color:#176b65;margin:0 0 8px!important}
 .pass-cta-copy h2{font-size:clamp(21px,2.5vw,29px);line-height:1.2;letter-spacing:-.035em;color:#172e31;margin:0 0 10px}
 .pass-cta-copy>p:not(.pass-cta-kicker):not(.pass-cta-disclosure){font-size:13px;line-height:1.75;color:#50656b;margin:0 0 8px}
 .pass-cta-disclosure{font-size:11px!important;line-height:1.6!important;color:#6c7b80;margin:0!important}
-.pass-cta-actions{display:flex;flex:0 0 235px;flex-direction:column;gap:9px}
-.pass-cta-primary,.pass-cta-secondary{display:block;box-sizing:border-box;text-align:center;text-decoration:none!important;border-radius:6px;padding:12px 14px;font-size:12px;font-weight:800;line-height:1.45}
-.pass-cta-primary{background:#176b65;color:#fff!important;border:1px solid #176b65}
+.pass-cta-actions{display:flex;flex:0 0 250px;flex-direction:column;gap:9px}
+.pass-cta-primary,.pass-cta-secondary{display:block;box-sizing:border-box;text-align:center;text-decoration:none!important;border-radius:999px;padding:13px 16px;font-size:13px;font-weight:800;line-height:1.45}
+.pass-cta-primary{background:#176b65;color:#fff!important;border:1px solid #176b65;box-shadow:0 6px 14px rgba(23,107,101,.22)}
 .pass-cta-primary:hover{background:#104e4a;border-color:#104e4a}
 .pass-cta-secondary{background:#fff;color:#176b65!important;border:1px solid #b8d1ce}
 .pass-cta-secondary:hover{background:#edf6f4}
-@media(max-width:720px){.pass-conversion-cta{display:block;margin:28px 16px;padding:21px 18px}.pass-cta-actions{margin-top:17px;display:grid;grid-template-columns:1fr}.pass-cta-copy h2{font-size:23px}}
+@media(max-width:720px){.pass-conversion-cta{display:block;margin:28px 16px;padding:21px 18px}section.pass-conversion-cta{border-left-width:4px}.pass-cta-actions{margin-top:17px;display:grid;grid-template-columns:1fr}.pass-cta-primary,.pass-cta-secondary{min-height:48px;display:flex;align-items:center;justify-content:center}.pass-cta-copy h2{font-size:23px}}
 @media(min-width:721px){.pass-conversion-cta{margin-left:auto;margin-right:auto;width:calc(100% - 48px)}}
 
 /* Shared localized visitor-planning components (EN / JA / zh-TW) */
@@ -1771,14 +1772,14 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
 @media(max-width:420px){.pnu-photo-card{grid-template-columns:1fr}.pnu-photo-card img,.pnu-photo-food img{height:190px;min-height:0;max-height:none}}
 
 /* Agoda accommodation affiliate cards — localized, editorial, mobile-first. */
-.agoda-stay-cta{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:22px;margin:28px 0;padding:22px 24px;border:1px solid #d9d2c6;border-radius:18px;background:linear-gradient(135deg,#fbf8f1 0%,#f3eee4 100%);color:#242a2b}
+.agoda-stay-cta{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:22px;margin:28px 0;padding:22px 24px;border:1px solid #d9d2c6;border-radius:18px;background:linear-gradient(135deg,#fbf8f1 0%,#f3eee4 100%);color:#242a2b;box-shadow:0 8px 22px rgba(36,43,43,.07)}
 .agoda-stay-cta__eyebrow{margin:0 0 7px;color:#68736f;font-size:10px;font-weight:750;letter-spacing:.13em}
 .agoda-stay-cta h2{margin:0 0 8px;color:#202829;font-size:clamp(18px,2.2vw,23px);line-height:1.35}
 .agoda-stay-cta__copy>p:not(.agoda-stay-cta__eyebrow):not(.agoda-stay-cta__disclosure){margin:0;color:#4e5857;font-size:14px;line-height:1.7}
 .agoda-stay-cta__disclosure{margin:10px 0 0;color:#68716e;font-size:11px;line-height:1.6}
 .agoda-stay-cta__disclosure a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.agoda-stay-cta__action a{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:0 18px;border-radius:999px;background:#243b38;color:#fff;font-size:13px;font-weight:700;text-align:center;text-decoration:none;white-space:normal;transition:background .2s ease,transform .2s ease}
-.agoda-stay-cta__action a:hover{background:#172b29;transform:translateY(-1px)}
+.agoda-stay-cta__action a{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:0 18px;border-radius:999px;background:#243b38;color:#fff!important;font-size:13px;font-weight:700;text-align:center;text-decoration:none!important;white-space:normal;transition:background .2s ease,transform .2s ease}
+.agoda-stay-cta__action a:hover{background:#172b29;color:#fff!important;transform:translateY(-1px)}
 .agoda-stay-cta__action a:focus-visible{outline:3px solid #a77b3f;outline-offset:3px}
 @media(max-width:680px){.agoda-stay-cta{grid-template-columns:1fr;gap:15px;margin:22px 0;padding:18px;border-radius:15px}.agoda-stay-cta__action a{width:100%;min-height:48px}.agoda-stay-cta h2{font-size:19px}}
 @media(max-width:360px){.agoda-stay-cta{padding:15px}.agoda-stay-cta__action a{padding:0 12px;font-size:12px}}

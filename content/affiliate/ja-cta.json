@@ -217,7 +217,7 @@
     },
     {
       "path": "ja/guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"date-picker\">旅行日程から選ぶ：冬のイルミネーション3選</h2>",
+      "before": "<h2 id=\"millak\">第3回ミルラク・ルーチェ・フェスタ：民楽水辺公園</h2>",
       "id": "cta-lights-blueline",
       "kicker": "海雲台・点灯前に",
       "title": "夜は海雲台なら、午後はブルーラインパークへ",
@@ -250,7 +250,7 @@
     },
     {
       "path": "ja/guides/christmas-village-busan-2026/index.html",
-      "before": "<h2 id=\"what-to-expect\">",
+      "before": "<h2 id=\"dates\">開催期間と営業日</h2>",
       "id": "cta-christmas-village-ticket-detail",
       "kicker": "海外旅行者向け入場券",
       "title": "釜山クリスマスビレッジ2026の指定日入場券",
@@ -269,6 +269,53 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
       "button": "Klookで甘川の韓服レンタルを見る ↗"
+    },
+    {
+      "path": "ja/guides/busan-new-year-countdown-2027/index.html",
+      "before": "<h2 id=\"new-years-day\">1月1日：初日の出と年始の営業時間</h2>",
+      "id": "cta-newyear-blueline",
+      "kicker": "1月1日・海雲台初日の出",
+      "title": "1月1日の初日の出を海雲台で見るなら",
+      "body": "海雲台ブルーラインパークは2027年1月1日の初日の出に合わせ、特別運行を案内しています。ビーチトレインは尾浦・松亭とも07:20発、スカイカプセルは07:00〜07:30に早めの運行です。特別便の詳細・予約方法は運営者の案内で確認してください。Klookではブルーラインパークのビーチトレイン／スカイカプセルのチケットを日時指定で販売しているので、利用日に合わせて時間帯・券種・キャンセル条件を比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Klookでブルーラインパークのチケットを見る ↗"
+    },
+    {
+      "path": "ja/guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"itinerary\">予定に余裕を持たせる方法</h2>",
+      "id": "cta-seollal-ktx",
+      "product": "train",
+      "kicker": "都市間移動・韓国鉄道チケット",
+      "title": "ソルラル期間にKTXで釜山へ移動するなら",
+      "body": "ソルラルは韓国の大きな帰省・旅行時期なので、都市間のチケットは早めの確認がおすすめです。Klookは韓国の鉄道チケットを扱う第三者予約サイトの一つです。コレイル公式の検索結果を基準に、列車・座席・最終料金・払い戻し条件を比べてから支払いましょう。ソウル〜釜山KTXの予約と満席時の対処は、上のKTXガイドも参考にしてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/korea-rail/",
+      "button": "Klookで韓国の鉄道チケットを比較 ↗"
+    },
+    {
+      "path": "ja/guides/busan-cash-card-payment-guide/index.html",
+      "before": "<h2>現金があると便利な場面</h2>",
+      "id": "cta-payment-esim",
+      "product": "esim",
+      "kicker": "出発前・モバイルデータ",
+      "title": "カード決済も地図も、ネット接続があると安心",
+      "body": "韓国での両替レートの確認、地図検索、モバイル決済アプリの利用には通信環境が必要です。このKlookの韓国eSIMはデータ通信のみで、韓国の電話番号は含まれません。購入前に、端末がeSIM対応でSIMロックがかかっていないか、旅行日程に合うデータ容量と有効化条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMプランを確認 ↗"
+    },
+    {
+      "path": "ja/guides/local-food-by-neighborhood/index.html",
+      "before": "<h2>料理から選ぶ：釜山らしい一皿と注文のコツ</h2>",
+      "id": "cta-food-esim-neighborhood",
+      "product": "esim",
+      "kicker": "出発前・モバイルデータ",
+      "title": "住所検索もメニュー翻訳も、現地でネットがあると便利",
+      "body": "釜山のグルメ巡りでは、NAVERマップやKakaoMapでの住所検索、営業時間の確認、メニューの翻訳などにスマートフォンを使います。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMプランを確認 ↗"
     }
   ]
 }

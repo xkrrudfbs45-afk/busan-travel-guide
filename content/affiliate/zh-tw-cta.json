@@ -302,7 +302,7 @@
     },
     {
       "path": "zh-tw/guides/busan-cash-card-payment-guide/index.html",
-      "before": "<h2>出門前快速確認</h2>",
+      "before": "<h2>什麼時候帶現金比較方便？</h2>",
       "id": "cta-payment-esim",
       "product": "esim",
       "kicker": "出發前・手機上網",
@@ -325,7 +325,7 @@
     },
     {
       "path": "zh-tw/guides/busan-winter-lights-christmas-2026/index.html",
-      "before": "<h2 id=\"date-picker\">依旅行日期選擇：三個冬季燈光活動</h2>",
+      "before": "<h2 id=\"millak\">第三屆民樂 Luce Festa：民樂水邊公園</h2>",
       "id": "cta-lights-blueline",
       "kicker": "海雲台・點燈之前",
       "title": "晚上要去海雲台？下午可以先搭藍線公園",
@@ -391,7 +391,7 @@
     },
     {
       "path": "zh-tw/guides/christmas-village-busan-2026/index.html",
-      "before": "<h2 id=\"what-to-expect\">",
+      "before": "<h2 id=\"dates\">活動日期與營業日</h2>",
       "id": "cta-christmas-village-ticket-detail",
       "kicker": "海外旅客入場券",
       "title": "釜山聖誕村 2026 指定日入場券",
@@ -410,6 +410,76 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/44779-busan-gamcheon-cultural-village-hanbok-rental/",
       "button": "在 Klook 查看甘川韓服租借 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-new-year-countdown-2027/index.html",
+      "before": "<h2 id=\"new-years-day\">1月1日元旦：日出與年初營業時間</h2>",
+      "id": "cta-newyear-blueline",
+      "kicker": "1月1日・海雲台日出",
+      "title": "想在 2027 年 1 月 1 日到海雲台看日出？",
+      "body": "海雲台藍線公園已公告 2027 年 1 月 1 日的日出特別運行：海岸列車從尾浦、松亭皆於 07:20 出發，天空膠囊列車提前於 07:00–07:30 營運。特別班次與預約方式請依營運單位的公告為準。Klook 也販售藍線公園海岸列車與天空膠囊列車的指定日期、時段票券，可依出發日比較時段、票種與取消條款。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "在 Klook 查看藍線公園票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-seollal-2027/index.html",
+      "before": "<h2 id=\"itinerary\">行程怎麼保留彈性？</h2>",
+      "id": "cta-seollal-ktx",
+      "product": "train",
+      "kicker": "城際交通・韓國火車票",
+      "title": "春節期間打算搭 KTX 往返釜山？",
+      "body": "春節是韓國重要的返鄉與旅行期間，城際車票建議提早確認。Klook 是提供韓國火車票的第三方訂票平台之一。請以 Korail 官方網站的結果為基準，比較最終價格、車次、座位與退票規定後再付款。首爾—釜山 KTX 的訂票與售罄應對方式，也可參考上方的 KTX 指南。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/korea-rail/",
+      "button": "在 Klook 比較韓國火車票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-local-food-picks/index.html",
+      "before": "<h2 id=\"chicken\">1. 大學商圈咖哩炸雞：호호닭집</h2>",
+      "id": "cta-food-esim-picks",
+      "product": "esim",
+      "kicker": "出發前・手機上網",
+      "title": "查地址、看菜單、翻譯都需要行動網路",
+      "body": "在釜山跑美食行程，常會用 Naver Map 或 KakaoMap 查地址、確認營業時間，或現場翻譯菜單。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期比較流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
+    },
+    {
+      "path": "zh-tw/guides/local-food-by-neighborhood/index.html",
+      "before": "<h2 id=\"section-1\">西面：豬肉湯飯、市場美食與深夜用餐</h2>",
+      "id": "cta-food-esim-neighborhood",
+      "product": "esim",
+      "kicker": "出發前・手機上網",
+      "title": "查地址、看菜單、翻譯都需要行動網路",
+      "body": "在釜山跑美食行程，常會用 Naver Map 或 KakaoMap 查地址、確認營業時間，或現場翻譯菜單。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期比較流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-city-tour-bus-guide/index.html",
+      "before": "<h2 id=\"live-info\">即時巴士位置與中途下車提醒</h2>",
+      "id": "cta-citytour-daytour",
+      "kicker": "交通・另一種選擇",
+      "title": "想搭觀光巴士自由上下車，還是跟一日行程？",
+      "body": "釜山城市觀光巴士可自行決定下車站點；如果想改由導遊帶路、行程時間固定，可比較 Klook 的釜山一日遊。預訂前請確認包含的停靠點、集合地點、總時長與取消條款。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/3298-east-coast-cultural-day-tour-busan/",
+      "button": "在 Klook 比較釜山一日遊 ↗"
+    },
+    {
+      "path": "zh-tw/guides/solo-dining-busan/index.html",
+      "before": "<h2 id=\"meal-format\">一個人用餐時，先從這些料理找起</h2>",
+      "id": "cta-solodining-esim",
+      "product": "esim",
+      "kicker": "出發前・手機上網",
+      "title": "把韓語句子存在手機，點餐、查地圖都需要網路",
+      "body": "這篇整理的韓語句子、餐廳位置與營業時間，到現場常要用手機拿給店員看或查地圖。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期確認流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
     }
   ]
 }

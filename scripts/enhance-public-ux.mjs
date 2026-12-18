@@ -283,6 +283,13 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     if (!noindex && !h.includes("/assets/js/ux.js") && h.includes("</body>")) {
       h = h.replace("</body>", `<script defer src="/assets/js/ux.js?v=${ASSET_VERSION}"></script></body>`); bump("4 ux.js linked");
     }
+    // Older pages built without the shared footer script had no GA4 at all (no page_view, no affiliate events).
+    if (!noindex && !h.includes("/assets/js/analytics.js") && h.includes("</body>")) {
+      const tag = `<script defer src="/assets/js/analytics.js?v=${ASSET_VERSION}"></script>`;
+      if (/<script defer src="\/assets\/js\/offline\.js[^"]*">/.test(h)) h = h.replace(/(<script defer src="\/assets\/js\/offline\.js[^"]*">)/, tag + "$1");
+      else h = h.replace("</body>", tag + "</body>");
+      bump("4 analytics.js linked");
+    }
     if (!noindex && !h.includes("/assets/js/trip.js") && h.includes("</body>")) {
       h = h.replace("</body>", `<script defer src="/assets/js/trip.js?v=${ASSET_VERSION}"></script></body>`); bump("8 trip.js linked");
     }
