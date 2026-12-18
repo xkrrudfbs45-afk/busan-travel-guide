@@ -1,3 +1,26 @@
+## 2026-12-18 15:00 KST — 피클: 오륜대·회동수원지 반나절 가이드 3개 언어 신규 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `7b293859`(= 라이브 `version.txt` 7b293859, 15:07 KST 확인). 오전 11시 점검에서 올린 **#949**(서면 DEEP 부산 코난전)는 OPEN·`MERGEABLE`·CI 2/2 pass, Draft **#946·#948** 그대로. `joeunnal`은 `origin/main` `d0fd865`(#198) 기준에서 확인했고, 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE)·`/ja/2027/yaku/` 여전히 404. `main` 직접 머지·배포는 하지 않았다.
+- **오늘 SNS 점검(15:10)**: Instagram 12:00 KST JP `ig-dec20-1218-jp` → https://www.instagram.com/p/DhEvZ5TFj2N/ , 13:00 KST TW `ig-dec20-1218-tw` → https://www.instagram.com/p/DhE2RPRkXXl/ — 발행 성공, failed/missed 0. Threads는 `d45-jp-1`·`d44-us-2`(12/17 23:00Z)·`d44-tw-1`(12/18 00:01Z, DhEavBzj9IY) 발행, 오류 없음. 다음 Threads는 `d45-jp-2`(20:00 KST)·`d44-tw-2`(20:00 TW). **`이번주에뭐볼까` 12/15호는 15:10 기준 미게재**(부산일보 문화면 최신 12/17, 12/18 문화 기사에도 없음).
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#950](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/950) 오륜대·회동수원지 신규 가이드(EN·JA·zh-TW)** — 브랜치 `content/hoedong-reservoir-oryundae-20261218`, 커밋 `cbcb14f2`. 사이트 전체 0건이던 주제(회동·오륜대)로 새 URL 3개.
+   - `guides/hoedong-reservoir-oryundae/`, `ja/guides/…`, `zh-tw/guides/…`: 회동호 개요(1946~1967 완공, 2.17㎢, 1,850만 톤, 둘레 약 20km, 1964 상수원보호구역 → 2010년 1월 개방, 무료·연중무휴·상시, 문의 051-519-4081) · 서쪽 구간 5.9km(Visit Busan 테마여행)·금정구 안내 코스 8.7km·약 2시간 30분(금정구 관광 가이드북)·전체 20km(한국관광공사 21km, 차이 병기) · 오륜대 전망대·땅뫼산 황토숲길·편백숲·수변데크·대숲길·누리교(111m)·상현마을 · 교통(구서역 2번→3-1→상현마을, 남산역 4번→3-1→회동수원지입구, 장전역 4번→5→오륜본동, 42·99·179 회동동 종점→도보 10분, 선동주차장 무료) · 12월 일몰 17:13(Apple Weather 12/18)·겨울 결빙 주의.
+   - **미확인 사항 제외**: 주말 관광해설 시간(2020년 기사 기준), 개별 식당 영업시간, 당일 노면 상태. 안내문에 "정기 해설 일정은 금정구 현 페이지에서 확인 못 해 싣지 않았고 051-519-4081 문의"로 명시.
+   - **이미지**: 부산관광아카이브 공공누리 제1유형 3장 — METADATA004215(회동수원지, 2019, 써머트리·이음미디어) · METADATA003768·003769(땅뫼산황토길, 2020, 써머트리). `image-credits.json`에 3건 등록(작가 SummerTree 등, 발행 부산광역시·부산관광공사, KOGL Type 1), 캡션·og:image·twitter:image 동일.
+   - **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-18) · 가이드 인덱스 EN/JA/zh-TW 각 1줄 · `search-index.json` 3건 · `bts-in-busan` 3개 언어에 회동수원지 내부 링크 1문단.
+   - 로컬: `sh scripts/build-static.sh` exit 0, CI 감사 18종 전부 exit 0(`image-credit-audit --strict` 0 errors), `sitemap_lastmod.py` exit 0, HTML 태그·JSON-LD 정상. GitHub CI: **2/2 pass**, `MERGEABLE`/`CLEAN`.
+   - **#949와의 관계**: `git merge-tree`로 확인 — `sitemap.xml`·`assets/data/search-index.json`·`guides/index.html`(EN/JA/zh-TW) 5개 파일에서 #949와 충돌(이 파일 `HANDOFF.md`도 #949가 12/18 11:00 섹션을 넣어 병합 시 충돌). **#949 머지 후 #950은 rebase 필요** — 양쪽 모두 같은 지점에 추가한 내용이라 해소는 간단하다.
+
+### Claude 남은 일 (변동 없음 + 2건)
+1. **#195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지. **#194가 `public/sitemap.xml`을 수정 중이므로 좋은날 새 sitemap PR은 보류**(이번 회차 좋은날 새 PR 없음).
+2. **#946·#948 리뷰·머지 판단**(둘 다 Draft).
+3. **#949 리뷰·머지** → 머지되면 **#950 리베이스** 후 CI 재확인.
+
+### 다음 회차(12/18 18:00) 확인할 것
+- 부산일보 '이번주에뭐볼까' **12/15호 15:10 기준 미게재** — 게재 시 공식 일정 교차해 `this-week-in-busan` 보강(#949 머지 여부와 충돌 확인).
+- 12/19 광안리 드론쇼(19:00·21:00 호빵맨) 당일 취소 공지 · 12/31 심야 연장 시각표(부산교통공사 최신 12/14).
 ## 2026-12-18 11:00 KST — 피클: 서면 DEEP 부산·코난전 3개 언어 신규 페이지 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `7b293859`(= 라이브 `version.txt` 7b293859, 11:05 KST 확인). 클로드가 오늘 08:12 **#947 초원복국 정정**을 머지·배포한 상태이며, 양 저장소 열린 PR은 `busan-travel-guide` **#946·#948**(둘 다 Draft), `joeunnal` **#194·#195·#196**(승인 대기) 그대로다. `main` 직접 머지·배포는 하지 않았다.
