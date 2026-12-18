@@ -10,7 +10,7 @@
      ① **29개 페이지에 `/assets/js/analytics.js`가 아예 없었다**(EN 10 · JA 7 · zh-TW 7 · zh-cn 5 — 모두 `index,follow`인데 `page_view`·제휴 이벤트가 GA4에 전혀 들어가지 않음). 빌드 스크립트 `scripts/enhance-public-ux.mjs`가 빠진 페이지에 자동으로 넣도록 수정(빌드 후 312개 HTML 중 오프라인·인증 파일 2개만 빼고 전부 로드).
      ② **Trip.com CTA 버튼 글자가 링크 파란색으로 덮여** 어두운 버튼(`#243b38`) 위 `#145bc5` 글자로 보였다(`body:not(.home-refresh) .article-body a{color:#145bc5}`가 `.agoda-stay-cta__action a{color:#fff}`보다 우선). 흰색 `!important` + hover 유지로 수정 — 대비 불량이던 기존 버튼이 정상 흰 글자가 됐다.
      ③ `affiliate_cta_view`에는 `cta_location`만 있어 클릭(`affiliate_cta_id`)과 이을 수 없었다. `analytics.js`·`ux.js`에서 **view·click 모두 `affiliate_cta_id`**(Klook `data-cta-id` / Trip.com `data-affiliate-placement`)와 **`affiliate_cta_position`**(본문 기준 top/middle/bottom)을 보내도록 수정. 기존 이벤트명·파라미터는 유지(추가만). `scripts/inject-affiliate-cta.mjs --check`는 KTX용 `/korea-rail/` 경로만 추가 허용.
-   - **맥락 CTA 재배치·신규(EN·JA·zh-TW, 22개 페이지)**:
+   - **맥락 CTA 재배치·신규(EN·JA·zh-TW, 25개 페이지: EN 8·JA 7·zh-TW 10)**:
      - 빛축제 `busan-winter-lights-christmas-2026` 3개 언어: Klook 블루라인파크 CTA를 본문 76~79%(하단)에서 **해운대 섹션 직후 40~45%**로 이동. Trip.com 숙소 CTA 문구에 南浦(광복로 17:30–22:30) 추가.
      - 성탄빌리지 `christmas-village-busan-2026` 3개 언어: Klook 지정일 입장권 CTA를 48~49%에서 **상단 요약·사진 직후(날짜 섹션 바로 앞) 9~12%**로 이동.
      - 드론쇼 `gwangalli-drone-show-viewing-tips` 3개 언어: Trip.com 숙소 CTA를 “광안리 **오션뷰** 룸 비교” 문구로 갱신(오션뷰 객실이어도 쇼 관람이 보장되지 않으니 층·창 방향 확인 — 과장 없이). 위치 유지(본문 17~30%, 일정 섹션 직전).
