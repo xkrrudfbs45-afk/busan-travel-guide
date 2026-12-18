@@ -1524,6 +1524,51 @@
       "checked_on": "2026-12-08",
       "status": "verified",
       "note": "Commons file page checked 2026-12-08: own work by Tails Wx, 4,032 × 3,024 px, CC BY-SA 4.0. Shows Exit 1 of Bujeon Station on Busan Metro Line 1; used as contextual cover/OG image for the transit-navigation guide, not as a representation of all station exits."
+    },
+    {
+      "source": "official_busantourism_archive",
+      "file": "20250220153350506496_m.png",
+      "source_url": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA004215",
+      "author": "SummerTree Co., Ltd.; Eum Media Co., Ltd.; publisher: Busan Metropolitan City and Busan Tourism Organization",
+      "publisher": "Busan Metropolitan City; Busan Tourism Organization",
+      "license": "Korea Open Government License Type 1 (KOGL Type 1)",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "original archive image served directly; no crop or compositing",
+      "checked_on": "2026-12-18",
+      "status": "verified",
+      "note": "Official Busan Tourism Archive record METADATA004215, '회동수원지' (Hoedong Reservoir), production year 2019. Record lists creators (주)써머트리 and 이음미디어(주), publishers Busan Metropolitan City and Busan Tourism Organization, and KOGL Type 1. Used as the cover and og:image for the Hoedong Reservoir and Oryundae guide; captions identify it as a 2019 archive photograph."
+    },
+    {
+      "source": "official_busantourism_archive",
+      "file": "20250220134657758928_m.png",
+      "source_url": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA003768",
+      "author": "SummerTree Co., Ltd.; publisher: Busan Metropolitan City and Busan Tourism Organization",
+      "publisher": "Busan Metropolitan City; Busan Tourism Organization",
+      "license": "Korea Open Government License Type 1 (KOGL Type 1)",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "original archive image served directly; no crop or compositing",
+      "checked_on": "2026-12-18",
+      "status": "verified",
+      "note": "Official Busan Tourism Archive record METADATA003768, '땅뫼산황토길' (Ttangmoesan red-clay trail), production year 2020. Record lists creator (주)써머트리, publishers Busan Metropolitan City and Busan Tourism Organization, and KOGL Type 1. Shows the lake-side clay trail and cypress trees."
+    },
+    {
+      "source": "official_busantourism_archive",
+      "file": "20250220134657759265_m.png",
+      "source_url": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA003769",
+      "author": "SummerTree Co., Ltd.; publisher: Busan Metropolitan City and Busan Tourism Organization",
+      "publisher": "Busan Metropolitan City; Busan Tourism Organization",
+      "license": "Korea Open Government License Type 1 (KOGL Type 1)",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "original archive image served directly; no crop or compositing",
+      "checked_on": "2026-12-18",
+      "status": "verified",
+      "note": "Official Busan Tourism Archive record METADATA003769, '땅뫼산황토길' (Ttangmoesan red-clay trail), production year 2020. Record lists creator (주)써머트리, publishers Busan Metropolitan City and Busan Tourism Organization, and KOGL Type 1. Second view of the same clay trail from the trail sign."
     }
   ]
 }
