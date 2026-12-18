@@ -1,3 +1,32 @@
+## 2026-12-18 22:16 KST — 피클: 제휴 클릭률(CTR) 개선 — 추적 결함 수정 + 맥락 맞춤 CTA 재배치·신규 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `c85e2bd9`(#951 머지 지점). 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다.
+- 배경: GA4 28일 `affiliate_cta_view` 314 대비 `affiliate_click` 3건(0.95%). 스미스님이 “지금 해줘 클릭률 상승 방법 다 적용해줘”라고 지시해, 2026-12-18 22:00 KST GA4에서 최근 7일(12/11–12/17, 활성 사용자 380·조회 449) 페이지별 조회수를 다시 조회했다. 상위 20개는 홈 EN 23 · zh-tw 빛축제 17 · ja 결제 가이드 15 · zh-tw 해밀턴 15 · EN 새해 14 · ja 빛축제 14 · ja 설날 14 · zh-tw 1인 식사 11 · zh-tw 드론쇼 10 · zh-tw 시티투어버스 9 · zh-tw 화장실 9 · zh-tw 설날 8 · EN 이번 주 8 · EN 성탄빌리지 8 · EN 빛축제 8 · EN 3일 7 · zh-tw 태종대 7 · zh-tw 대만 여행자 7 · EN 설날 6 · EN 교통카드 6.
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR (이번 커밋) 제휴 CTR 개선 — 추적 결함 3건 수정 + 맥락 CTA 재배치·신규** — 브랜치 `growth/affiliate-ctr-context-ctas-20261218`.
+   - **추적 점검에서 찾은 결함(수정)**:
+     ① **29개 페이지에 `/assets/js/analytics.js`가 아예 없었다**(EN 10 · JA 7 · zh-TW 7 · zh-cn 5 — 모두 `index,follow`인데 `page_view`·제휴 이벤트가 GA4에 전혀 들어가지 않음). 빌드 스크립트 `scripts/enhance-public-ux.mjs`가 빠진 페이지에 자동으로 넣도록 수정(빌드 후 312개 HTML 중 오프라인·인증 파일 2개만 빼고 전부 로드).
+     ② **Trip.com CTA 버튼 글자가 링크 파란색으로 덮여** 어두운 버튼(`#243b38`) 위 `#145bc5` 글자로 보였다(`body:not(.home-refresh) .article-body a{color:#145bc5}`가 `.agoda-stay-cta__action a{color:#fff}`보다 우선). 흰색 `!important` + hover 유지로 수정 — 대비 불량이던 기존 버튼이 정상 흰 글자가 됐다.
+     ③ `affiliate_cta_view`에는 `cta_location`만 있어 클릭(`affiliate_cta_id`)과 이을 수 없었다. `analytics.js`·`ux.js`에서 **view·click 모두 `affiliate_cta_id`**(Klook `data-cta-id` / Trip.com `data-affiliate-placement`)와 **`affiliate_cta_position`**(본문 기준 top/middle/bottom)을 보내도록 수정. 기존 이벤트명·파라미터는 유지(추가만). `scripts/inject-affiliate-cta.mjs --check`는 KTX용 `/korea-rail/` 경로만 추가 허용.
+   - **맥락 CTA 재배치·신규(EN·JA·zh-TW, 22개 페이지)**:
+     - 빛축제 `busan-winter-lights-christmas-2026` 3개 언어: Klook 블루라인파크 CTA를 본문 76~79%(하단)에서 **해운대 섹션 직후 40~45%**로 이동. Trip.com 숙소 CTA 문구에 南浦(광복로 17:30–22:30) 추가.
+     - 성탄빌리지 `christmas-village-busan-2026` 3개 언어: Klook 지정일 입장권 CTA를 48~49%에서 **상단 요약·사진 직후(날짜 섹션 바로 앞) 9~12%**로 이동.
+     - 드론쇼 `gwangalli-drone-show-viewing-tips` 3개 언어: Trip.com 숙소 CTA를 “광안리 **오션뷰** 룸 비교” 문구로 갱신(오션뷰 객실이어도 쇼 관람이 보장되지 않으니 층·창 방향 확인 — 과장 없이). 위치 유지(본문 17~30%, 일정 섹션 직전).
+     - 새해 카운트다운 `busan-new-year-countdown-2027` 3개 언어: **Klook 블루라인파크 CTA 신규**(1/1 일출 특별운행 07:20·스카이캡슐 07:00–07:30 문맥, 특별편 예약은 운영자 안내 기준이라 명시) — 본문 53~54%. Trip.com 필터 팁에 海雲台 추가.
+     - 설날 `busan-seollal-2027` 3개 언어: **Klook KTX(한국철도) CTA 신규**(교통 섹션 직후 42%) + **Trip.com 숙소 CTA 신규**(일정 섹션 직후 63~64%).
+     - 로컬 푸드: EN·zh-TW `busan-local-food-picks`, JA·zh-TW `local-food-by-neighborhood`에 **eSIM CTA 신규**(6~9%, 인트로 직후).
+     - 추가 상위 페이지: EN·JA `busan-cash-card-payment-guide`에 eSIM CTA 신규(32~33%), zh-TW 결제 eSIM CTA를 후반(出門前快速確認)에서 33%로 이동; zh-TW 시티투어버스에 一日투어 CTA 신규(57%) + EN 기존 一日투어 CTA도 공식 출처 앞 → 티켓 섹션 직후(50%)로 이동; zh-TW 1인 식사 `solo-dining-busan`에 eSIM CTA 신규(53%).
+     - **CTA UI**: `.pass-cta-kicker` 알약(pill) 라벨화, 카드 좌측 강조선·그림자, 버튼 알약형·모바일 최소 48px, Trip.com 카드 그림자 (`assets/styles.css`).
+   - **의도적으로 넣지 않은 것**: zh-TW 해밀턴(제휴로 살 수 있는 상품이 해밀턴 티켓이 아님 — 기존 Trip.com 숙소 CTA만 유지), zh-TW 화장실·EN 이번 주(저의도/주간 갱신 페이지라 억지 CTA 미추가). 비제휴 Klook 링크 9개(성탄빌리지 공식 채널 안내·K-Tour Pass 비교·블루라인 공식 링크 등)와 비제휴 Trip.com 1개는 공식 출처 성격이라 그대로 두었고, 수익화 검토 여지만 남긴다.
+   - **검증**: `sh scripts/build-static.sh` exit 0 (`affiliate-cta: injected 87/87`, `Hotel (Trip.com) CTAs injected: 60 placements`, `4 analytics.js linked: 30`), CI 감사 체인 전부 exit 0(`public-quality-audit` 0 findings, `inject-affiliate-cta --check` 87 entries, `inject-agoda-cta --check` 60 placements, `image-credit-audit --strict`, `seo-audit`, `language-switch`, `guide-directory-hreflang`, `enhance-social-meta --check` 등), `visual-overlap-audit` 로컬 Playwright 17페이지×3너비 **0 problems**, `go2busan.com` 호스트를 로컬 빌드로 가로채 GA4 이벤트 시뮬레이션 — `affiliate_cta_view`/`affiliate_click` 모두 `affiliate_cta_id`·`affiliate_cta_position` 포함 확인, 페이지 JS 오류 0.
+
+### Claude 남은 일 (변동 없음 + 1건)
+1. 이번 CTR PR 리뷰·머지 판단 — 머지하면 Render 배포 후 2주 뒤 `affiliate_click`/`affiliate_cta_view` 추이 비교 권장.
+2. **#195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지.
+3. **#946·#948** 리뷰·머지 판단(둘 다 Draft).
+
 ## 2026-12-18 18:00 KST — 피클: 수정전통시장 머릿고기 수육 골목 3개 언어 신규 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `88521a53`(= 라이브 `version.txt` 88521a53, 18:15 KST 확인). 오늘 11시·15시 점검의 **#949**(서면 DEEP 부산 코난전)·**#950**(오륜대·회동수원지)는 모두 머지·배포 완료된 뒤이며, 열린 PR은 Draft **#946·#948** 2건뿐이다. `joeunnal`은 `origin/main` `d0fd865`(#198) 기준, 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE)·`/ja/2027/yaku/` 404·`/move/2027/` 404 그대로. `main` 직접 머지·배포는 하지 않았다.
