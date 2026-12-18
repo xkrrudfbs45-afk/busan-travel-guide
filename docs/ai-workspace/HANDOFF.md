@@ -5,7 +5,7 @@
 
 ### Pickle 완료 — 머지 승인 대기
 
-1. **PR [#953](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/953) Google AdSense 심사 준비 — `ads.txt` + `google-adsense-account` 메타 태그** — 브랜치 `seo/adsense-site-verification-20261218`, 커밋 `6a158146`(사이트 파일).
+1. **PR [#953](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/953) Google AdSense 심사 준비 — `ads.txt` + `google-adsense-account` 메타 태그** — 브랜치 `seo/adsense-site-verification-20261218`, 커밋 `37bc3195`(사이트 파일).
    - `ads.txt` 신규(루트): `google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0` 1줄. `scripts/build-static.sh`가 `public/`으로 복사하고 필수 산출물 검사에 `public/ads.txt` 추가 → 배포 시 `https://go2busan.com/ads.txt`로 서빙.
    - `scripts/enhance-public-ux.mjs`: 빌드 후 모든 공개 HTML `<head>`에 `<meta name="google-adsense-account" content="ca-pub-6014933023248071">`가 없으면 삽입(소스 HTML 미변경, 새 페이지에도 자동 적용).
    - `scripts/public-quality-audit.mjs`: 모든 빌드 페이지의 AdSense 메타 태그와 `ads.txt` 라인을 검사하는 가드 추가.
