@@ -5,7 +5,7 @@
 
 ### Pickle 완료 — 머지 승인 대기
 
-1. **PR (이번 커밋) 제휴 CTR 개선 — 추적 결함 3건 수정 + 맥락 CTA 재배치·신규** — 브랜치 `growth/affiliate-ctr-context-ctas-20261218`.
+1. **PR [#952](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/952) 제휴 CTR 개선 — 추적 결함 3건 수정 + 맥락 CTA 재배치·신규** — 브랜치 `growth/affiliate-ctr-context-ctas-20261218`, 커밋 `fdd4daec`(사이트 파일).
    - **추적 점검에서 찾은 결함(수정)**:
      ① **29개 페이지에 `/assets/js/analytics.js`가 아예 없었다**(EN 10 · JA 7 · zh-TW 7 · zh-cn 5 — 모두 `index,follow`인데 `page_view`·제휴 이벤트가 GA4에 전혀 들어가지 않음). 빌드 스크립트 `scripts/enhance-public-ux.mjs`가 빠진 페이지에 자동으로 넣도록 수정(빌드 후 312개 HTML 중 오프라인·인증 파일 2개만 빼고 전부 로드).
      ② **Trip.com CTA 버튼 글자가 링크 파란색으로 덮여** 어두운 버튼(`#243b38`) 위 `#145bc5` 글자로 보였다(`body:not(.home-refresh) .article-body a{color:#145bc5}`가 `.agoda-stay-cta__action a{color:#fff}`보다 우선). 흰색 `!important` + hover 유지로 수정 — 대비 불량이던 기존 버튼이 정상 흰 글자가 됐다.
@@ -20,7 +20,7 @@
      - 추가 상위 페이지: EN·JA `busan-cash-card-payment-guide`에 eSIM CTA 신규(32~33%), zh-TW 결제 eSIM CTA를 후반(出門前快速確認)에서 33%로 이동; zh-TW 시티투어버스에 一日투어 CTA 신규(57%) + EN 기존 一日투어 CTA도 공식 출처 앞 → 티켓 섹션 직후(50%)로 이동; zh-TW 1인 식사 `solo-dining-busan`에 eSIM CTA 신규(53%).
      - **CTA UI**: `.pass-cta-kicker` 알약(pill) 라벨화, 카드 좌측 강조선·그림자, 버튼 알약형·모바일 최소 48px, Trip.com 카드 그림자 (`assets/styles.css`).
    - **의도적으로 넣지 않은 것**: zh-TW 해밀턴(제휴로 살 수 있는 상품이 해밀턴 티켓이 아님 — 기존 Trip.com 숙소 CTA만 유지), zh-TW 화장실·EN 이번 주(저의도/주간 갱신 페이지라 억지 CTA 미추가). 비제휴 Klook 링크 9개(성탄빌리지 공식 채널 안내·K-Tour Pass 비교·블루라인 공식 링크 등)와 비제휴 Trip.com 1개는 공식 출처 성격이라 그대로 두었고, 수익화 검토 여지만 남긴다.
-   - **검증**: `sh scripts/build-static.sh` exit 0 (`affiliate-cta: injected 87/87`, `Hotel (Trip.com) CTAs injected: 60 placements`, `4 analytics.js linked: 30`), CI 감사 체인 전부 exit 0(`public-quality-audit` 0 findings, `inject-affiliate-cta --check` 87 entries, `inject-agoda-cta --check` 60 placements, `image-credit-audit --strict`, `seo-audit`, `language-switch`, `guide-directory-hreflang`, `enhance-social-meta --check` 등), `visual-overlap-audit` 로컬 Playwright 17페이지×3너비 **0 problems**, `go2busan.com` 호스트를 로컬 빌드로 가로채 GA4 이벤트 시뮬레이션 — `affiliate_cta_view`/`affiliate_click` 모두 `affiliate_cta_id`·`affiliate_cta_position` 포함 확인, 페이지 JS 오류 0.
+   - **검증**: `sh scripts/build-static.sh` exit 0 (`affiliate-cta: injected 87/87`, `Hotel (Trip.com) CTAs injected: 60 placements`, `4 analytics.js linked: 30`), CI 감사 체인 전부 exit 0(`public-quality-audit` 0 findings, `inject-affiliate-cta --check` 87 entries, `inject-agoda-cta --check` 60 placements, `image-credit-audit --strict`, `seo-audit`, `language-switch`, `guide-directory-hreflang`, `enhance-social-meta --check` 등), `visual-overlap-audit` 로컬 Playwright 17페이지×3너비 **0 problems**, `go2busan.com` 호스트를 로컬 빌드로 가로채 GA4 이벤트 시뮬레이션 — `affiliate_cta_view`/`affiliate_click` 모두 `affiliate_cta_id`·`affiliate_cta_position` 포함 확인, 페이지 JS 오류 0. GitHub CI: **2/2 pass** (`Crawl local SEO hygiene` 48s, `Rendered layout` 1m8s), `MERGEABLE`/`CLEAN`.
 
 ### Claude 남은 일 (변동 없음 + 1건)
 1. 이번 CTR PR 리뷰·머지 판단 — 머지하면 Render 배포 후 2주 뒤 `affiliate_click`/`affiliate_cta_view` 추이 비교 권장.
