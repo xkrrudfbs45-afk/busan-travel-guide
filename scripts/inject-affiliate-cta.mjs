@@ -27,8 +27,8 @@ for (const name of readdirSync(DIR).filter((f) => f.endsWith("-cta.json")).sort(
     ids.add(p.id);
     if (!/^cta-[a-z0-9-]+$/.test(p.id)) problems.push(`${where}: id must match cta-* (TOC skip rule)`);
     if (!/^\d{7}$/.test(p.aff_adid)) problems.push(`${where}: bad aff_adid`);
-    const supportedKlookPath = p.dest.startsWith(`https://www.klook.com${lp}`) && (/\/activity\/\d+-[^?#]+$/.test(p.dest) || /\/airport-transfers\/service\/pus-gimhae-international-airport\/?$/.test(p.dest));
-    if (!supportedKlookPath || /[?#]/.test(p.dest)) problems.push(`${where}: dest must be a supported Klook activity or Gimhae airport-transfer URL for ${lp}`);
+    const supportedKlookPath = p.dest.startsWith(`https://www.klook.com${lp}`) && (/\/activity\/\d+-[^?#]+$/.test(p.dest) || /\/airport-transfers\/service\/pus-gimhae-international-airport\/?$/.test(p.dest) || /\/korea-rail\/?$/.test(p.dest));
+    if (!supportedKlookPath || /[?#]/.test(p.dest)) problems.push(`${where}: dest must be a supported Klook activity, Gimhae airport-transfer or korea-rail URL for ${lp}`);
     if (p.en_counterpart) {
       const en = existsSync(p.en_counterpart) ? readFileSync(p.en_counterpart, "utf8") : "";
       const want = `aff_adid=${p.aff_adid}&amp;k_site=${encodeURIComponent(p.dest.replace(lp, "/en-US/"))}`;

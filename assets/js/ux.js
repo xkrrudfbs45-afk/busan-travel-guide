@@ -274,6 +274,15 @@
     };
     const links = [...doc.querySelectorAll('a[href*="klook.com"], a[href*="agoda.com"], a[href*="trip.com"]')].filter(attributable);
     if (!links.length) return;
+    // Same top / middle / bottom rule as analytics.js affiliate_click, so the view and the click share a position.
+    const positionOf = (a) => {
+      const body = doc.querySelector('.article-body');
+      if (!body) return '';
+      const box = body.getBoundingClientRect();
+      if (!box.height) return '';
+      const ratio = (a.getBoundingClientRect().top - box.top) / box.height;
+      return ratio < 0.34 ? 'top' : (ratio < 0.67 ? 'middle' : 'bottom');
+    };
     const seen = new Set();
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
@@ -282,8 +291,14 @@
         const partner = /agoda/.test(a.href) ? 'agoda' : (/trip\.com/.test(a.href) ? 'tripcom' : 'klook');
         const box = a.closest('section[aria-labelledby], .pass-conversion-cta, aside, .callout');
         const where = (box && (box.getAttribute('aria-labelledby') || box.className) || 'inline').toString().slice(0, 60);
-        const key = partner + '|' + where; if (seen.has(key)) return; seen.add(key);
-        send('affiliate_cta_view', { affiliate_partner: partner, cta_location: where });
+        const panel = a.closest('[data-cta-id], [data-affiliate-placement]');
+        const ctaId = (panel && (panel.dataset.ctaId || panel.dataset.affiliatePlacement)) || (box && box.getAttribute('aria-labelledby')) || '';
+        const key = partner + '|' + (ctaId || where); if (seen.has(key)) return; seen.add(key);
+        const params = { affiliate_partner: partner, cta_location: where };
+        if (ctaId) params.affiliate_cta_id = String(ctaId).slice(0, 80);
+        const pos = positionOf(a);
+        if (pos) params.affiliate_cta_position = pos;
+        send('affiliate_cta_view', params);
       });
     }, { threshold: 0.6 });
     links.forEach((a) => io.observe(a));

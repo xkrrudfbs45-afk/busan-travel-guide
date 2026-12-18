@@ -169,6 +169,19 @@
     return null;
   }
 
+  // Where a CTA link sits inside the article body: top / middle / bottom.
+  // The same rule runs on affiliate_cta_view (ux.js) so views and clicks can be compared per placement.
+  function affiliateCtaPosition(link) {
+    const body = document.querySelector('.article-body');
+    if (!body) return '';
+    const box = body.getBoundingClientRect();
+    if (!box.height) return '';
+    const ratio = (link.getBoundingClientRect().top - box.top) / box.height;
+    if (ratio < 0.34) return 'top';
+    if (ratio < 0.67) return 'middle';
+    return 'bottom';
+  }
+
   function registerTrackingHandlers() {
     if (trackingHandlersRegistered) return;
     trackingHandlersRegistered = true;
@@ -256,6 +269,7 @@
                     ? 'article_hero'
                     : 'inline_content'))))));
       const ctaPanel = link.closest("[data-cta-id]");
+      const placementPanel = link.closest("[data-affiliate-placement]");
       const eventParams = {
         affiliate_partner: affiliatePartner,
         affiliate_placement_context: affiliatePlacementContext,
@@ -264,7 +278,10 @@
         page_location: window.location.href
       };
       if (ctaPanel?.dataset.ctaId) eventParams.affiliate_cta_id = ctaPanel.dataset.ctaId;
+      else if (placementPanel?.dataset.affiliatePlacement) eventParams.affiliate_cta_id = placementPanel.dataset.affiliatePlacement;
       if (ctaPanel?.dataset.affiliateProduct) eventParams.affiliate_product = ctaPanel.dataset.affiliateProduct;
+      const ctaPosition = affiliateCtaPosition(link);
+      if (ctaPosition) eventParams.affiliate_cta_position = ctaPosition;
 
       // Partner links without a commission-tracking ID (e.g. a plain agoda.com city page) cannot earn a referral.
       // They are reported separately so affiliate_click keeps meaning "commission-attributable click".
