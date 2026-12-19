@@ -810,6 +810,13 @@
       "permalink": "https://www.instagram.com/p/DhHULkGDfg2/",
       "published_at": "2026-12-19T03:01:21.614Z",
       "last_error": null
+    },
+    "ig-dec20-1219-tw": {
+      "status": "retry_pending",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T04:01:23.697Z",
+      "creation_id": "18123282424946342",
+      "last_error": "IG POST /17841428390236092/media_publish 400: Media ID is not available"
     }
   }
 }
