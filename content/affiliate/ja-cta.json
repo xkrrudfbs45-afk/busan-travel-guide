@@ -340,6 +340,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
       "button": "Klookで広安里空港シャトルを見る ↗"
+    },
+    {
+      "path": "ja/guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-lotteworld-ticket",
+      "product": "ticket",
+      "kicker": "機張・テーマパークのチケット",
+      "title": "ロッテワールド・アドベンチャー釜山を一日楽しむなら",
+      "body": "Klookの釜山ロッテワールド商品ページでは、韓国以外のパスポート保持者限定で、入場時に身分証の確認があると案内されています。パスポートを持参してください。購入前に、利用できる日付、パスに含まれるもの、キャンセル条件をパーク公式のチケットページと見比べ、当日の営業時間と運転案内はパークのカレンダーで確認しましょう。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/75094-lotte-world-busan/",
+      "button": "Klookで釜山ロッテワールドのチケットを確認 ↗"
     }
   ]
 }
