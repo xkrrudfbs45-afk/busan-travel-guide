@@ -1,3 +1,39 @@
+## 2026-12-19 15:00 KST — 피클: 김해공항 → 광안리 이동 가이드 3개 언어 신규 PR 1건 + 좋은날 TW 2027 生肖運勢排行 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `4ca6cebe`(#954 머지 지점). 15:05 KST `https://go2busan.com/version.txt` = `4ca6cebe…`로 일치. 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `7b8d786`(#199 머지 지점), 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE). `main` 직접 머지·배포는 하지 않았다.
+- **15:05~15:15 KST 공식 확인**: ① 12/19(토) 19:00·21:00 광안리 드론쇼 취소·연기 공지 없음(수영구 공지 최신 12/17 「12월 31일 새해 카운트다운 특별 공연 안내」, 12월 관련 12/4 취소·11/26 프로그램 그대로). 12/17 공지는 12/31 23:50 1회·드론 3,000대·유튜브 "수영구 TV" 생중계 안내이며 교통통제·와이파이 시간은 주최 측이 아직 빈칸(`[통제 시간 입력]`)으로 둔 상태 → 페이지 수정 없음. ② 부산교통공사 12/31 연장·증편 공지 없음(공지 목록 최신 12/14). ③ 부산일보 **'이번주에뭐볼까' 12/15호 15:05 기준 미게재**(문화면 최신 12/18 20:39 조성진 인터뷰) → 주간 회차 보강 없음.
+- **SNS(15:05 KST)**: Instagram 12:00 KST JP `ig-dec20-1219-jp` → https://www.instagram.com/p/DhHULkGDfg2/ , 13:00 KST TW `ig-dec20-1219-tw` → https://www.instagram.com/p/DhHedpTjUk0/ — 둘 다 발행 성공(TW는 04:31Z 발행), failed/missed 0. Threads `d46-jp-1`(12/18 23:00Z)·`d45-us-2`·`d45-tw-1` 발행 성공·오류 없음. 오늘 남은 예약은 `d46-jp-2`·`d45-tw-2`(20:00 KST)·`d46-us-1`(22:00 KST).
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#955](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/955) 김해공항 → 광안리 이동 가이드(EN·JA·zh-TW) 신규** — 브랜치 `content/gimhae-airport-to-gwangalli-20261219`, 커밋 `8452a270`(사이트 파일). HEAD `8452a270…`, OPEN·`MERGEABLE`/`CLEAN`, CI **2/2 pass**(Crawl local SEO hygiene 38s, Rendered layout 1m40s), Draft 아님.
+   - **신규 페이지 3개**: `guides/gimhae-airport-to-gwangalli/`·`ja/guides/gimhae-airport-to-gwangalli/`·`zh-tw/guides/gimhae-airport-to-gwangalli/`. 사이트에 광안리행 공항 가이드가 0건이던 주제(기존 공항 가이드는 해운대·서면만).
+   - **공항리무진 1호선(해운대·기장)**: 부산시 공항리무진 페이지(2026-12-01 업데이트, 1/5 개편) 기준 성인 ₩9,500·청소년 ₩7,600·어린이 ₩4,800, 1층 3번 승차장(국제선·국내선), 공항 출발 장산편 07:10–16:50·기장편 10:10–21:40, 현금 불가(Bustago QR·1층 4번 게이트 발권기·잔여석 시 교통카드), 1인 2개·30kg 미만, 고객센터 070-4620-2727·운송사 051-583-7441. 광안리 최근접 정류장은 공항 영어 안내의 **Namcheon-dong / The Beach PRUGIO Summit = 부산시 명칭 상수도남부사업소(더비치푸르지오써밋)** — 공항 출발 후 첫 도시 정류장이며 장산·기장 두 갈래 모두 통과. 정류장→광안리해변 **2.4km·도보 37분**(Kakao Map, 19일 측정), 차량 3.3km(당일 교통 약 14분), 남천역(2호선) 700m·도보 11분(남천→금련산 1정거장·광안 2정거장).
+   - **경전철+2호선**: 공항역→사상역 1구간 교통카드 ₩1,600(1회권 ₩1,700), 청소년 ₩1,000·어린이 카드 무료(부산김해경전철 운임표 2025-09-22), 부산·김해·양산 통합환승 30분 내 2회·최고 운임. Google Maps 경로(19일): 공항역→사상 6분(3정거장)→광안 33분(18정거장)→3번 출구 695m 도보 12분 = 64분.
+   - **택시**: 한국공항공사 공항 안내 기준 광안리 70분·일반 ₩25,000·모범 ₩45,000, 승차장(국제선 3번 게이트 건너편·국내선 4번 게이트 건너편), 심야 할증 23:00–24:00 +20%·24:00–02:00 +30%·02:00–04:00 +20%(모범 없음).
+   - **미검증 제외**: 시내버스 307 등 특정 시내버스 노선, 정류장별 리무진 시각, 고정 종전차 시각(운수사 공개 페이지가 오래되고 1분 차이) — 쓰지 않고 안내만. 시내버스 짐 규정은 기존 해운대 가이드로 연결.
+   - **구성**: 3개 이동수단 비교표, 상황별 선택표(id `choose`), 늦은 도착(리무진 막차 21:40), 택시 문구 카드, 출발 전 체크리스트, 출처·편집 메모(미방문 명시).
+   - **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-19) · 가이드 인덱스 EN/JA/zh-TW 각 1줄(Getting around) · `assets/data/search-index.json` 3건 · 내부 링크 `gimhae-airport-to-haeundae`·`gimhae-airport-to-seomyeon`·`late-arrival-gimhae-airport`(ja/zh-tw `late-arrival`)·`gwangalli-neighborhood-guide`·`gwangalli-drone-show-viewing-tips`·`where-to-stay-busan`·`busan-transit-card`(ja/zh-tw `transit-card`)·`gwangalli-parking-guide`. 역링크: `gwangalli-neighborhood-guide` 3개 언어 「From Gimhae Airport」 줄, 해운대·서면 공항 가이드 6개 파일 관련 가이드 목록.
+   - **제휴 CTA**: Klook 공항 공동셔틀 — `content/affiliate/{en,ja,zh-tw}-cta.json` 3건, `cta-airport-gwangalli-shuttle`, product `pickup`, `choose` 섹션 직전. Klook 상품 페이지(19일 확인)는 해운대·광안리·수영 호텔 문전 운송(영문 주소에 Haeundae-gu/Suyeong-gu), 공항 출발 08:30/09:30/13:00/15:00/19:30/20:30/22:00, 도착 2시간 후 이후 탑승, 26인치 1개+소형 1개 — 리무진 막차 21:40 이후인 22:00 편 언급. Trip.com 숙소 CTA — `agoda-placements.json` 3건, `agoda-stay-gwangalli-airport`, `where-to-stay` 직전, "부산 전체 검색·오션뷰가 드론쇼 보장 아님" 명시.
+   - **이미지**: 기존 등록 사진 재사용 — `Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg`(Masterhatch, CC BY-SA 4.0, 상단·og:image), `Gimhae_international_airport_International_terminal_Departure_hall_20180403_121439.jpg`(LERK, CC BY-SA 4.0, 파일명·작가·라이선스 캡션 유지). 신규 등록 0건.
+   - **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 93/93`, `Hotel (Trip.com) CTAs injected: 66 placements`, `search-index coverage ok: 298 entries cover 295 sitemap guide pages`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 0 findings, `seo-audit` 신규 3페이지 WARN/ERROR 0, `image-credit-audit --strict` 0 errors, `guide-directory-hreflang-audit`, `inject-affiliate-cta --check` 93, `inject-agoda-cta --check` 66 등) · 3개 언어 HTML 태그 밸런스·JSON-LD 파싱·CTA 2종 빌드본 확인.
+
+2. **좋은날 운세 PR [#200](https://github.com/xkrrudfbs45-afk/joeunnal/pull/200) TW `/tw/2027/` 2027 生肖運勢排行 섹션 추가** — 브랜치 `content/tw-2027-zodiac-ranking-20261219`, 커밋 `631fca23`. 파일 1개(`public/tw/2027/index.html`)만 수정, **`public/sitemap.xml`·가격·결제·`api/` 미변경**. HEAD `631fca23…`, OPEN·`MERGEABLE`/`CLEAN`, CI **pass**(`test` 17s · Vercel · Vercel Preview Comments), Draft 아님.
+   - JA #198과 같은 순서(우리 자체 육합·삼합·태세 관계): 馬(六合)→豬→兔(三合·出三災)→羊(本命年·值太歲)→猴→虎→蛇→龍→雞→鼠(害太歲)→狗(刑太歲·破太歲)→牛(沖太歲). 타사 순위·수치 복사 없음, 12개 生肖 페이지(`/tw/2027/zodiac/<animal>/`)·`/tw/2027/an-taisui/` 날짜표·`/tw/2027/zodiac/` 허브로 내부 링크. FAQ 1문항(보이는 글 + `FAQPage` JSON-LD 7문항), 헤더 `#rank` 앵커, meta·og:description에 '12 生肖運勢排行' 추가, `#s27` 무료 진입 버튼.
+   - 로컬 `node --test` 145 pass, `node scripts/sns-dry-lint.js` exit 0.
+
+### Claude 남은 일 (변동 없음 + 2건)
+1. **#194·#195·#196** 승인 대기 그대로(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지).
+2. **#946·#948** 리뷰·머지 판단(둘 다 Draft).
+3. **#955 리뷰·머지 판단** — 광안리 공항 가이드 3개 언어 신규 + 사이트맵/인덱스/검색 인덱스 + Klook 셔틀·Trip.com 숙소 CTA + 역링크 9개 파일 + HANDOFF(문서 커밋). 머지·배포 후 `/guides/gimhae-airport-to-gwangalli/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+4. **#200 리뷰·머지 판단** — 좋은날 TW `/tw/2027/` 랭킹 섹션(파일 1개). 머지 후 `/tw/2027/` 라이브 반영 확인.
+
+### 다음 회차(12/19 18:00) 확인할 것
+- 12/19(토) 19:00·21:00 광안리 드론쇼 당일 취소 공지(18:00 기준) · 부산교통공사 12/31 심야 연장 시각표(최신 12/14) · '이번주에뭐볼까' 12/15호(15:05 미게재).
+- Threads `d46-jp-2`·`d45-tw-2`(20:00 KST)·`d46-us-1`(22:00 KST) 발행 상태. Instagram 오늘분(JP 12:00·TW 13:00) 발행 완료, 다음은 내일 12:00 JP·13:00 TW.
+- 12/20(일) 비 79%·강풍 가능성(뉴시스 12/19 08:09) — 야외 행사 안내 주의.
+- 이번 회차는 Search Console·GA4 재조회 없음(15:00 브리프 필수 항목 아님). #952·#955 배포 뒤 `affiliate_click` 추이는 다음 데이터 점검 때 확인.
+
 ## 2026-12-19 11:00 KST — 피클: 코리아그랜드세일 2027 가이드 3개 언어 신규 + 제휴 코드 빠진 Klook 링크 9건 보강 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `eb3f8f85`(#953 머지 지점). 11:05 KST `https://go2busan.com/version.txt` = `eb3f8f85…`로 일치. 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다. 좋은날 운세는 `origin/main` `d0fd865`, 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE).
