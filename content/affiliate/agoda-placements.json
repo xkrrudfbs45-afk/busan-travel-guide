@@ -595,6 +595,33 @@
       "title": "廣安里的海景房，依日期比較",
       "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里。請先把目的地設為廣安里，再比較到海灘的步行距離、房型、景觀、含稅總價與取消規定。海景房不保證看得到無人機表演區，訂房前請確認樓層與窗戶方向。",
       "button": "查看廣安里附近住宿（Trip.com）"
+    },
+    {
+      "path": "guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near Lotte World</h2>",
+      "id": "agoda-stay-lotteworld-gijang",
+      "locale": "en",
+      "title": "Hotels in Gijang, Osiria and Haeundae for your park day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Gijang-only list. Set the destination to Gijang or Haeundae, then compare the walk to OSIRIA Station, the room type, the total price with taxes and the cancellation terms before booking. Staying near OSIRIA Station shortens the walk to the park; Haeundae adds restaurants and shops a Donghae Line ride away.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">ロッテワールド周辺の宿泊エリア</h2>",
+      "id": "agoda-stay-lotteworld-gijang",
+      "locale": "ja",
+      "title": "機張・オシリア・海雲台のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、機張だけの検索結果ではありません。目的地を機張または海雲台に設定してから、オシリア駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。オシリア駅周辺に泊まるとパークまでの徒歩が短くなり、海雲台なら飲食店や店が多い街から東海線でオシリア駅へ向かえます。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">樂天世界附近住哪裡</h2>",
+      "id": "agoda-stay-lotteworld-gijang",
+      "locale": "zh-tw",
+      "title": "機張、奧西利亞、海雲台的住宿，依日期比較",
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示機張。請先把目的地設為機張或海雲台，再比較到奧西利亞站的步行距離、房型、含稅總價與取消規定。住奧西利亞站附近可縮短到樂園的步行；住海雲台則餐廳與商店更多，搭東海線到奧西利亞站即可。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

@@ -1,3 +1,40 @@
+## 2026-12-19 18:00 KST — 피클: 롯데월드 어드벤처 부산 가이드 3개 언어 신규 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `cb59ae35`(#955 머지 지점). 18:05 KST `https://go2busan.com/version.txt` = `cb59ae35…`로 일치. 열린 PR은 Draft **#946·#948** 2건 + 이번 **#956** 1건이고 #956은 #946·#948과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `4ed5483`(#200 머지 지점), 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE)에 이번 18시 회차의 좋은날 PR **#201**이 추가됐다. `main` 직접 머지·배포는 하지 않았다.
+- **18:03~18:06 KST 공식 확인**: ① 12/19(토) 19:00·21:00 광안리 드론쇼 취소·연기 공지 없음(수영구 공지 최신 12/17 「12월 31일 새해 카운트다운 특별 공연 안내」, 12월 관련 12/4 취소·11/26 프로그램 그대로). ② 부산교통공사 12/31 연장·증편 공지 없음(공지 목록 최신 12/14). ③ 부산일보 **'이번주에뭐볼까' 12/15호 18:05 기준 미게재**(문화면 최신 12/18 20:39 조성진 인터뷰) → 주간 회차 보강 없음.
+- **18:00~18:05 KST 데이터 확인 (11:05 대비 변동 없음)**:
+  - **Search Console**(`sc-domain:go2busan.com`, 최종 업데이트 3.5시간 전 그대로): 최근 28일(11/20~12/17) 클릭 **580**·노출 **26,194**·CTR **2.2%**·평균 **12.1위**; 최근 7일(12/11~12/17) 클릭 **163**·노출 **6,674**·CTR **2.4%**·평균 **10.5위**.
+  - **GA4**(지난 7일 12/12~12/18): 활성 사용자 **412**·새 사용자 410·평균 참여 29초. 채널 세션 자연검색 229·직접 114·소셜 74·AI 18. 국가 대만 96·미국 95·일본 77·한국 49. 이벤트 page_view 493·`affiliate_cta_view` **119**·`affiliate_click` 7일 **0건**; 28일(11/21~12/18) `affiliate_cta_view` **335**·`affiliate_click` **3건**. **#952(12/18 저녁)·#953·#954(12/19 11:21)·#955(15:22) 배포분은 GA4 7일 집계(12/18까지)에 반영 전** → 클릭 추이 변화는 12/20 이후 집계에서 확인.
+  - **AdSense**: `go2busan.com` 승인 상태 **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 12/18 22:47 KST) 그대로. `gooddayunse.com`은 '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음(10/26)' 그대로.
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#956](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/956) 롯데월드 어드벤처 부산 가이드(EN·JA·zh-TW) 신규 + 티켓·숙소 CTA** — 브랜치 `content/lotte-world-adventure-busan-20261219`, 사이트 파일 커밋 `382e3a88` + HANDOFF 문서 커밋(최종 HEAD는 PR 참조). OPEN·`MERGEABLE`/`CLEAN`, CI **2/2 pass**(Crawl local SEO hygiene·Rendered layout), Draft 아님.
+   - **신규 페이지 3개**: `guides/lotte-world-adventure-busan/`·`ja/guides/lotte-world-adventure-busan/`·`zh-tw/guides/lotte-world-adventure-busan/`. 사이트에 전용 페이지가 0건이던 부산 최대 테마파크.
+   - **공식 확인값**(Visit Busan `uc_seq=1310` EN/JA/zh-TW, VisitKorea `vcontsId=32000`, 12/19 확인): 주소 부산광역시 기장군 동부산관광로 42(42 Dongbusan Gwangwang-ro, Gijang-eup), 전화 +82-1661-2000, 연중무휴, 월~금 10:00~20:00·토~일 10:00~21:00(홈페이지 참조). **요금**: 1일권 성인 ₩49,000·청소년 ₩41,000·어린이/경로 ₩35,000·유아 ₩13,000 / 이브닝권 성인 ₩38,000·청소년 ₩34,000·어린이/경로 ₩32,000·유아 ₩13,000. **교통**: 동해선 오시리아역 1번 출구 도보 약 10분, 버스 139·183·185·1001 오시리아역 하차 도보 10분, 유료 주차, 휠체어 대여·장애인 화장실. **구성**: 6개 테마존, 토킹트리(Tinker Falls Zone)·로리 캐슬(Royal Garden Zone, 최고 지점), Visit Busan 여행 기사에 나온 자이언트 스플래시·스윙·디거·리틀팜랜드·캔디트레인·매직포레스트퍼레이드.
+   - **미검증 제외 → 공식 캘린더 확인 안내**: 5°C 이하 운휴 규정, 쿠키런 겨울 이벤트, Klook 환불 규정, 연령 구간·퍼레이드 시각은 단정하지 않았다. Klook 75094 페이지는 "외국 여권 소지자 전용·입장 시 신분증 확인"만 인용.
+   - **Klook CTA**: `cta-lotteworld-ticket`(75094, `aff_adid=1546323`, `#ticket-options` 직전) 3개 페이지. **Trip.com 숙소 CTA**: `agoda-stay-lotteworld-gijang`(`#where-to-stay` 직전) 3건.
+   - **연결**: sitemap 3 URL(hreflang 4종, lastmod 2026-12-19) · 가이드 인덱스 3개 언어 attractions 섹션 1줄 · `search-index.json` 3건(301 entries cover 298 sitemap guide pages) · 내부 링크(where-to-stay-songjeong-gijang·haedong-yonggungsa·gijang-kkeutjip-abalone-porridge·deep-busan-conan-exhibition·busan-rainy-day-guide/rainy-day·busan-winter-travel-guide·busan-with-kids·busan-transit-card) · 역링크 9파일(where-to-stay-songjeong-gijang EN·JA·zh-TW, haedong-yonggungsa EN·JA·zh-TW, deep-busan-conan-exhibition EN·JA·zh-TW).
+   - **이미지**: Wikimedia Commons `부산 롯데월드 분수.jpg`(이중 환상, 2022-08-29, CC BY-SA 4.0) 커버·og:image, `Osiria Station 24-Nov-2018.jpg`(皓月旗, CC BY-SA 4.0) 본문. `image-credits.json` 2건 verified 등록. 개장 연도 기록 사진·옛 역 사진임을 캡션에 명시.
+   - **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 96/96`, `Hotel (Trip.com) CTAs injected: 69 placements`, `search-index coverage ok`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 321 pages 0 findings, `seo-audit` 신규 3페이지 WARN/ERROR 0, `image-credit-audit --strict` 0 errors, `inject-affiliate-cta --check` 96, `inject-agoda-cta --check` 69 등) · 신규 3페이지 HTML 태그 밸런스·JSON-LD 2블록 파싱·제목/설명 길이(62/35/28자, 152/78/58자) 확인 · GitHub CI 2/2 pass.
+
+2. **좋은날 운세 PR [#201](https://github.com/xkrrudfbs45-afk/joeunnal/pull/201) TW `/tw/2027/` 무료 결과 → 유료 리포트 전환 CTA·12개 띠 페이지 안내** — 브랜치 `growth/tw-2027-preview-cta-20261219`, 커밋 `dd01b9c9`. 파일 13개(`public/tw/2027/index.html` + `public/tw/2027/zodiac/*/index.html` 12개), **`public/sitemap.xml`·가격·결제·`api/` 미변경**, #194·#195·#196과 파일 겹침 없음. HEAD `dd01b9c9…`, OPEN·`MERGEABLE`/`CLEAN`, CI **pass**(`test`·Vercel·Vercel Preview Comments), Draft 아님.
+   - 무료 결과 카드 안에 `看 12 個月完整報告（NT$99）↓` 버튼(`#spay`로 이동, 클릭 이벤트 `tw_s27up`)과 안내 문구 추가. 결제 블록 맨 위 문단을 `免費版 → 完整報告` 스타일 카드로 교체(12개월 월별 점수·가장 좋은 3개월·조심할 달과 이유·월하 제안).
+   - 띠 페이지 12개: 무료 버튼 아래 "무료판은 종합 점수+한 줄, 12개월은 완전 리포트 NT$99·1회 결제·회원가입 불필요" 안내 + `/tw/2027/#rank` 랭킹 링크 추가.
+   - 로컬 `node --test` 145 pass, `sns-dry-lint` exit 0, `/tw/2027/` 인라인 스크립트 `node --check` 전부 ok, HTML 태그 밸런스 ok.
+
+### Claude 남은 일 (변동 없음 + 2건)
+1. **#956 리뷰·머지 판단** — 롯데월드 어드벤처 부산 3개 언어 신규 + 티켓·숙소 CTA + 역링크 9파일 + HANDOFF(문서 커밋). 머지·배포 후 `/guides/lotte-world-adventure-busan/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+2. **#201 리뷰·머지 판단** — 좋은날 TW 전환 CTA(파일 13개, sitemap 미변경). 머지 후 `/tw/2027/`·`/tw/2027/zodiac/*` 라이브 반영 확인.
+3. **#194·#195·#196** 승인 대기 그대로(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지).
+4. **#946·#948** 리뷰·머지 판단(둘 다 Draft).
+5. **전환 추적**: #952·#953·#954·#955 배포 뒤 GA4 `affiliate_click`은 아직 7일 0건(집계가 12/18까지). 12/20~21 집계에서 `affiliate_cta_id`·`affiliate_cta_position`별로 확인 필요. AdSense `go2busan.com`은 '준비 중'·Ads.txt '승인됨' — 검토 제출은 스미스님 몫.
+
+### 다음 회차(12/20 일요일) 확인할 것
+- 12/20(일) 비 79%·강풍 가능성(뉴시스 12/19 08:09) — 드론쇼는 토요일만. 야외 행사·교통 안내 주의.
+- 부산교통공사 12/31 심야 연장 시각표(최신 12/14), '이번주에뭐볼까' 12/15호(18:05 미게재) 재확인.
+- SNS: Threads `d46-jp-2`·`d45-tw-2`(12/19 20:00 KST)·`d46-us-1`(22:00 KST) 발행 상태와 Instagram 12/20 12:00 JP·13:00 TW 예약분. 12/31 카운트다운 초안 6건은 `draft`/`needs_check` 그대로.
+
 ## 2026-12-19 15:00 KST — 피클: 김해공항 → 광안리 이동 가이드 3개 언어 신규 PR 1건 + 좋은날 TW 2027 生肖運勢排行 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `4ca6cebe`(#954 머지 지점). 15:05 KST `https://go2busan.com/version.txt` = `4ca6cebe…`로 일치. 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `7b8d786`(#199 머지 지점), 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE). `main` 직접 머지·배포는 하지 않았다.

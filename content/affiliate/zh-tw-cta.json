@@ -504,6 +504,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
       "button": "在 Klook 查看廣安里機場接駁 ↗"
+    },
+    {
+      "path": "zh-tw/guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-lotteworld-ticket",
+      "product": "ticket",
+      "kicker": "機張・主題樂園門票",
+      "title": "打算去釜山樂天世界玩一整天？",
+      "body": "Klook 有販售釜山樂天世界的門票，商品頁註明僅限外國護照持有人、入場時核對身分證件，請記得帶護照。購買前，先比較可使用日期、票券包含內容與取消規定，再和園區官方售票頁對照；當天的營業時間與設施營運公告，請看園區行事曆。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/75094-lotte-world-busan/",
+      "button": "在 Klook 查看釜山樂天世界門票 ↗"
     }
   ]
 }
