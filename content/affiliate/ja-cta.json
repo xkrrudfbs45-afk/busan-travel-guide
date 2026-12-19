@@ -316,6 +316,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMプランを確認 ↗"
+    },
+    {
+      "path": "ja/guides/korea-grand-sale-2027/index.html",
+      "before": "<h2 id=\"plan\">セールの日程を釜山旅行の計画に組み込む</h2>",
+      "id": "cta-grandsale-pass",
+      "product": "pass",
+      "kicker": "釜山観光・セールの合間に",
+      "title": "セールの合間に釜山の観光も組むなら",
+      "body": "コリアグランドセールの日程とテーマは決まりましたが、釜山のどの店・ブランドが参加するかは公式サイトでブランドごとに発表されます。観光の日には、外国人旅行者向けのビジット釜山パスが、対象の観光施設の入場と提携店の割引をまとめた商品です。現在の対象施設リスト、パスの種類、受け取り条件をKlookで確認してから購入し、各施設の入場料と比べてみてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/81576-visit-busan-pass/",
+      "button": "Klookでビジット釜山パスを確認 ↗"
     }
   ]
 }

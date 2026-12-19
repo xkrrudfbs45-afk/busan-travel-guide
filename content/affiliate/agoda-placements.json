@@ -541,6 +541,33 @@
       "title": "春節期間想住釜山，先比較住宿區域",
       "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示春節期間的住宿。請從西面、海雲台、廣安里或南浦設定想住的區域，再依 2 月出發日期比較到地鐵站的步行距離、含稅總價與取消規定。若行程可能變動，付款前也請確認取消條款。",
       "button": "在 Trip.com 搜尋釜山住宿"
+    },
+    {
+      "path": "guides/korea-grand-sale-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay during the sale</h2>",
+      "id": "agoda-stay-grandsale",
+      "locale": "en",
+      "title": "Hotels for the Korea Grand Sale dates",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Korea Grand Sale rate. The festival runs over Christmas, New Year and Seollal, so set your dates and compare the total price, the walk to the metro and the cancellation terms before you book.",
+      "button": "Search Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/korea-grand-sale-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">セール期間中の宿泊</h2>",
+      "id": "agoda-stay-grandsale",
+      "locale": "ja",
+      "title": "セール期間の釜山ホテルを早めに比較",
+      "body": "このリンクは釜山全体のホテル検索で、コリアグランドセール限定の料金ではありません。セールはクリスマス・年末年始・ソルラルと重なるため、日程を入れて税込総額、地下鉄までの距離、キャンセル条件を比べて早めに予約を検討してください。",
+      "button": "Trip.comで釜山のホテルを探す"
+    },
+    {
+      "path": "zh-tw/guides/korea-grand-sale-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">活動期間住哪裡</h2>",
+      "id": "agoda-stay-grandsale",
+      "locale": "zh-tw",
+      "title": "活動期間的釜山住宿，提早比較",
+      "body": "此連結會開啟釜山市區住宿搜尋，並非 Korea Grand Sale 專屬房價。活動與聖誕節、跨年及春節重疊，請輸入入住日期，比較含稅總價、到地鐵站的距離與取消條件後再預訂。",
+      "button": "在 Trip.com 搜尋釜山住宿"
     }
   ],
   "allianceid": "11560207",
