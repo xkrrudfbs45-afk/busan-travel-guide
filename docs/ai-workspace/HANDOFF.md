@@ -1,3 +1,37 @@
+## 2026-12-19 11:00 KST — 피클: 코리아그랜드세일 2027 가이드 3개 언어 신규 + 제휴 코드 빠진 Klook 링크 9건 보강 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `eb3f8f85`(#953 머지 지점). 11:05 KST `https://go2busan.com/version.txt` = `eb3f8f85…`로 일치. 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다. 좋은날 운세는 `origin/main` `d0fd865`, 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE).
+- **11:05~11:20 KST 공식 확인**: ① 12/19(토) 광안리 드론쇼 취소 공지 없음(수영구 최신 12/4·11/26). ② 부산교통공사 12/31 연장·증편 공지 없음(목록 최신 12/14). ③ 부산일보 **'이번주에뭐볼까' 12/15호 11:07 기준 미게재**(문화면 최신 12/18 19:48 조성진 인터뷰) → 주간 회차 보강 없음.
+- **11:05~11:20 KST 데이터 확인**:
+  - **Search Console**(3.5시간 전 집계, `sc-domain:go2busan.com`): 최근 28일(11/20~12/17) 클릭 **580**(12/17 526)·노출 **2.62만**·CTR **2.2%**·평균 **12.1위**; 최근 7일(12/11~12/17) 클릭 **163**(12/17 161)·노출 **6,674**·CTR **2.4%**·평균 **10.5위**. 색인 280 / 미색인 28. 개요 권장사항: `/guides/bts-in-busan/` 노출 73% 감소. 28일 상위 페이지 — zh-tw 드론쇼 59클릭/1,919노출(3.1%, 6.4위)·ja 빛축제 22/474(4.6%)·zh-tw 북항 상어 21/150(14%)·EN 해운대 음식 17/954(1.8%, 11.8위)·zh-tw 빛축제 17/305·**EN bts-in-busan 16/2,236(0.7%, 평균 5.5위)**·zh-tw 화장실 16/393·zh-tw 태종대 15/184·EN 사투리 14/948(1.5%, 8.4위)·EN 새해 14/199·zh-tw 결제 12/588(2.0%)·EN 빛축제 6/631(1.0%, 5.1위).
+  - **GA4**(지난 7일 12/12~12/18): 활성 사용자 **412**(+45.1%)·이벤트 2천(+43.9%), 대만 96·미국 95·일본 77·한국 49·싱가포르 23·홍콩 22. 채널 자연검색 229·직접 114·소셜 74·AI 18. `affiliate_cta_view` 7일 **119건(77명)**/28일(11/21~12/18) **335건(211명)**, `affiliate_click` 7일 **0건**/28일 **3건**(한국 2·일본 1) → #952(12/18 저녁 머지)·#953 배포 뒤 첫 집계에서도 클릭 증가 없음. 7일 0건은 28일 3건이 모두 12/12 이전 발생분이라는 뜻.
+  - **AdSense**(`adsense.google.com`, `pub-6014933023248071`): `go2busan.com` 승인 상태 **'준비 중'**, 상태 세부정보 '—', **Ads.txt 상태 '승인됨'**(최종 업데이트 12/18 22:47 KST). 라이브 `https://go2busan.com/ads.txt` **200**(`google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0`)·홈 HTML `google-adsense-account` 메타 태그 확인. `gooddayunse.com`은 '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음(10/26)' 그대로.
+  - **SNS**: Threads 오늘 `d46-jp-1`(08:00 KST)·`d45-tw-1`(08:00 KST) 발행 성공, 답글 `done`·오류 없음. 다음 `d46-jp-2`(20:00 KST)·`d45-tw-2`(20:00)·`d46-us-1`(22:00 KST). Instagram 12/19분 JP 12:00·TW 13:00 KST 예정(11:10 기준 미발행 — 정상), 전일분 `ig-dec20-1218-jp/tw/us` 3건 발행 성공. 15일치(12/19~1/2) Threads 승인 81건·Instagram 승인분 정상. **12/31 카운트다운 초안 6건**(Threads `d58-jp-1`·`d58-us-1`·`d57-tw-1` + Instagram `ig-ny2027-1231-jp/tw/us`) `draft`/`needs_check` 그대로. Threads 다른 초안 6건(12/4~5분)도 그대로.
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#954](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/954) 코리아그랜드세일 2027 가이드(EN·JA·zh-TW) + Klook 제휴 코드 누락 링크 9건 보강** — 브랜치 `content/korea-grand-sale-2027-20261219`, 커밋 `4cdbe4eb`(사이트 파일).
+   - **신규 페이지 3개**: `guides/korea-grand-sale-2027/`·`ja/guides/…`·`zh-tw/guides/…`. 2027 코리아그랜드세일(외국인 대상 쇼핑·문화관광 축제) — 기간 **2026-12-23(수)~2027-02-13(토), 53일**, 무료, 주최 문화체육관광부·주관 (재)한국방문의해위원회, **2027 스페셜 테마 '미식(美食)'**, 슬로건 "Come get your own K", 대상 분야(항공·교통, 쇼핑, 숙박, 식음료, 뷰티·건강, 체험, 편의서비스), 공식 홈페이지 en.koreagrandsale.co.kr, 문의 1644-7855.
+   - **웰컴센터(공식 확인값만)**: 명동 웰컴센터 — 12/23~2/13 매일 11:00~20:00, 서울 중구 명동길 14(명동2가) 눈스퀘어 1층 로비; 행사 소개·쇼핑관광 정보, 체험 프로그램, 지역상권 연계 프로그램(영수증 리워드 등), 럭키드로우, 참여기업 혜택 홍보; KTO 행사 페이지에 **명동 센터 기준** 전용 쿠폰북 제공 명시. 이동형 웰컴센터 — 지역별 운영기간 상이, 강원권·경남권 등 전국 순회 예정, 체험·지역상권 연계(영수증 리워드 등)·럭키드로우.
+   - **주의 준수**: **부산 지역 참여 브랜드·매장·할인율은 2026-12-19 확인 시 공식 페이지에 미공개 → 본문에 부산 할인·참여점 이름 0건**, "공식 사이트에서 참여 브랜드·혜택 확인"으로 안내. 쿠폰북은 명동 센터 기준으로만 표기(전국 단정 없음). 부산 고정 웰컴센터 일정도 '미확인'으로 명시. 1차 출처만 사용(한국관광공사 VisitKorea vcontsId=61248, 한국방문의해위원회 vkc.or.kr, 주영 한국문화원 2026-11-17 공지, 공식 홈), 비방문 가이드 명시. 미식 테마·세율표 등은 넣지 않음.
+   - **이미지**: Wikimedia Commons `Nampo-dong_Busy_Street.JPG`(Ken Eckert, CC BY-SA 4.0, 2010-05-09 — `image-credits.json` 기등록 verified) 재사용, 캡션에 "행사·참여점 사진 아님" 명시. 신규 등록 0건.
+   - **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-19) · 가이드 인덱스 EN/JA/zh-TW 각 1줄('Plan your trip' 최상단) · `assets/data/search-index.json` 3건(수기 태그) · `this-week-in-busan` 3개 언어에 12/23(수) 개막 줄 + 링크(확인일 12/19로 갱신, `dateModified` 2026-12-19, sitemap lastmod 2026-12-19) · 내부 링크(winter, countdown, seollal, visit-busan-pass[EN·zh-TW], local-food-by-neighborhood, sujeong, where-to-stay, nampo, seomyeon, cash-card, souvenirs).
+   - **제휴 CTA**: 신규 3개 페이지에 **Klook 비짓부산패스 CTA**(`cta-grandsale-pass`, dest `81576-visit-busan-pass`, `aff_adid=1546323`) — 'plan' h2 직전, 문구에 "세일 참여 부산 매장은 공식 사이트 기준" 명시 · **Trip.com 숙소 CTA**(`agoda-stay-grandsale`, `agoda-placements.json` 3건 추가, 63 placements) — 'where-to-stay' h2 직전, "부산 전체 호텔 검색이며 세일 전용 요금 아님" 명시.
+   - **Klook 링크 9건 보강**: 소스 HTML에 `aid` 없이 걸려 있던 Klook 상품·예약 링크 9개(visit-busan-pass-guide EN·zh-TW, christmas-village-busan-2026 3개 언어, transit-card JA·zh-TW, zh-tw haeundae-blueline-park-sold-out 2곳)를 `affiliate.klook.com/redirect?aid=141680&aff_adid=1546323&k_site=…` + `rel="sponsored nofollow …"`로 전환. 공식 출처 성격인 Trip.com `trip-events/158559016`(christmas-village 3개 언어)은 그대로 둠.
+   - **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 90/90`, `Hotel (Trip.com) CTAs injected: 63 placements`, `search-index coverage ok: 295 entries cover 292 sitemap guide pages`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 315 pages **0 findings**, `seo-audit` 신규 페이지 WARN 0, `sitemap-hreflang-audit`, `outbound-link-image-audit`, `image-credit-audit --strict`, `inject-affiliate-cta --check` 90 entries, `inject-agoda-cta --check`, `enhance-social-meta --check public` 등) · 신규 3페이지 HTML 태그 밸런스·JSON-LD 파싱 확인, 빌드본에 두 CTA 블록 존재 확인 · 소스 HTML에 `aid` 없는 klook.com 링크 0건 확인. GitHub CI **2/2 pass**(Crawl local SEO hygiene·Rendered layout), `MERGEABLE`/`CLEAN`.
+
+2. **좋은날 운세 PR [#199](https://github.com/xkrrudfbs45-afk/joeunnal/pull/199) TW `/tw/2027/an-taisui/` 안태세 날짜 보강** — 브랜치 `content/tw-an-taisui-dates-20261219`, 커밋 `69f9640`, `public/tw/2027/an-taisui/index.html` 1개 파일만 수정(**sitemap.xml 미변경** → #194·#195·#196과 충돌 없음). 冬至(2026-12-22) 항목·「2027 安太歲日期一覽」표(冬至·立春 2/4 09:46·除夕 2/5·春節 2/6·天公生 2/14·元宵 2/20·謝太歲 2028-01-11) 추가, FAQ 답변(보이는 글 + `FAQPage` JSON-LD)을 冬至~元宵 시점으로 정합, 확인일 표기 분리(冬至·元宵 12/19 / 龍山寺 공지 12/16 유지). 가격·결제·`api/` 수정 없음. 로컬 `node --test` 145 pass, `lint:sns` exit 0. GitHub CI **pass**(`test`), `MERGEABLE`/`CLEAN`.
+
+### Claude 남은 일 (변동 없음 + 1건)
+1. **#195 → #196** 순서 머지·라이브 200 확인(`/ja/2027/yaku/` 현재 404). KST 07:00~09:40, 19:00~21:40, 22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지. **#194가 `public/sitemap.xml`을 수정 중이므로 좋은날 새 sitemap PR은 보류**.
+2. **#946·#948 리뷰·머지 판단**(둘 다 Draft).
+3. **#954 리뷰·머지 판단** — 코리아그랜드세일 3개 언어 신규 + this-week 12/23 줄 + CTA 6건(신규 페이지) + Klook 링크 9건 전환 + HANDOFF(문서 전용 커밋). 머지·배포 후 `/guides/korea-grand-sale-2027/`(및 ja/zh-tw) 200과 sitemap 반영 확인. **애드센스**: `go2busan.com` Ads.txt 상태 '승인됨' 확인됨, 승인 상태는 '준비 중' — 검토 제출은 스미스님 몫.
+4. **전환율 경고**: GA4 `affiliate_cta_view` 7일 119건 대비 `affiliate_click` 7일 **0건**(28일 3건 모두 12/12 이전). #952 머지 후 48~72시간 뒤 페이지별 `affiliate_cta_id`·`affiliate_cta_position` 포함 집계로 원인 점검 필요.
+
+### 다음 회차(12/19 15:00) 확인할 것
+- 12/19(토) 19:00·21:00 광안리 드론쇼(호빵맨) 당일 취소 공지(15:00 기준) · 부산교통공사 12/31 심야 연장 시각표(최신 12/14) · '이번주에뭐볼까' 12/15호(11:07 미게재) · Instagram 12:00/13:00 KST 발행 상태 · Threads `d46-jp-2`·`d45-tw-2`·`d46-us-1` 발행 상태.
+- 12/20(일) 비 79%·강풍 가능성(뉴시스 12/19 08:09) — 야외 행사 안내 주의.
+
 ## 2026-12-18 22:45 KST — 피클: Google AdSense 심사 준비 — `ads.txt`·소유권 확인 메타 태그 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `662cf7d8`(#952 머지 지점). 열린 PR은 Draft **#946·#948** 2건뿐이고 이번 PR과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다.

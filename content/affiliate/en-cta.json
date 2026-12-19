@@ -223,6 +223,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Compare Korea eSIM plans on Klook ↗"
+    },
+    {
+      "path": "guides/korea-grand-sale-2027/index.html",
+      "before": "<h2 id=\"plan\">Use the sale dates to plan a Busan trip</h2>",
+      "id": "cta-grandsale-pass",
+      "product": "pass",
+      "kicker": "BUSAN SIGHTSEEING · BETWEEN SALE DAYS",
+      "title": "Sightseeing in Busan between the sale days",
+      "body": "The Korea Grand Sale dates and theme are set; which Busan shops and brands take part is published brand by brand on the official site. For the sightseeing side of the trip, the Visit Busan Pass is a product for international visitors that combines access to participating attractions with discounts at selected businesses. Check the current attraction list, pass types and pickup conditions on Klook before you buy, and compare the pass price with paying at each gate.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/81576-visit-busan-pass/",
+      "button": "Check the Visit Busan Pass on Klook ↗"
     }
   ]
 }
