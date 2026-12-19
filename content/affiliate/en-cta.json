@@ -247,6 +247,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
       "button": "Check the Gwangalli airport shuttle on Klook ↗"
+    },
+    {
+      "path": "guides/lotte-world-adventure-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-lotteworld-ticket",
+      "product": "ticket",
+      "kicker": "GIJANG · THEME PARK TICKET",
+      "title": "Planning a day at Lotte World Adventure Busan?",
+      "body": "Klook sells a Busan Lotte World ticket on its own listing. Klook's page says the ticket is for international passport holders only and that ID is checked at the gate, so bring your passport. Before you buy, compare the date it is valid for, what the pass includes and the cancellation terms with the park's own ticket page — and check the park's calendar for the day's hours and ride notices.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/75094-lotte-world-busan/",
+      "button": "Check the Busan Lotte World ticket on Klook ↗"
     }
   ]
 }
