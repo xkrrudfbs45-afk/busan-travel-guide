@@ -800,6 +800,16 @@
       "permalink": "https://www.instagram.com/p/DhGPiHjluSk/",
       "published_at": "2026-12-18T17:01:26.852Z",
       "last_error": null
+    },
+    "ig-dec20-1219-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-19T03:01:21.614Z",
+      "creation_id": "18164249959516320",
+      "media_id": "18148012285609222",
+      "permalink": "https://www.instagram.com/p/DhHULkGDfg2/",
+      "published_at": "2026-12-19T03:01:21.614Z",
+      "last_error": null
     }
   }
 }
