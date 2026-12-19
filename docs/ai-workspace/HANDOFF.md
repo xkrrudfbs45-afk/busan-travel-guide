@@ -9,7 +9,7 @@
 
 ### Pickle 완료 — 머지 승인 대기
 
-1. **PR [#956](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/956) 롯데월드 어드벤처 부산 가이드(EN·JA·zh-TW) 신규 + 티켓·숙소 CTA** — 브랜치 `content/lotte-world-adventure-busan-20261219`, 커밋 `382e3a88`(사이트 파일) + `c6c5daf6`(HANDOFF 문서). HEAD `c6c5daf6…`, OPEN·`MERGEABLE`/`CLEAN`, CI **2/2 pass**(Crawl local SEO hygiene·Rendered layout), Draft 아님.
+1. **PR [#956](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/956) 롯데월드 어드벤처 부산 가이드(EN·JA·zh-TW) 신규 + 티켓·숙소 CTA** — 브랜치 `content/lotte-world-adventure-busan-20261219`, 사이트 파일 커밋 `382e3a88` + HANDOFF 문서 커밋(최종 HEAD는 PR 참조). OPEN·`MERGEABLE`/`CLEAN`, CI **2/2 pass**(Crawl local SEO hygiene·Rendered layout), Draft 아님.
    - **신규 페이지 3개**: `guides/lotte-world-adventure-busan/`·`ja/guides/lotte-world-adventure-busan/`·`zh-tw/guides/lotte-world-adventure-busan/`. 사이트에 전용 페이지가 0건이던 부산 최대 테마파크.
    - **공식 확인값**(Visit Busan `uc_seq=1310` EN/JA/zh-TW, VisitKorea `vcontsId=32000`, 12/19 확인): 주소 부산광역시 기장군 동부산관광로 42(42 Dongbusan Gwangwang-ro, Gijang-eup), 전화 +82-1661-2000, 연중무휴, 월~금 10:00~20:00·토~일 10:00~21:00(홈페이지 참조). **요금**: 1일권 성인 ₩49,000·청소년 ₩41,000·어린이/경로 ₩35,000·유아 ₩13,000 / 이브닝권 성인 ₩38,000·청소년 ₩34,000·어린이/경로 ₩32,000·유아 ₩13,000. **교통**: 동해선 오시리아역 1번 출구 도보 약 10분, 버스 139·183·185·1001 오시리아역 하차 도보 10분, 유료 주차, 휠체어 대여·장애인 화장실. **구성**: 6개 테마존, 토킹트리(Tinker Falls Zone)·로리 캐슬(Royal Garden Zone, 최고 지점), Visit Busan 여행 기사에 나온 자이언트 스플래시·스윙·디거·리틀팜랜드·캔디트레인·매직포레스트퍼레이드.
    - **미검증 제외 → 공식 캘린더 확인 안내**: 5°C 이하 운휴 규정, 쿠키런 겨울 이벤트, Klook 환불 규정, 연령 구간·퍼레이드 시각은 단정하지 않았다. Klook 75094 페이지는 "외국 여권 소지자 전용·입장 시 신분증 확인"만 인용.
