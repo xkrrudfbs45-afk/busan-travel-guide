@@ -328,6 +328,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/81576-visit-busan-pass/",
       "button": "Klookでビジット釜山パスを確認 ↗"
+    },
+    {
+      "path": "ja/guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"choose\">どの移動手段を選ぶか</h2>",
+      "id": "cta-airport-gwangalli-shuttle",
+      "product": "pickup",
+      "kicker": "広安里・空港相乗りシャトル",
+      "title": "広安里に泊まりますか？空港相乗りシャトルを比較",
+      "body": "この相乗りシャトルは、金海空港から海雲台・広安里・水営のホテルまでドア・ツー・ドアで運行します。対象は英語住所に「Haeundae-gu」または「Suyeong-gu」と記載されたホテルです（広安里は水営区）。空港発の便は08:30、09:30、13:00、15:00、19:30、20:30、22:00で、リムジンの最終便21:40より後の22:00もあります。フライト到着の2時間以上後の便を選び、ホテルの対象条件と荷物制限（1人につき26インチのスーツケース1個と小型手荷物1個）を予約前に確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
+      "button": "Klookで広安里空港シャトルを見る ↗"
     }
   ]
 }
