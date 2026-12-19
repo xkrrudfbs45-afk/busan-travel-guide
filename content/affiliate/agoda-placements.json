@@ -568,6 +568,33 @@
       "title": "活動期間的釜山住宿，提早比較",
       "body": "此連結會開啟釜山市區住宿搜尋，並非 Korea Grand Sale 專屬房價。活動與聖誕節、跨年及春節重疊，請輸入入住日期，比較含稅總價、到地鐵站的距離與取消條件後再預訂。",
       "button": "在 Trip.com 搜尋釜山住宿"
+    },
+    {
+      "path": "guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay in Gwangalli</h2>",
+      "id": "agoda-stay-gwangalli-airport",
+      "locale": "en",
+      "title": "Gwangalli ocean-view rooms for your dates",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Gwangalli-only list. Set the destination to Gwangalli, then compare the walk to the beach, the room type, the view, the total price with taxes and the cancellation terms. An ocean-view room does not guarantee a view of the drone-show area — check the floor and window direction.",
+      "button": "See Gwangalli stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"where-to-stay\">広安里の宿泊エリア</h2>",
+      "id": "agoda-stay-gwangalli-airport",
+      "locale": "ja",
+      "title": "広安里のオーシャンビュー宿を日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、広安里限定の検索結果ではありません。目的地を広安里に設定してから、ビーチまでの徒歩距離、部屋タイプ、眺望、税込総額、キャンセル条件を比べてください。オーシャンビューの部屋でもドローンショーの観覧エリアが見えるとは限らないため、階数と窓の向きも確認しましょう。",
+      "button": "広安里周辺の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"where-to-stay\">廣安里住哪裡</h2>",
+      "id": "agoda-stay-gwangalli-airport",
+      "locale": "zh-tw",
+      "title": "廣安里的海景房，依日期比較",
+      "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示廣安里。請先把目的地設為廣安里，再比較到海灘的步行距離、房型、景觀、含稅總價與取消規定。海景房不保證看得到無人機表演區，訂房前請確認樓層與窗戶方向。",
+      "button": "查看廣安里附近住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

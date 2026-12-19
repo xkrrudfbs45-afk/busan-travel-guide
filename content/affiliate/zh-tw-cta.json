@@ -492,6 +492,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/",
       "button": "在 Klook 查看釜山通行證 ↗"
+    },
+    {
+      "path": "zh-tw/guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"choose\">該選哪一種？</h2>",
+      "id": "cta-airport-gwangalli-shuttle",
+      "product": "pickup",
+      "kicker": "廣安里・機場共乘接駁",
+      "title": "住在廣安里？比較機場共乘接駁",
+      "body": "這項共乘接駁從金海機場直達海雲台、廣安里與水營的飯店，英文地址列有 Haeundae-gu 或 Suyeong-gu 的飯店才適用（廣安里屬於水營區）。機場出發時段為 08:30、09:30、13:00、15:00、19:30、20:30、22:00，其中 22:00 一班在利木津末班 21:40 之後。請選航班抵達至少 2 小時後的時段，並在預訂前確認飯店是否符合資格與行李限制（每人 1 件 26 吋行李箱，另可帶 1 件 20 吋以下小型隨身行李）。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
+      "button": "在 Klook 查看廣安里機場接駁 ↗"
     }
   ]
 }

@@ -235,6 +235,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/81576-visit-busan-pass/",
       "button": "Check the Visit Busan Pass on Klook ↗"
+    },
+    {
+      "path": "guides/gimhae-airport-to-gwangalli/index.html",
+      "before": "<h2 id=\"choose\">Which option should you choose?</h2>",
+      "id": "cta-airport-gwangalli-shuttle",
+      "product": "pickup",
+      "kicker": "GWANGALLI · SHARED AIRPORT SHUTTLE",
+      "title": "Staying in Gwangalli? Compare the shared airport shuttle",
+      "body": "This shared shuttle runs door to door from Gimhae Airport to hotels in Haeundae, Gwangalli and Suyeong whose English address lists Haeundae-gu or Suyeong-gu (Gwangalli is in Suyeong-gu). Airport pickups are listed at 08:30, 09:30, 13:00, 15:00, 19:30, 20:30 and 22:00 — including one after the limousine's 21:40 last bus. Choose a pickup at least 2 hours after your flight lands and check the hotel eligibility and luggage limit (one 26-inch suitcase plus one small carry-on per passenger) before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/192772-gimhae-international-airport-pus-busan-city-shuttle-bus/",
+      "button": "Check the Gwangalli airport shuttle on Klook ↗"
     }
   ]
 }
