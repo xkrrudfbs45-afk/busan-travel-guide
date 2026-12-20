@@ -6,6 +6,18 @@
   "disclosure": "價格、內容與供應情況可能變動，購買前請確認最新條款。此為聯盟連結，Go2Busan 可能因此獲得佣金，您不需支付額外費用。<a href=\"/zh-tw/disclosure.html\">聯盟揭露說明</a>",
   "pages": [
     {
+      "path": "zh-tw/guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-busan-xthesky-ticket",
+      "product": "ticket",
+      "kicker": "海雲台・觀景台門票",
+      "title": "買 BUSAN X the SKY 門票前先比較",
+      "body": "Klook 商品頁有販售海雲台 LCT 觀景台 BUSAN X the SKY 的入場券。購買前請確認日期與入場時段、票券包含內容、是否限特定日期，以及取消規定。營運方 1 樓售票櫃檯也販售當日票到 20:30，Visit Busan Pass 官方設施資料則列為 A 組（紫色）、可免費入場 1 次。條件不一定相同，請逐項比較。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
+      "button": "在 Klook 查看 BUSAN X the SKY 門票 ↗"
+    },
+    {
       "path": "zh-tw/guides/haeundae-neighborhood-guide/index.html",
       "en_counterpart": "guides/haeundae-neighborhood-guide/index.html",
       "before": "<section class=\"shell guide-faq\"",

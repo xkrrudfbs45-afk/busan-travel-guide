@@ -2,6 +2,34 @@
   "_readme": "Image registry for IMAGE_STANDARDS.md. status: verified | needs_review | do_not_use. Unsplash is not approved without owner sign-off. Validate with: node scripts/image-credit-audit.mjs",
   "images": [
     {
+      "source": "official_busantourism_archive",
+      "file": "20250219170715065618_m.png",
+      "source_url": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA000897",
+      "author": "Kim Tae-won (김태원); publisher: Busan Metropolitan City and Busan Tourism Organization",
+      "license": "Korea Open Government License Type 1 (KOGL Type 1)",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "original archive image served directly; no crop or compositing",
+      "checked_on": "2026-12-20",
+      "status": "verified",
+      "note": "Busan Tourism Archive record '부산엑스더스카이 전망대' (METADATA000897): creator '디지털카메라 부문 최우수 김태원' (digital camera grand prize, 2023 Busan tourism photo contest), publisher Busan Metropolitan City and Busan Tourism Organization, production year 2022, KOGL Type 1. Night view from the BUSAN X the SKY observatory over Gwangan Bridge and Marine City. Used as the cover photo in the BUSAN X the SKY guide (EN/JA/zh-TW); caption identifies the archival date and credit."
+    },
+    {
+      "source": "official_busantourism_archive",
+      "file": "20250806161310274544_m.png",
+      "source_url": "https://visitbusan.net/archive/dataSearch/view.nm?dataSid=METADATA009744",
+      "author": "Hyphen Group; publisher: Busan Tourism Organization Global Marketing Team",
+      "license": "Korea Open Government License Type 1 (KOGL Type 1)",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "original archive image served directly; no crop or compositing",
+      "checked_on": "2026-12-20",
+      "status": "verified",
+      "note": "Busan Tourism Archive record '엑스더스카이' (METADATA009744): creator Hyphen Group (하이픈그룹), publisher Busan Tourism Organization Global Marketing Team, production date 2024-09-01, KOGL Type 1. Interior observation floor of BUSAN X the SKY. Used inside the BUSAN X the SKY guide (EN/JA/zh-TW); caption identifies the archival date and credit."
+    },
+    {
       "source": "wikimedia",
       "file": "Busanhang_Bridge_taken_from_Yeongdo.jpg",
       "source_url": "https://commons.wikimedia.org/wiki/File:Busanhang_Bridge_taken_from_Yeongdo.jpg",

@@ -6,6 +6,18 @@
   "disclosure": "料金・内容・在庫状況は変更されることがあります。購入前に最新の条件をご確認ください。このリンクはアフィリエイトリンクで、Go2Busanに手数料が支払われる場合がありますが、お客様の負担が増えることはありません。<a href=\"/ja/disclosure.html\">アフィリエイトについて</a>",
   "pages": [
     {
+      "path": "ja/guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-busan-xthesky-ticket",
+      "product": "ticket",
+      "kicker": "海雲台・展望台のチケット",
+      "title": "BUSAN X the SKY のチケットを買う前に比べる",
+      "body": "Klook の商品ページでは、海雲台 LCT の展望台 BUSAN X the SKY の入場券が販売されています。購入前に、日付と入場時間帯、含まれる内容、特定の日に限られるか、キャンセル条件を確認してください。運営会社の1階窓口でも20:30まで当日券を販売しており、ビジット釜山パス公式の施設情報では Aグループ（パープル）・1回無料と案内されています。条件は同じとは限らないので見比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
+      "button": "Klookで BUSAN X the SKY のチケットを確認 ↗"
+    },
+    {
       "path": "ja/guides/haeundae-neighborhood-guide/index.html",
       "en_counterpart": "guides/haeundae-neighborhood-guide/index.html",
       "before": "<section class=\"shell guide-faq\"",
