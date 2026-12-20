@@ -178,6 +178,18 @@
       "button": "See Gamcheon hanbok rental on Klook ↗"
     },
     {
+      "path": "guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-busan-tower-ticket",
+      "product": "ticket",
+      "kicker": "NAMPO · BUSAN TOWER TICKET",
+      "title": "Compare Busan Tower tickets before you go",
+      "body": "Klook lists a Busan Tower Discount Ticket for the observatory in Yongdusan Park on its own product page. Before buying, check the ticket option, the date and validity rule shown for your choice, and the cancellation terms. The tower counter also sells same-day tickets until 21:30, and the Visit Busan Pass lists free observatory admission once in Group B (Blue). Conditions may differ, so compare the details.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/224552-busan-tower-discount-ticket/",
+      "button": "Check Busan Tower tickets on Klook ↗"
+    },
+    {
       "path": "guides/busan-new-year-countdown-2027/index.html",
       "before": "<h2 id=\"new-years-day\">1 January: sunrise and opening hours</h2>",
       "id": "cta-newyear-blueline",

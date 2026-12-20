@@ -279,6 +279,18 @@
       "button": "在 Klook 查看 Visit Busan Pass ↗"
     },
     {
+      "path": "zh-tw/guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-busan-tower-ticket",
+      "product": "ticket",
+      "kicker": "南浦洞・釜山塔門票",
+      "title": "買釜山塔門票前先比較",
+      "body": "Klook 商品頁有販售龍頭山公園釜山塔觀景台的優惠門票。購買前請確認票種、所選方案的日期與有效期限規定，以及取消規定。塔的售票櫃檯也販售當日票到 21:30，Visit Busan Pass 官方設施資料則列為 B 組（藍色）、可免費入場 1 次。條件不一定相同，請逐項比較。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/224552-busan-tower-discount-ticket/",
+      "button": "在 Klook 查看釜山塔門票 ↗"
+    },
+    {
       "path": "zh-tw/guides/travel-mistakes/index.html",
       "before": "<h2 id=\"sources\"",
       "id": "cta-mistakes-pass",
