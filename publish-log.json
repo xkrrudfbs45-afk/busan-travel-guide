@@ -3703,6 +3703,17 @@
       "reply_container_created_at": "2026-12-20T00:00:49.916Z",
       "reply_id": "18122721634797135",
       "reply_error": null
+    },
+    "d47-jp-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T11:00:48.885Z",
+      "creation_id": "18020430155796884",
+      "container_created_at": "2026-12-20T11:00:48.885Z",
+      "thread_id": "17996446665080586",
+      "permalink": "https://www.threads.com/@go2busan.jp/post/DhKvzeTJJ42",
+      "published_at": "2026-12-20T11:00:48.885Z",
+      "last_error": null
     }
   }
 }
