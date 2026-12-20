@@ -352,6 +352,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/75094-lotte-world-busan/",
       "button": "Klookで釜山ロッテワールドのチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方と比べ方</h2>",
+      "id": "cta-songdo-cablecar-book",
+      "product": "ticket",
+      "kicker": "松島・海上ケーブルカーのチケット",
+      "title": "松島海上ケーブルカーのチケットを出発前に比較",
+      "body": "Klookは釜山エアクルーズの松島海上ケーブルカー乗車チケットを独自の商品ページで販売しています。購入前に、エアークルーズ（一般キャビン）かクリスタルクルーズ（透明な床）か、往復か片道か、利用できる日付、キャンセル条件を確認してください。運営会社は現地窓口でも毎日販売しており、公式オンライン予約は翌日から利用できます。天候により運休することがあります。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "Klookで松島ケーブルカーのチケットを確認 ↗"
     }
   ]
 }

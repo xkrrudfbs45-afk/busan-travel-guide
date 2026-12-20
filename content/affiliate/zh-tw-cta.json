@@ -516,6 +516,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/75094-lotte-world-busan/",
       "button": "在 Klook 查看釜山樂天世界門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式與比較</h2>",
+      "id": "cta-songdo-cablecar-book",
+      "product": "ticket",
+      "kicker": "松島・海上纜車票券",
+      "title": "出發前先比較松島海上纜車票券",
+      "body": "Klook 在自家商品頁銷售釜山 Air Cruise 松島海上纜車票券。購買前請確認是 Air Cruise（一般車廂）還是 Crystal Cruise（透明地板）、來回或單程、可使用日期與取消條件。營運單位現場每天也販售票券，官方線上預約則從翌日才可使用。天候不佳時可能停駛。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "在 Klook 查看松島海上纜車票券 ↗"
     }
   ]
 }
