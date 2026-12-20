@@ -850,6 +850,16 @@
       "permalink": "https://www.instagram.com/p/DhJ_1uLIJdM/",
       "published_at": "2026-12-20T04:01:23.403Z",
       "last_error": null
+    },
+    "ig-dec20-1220-us": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-20T17:01:20.378Z",
+      "creation_id": "18142696069745304",
+      "media_id": "17884103871633476",
+      "permalink": "https://www.instagram.com/p/DhLZGleiQX_/",
+      "published_at": "2026-12-20T17:01:20.378Z",
+      "last_error": null
     }
   }
 }
