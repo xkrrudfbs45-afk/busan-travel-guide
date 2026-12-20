@@ -6,6 +6,18 @@
   "disclosure": "Prices, inclusions and availability can change; check the latest terms before you buy. This is an affiliate link — Go2Busan may earn a commission at no extra cost to you. <a href=\"/disclosure.html\">Affiliate disclosure</a>",
   "pages": [
     {
+      "path": "guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-busan-xthesky-ticket",
+      "product": "ticket",
+      "kicker": "HAEUNDAE · OBSERVATORY TICKET",
+      "title": "Compare BUSAN X the SKY tickets before you go",
+      "body": "Klook lists a BUSAN X the SKY admission ticket for the Haeundae LCT observatory on its own product page. Before buying, check the date and entry time, what the ticket includes, whether it is tied to a specific day and the cancellation terms. The operator also sells on-site tickets at the 1F ticket office until 20:30, and the official Visit Busan Pass record lists the observatory in Group A with free admission once. Compare the conditions rather than assuming they are the same.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
+      "button": "Check BUSAN X the SKY tickets on Klook ↗"
+    },
+    {
       "path": "guides/bts-in-busan/index.html",
       "before": "<h2>Respectful fan travel</h2>",
       "id": "cta-bts-gamcheon-hanbok",

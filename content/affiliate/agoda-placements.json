@@ -3,6 +3,33 @@
   "city": "253",
   "pages": [
     {
+      "path": "guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near Haeundae</h2>",
+      "id": "agoda-stay-haeundae-xthesky",
+      "locale": "en",
+      "title": "Hotels near Haeundae Beach and Mipo for your observatory visit",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae, then compare the walk to the LCT Landmark Tower, the room type, the total price with taxes and the cancellation terms before booking. Haeundae Beach and Mipo put the tower within walking distance; Centum City adds malls, Spa Land and metro access a short ride away.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"where-to-stay\">海雲台周辺の宿泊エリア</h2>",
+      "id": "agoda-stay-haeundae-xthesky",
+      "locale": "ja",
+      "title": "海雲台海水浴場・ミポ周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。目的地を海雲台に設定してから、LCTランドマークタワーまでの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。海雲台海水浴場やミポ周辺ならタワーまで徒歩圏内、センタムシティならモールやスパランド、地下鉄が近く、海雲台駅までは短時間です。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-x-the-sky/index.html",
+      "before": "<h2 id=\"where-to-stay\">海雲台附近住哪裡</h2>",
+      "id": "agoda-stay-haeundae-xthesky",
+      "locale": "zh-tw",
+      "title": "海雲台海水浴場與尾浦周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到 LCT 地標大樓的步行距離、房型、含稅總價與取消條件。住海雲台海水浴場或尾浦一帶，觀景台在步行範圍內；住 Centum City 則有商場、Spa Land 與地鐵，到海雲台站只需一小段車程。",
+      "button": "查看釜山住宿（Trip.com）"
+    },
+    {
       "path": "guides/where-to-stay-busan/index.html",
       "before": "<h2 id=\"before-you-go\">A simple hotel checklist</h2>",
       "id": "agoda-stay-main",
