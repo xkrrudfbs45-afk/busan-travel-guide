@@ -172,6 +172,18 @@
       "aff_adid": "1546323"
     },
     {
+      "path": "ja/guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-busan-tower-ticket",
+      "product": "ticket",
+      "kicker": "南浦洞・釜山タワーのチケット",
+      "title": "釜山タワーのチケットを買う前に比べる",
+      "body": "Klook の商品ページでは、龍頭山公園の釜山タワー展望台の割引チケットが販売されています。購入前に、商品の種類、選んだプランの日付・有効期限の条件、キャンセル規定を確認してください。塔の窓口でも21:30まで当日券を販売しており、ビジット釜山パス公式の施設情報では Bグループ（ブルー）・1回無料と案内されています。条件は同じとは限らないので見比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/224552-busan-tower-discount-ticket/",
+      "button": "Klookで釜山タワーのチケットを確認 ↗"
+    },
+    {
       "path": "ja/guides/haeundae-blueline-park-sold-out/index.html",
       "before": "<h2 id=\"faq-title\"",
       "id": "cta-blueline-ticket",

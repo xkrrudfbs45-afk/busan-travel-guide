@@ -192,6 +192,33 @@
       "button": "查看南浦洞附近住宿（Trip.com）"
     },
     {
+      "path": "guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near Nampo</h2>",
+      "id": "agoda-stay-busan-tower-nampo",
+      "locale": "en",
+      "title": "Hotels near Nampo and Yongdusan Park for your tower visit",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Nampo-only list. Set the destination to Nampo or Jung-gu, then compare the walk to the nearest metro exit, the room type, the total price with taxes and the cancellation terms.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"where-to-stay\">南浦周辺の宿泊エリア</h2>",
+      "id": "agoda-stay-busan-tower-nampo",
+      "locale": "ja",
+      "title": "南浦洞・龍頭山公園周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、南浦洞だけの検索結果ではありません。目的地を南浦洞または中区に設定してから、最寄り駅の出口までの徒歩ルート、部屋のタイプ、税込みの合計料金、キャンセル条件を比較してください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-tower-yongdusan-park/index.html",
+      "before": "<h2 id=\"where-to-stay\">南浦附近住哪裡</h2>",
+      "id": "agoda-stay-busan-tower-nampo",
+      "locale": "zh-tw",
+      "title": "南浦洞與龍頭山公園周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示南浦洞。請先把目的地設為南浦洞或中區，再比較到地鐵出口的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
+    },
+    {
       "path": "guides/things-to-do-in-busan/index.html",
       "before": "<h2>2. Haeundae: beaches and coastal experiences</h2>",
       "id": "agoda-stay-things-to-do",
