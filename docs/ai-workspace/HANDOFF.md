@@ -1,3 +1,37 @@
+## 2026-12-20 11:00 KST — 피클: 송도해상케이블카 가이드 3개 언어 신규 + 새해 카운트다운·비짓부산패스 보강 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `af7592f0`(#956 머지 지점). 11:05 KST `https://go2busan.com/version.txt` = `af7592f0…`로 일치. 열린 PR은 Draft **#946·#948** 2건 + 이번 **#957** 1건이고 #957은 #946·#948(둘 다 docs 파일만 수정)과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `e6d7349`(#201 머지 지점), 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE). `main` 직접 머지·배포는 하지 않았다.
+- **11:00~11:10 KST 공식 확인**: ① 부산교통공사 12/31 연장·증편 공지 없음(공지 목록 최신 12/14 2095·2094). ② 부산일보 **'이번주에뭐볼까' 12/15호 미게재**(문화면 최신 12/18 20:39 조성진 인터뷰). ③ **송도해상케이블카 2026-12-20 공지**: 2027-01-01(금) 해맞이 조기 개장 **06:30~20:00**, 발권 마감 19:30(NOTICE MSEQ=216). 공식 홈페이지 동계 12/20 운영 09:00~20:00. ④ SNS(11:06 KST 상태): 오늘 오전 Threads 3건 정상 발행(`d47-jp-1` 08:00 KST, `d46-us-2` 08:00 KST, `d46-tw-1` 09:00 KST, 오류 없음), Instagram은 자정 넘어 `ig-dec20-1219-us`(02:01 KST) 1건 정상 발행, 오늘분 JP 12:00·TW 13:00 예정(아직 시간 전).
+- **11:05~11:10 KST 데이터 확인**:
+  - **Search Console**(`sc-domain:go2busan.com`, 최종 업데이트 2.5시간 전·12/18까지 반영): 최근 28일(11/21~12/18) 클릭 **603**·노출 **26,657**·CTR **2.3%**·평균 **12.1위**(전일 580/26,194/2.2/12.1 → 12/18 하루 +23클릭·+463노출); 최근 7일(12/12~12/18) 클릭 **179**·노출 **6,606**·CTR **2.7%**·평균 **10.4위**(전일 163/6,674/2.4/10.5). 7일 상위 페이지: EN 새해 카운트다운 13클릭/135노출(9.6%, 5.8위), zh-TW 빛축제 12/112(10.7%, 5.4위), JA 결제 10/108(9.3%, 5.8위), zh-TW·JA 설날 9/83·9/41, zh-TW 화장실 8/203, EN 크리스마스빌리지 8/167.
+  - **GA4**(지난 7일 12/13~12/19): 활성 사용자 **420**·새 사용자 418·평균 참여 28초·총수익 ₩0. 세션 자연검색 241·직접 119·소셜 68·AI 23. 국가 대만 95·미국 92·일본 77·한국 57. 이벤트 page_view 510·`affiliate_cta_view` **123**·주요 이벤트 `affiliate_click` 7일 **0건**; 28일(11/22~12/19) `affiliate_cta_view` **355**·`affiliate_click` **3건**. #952~#956 배포 뒤 첫 12/19 집계까지 반영됐지만 아직 7일 클릭 0 → 12/20~21 데이터에서 `affiliate_cta_id`·`affiliate_cta_position`별로 재확인 필요.
+  - **AdSense**: `go2busan.com` 승인 상태 **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 12/18 22:47 KST) 그대로. `gooddayunse.com`은 '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음(10/26)' 그대로.
+
+### Pickle 완료 — 머지 승인 대기
+
+1. **PR [#957](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/957) 송도해상케이블카 가이드(EN·JA·zh-TW) 신규 + 새해 카운트다운·비짓부산패스 보강** — 브랜치 `content/songdo-marine-cable-car-20261220`, 사이트 파일 커밋 `08f66b1c` + HANDOFF 문서 커밋(최종 HEAD는 PR 참조).
+   - **신규 페이지 3개**: `guides/songdo-marine-cable-car/`·`ja/guides/songdo-marine-cable-car/`·`zh-tw/guides/songdo-marine-cable-car/`. 케이블카 전용 페이지가 0건이던 송도해상케이블카(부산에어크루즈) 대상.
+   - **공식 확인값**(운영사 `busanaircruise.co.kr` 12/20 확인): 주소 하부역 부산 서구 송도해변로 171 / 상부역 부산 서구 암남공원로 181, 전화 +82-51-247-9900. **요금**: 에어크루즈(일반) 대인왕복 ₩19,000·편도 ₩15,000·소인왕복 ₩14,000·편도 ₩12,000 / 크리스탈크루즈(투명 바닥) 대인왕복 ₩24,000·편도 ₩19,000·소인왕복 ₩18,000·편도 ₩15,000. 소인 36개월~12세, 대인 13세+, 36개월 미만 무료. **운영시간**: 12~2월 09:00~20:00 / 3~6·9~11월 09:00~21:00 / 7~8월 09:00~22:00, 발권 마감 30분 전. **1/1 2027 조기 개장 06:30~20:00·발권 19:30**(12/20 공지). 최고 86m·1.62km, 왕복 15~20분·시설 포함 60~90분, 현장 발권 상시·공식 온라인예매(놀유니버스)는 익일부터 사용, 차내 음식 금지, 유모차 접어 탑승 가능, 일반 휠체어 가능·전동 휠체어 불가(일반 휠체어로 환승).
+   - **비짓부산패스**: 12/20 공식 목록 기준 **B그룹(블루)**, 무료 혜택은 **크리스탈크루즈 왕복권**. 주소·교통(자갈치역 1번 출구 → 버스 6·26·30·71·96·96-1 또는 남포역 1·8번 출구 → 6·26·30·71, 암남동 주민센터 하차 도보 약 10분), 주차 정보도 반영. **2027-01-01 제휴 종료 4곳**(태종대 다누비 열차·다이아몬드 베이 요트·서프홀릭 다대포·낙동강 생태탐방선)은 `visit-busan-pass-guide` EN·zh-TW에 공지(PS0000001109)와 함께 명시.
+   - **보강 2건**: ① `busan-new-year-countdown-2027` 3개 언어의 송도 항목에 케이블카 1/1 06:30 조기개장 추가 + 새 가이드 링크 + 페이지 update 날짜 12/20. ② `visit-busan-pass-guide` EN·zh-TW에 2027 제휴 종료 4곳 안내 + 「송도해상케이블카는 B그룹으로 유지」 안내·링크, `dateModified` 2026-12-20.
+   - **미검증 제외**: 구청 주관 2027 송도 해맞이 행사(미확인), Klook 가격(변동), 당일 운행 여부(날씨에 따라 변동). Visit Busan 페이지의 구 요금(17,000/22,000)은 낡은 값으로 명시하고 공식 현행가를 사용.
+   - **이미지**: 커버·og:image는 기존 등록된 Busan Tourism Archive 사진 `20250220153350426481_m.png`(제작년도 2020, KOGL Type 1, 기록 사진 캡션). 본문은 Wikimedia Commons `Songdo_Cloud_Trails_Skywalk_Songdo_Beach_Busan_(30809004917).jpg`(bryan..., 2018-10-14, CC BY-SA 2.0)을 `image-credits.json`에 verified로 신규 등록.
+   - **Klook CTA**: `cta-songdo-cablecar-book`(상품 29068, `aff_adid=1546323`, `#ticket-options` 직전) 3개 페이지. **Trip.com 숙소 CTA**: `agoda-stay-songdo-cablecar`(`#where-to-stay` 직전) 3건.
+   - **연결**: sitemap 3 URL(hreflang 4종, lastmod 2026-12-20) · 가이드 인덱스 3개 언어 attractions 섹션 1줄 · `search-index.json` 3건(304 entries cover 301 sitemap guide pages) · 역링크: `songdo-beach-local-breakfast` EN·zh-TW, `busan-new-year-countdown-2027` 3개 언어, `visit-busan-pass-guide` EN·zh-TW. 내부 링크는 남포·자갈치·영도·비 오는 날·겨울·교통카드 등 3개 언어로 연결.
+   - **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 99/99`, `Hotel (Trip.com) CTAs injected: 72 placements`, `search-index coverage ok`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 324 pages 0 findings, `seo-audit` broken local links 0·신규 페이지 WARN/ERROR 0, `image-credit-audit --strict` 0 errors, `inject-affiliate-cta --check` 99, `inject-agoda-cta --check` 72 등) · 로컬 Playwright 8개 URL×3너비(1280/390/360) 가로 넘침·JS 오류 0 · 제목/설명 58/149(EN), 34/87(JA), 30/91(zh-TW).
+
+### Claude 남은 일 (변동 없음 + 1건)
+1. **#957 리뷰·머지 판단** — 송도해상케이블카 가이드 3개 언어 신규 + countdown·pass guide 보강 + CTA 6건 + 역링크. 머지·배포 후 `/guides/songdo-marine-cable-car/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+2. **#194·#195·#196** 승인 대기 그대로(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지).
+3. **#946·#948** 리뷰·머지 판단(둘 다 Draft).
+4. **전환 추적**: #952~#956 배포 후 GA4 7일 `affiliate_cta_view` 123 대비 `affiliate_click` 0건(28일 3건). 12/20~21 집계에서 `affiliate_cta_id`·`affiliate_cta_position`별로 확인 필요. AdSense `go2busan.com`은 '준비 중'·Ads.txt '승인됨'.
+
+### 다음 회차(12/20 15:00·18:00) 확인할 것
+- 12/20(일) 비/진눈깨비·강풍·풍랑 예비특보 — 송도해상케이블카·해운대블루라인파크 운휴 공지, 부산해경·기상특보 발효·해제 여부.
+- 부산교통공사 12/31 심야 연장 시각표(최신 12/14), '이번주에뭐볼까' 12/15호(11:07 미게재) 재확인.
+- SNS: Instagram 오늘 JP 12:00·TW 13:00 KST 발행 상태, Threads 저녁 예약분.
+- 12/31 카운트다운 SNS 초안 6건은 `draft`/`needs_check` 그대로.
+
 ## 2026-12-19 18:00 KST — 피클: 롯데월드 어드벤처 부산 가이드 3개 언어 신규 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `cb59ae35`(#955 머지 지점). 18:05 KST `https://go2busan.com/version.txt` = `cb59ae35…`로 일치. 열린 PR은 Draft **#946·#948** 2건 + 이번 **#956** 1건이고 #956은 #946·#948과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `4ed5483`(#200 머지 지점), 열린 PR **#194·#195·#196** 그대로(모두 MERGEABLE)에 이번 18시 회차의 좋은날 PR **#201**이 추가됐다. `main` 직접 머지·배포는 하지 않았다.

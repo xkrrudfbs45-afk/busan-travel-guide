@@ -259,6 +259,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/75094-lotte-world-busan/",
       "button": "Check the Busan Lotte World ticket on Klook ↗"
+    },
+    {
+      "path": "guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-songdo-cablecar-book",
+      "product": "ticket",
+      "kicker": "SONGDO · MARINE CABLE CAR TICKET",
+      "title": "Compare Songdo Marine Cable Car tickets before you go",
+      "body": "Klook lists the Busan Air Cruise Songdo Marine Cable Car ticket on its own product page. Before buying, check whether the ticket is for the Air Cruise (standard floor) or the Crystal Cruise (transparent floor), whether it is round trip or one way, the date it can be used and the cancellation terms. The operator also sells tickets on site every day; official online bookings are usable from the next day. Weather can suspend service.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "Check Songdo cable car tickets on Klook ↗"
     }
   ]
 }

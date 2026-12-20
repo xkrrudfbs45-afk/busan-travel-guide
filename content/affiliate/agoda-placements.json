@@ -622,6 +622,33 @@
       "title": "機張、奧西利亞、海雲台的住宿，依日期比較",
       "body": "此連結會開啟釜山市區住宿搜尋，並非只顯示機張。請先把目的地設為機張或海雲台，再比較到奧西利亞站的步行距離、房型、含稅總價與取消規定。住奧西利亞站附近可縮短到樂園的步行；住海雲台則餐廳與商店更多，搭東海線到奧西利亞站即可。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near Songdo</h2>",
+      "id": "agoda-stay-songdo-cablecar",
+      "locale": "en",
+      "title": "Hotels near Songdo Beach and Nampo for your cable car day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Songdo-only list. Set the destination to Songdo or Nampo, then compare the walk to the lower station, the room type, the total price with taxes and the cancellation terms before booking. Songdo Beach puts the cable car and the beach within walking distance; Nampo adds restaurants, shops and metro access with a short bus or taxi ride to Songdo.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"where-to-stay\">松島周辺の宿泊エリア</h2>",
+      "id": "agoda-stay-songdo-cablecar",
+      "locale": "ja",
+      "title": "松島海水浴場・南浦周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、松島だけの検索結果ではありません。目的地を松島または南浦に設定してから、下部駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。松島海水浴場周辺ならケーブルカーと海辺が徒歩圏内、南浦なら飲食店や店が多く、地下鉄にも乗りやすく、松島へはバスかタクシーで短時間です。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/songdo-marine-cable-car/index.html",
+      "before": "<h2 id=\"where-to-stay\">松島附近住哪裡</h2>",
+      "id": "agoda-stay-songdo-cablecar",
+      "locale": "zh-tw",
+      "title": "松島海水浴場與南浦周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示松島。請先把目的地設為松島或南浦，再比較到纜車下站的步行距離、房型、含稅總價與取消條件。住松島海水浴場周邊，纜車與海邊都在步行範圍；住南浦則餐廳、商店和地鐵選擇更多，搭公車或計程車到松島不遠。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
