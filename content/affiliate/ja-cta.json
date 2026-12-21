@@ -424,6 +424,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/95929-skyline-luge-ticket-busan/",
       "button": "Klookでスカイラインリュージュ釜山のチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-club-d-oasis-ticket",
+      "product": "ticket",
+      "kicker": "海雲台LCT・クラブディオアシスのチケット",
+      "title": "クラブディオアシスのチケットを出発前に比較",
+      "body": "KlookはクラブディオアシスのSPA・ウォーターパーク入場券を自社の商品ページ（アクティビティ番号98838）で販売しています。Klookは運営会社ではなく第三者販売会社です。購入前に、商品に含まれるもの（統合券はウォーターパーク・サウナ・チョンスダン、スパ券はサウナ・チョンスダン）、時間制限（終日の統合券か6時間のスパ券か）、利用できる日付、キャンセル条件を運営会社の公式料金と比べてください。2026年12月21日確認の公式料金は統合券 ₩54,000、スパ券 ₩33,000です。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
+      "button": "Klookでクラブディオアシスのチケットを確認 ↗"
     }
   ]
 }

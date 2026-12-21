@@ -576,6 +576,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/95929-skyline-luge-ticket-busan/",
       "button": "在 Klook 查看 Skyline Luge 斜坡滑車票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-club-d-oasis-ticket",
+      "product": "ticket",
+      "kicker": "海雲台 LCT・CLUBD OASIS 票券",
+      "title": "出發前先比較 CLUBD OASIS 票券",
+      "body": "Klook 在自家商品頁（商品編號 98838）銷售 CLUBD OASIS 的 SPA 與水上樂園入場券。Klook 是第三方賣家，不是營運公司。購買前請比較方案包含的內容（統合票含水樂園、三溫暖與청수당；SPA 券含三溫暖與청수당）、時間限制（全天統合票或 6 小時 SPA 券）、有效日期與取消條件，並和營運公司官方價格對照。2026年12月21日確認的官方價格為統合票 ₩54,000、SPA 券 ₩33,000。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
+      "button": "在 Klook 查看 CLUBD OASIS 票券 ↗"
     }
   ]
 }

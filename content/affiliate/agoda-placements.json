@@ -757,6 +757,33 @@
       "title": "機張、奧西利亞、海雲台的住宿，依日期比較",
       "body": "此連結會開啟釜山全市的住宿搜尋，並非只顯示機張。請先把目的地設為機張或海雲台，再比較到奧西利亞站的步行距離、房型、含稅總價與取消規定。住奧西利亞站或松亭周邊，離滑車和海東龍宮寺都近；住海雲台則餐廳與商店更多，搭東海線可到奧西利亞站。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near CLUBD OASIS and Haeundae</h2>",
+      "id": "agoda-stay-club-d-oasis-haeundae",
+      "locale": "en",
+      "title": "Hotels near Haeundae Beach and the LCT for your spa day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae, then compare the walk to Haeundae Station or the LCT, the room type, the total price with taxes and the cancellation terms before booking. Staying near Haeundae Beach or Mipo puts CLUBD OASIS, BUSAN X the SKY and the beach within a short walk; Centum City is a few metro stops away.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"where-to-stay\">クラブディオアシスと海雲台周辺の宿泊エリア</h2>",
+      "id": "agoda-stay-club-d-oasis-haeundae",
+      "locale": "ja",
+      "title": "海雲台海水浴場・LCT周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。目的地を海雲台に設定してから、海雲台駅やLCTまでの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。海雲台海水浴場や尾浦周辺に泊まればクラブディオアシス、BUSAN X the SKY、ビーチが徒歩圏内です。センタムシティは地下鉄で数駅の距離にあります。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"where-to-stay\">CLUBD OASIS 與海雲台附近住哪裡</h2>",
+      "id": "agoda-stay-club-d-oasis-haeundae",
+      "locale": "zh-tw",
+      "title": "海雲台海水浴場與 LCT 周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到海雲台站或 LCT 的步行距離、房型、含稅總價與取消規定。住海雲台海水浴場或尾浦一帶，CLUBD OASIS、BUSAN X the SKY 和海灘都在步行範圍內；Centum City 距離地鐵幾站。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
