@@ -588,6 +588,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
       "button": "在 Klook 查看 CLUBD OASIS 票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/sealife-busan-aquarium/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-sealife-busan-ticket",
+      "product": "ticket",
+      "kicker": "海雲台海水浴場・SEA LIFE 釜山票券",
+      "title": "出發前先比較 SEA LIFE 釜山門票",
+      "body": "Klook 在自家商品頁（商品編號 1251）銷售釜山 SEA LIFE 水族館／Brickman 入場票。Klook 是第三方賣家，不是營運公司。2026年12月21日確認的官方售票頁顯示，標準票兒童線上 ₩19,000 起（現場 ₩27,500），成人線上價依日期變動。購買前請確認買的是哪個方案（標準票不含 Brickman）、入場時段、日期與取消條件，並和官方預約頁面比較。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/1251-sea-life-aquarium-busan/",
+      "button": "在 Klook 查看 SEA LIFE 釜山門票 ↗"
     }
   ]
 }
