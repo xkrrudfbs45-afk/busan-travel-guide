@@ -182,6 +182,30 @@
     return 'bottom';
   }
 
+  // Inline partner links that sit outside a [data-cta-id] panel still need a stable CTA id.
+  // Derive one from the destination so affiliate_cta_view (ux.js, same rule) and affiliate_click share it instead of "(not set)".
+  function derivedAffiliateCtaId(url, partner) {
+    try {
+      if (partner === 'klook') {
+        const kSite = url.searchParams.get('k_site');
+        const target = kSite ? new URL(kSite) : url;
+        const activity = target.pathname.match(/\/activity\/(\d+)/);
+        if (activity) return 'klook-activity-' + activity[1];
+        const segments = target.pathname.split('/').filter(Boolean);
+        const slug = segments[segments.length - 1] || 'inline';
+        const prefix = target.pathname.includes('/airport-transfers/') ? 'klook-airport-transfer-' : 'klook-';
+        return (prefix + slug).toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64);
+      }
+      if (partner === 'tripcom') {
+        const sub = url.searchParams.get('trip_sub1');
+        if (sub) return 'tripcom-' + sub.toLowerCase().replace(/[^a-z0-9-]+/g, '-').slice(0, 60);
+        return 'tripcom-stay-' + (url.searchParams.get('city') || 'busan');
+      }
+      if (partner === 'agoda') return 'agoda-stay-' + (url.searchParams.get('city') || 'busan');
+    } catch (_) { /* Ignore malformed destination URLs. */ }
+    return '';
+  }
+
   function registerTrackingHandlers() {
     if (trackingHandlersRegistered) return;
     trackingHandlersRegistered = true;
@@ -279,6 +303,13 @@
       };
       if (ctaPanel?.dataset.ctaId) eventParams.affiliate_cta_id = ctaPanel.dataset.ctaId;
       else if (placementPanel?.dataset.affiliatePlacement) eventParams.affiliate_cta_id = placementPanel.dataset.affiliatePlacement;
+      else {
+        // Same fallback order as ux.js partnerViews: a labelled section, then a URL-derived id.
+        const labelledId = link.closest('section[aria-labelledby]')?.getAttribute('aria-labelledby');
+        const derivedCtaId = labelledId ? '' : derivedAffiliateCtaId(affiliateUrl, affiliatePartner);
+        if (labelledId) eventParams.affiliate_cta_id = labelledId.slice(0, 80);
+        else if (derivedCtaId) eventParams.affiliate_cta_id = derivedCtaId;
+      }
       if (ctaPanel?.dataset.affiliateProduct) eventParams.affiliate_product = ctaPanel.dataset.affiliateProduct;
       const ctaPosition = affiliateCtaPosition(link);
       if (ctaPosition) eventParams.affiliate_cta_position = ctaPosition;

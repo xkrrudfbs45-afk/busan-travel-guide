@@ -31,7 +31,7 @@
     },
     {
       "path": "guides/where-to-stay-busan/index.html",
-      "before": "<h2 id=\"before-you-go\">A simple hotel checklist</h2>",
+      "before": "<h2 id=\"quick-answer\">Pick a base for your actual itinerary</h2>",
       "id": "agoda-stay-main",
       "locale": "en",
       "title": "Compare Busan hotels for your travel dates",
@@ -355,7 +355,7 @@
     },
     {
       "path": "guides/this-week-in-busan/index.html",
-      "before": "<h2 id=\"how-we-choose\">",
+      "before": "<h2>Key dates: Dec 17–27</h2>",
       "id": "agoda-stay-this-week",
       "locale": "en",
       "title": "Staying near this week's events?",

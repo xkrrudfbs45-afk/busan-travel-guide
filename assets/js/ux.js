@@ -283,6 +283,30 @@
       const ratio = (a.getBoundingClientRect().top - box.top) / box.height;
       return ratio < 0.34 ? 'top' : (ratio < 0.67 ? 'middle' : 'bottom');
     };
+    // Same URL-derived fallback id as analytics.js derivedAffiliateCtaId, so an inline partner link without a
+    // [data-cta-id] panel reports the same affiliate_cta_id on view and click instead of "(not set)".
+    const derivedCtaId = (a, partner) => {
+      try {
+        const u = new URL(a.href, location.href);
+        if (partner === 'klook') {
+          const kSite = u.searchParams.get('k_site');
+          const target = kSite ? new URL(kSite) : u;
+          const activity = target.pathname.match(/\/activity\/(\d+)/);
+          if (activity) return 'klook-activity-' + activity[1];
+          const segments = target.pathname.split('/').filter(Boolean);
+          const slug = segments[segments.length - 1] || 'inline';
+          const prefix = target.pathname.includes('/airport-transfers/') ? 'klook-airport-transfer-' : 'klook-';
+          return (prefix + slug).toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 64);
+        }
+        if (partner === 'tripcom') {
+          const sub = u.searchParams.get('trip_sub1');
+          if (sub) return 'tripcom-' + sub.toLowerCase().replace(/[^a-z0-9-]+/g, '-').slice(0, 60);
+          return 'tripcom-stay-' + (u.searchParams.get('city') || 'busan');
+        }
+        if (partner === 'agoda') return 'agoda-stay-' + (u.searchParams.get('city') || 'busan');
+      } catch (_) { /* Ignore malformed URLs. */ }
+      return '';
+    };
     const seen = new Set();
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
@@ -292,7 +316,7 @@
         const box = a.closest('section[aria-labelledby], .pass-conversion-cta, aside, .callout');
         const where = (box && (box.getAttribute('aria-labelledby') || box.className) || 'inline').toString().slice(0, 60);
         const panel = a.closest('[data-cta-id], [data-affiliate-placement]');
-        const ctaId = (panel && (panel.dataset.ctaId || panel.dataset.affiliatePlacement)) || (box && box.getAttribute('aria-labelledby')) || '';
+        const ctaId = (panel && (panel.dataset.ctaId || panel.dataset.affiliatePlacement)) || (box && box.getAttribute('aria-labelledby')) || derivedCtaId(a, partner) || '';
         const key = partner + '|' + (ctaId || where); if (seen.has(key)) return; seen.add(key);
         const params = { affiliate_partner: partner, cta_location: where };
         if (ctaId) params.affiliate_cta_id = String(ctaId).slice(0, 80);

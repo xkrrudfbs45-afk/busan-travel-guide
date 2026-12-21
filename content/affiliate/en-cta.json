@@ -19,7 +19,7 @@
     },
     {
       "path": "guides/bts-in-busan/index.html",
-      "before": "<h2>Respectful fan travel</h2>",
+      "before": "<h2 id=\"at-a-glance\">Jimin's favorite spots in Busan at a glance</h2>",
       "id": "cta-bts-gamcheon-hanbok",
       "kicker": "Gamcheon · Experience",
       "title": "Want to wear hanbok in Gamcheon Culture Village?",
@@ -114,7 +114,7 @@
     },
     {
       "path": "guides/bts-in-busan/index.html",
-      "before": "<h2>Make it a Busan food trip, too</h2>",
+      "before": "<h2>Two practical ways to plan the day</h2>",
       "id": "cta-bts-car-charter",
       "kicker": "Getting around · Private car",
       "title": "Fan stops spread across Busan? Compare a private car for the day",
@@ -158,7 +158,7 @@
     },
     {
       "path": "guides/haeundae-food-guide/index.html",
-      "before": "<h2 id=\"plan\">How to plan a Haeundae food outing</h2>",
+      "before": "<h2 id=\"market\">1. Haeundae Market: casual bites near the beach</h2>",
       "id": "cta-haeundae-food-yacht",
       "kicker": "Haeundae · Evening",
       "title": "Before or after dinner: see Haeundae and Gwangan Bridge from the water",
@@ -203,7 +203,7 @@
     },
     {
       "path": "guides/busan-new-year-countdown-2027/index.html",
-      "before": "<h2 id=\"new-years-day\">1 January: sunrise and opening hours</h2>",
+      "before": "<h2 id=\"confirmed-event\">The confirmed New Year’s Eve event</h2>",
       "id": "cta-newyear-blueline",
       "kicker": "1 January · Haeundae sunrise",
       "title": "Catching the 1 January sunrise at Haeundae?",
@@ -295,6 +295,54 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/29068-busan-air-cruise-cable-car-ticket/",
       "button": "Check Songdo cable car tickets on Klook ↗"
+    },
+    {
+      "path": "guides/haeundae-blueline-park-sold-out/index.html",
+      "before": "<h2 id=\"why-sold-out\">1. Why can’t I find a ticket?</h2>",
+      "id": "cta-blueline-ticket",
+      "product": "ticket",
+      "kicker": "HAEUNDAE · BLUELINE PARK TICKET",
+      "title": "Check live Blueline Park availability on Klook before you change plans",
+      "body": "Klook lists a Haeundae Blueline Park ticket on its own product page. When the official booking site shows no slot for your date, check the live listing, confirm which ride the ticket includes (Beach Train or Sky Capsule), whether it is tied to a time slot and the cancellation terms before paying. The Visit Busan Pass covers the Beach Train but not the Sky Capsule.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Check Blueline Park availability on Klook ↗"
+    },
+    {
+      "path": "guides/visit-busan-pass-guide/index.html",
+      "before": "<h2 id=\"what-is-it\">What is the Visit Busan Pass?</h2>",
+      "id": "cta-vbp-guide-pass",
+      "product": "ticket",
+      "kicker": "VISIT BUSAN PASS · PRICE CHECK",
+      "title": "Compare Visit Busan Pass options and prices on Klook",
+      "body": "Klook sells the Visit Busan Pass on its own product page. Before buying, compare the 24-hour, 48-hour, BIG3 and BIG5 options against the attractions you actually plan to visit, check the current price and the activation rules, and confirm the cancellation terms for your travel dates.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/81576-visit-busan-pass/",
+      "button": "Check current Visit Busan Pass price on Klook ↗"
+    },
+    {
+      "path": "guides/busan-spa-land-guide/index.html",
+      "before": "<h2 id=\"where\">1. Where is Spa Land?</h2>",
+      "id": "cta-spaland-ticket",
+      "product": "ticket",
+      "kicker": "CENTUM CITY · SPA LAND TICKET",
+      "title": "Compare Spa Land ticket options before you go",
+      "body": "Klook lists a Spa Land Centum City ticket on its own product page. Before buying, check the date and opening hours, what the ticket includes, the four-hour limit and the cancellation terms, then compare with the on-site admission price and any current promotion.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/33180-spa-land-centum-city-ticket-busan/",
+      "button": "Check Spa Land ticket options on Klook ↗"
+    },
+    {
+      "path": "guides/zimcarry-busan-station/index.html",
+      "before": "<h2 id=\"storage-or-delivery\">1. Storage and delivery are different services</h2>",
+      "id": "cta-zimcarry-luggage",
+      "product": "service",
+      "kicker": "BUSAN STATION · LUGGAGE SERVICE",
+      "title": "Compare a Busan luggage delivery option on Klook",
+      "body": "Klook lists a Busan airport luggage service on its own product page. It is a separate service, not Zimcarry. If your plan involves moving between Busan Station, Gimhae Airport, the ferry terminal or a hotel, compare the service area, luggage limits, delivery window and booking deadline before choosing.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/5825-airport-luggage-services-busan",
+      "button": "Check Busan luggage service options on Klook ↗"
     }
   ]
 }
