@@ -1,3 +1,37 @@
+## 2026-12-21 11:00 KST — 피클: 경주 당일치기 가이드(EN·JA·zh-TW) 신규 PR 1건 — "Go2Busan 타 도시 확장 0원 테스트" 첫 실행 (머지 승인 대기)
+
+- 기준: `main` `7f5f24d1`(#961 머지 지점). 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#962**가 추가됐고, #962는 #946·#948·#960과 파일이 겹치지 않는다. 좋은날 운세는 오픈 PR **#194·#195·#196** 그대로(이번 회차에 별도 PR 열 예정). `main` 직접 머지·배포는 하지 않았다.
+- **11:00~11:10 KST 공식/상태 확인**:
+  - **AdSense**(`pub-6014933023248071`, 11:08 KST 브라우저): `go2busan.com` **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 12/18 22:47 KST) 그대로. `gooddayunse.com`은 '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음(10/26)' 그대로.
+  - **GA4·Search Console**: 10:15 진단값에서 변화 없음(같은 날 09:50~10:15 확인값: GA4 7일 page_view 524·affiliate_cta_view 145·affiliate_click 2; SC 7일 클릭 193·노출 6.71천·CTR 2.9%·10.2위 / 28일 623·2.71만·2.3%·12위).
+  - **부산교통공사** 공지 목록 최신은 12/14(2095·2094)로 **12/31 연장·증편 시각표 아직 미공고**(11:05 KST).
+  - **부산일보 '이번주에뭐볼까' 12/15호 11:05 기준 미게재**(문화면 최신 12/21 09:00 글). 검색 최신 호는 12/4 게재 12월 1호.
+  - **SNS(11:05 KST)**: 오늘 오전 정상. Threads `d47-us-2`·`d48-jp-1`(08:00 KST)·`d47-tw-1`(09:00 KST) 발행 성공·실패 0. Instagram `ig-dec20-1220-us`(02:01 KST) 발행 성공, `ig-dec20-1221-jp`(12:00 KST)·`ig-dec20-1221-tw`(13:00 KST)는 아직 시간 전. 저녁 예약분 `d48-jp-2`(20:00 KST)·`d47-tw-2`(21:00 KST)·`d48-us-1`(22:00 KST).
+  - **부산시 보도자료**: 09:05 목록 504 타임아웃에 이어 11시에도 별도 긴급 공지 없음(검색 확인). 오늘(12/21) 풍랑주의보는 늦은 오후 해제 예상.
+- **이번 PR 변경 (Go2Busan)**:
+  1) **신규 페이지 3개**: `guides/gyeongju-day-trip-from-busan/`·`ja/guides/gyeongju-day-trip-from-busan/`·`zh-tw/guides/gyeongju-day-trip-from-busan/`. 부산 출발 경주 당일치기 가이드(오늘 스미스님과 합의한 "Go2Busan 모델 타 도시 확장 0원 테스트" 첫 실행).
+  2) **검증값(경주시·사찰·국립경주박물관·코레일·버스 공개데이터, 12/21 확인)**:
+     - **KTX**: 부산역→경주역 약 27~35분, 어른 일반실 ₩10,100, 하루 약 35편(Korail 공개 시간표/TAGO). 경주역은 건천읍(경주역로 80)으로 시내 밖. 역→불국사 시내버스 **700·711·1150**(약 1시간 간격, 711은 터미널·천마총 후문·동궁과 월지·국립경주박물관 경유). ※SRT는 2026-09-01 코레일-SR 통합으로 KTX에 흡수 → 안내문에 SRT 별도 표기하지 않음.
+     - **시외버스**: 부산종합버스터미널(노포동, 1호선 노포역)→경주시외버스터미널 약 50분, 06:20~22:00 약 20분 간격 하루 약 50편, 어른 우등 약 ₩7,700~8,400(출처별 차이 있어 범위 표기·BusTago/Tmoney 확인 안내). 터미널 일대→불국사 시내버스 10·11.
+     - **불국사·석굴암**: **2023-05-04부터 무료**. 11~1월 09:00~17:00(입장 마감 17:00), 2월·10월 17:30, 3~9월 18:00, 연중무휴. 주차 2,000/4,000원. 석굴암은 기상특보 시 출입 통제 가능. ※경주시 입장료 표에는 옛 금액(6,000원)이 남아 있어 사찰 공식 우선 명시.
+     - **대릉원**: 09:00~22:00(입장 마감 21:30, 후문·천마총 09:00~21:30), 대릉원 무료·천마총 성인 3,000원. **첨성대**: 무료, 09:00~22:00(동절기 21:00까지). **동궁과 월지**: 성인 3,000원, 09:00~22:00(매표 마감 21:30), 주차 무료. **국립경주박물관**: 무료, 10:00~18:00(입장 마감 17:30), 1/1·설·추석 휴관, 3·6·9·12월 둘째 월요일 일부 휴실.
+     - **Klook**: 「Gyeongju UNESCO World Heritage Day Tour from Busan」 **activity 11062** — 9~12시간, 4.9/5(6.3K 리뷰)·40K+ booked(12/21 확인). 가격은 날짜별 변동 → 미기재.
+  3) **제휴 CTA**: Klook `cta-gyeongju-daytour-book`(11062, `aff_adid=1546323`, product=tour) 3개 언어 + Trip.com `agoda-stay-gyeongju-daytrip`(`Allianceid=11560207&SID=337360108`, "검색은 부산으로 열리고 목적지를 경주로 바꾸면 된다"는 문구) 3개 언어.
+  4) **이미지**: Wikimedia Commons 4장 — 동궁과 월지(커버·og:image), 불국사 계단, 대릉원 노을, 첨성대. 모두 Basile Morin, CC BY-SA 4.0, 2024년 6월. `image-credits.json` verified 4건 등록.
+  5) **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-21)·`search-index.json` 3건(313 entries cover 310 sitemap guide pages)·가이드 인덱스 EN/JA/zh-TW 각 1줄·역링크 `day-trips-from-busan-gyeongju-ulsan-tongyeong`(EN)·`busan-three-days`(EN). 내부링크: three-days(ja/zh-tw `three-days`), transit-card, where-to-stay-busan, busan-winter-travel-guide, this-week-in-busan, visit-busan-pass-guide(EN·zh-TW).
+- **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 113/113`, `Hotel (Trip.com) CTAs injected: 81 placements`, `search-index coverage ok`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 333 pages 0 findings, `seo-audit` strict, `sitemap-hreflang-audit`, `outbound-link-image-audit`, `image-credit-audit --strict` 0 errors, `analytics-navigation-audit`, `language-switch-audit`, `guide-directory-hreflang-audit`, `inject-affiliate-cta/transfer-compare/agoda-cta/place-maps --check`, `enhance-images/enhance-social-meta --check`) · JSON-LD 3종 파싱 ok · 빌드본에서 Klook/Trip.com CTA 각 1개씩 확인 · 제목/설명 길이 EN 64/137, JA 37/70, zh-TW 35/62. 로컬 Playwright 없음 → 레이아웃 렌더링은 GitHub CI에서 확인.
+- **15시 후보로 명확히 넘김**: 오늘 리서치 **P1-1 `guides/skyline-luge-busan/`**(기장·오시리아 스카이라인 루지 — 공식 FAQ·가격 페이지 검증값 준비됨: Luge 10:00~18:00·Hyfly 11:00~18:00, 3회 ₩36,000·4회 ₩39,000·5회 ₩42,000, Klook 95929). 이번 회차는 시간 관계상 열지 않았다. 이후 P1-2 클럽디오아시스·P1-3 씨라이프·P1-4 요트투어 순.
+
+### Claude 남은 일
+1. **#962 리뷰·머지 판단** — 경주 당일치기 가이드 3개 언어 신규 + Klook 11062·Trip.com CTA + Commons 사진 4장 + 사이트맵/검색인덱스/가이드 인덱스 + 역링크 2파일 + HANDOFF. 머지·배포 후 `/guides/gyeongju-day-trip-from-busan/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+2. **#194·#195·#196** 승인 대기 그대로(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지).
+3. **#946·#948·#960** 리뷰·머지 판단(Draft).
+4. **전환 추적**: 12/21~22 GA4에서 #961의 fallback CTA ID(`klook-activity-5825` 등)와 `(not set)` 감소, 상단으로 옮긴 CTA의 view→click 비율 확인. AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+
+### 다음 회차(12/21 15:00) 확인할 것
+- 15:00 KST: 풍랑주의보 해제 여부, 부산교통공사 12/31 연장 시각표, '이번주에뭐볼까' 12/15호, SNS IG JP(12:00)·TW(13:00) 발행 상태.
+- P1-1 스카이라인 루지 가이드 착수(오늘 리서치 값 그대로, 공식 페이지 재확인 후).
+
 ## 2026-12-21 10:30 KST — 피클: 예약률·제휴 전환 병목 진단 + (not set) 추적 수정·상위 페이지 상단 CTA 보강·KGS 웰컴센터 정정 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `4096aade`(#959 머지 지점). 열린 PR은 Draft **#960·#948·#946** 3건 그대로. 좋은날 운세는 열린 PR **#194·#195·#196** 그대로. `main` 직접 머지·배포는 하지 않았다.
