@@ -552,6 +552,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/29068-busan-air-cruise-cable-car-ticket/",
       "button": "在 Klook 查看松島海上纜車票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">比較慶州一日遊行程與自由行</h2>",
+      "id": "cta-gyeongju-daytour-book",
+      "product": "tour",
+      "kicker": "慶州・釜山出發一日遊",
+      "title": "預訂前先比較釜山出發的慶州一日遊",
+      "body": "Klook 上有多個從釜山出發的慶州一日遊，包括聯合國教科文組織世界遺產一日遊（9～12 小時）以及少人數或私人行程。預訂前請確認接送地點與時間、導覽語言、門票與餐食是否包含、行程內容與取消條件。團費與可預約日期每天變動。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
+      "button": "在 Klook 查看慶州一日遊 ↗"
     }
   ]
 }

@@ -703,6 +703,33 @@
       "title": "松島海水浴場與南浦周邊住宿，依日期比較",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示松島。請先把目的地設為松島或南浦，再比較到纜車下站的步行距離、房型、含稅總價與取消條件。住松島海水浴場周邊，纜車與海邊都在步行範圍；住南浦則餐廳、商店和地鐵選擇更多，搭公車或計程車到松島不遠。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay: a Busan base or a night in Gyeongju</h2>",
+      "id": "agoda-stay-gyeongju-daytrip",
+      "locale": "en",
+      "title": "Hotels in Busan or Gyeongju for your day trip",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Gyeongju-only list. Set the destination to Gyeongju (경주) to compare Gyeongju stays, or keep Busan if you are picking a base there. Compare the walk to the station or bus stop, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">宿泊は釜山拠点か、慶州に1泊か</h2>",
+      "id": "agoda-stay-gyeongju-daytrip",
+      "locale": "ja",
+      "title": "釜山か慶州か、日程でホテルを比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、慶州だけの検索結果ではありません。目的地を慶州（경주）に変えると慶州の宿を比べられ、釜山を拠点にするならそのまま釜山で検索してください。駅やバス停からの距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">住釜山還是住慶州一晚？</h2>",
+      "id": "agoda-stay-gyeongju-daytrip",
+      "locale": "zh-tw",
+      "title": "住釜山或慶州？依日期比較住宿",
+      "body": "此連結會開啟釜山全市的住宿搜尋，並非只顯示慶州。請把目的地改成慶州（경주）再比較慶州住宿；若選擇釜山作為據點，就留在釜山搜尋。比較走到車站或巴士站的距離、房型、含稅總價與取消規定。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

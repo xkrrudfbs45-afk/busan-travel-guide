@@ -400,6 +400,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/33180-spa-land-centum-city-ticket-busan/",
       "button": "Klookでスパランドのチケットを見る ↗"
+    },
+    {
+      "path": "ja/guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">慶州日帰りツアーと個人旅行の比較</h2>",
+      "id": "cta-gyeongju-daytour-book",
+      "product": "tour",
+      "kicker": "慶州・釜山発デイツアー",
+      "title": "予約前に釜山発の慶州デイツアーを比較",
+      "body": "Klookには釜山発の慶州デイツアーがいくつか掲載されています。ユネスコ世界遺産デイツアー（9〜12時間）のほか、少人数やプライベートのプランもあります。予約前に送迎場所と時刻、ガイドの言語、入場料や食事が含まれるか、行程、キャンセル条件を確認してください。料金と空き状況は日ごとに変わります。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
+      "button": "Klookで慶州デイツアーを確認 ↗"
     }
   ]
 }
