@@ -367,6 +367,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/95929-skyline-luge-ticket-busan/",
       "button": "Check Skyline Luge Busan tickets on Klook ↗"
+    },
+    {
+      "path": "guides/club-d-oasis/index.html",
+      "before": "<h2 id=\"ticket-options\">Compare ticket options before you buy</h2>",
+      "id": "cta-club-d-oasis-ticket",
+      "product": "ticket",
+      "kicker": "HAEUNDAE LCT · CLUBD OASIS TICKET",
+      "title": "Compare CLUBD OASIS tickets before you buy",
+      "body": "Klook lists CLUBD OASIS Spa & Water Park admission on its own product page (activity 98838). Klook is a third-party seller, not the operator. Before you buy, compare what the option includes — a combo ticket covers the water park, sauna and Cheongsudang, while a spa ticket covers the sauna and Cheongsudang — the time limit (all-day combo or 6-hour spa ticket), the date it is valid for and the cancellation terms with the operator's official rates. Official rates checked on 21 December 2026: combo ₩54,000, spa ₩33,000.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
+      "button": "Check CLUBD OASIS tickets on Klook ↗"
     }
   ]
 }
