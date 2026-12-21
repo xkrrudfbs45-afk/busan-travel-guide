@@ -1,3 +1,43 @@
+## 2026-12-21 15:00 KST — 피클: 스카이라인 루지 부산 가이드 3개 언어 신규 PR 1건 + 좋은날 운세 TW 開運・轉運 가이드 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `c0a38818`(#962 머지 지점). 15:04 KST `https://go2busan.com/version.txt` = `c0a3881841f375…`로 일치. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#963**이 추가됐고, #963은 #946·#948·#960과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `7bd297e`(#205 머지 지점), 열린 PR **#194·#195·#196** 그대로에 이번 15시 회차의 좋은날 PR **#206**이 추가됐다. `main` 직접 머지·배포는 하지 않았다.
+- **15:03~15:12 KST 상황 점검**:
+  - **기상(변동)**: 기상청 특보 통보문 09:00 — **남해동부앞바다(부산앞바다·거제시동부앞바다) 풍랑주의보 11:00 해제**(예상했던 15~18시보다 이름). 15:00 특보 발효현황 기준 발효 중인 풍랑주의보는 남해동부바깥먼바다·제주도 앞/먼바다뿐이고 남해동부앞바다는 빠져 있음. 12:00 통보문으로 남해동부안쪽먼바다 14:00 해제, 남해동부중간먼바다는 15~18시 해제 예고 유지. 05:00 통보문 참고사항대로 오늘까지 너울에 의한 높은 물결은 주의. 부산에코 06:05 기사(15~18시 해제 예상)보다 빨리 해제됨 → 사이트에 풍랑주의보 문구는 쓰지 않음.
+  - **송도해상케이블카**: 공식 홈 15:06 기준 오늘(12/21) 운영시간 09:00~20:00 표시, 최신 공지는 12/20 「2027년 1월 1일 해맞이 조기개장」·11/17 동계 영업시간·11/04 점검공지로 **운휴 공지 없음**.
+  - **해운대블루라인파크**: 최신 공지 idx 1643 「2027 새해맞이 '해맞이 특별 열차' & 스카이캡슐 조기 운행 안내」 그대로, **운휴 공지 없음**.
+  - **부산교통공사**: 공지 목록 최신 12/14(2095·2094) → **12/31 연장·증편 시각표 아직 미공고**(15:05 KST).
+  - **부산일보 '이번주에뭐볼까' 12/15호**: 문화면 최신 12/21 13:32 등, **15:07 기준 미게재**(검색 최신 호는 12/4 12월 1호) → 주간 회차 보강 없음.
+  - **SNS(15:04 KST)**: `instagram-state` publish-log — 오늘 **`ig-dec20-1221-jp` 12:01 KST 발행**(https://www.instagram.com/p/DhMdx2hjtMS/) · **`ig-dec20-1221-tw` 13:15 KST 발행**(https://www.instagram.com/p/DhMmMbygPq0/), failed/missed 0. `threads-state` publish-log — 오늘 `d47-tw-1` 09:01 KST 발행·답글 done(https://www.threads.com/@go2busan.tw/post/DhMJGfkG1Pa), 오류 0. 오늘 남은 예약은 `d48-jp-2`(20:00 KST)·`d47-tw-2`(21:00)·`d48-us-1`(22:00). `gh run list` 인스타·스레드 워크플로 최근 실행(15:00 KST까지) 모두 **success**.
+- **이번 PR 변경 (Go2Busan)**:
+  1) **신규 페이지 3개**: `guides/skyline-luge-busan/`·`ja/guides/skyline-luge-busan/`·`zh-tw/guides/skyline-luge-busan/`. 사이트에 전용 페이지가 0건이던 기장·오시리아 **스카이라인 루지 부산**(오늘 리서치 P1-1).
+  2) **공식 1차 확인값(2026-12-21 15:05~15:10 KST, busan.skylineluge.kr)**:
+     - **운영**: Luge(스카이드라이드 포함) 10:00~18:00 · Hyfly 지프라인 11:00~18:00 · **마지막 발권 17:15**(폐장 45분 전). 당일 사정으로 예고 없이 변경 가능(공식 open-hours·FAQ). 공식 페이지에 Skyride 개별 시간 표기가 없어 "Luge includes the Skyride chairlift"로 표기.
+     - **요금(공식 pricing-packages)**: Luge 3회 ₩36,000 / 4회 ₩39,000 / 5회 ₩42,000(성인, Skyride 포함) · Tandem(아동) ₩15,000. Hyfly 콤보 2+1 ₩66,000 / 3+1 ₩69,000 / 4+1 ₩72,000 / 5+1 ₩75,000. 연간 멤버십 ₩95,000.
+     - **탑승 조건(공식 FAQ)**: 110cm·만 6세 이상 단독(직원 재량). 85~110cm는 만 19세 이상 보호자 동반 Tandem 필수, 110~120cm는 6세 이상이면 직원 재량 단독 가능(또는 Tandem), 120cm 이상은 성인 요금. 85cm 미만·임산부·음주·심장/고혈압/디스크 등 탑승 불가. Hyfly 25~120kg·18세 미만 보호자 동의서·2인 합산 30~120kg. 1회 약 15~20분.
+     - **날씨**: 가벼운 비는 운행, 강풍·폭우·천둥번개 시 중단. **주차**: 평일·주말 무료(만차 시 GS Retail E-Mart 주차장). **락커**: 소형 ₩2,000·대형 ₩4,000(4시간), 유모차·캐리어는 리테일 숍 보관 ₩4,000. 전 구간 휴대폰 사용 금지, 액션캠은 신체·헬멧 고정 시만 허용(셀카봉·손 촬영 금지).
+     - **티켓 수령**: 공식 온라인 티켓은 이메일 PDF/QR로 스카이드라이드 탑승 줄에서 바로 사용. **Klook·Trip.com·네이버·쿠팡·야놀자 등 제3자 티켓은 현장 카운터에서 실물 티켓 교환 후 탑승**. 1회 구매분은 QR 1개 발권(따로 입장 시 카운터 사전 확인).
+     - **오는 길(공식 getting-here)**: 동해선 **오시리아역**(부산역→부전역 환승 / 노포역→교대역 환승), 공항 경전철→사상역→2호선 BEXCO역→동해선 오시리아역. 버스 **1003·1001·181** '용궁사·국립수산과학원' 정류소(노포 1002·181, 공항 307→181). **공식 페이지에 도보 시간이 없어 도보 20분/3분 Klook 수치는 쓰지 않고 "지도 앱에서 확인"으로 안내**.
+     - **Visit Busan Pass**: 공식 대상 시설 목록(visitbusanpass.com/attractions, 15:08 확인)에 **Skyline Luge Busan — FREE — PURPLE**로 확인. 포함 횟수·조건은 공식 시설 페이지 확인으로 안내. (미검증 3자 정보인 "패스 A그룹" 명칭은 쓰지 않음.)
+     - **참고(VisitKorea vcontsId=187019)**: 4개 트랙 총 2.4km, Skyride로 출발점 이동.
+  3) **제휴 CTA**: Klook `cta-skyline-luge-ticket`(activity **95929**, `aff_adid=1546323`, `#ticket-options` 직전, 3개 언어) + Trip.com 숙소 `agoda-stay-skyline-luge-gijang`(`#where-to-stay` 직전, 3개 언어).
+  4) **사진(라이선스 확인)**: 커버·og:image Wikimedia Commons `Osiria_Station_24-Nov-2018.jpg`(皓月旗, CC BY-SA 4.0, 기등록 verified — 공식 교통 안내에 나오는 동해선 오시리아역), 본문 `Busan_bus_181.jpg`(Wikiwater2020, 2019-02-26, CC BY-SA 3.0, **신규 verified 등록** — 181번 버스), 부산관광아카이브 `20250306172224539219_m.png`(SummerTree·림성환, KOGL Type 1, 기등록 verified — 오시리아 해안 산책로, 배경). 루지 시설 자체의 자유 이용 가능 사진이 없어 3장 모두 배경 사진으로 쓰고 캡션·편집 메모에 명시.
+  5) **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-21)·`search-index.json` 3건(316 entries cover 313 sitemap guide pages)·가이드 인덱스 EN/JA/zh-TW 각 1줄·역링크 9파일(`lotte-world-adventure-busan` EN·JA·zh-TW, `haedong-yonggungsa` 3개 언어, `where-to-stay-songjeong-gijang` 3개 언어 — 본문 Skyline Luge 링크 포함).
+- **검증(Go2Busan)**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 116/116`, `Hotel (Trip.com) CTAs injected: 84 placements`, `search-index coverage ok`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 336 pages 0 findings, `seo-audit`, `sitemap-hreflang-audit`, `outbound-link-image-audit`, `homepage-food-image-audit`, `image-credit-audit --strict` 0 errors, `analytics-navigation-audit`, `build-social-calendar --check`, `social-content-audit`, `language-switch-audit`, `guide-directory-hreflang-audit`, `inject-affiliate-cta/transfer-compare/agoda-cta/place-maps --check`, `enhance-images/social-meta --check public`, `node --check assets/js/*.js`) · 빌드본 3페이지 HTML 태그 밸런스 ok·JSON-LD(BreadcrumbList·Article·FAQPage) 파싱 ok·Klook/Trip.com CTA 각 1개 확인 · 제목/설명 EN 59/139, JA 45/79, zh-TW 51/70. GitHub CI **2/2 pass**(Crawl local SEO hygiene·Rendered layout), `MERGEABLE`/`CLEAN`. 로컬 Playwright 없음 → 레이아웃은 GitHub CI에서 확인.
+- **좋은날 운세 PR [#206](https://github.com/xkrrudfbs45-afk/joeunnal/pull/206) TW `/tw/2027/kaoyun/` 「2027 開運・轉運指南」 신규 입구 페이지** — 브랜치 `content/tw-2027-kaoyun-20261221`, 커밋 `c12d12c`. **`public/sitemap.xml`·`api/`·가격·결제 코드 미변경**, #194·#195·#196과 파일 겹침 없음. 파일 6개(신규 1 + 링크 5: `/tw/2027/`·`lucky-color`·`caiyun`·`ganqing`·`lichun`). 2027 丁未羊年(火生土) 흐름·환경 정리·입춘(2/4 09:46 대만시간) 전후 정리·12 生肖行動重點(우리 lucky-color 색 데이터와 일치)·유파별 차이·보장 아님 고지를 담고, 무료 `/tw/2027/#s27` → `NT$99` 완전 리포트 CTA와 FAQ 5문항(`FAQPage` JSON-LD)을 연결. 타사 표·문장 복사 없음. 로컬 `node --test` **145 pass**, `sns-dry-lint` exit 0. HEAD `c12d12c`, OPEN·`MERGEABLE`/`CLEAN`, GitHub CI `test`·Vercel Preview Comments pass.
+
+### Claude 남은 일
+1. **#963 리뷰·머지 판단** — 스카이라인 루지 부산 가이드 3개 언어 신규 + Klook 95929·Trip.com CTA + Commons/아카이브 사진 3장 + 사이트맵/검색인덱스/가이드 인덱스 + 역링크 9파일 + HANDOFF. 머지·배포 후 `/guides/skyline-luge-busan/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+2. **#206 리뷰·머지 판단** — 좋은날 TW `kaoyun` 신규 페이지 + 내부 링크 5파일(sitemap 미변경). 머지 후 `/tw/2027/kaoyun/` 라이브 200 확인.
+3. **#194·#195·#196** 승인 대기 그대로(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지, `api/`·가격 코드 수정 금지).
+4. **#946·#948·#960** 리뷰·머지 판단(Draft).
+5. **전환 추적**: 12/21~22 GA4에서 #961의 fallback CTA ID(`klook-activity-5825` 등)와 `(not set)` 감소, 상단 CTA의 view→click 비율 확인. AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+
+### 다음 회차(12/21 18:00) 확인할 것
+- 남해동부 바깥먼바다·제주 풍랑주의보 해제 여부와 너울·해경 위험예보, 송도해상케이블카·블루라인파크 운휴 공지.
+- 부산교통공사 12/31 연장·증편 시각표(미공고), '이번주에뭐볼까' 12/15호(15:07 미게재).
+- SNS 저녁 Threads 예약분 `d48-jp-2`(20:00 KST)·`d47-tw-2`(21:00)·`d48-us-1`(22:00) 발행 상태. 내일 Instagram 12:00 JP·13:00 TW 예약분.
+- 12/31 카운트다운 SNS 초안 6건 `draft`/`needs_check` 그대로.
+
 ## 2026-12-21 11:00 KST — 피클: 경주 당일치기 가이드(EN·JA·zh-TW) 신규 PR 1건 — "Go2Busan 타 도시 확장 0원 테스트" 첫 실행 (머지 승인 대기)
 
 - 기준: `main` `7f5f24d1`(#961 머지 지점). 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#962**가 추가됐고, #962는 #946·#948·#960과 파일이 겹치지 않는다. 좋은날 운세는 오픈 PR **#194·#195·#196** 그대로(이번 회차에 별도 PR 열 예정). `main` 직접 머지·배포는 하지 않았다.

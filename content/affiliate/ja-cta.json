@@ -412,6 +412,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
       "button": "Klookで慶州デイツアーを確認 ↗"
+    },
+    {
+      "path": "ja/guides/skyline-luge-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-skyline-luge-ticket",
+      "product": "ticket",
+      "kicker": "機張・スカイラインリュージュのチケット",
+      "title": "スカイラインリュージュ釜山のチケットを出発前に比較",
+      "body": "Klookはスカイラインリュージュ釜山の乗車チケットを独自の商品ページで販売しています。運営会社は、Klookなど第三者サイトで買ったチケットは利用前に現地のチケット窓口で実物のチケットに交換が必要と案内しています。購入前に、回数、含まれるもの（各回にスカイライド付き）、利用日・有効期間、キャンセル条件を公式チケットページと比べ、当日の営業時間と天候による運営案内も確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/95929-skyline-luge-ticket-busan/",
+      "button": "Klookでスカイラインリュージュ釜山のチケットを確認 ↗"
     }
   ]
 }

@@ -355,6 +355,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
       "button": "Check Gyeongju day tours on Klook ↗"
+    },
+    {
+      "path": "guides/skyline-luge-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-skyline-luge-ticket",
+      "product": "ticket",
+      "kicker": "GIJANG · SKYLINE LUGE TICKET",
+      "title": "Compare Skyline Luge Busan tickets before you buy",
+      "body": "Klook lists a Skyline Luge Busan ticket on its own product page. The operator says tickets bought through third-party platforms such as Klook must be exchanged for a physical ticket at the on-site ticket counter before use. Before you buy, compare the ride count, what is included (each luge ride comes with the Skyride chairlift), the date or validity period and the cancellation terms with the operator's official ticket page — and check the day's opening hours and weather notices.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/95929-skyline-luge-ticket-busan/",
+      "button": "Check Skyline Luge Busan tickets on Klook ↗"
     }
   ]
 }

@@ -564,6 +564,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
       "button": "在 Klook 查看慶州一日遊 ↗"
+    },
+    {
+      "path": "zh-tw/guides/skyline-luge-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-skyline-luge-ticket",
+      "product": "ticket",
+      "kicker": "機張・Skyline Luge 斜坡滑車票券",
+      "title": "出發前先比較 Skyline Luge 斜坡滑車票券",
+      "body": "Klook 在自家商品頁銷售釜山 Skyline Luge 斜坡滑車票券。營運公司說明，透過 Klook 等第三方平台購買的票，使用前要在現場售票口換成實體票。購買前請確認搭乘次數、包含內容（每趟斜坡滑車都含 Skyride 吊椅）、使用日期或有效期與取消條件，並和官方售票頁對照；當天的營業時間與天候營運公告也請一併確認。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/95929-skyline-luge-ticket-busan/",
+      "button": "在 Klook 查看 Skyline Luge 斜坡滑車票券 ↗"
     }
   ]
 }
