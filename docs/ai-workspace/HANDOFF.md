@@ -1,3 +1,40 @@
+## 2026-12-21 18:00 KST — 피클: SEA LIFE 부산 아쿠아리움 3개 언어 신규 가이드 PR 1건 + 좋은날 운세 TW 2027 財位 페이지 PR 1건 (머지 승인 대기)
+
+- 기준: `main` `638b5b28`(#964 머지 지점, 16:15). 18:03 KST `https://go2busan.com/version.txt` = `638b5b28d13b9f74…`로 일치. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 PR이 추가됐고, #946(docs 1)·#960(docs 1)·#948(scripts/instagram 2)과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `8b3c96f`(JA hatsumode 머지 지점)이고 열린 PR **#194·#195·#196** 그대로에 이번 18시 회차의 좋은날 PR이 추가된다. `main` 직접 머지·배포는 하지 않았다.
+- **18:03~18:12 KST 실측·상태 점검**:
+  - **GA4(`p561839877`)**: 최근 7일(12/14~12/20) 활성 사용자 **437**·새 사용자 434·평균 참여 27초·이벤트 2.2천·`page_view` 524·`affiliate_cta_view` 145·주요 이벤트 `affiliate_click` 2(전 기간과 동일, 12/21 데이터는 아직 미반영). 28일(11/23~12/20) 활성 사용자 1.2천·`page_view` 1.5천·`affiliate_cta_view` 379·`affiliate_click` 5·총수익 ₩0. 7일 채널: Organic Search 251·Direct 124·Organic Social 72·AI Assistant 22. 국가: US 102·Taiwan 97·Japan 79·Korea 56·Hong Kong 28. **12/20 하루 활성 사용자 61**.
+  - **Search Console(`sc-domain:go2busan.com`, 12/19까지 반영·3.5시간 전 업데이트)**: 최근 7일(12/13~19) 클릭 **193**·노출 **6,707**·CTR **2.9%**·평균 **10.2위**. 28일(11/22~12/19) 클릭 **623**·노출 **27,094**·CTR **2.3%**·평균 **12위**. (오전 확인값과 동일 — 신규 데이터 없음)
+  - **AdSense(`pub-6014933023248071`)**: `go2busan.com` **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 12/18 22:47 KST) 그대로. `gooddayunse.com`은 '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음(10/26)' 그대로.
+  - **부산교통공사** 공지 목록 최신 12/14(2095·2094) → **12/31 연장·증편 시각표 아직 미공고**(18:05 KST, `web_fetch` 확인. 브라우저는 차단).
+  - **부산일보 '이번주에뭐볼까' 12/15호**: 18:06 KST 문화면 최신 12/21 16:55(제야음악회)까지 확인, **미게재**(검색 최신 호는 12/4 게재 12월 1호).
+  - **SNS(18:05 KST)**: 인스타그램 — 오늘 `ig-dec20-1221-jp` 12:00 KST 발행(https://www.instagram.com/p/DhMdx2hjtMS/)·`ig-dec20-1221-tw` 13:15 KST 발행(https://www.instagram.com/p/DhMmMbygPq0/), failed 0. 스레드 — `d47-us-2`·`d48-jp-1`(08:00 KST)·`d47-tw-1`(09:01 KST, 답글 done) 발행, 실패 0. 오늘 남은 예약: `d48-jp-2`(20:00)·`d47-tw-2`(21:00)·`d48-us-1`(22:00). 인스타·스레드 발행 워크플로 최근 실행 모두 **success**.
+- **이번 PR 변경 (Go2Busan)**: `guides/sealife-busan-aquarium/`·`ja/guides/sealife-busan-aquarium/`·`zh-tw/guides/sealife-busan-aquarium/` 신규 3개 언어 페이지.
+  1) **공식 1차 확인값(2026-12-21 18:10~18:25 KST, visitsealife.com/busan/en·ko·jp 직접 확인)**:
+     - **위치·전화**: 해운대구 해운대해변로 266(중동), 해운대해수욕장 바로 앞, 지하 1~3층(한국 FAQ: 지상 1층+지하 3층, 각 층 엘리베이터). 대표 051-740-1700.
+     - **운영시간(공식 opening-hours)**: 월~금 10:00~19:00(마지막 입장 18:00), 토·일·공휴일 10:00~20:00(마지막 입장 19:00). 연중무휴. 공식 페이지 12/21(월)·12/22(화) 모두 10:00~19:00 표시.("현장·기상상황에 따라 변경 가능") 한국어 FAQ에는 구버전 시간(월~금 10~18)이 남아 있어 opening-hours 페이지를 기준으로 씀.
+     - **요금(공식 tickets-passes)**: 공개 온라인 페이지에는 **소인(36개월~13세) 가격만** 표시 — SEA LIFE 부산 입장권 소인 온라인 19,000원~·현장 27,500원(사전예약 최대 31% 할인), 부산 아쿠아리움+Brickman 입장권 소인 25,000원~·별도 구매 시 40,500원, 붕어싸만코 스페셜 티켓 소인 21,600원~·최대 30,100원(최대 29% 할인). **대인 온라인 최저가는 날짜별 변동이라 단정하지 않음.** 대인(14세 이상 중1~성인)·소인(36개월~13세 초6) 구분은 한국어 티켓 페이지 기준. **대인 현장 정상가 32,000원**은 공식 일본어 티켓 페이지 일반요금표(大人 ₩32,000·小人 ₩27,500)와 VisitKorea 영어 안내(Adults 32,000/Children 27,500/Senior 21,000)로 확인. 36개월 미만 무료(영문 페이지: 유료 성인 1인당 1명 무료, 추가 1명 ₩26,500). 연간이용권 싱글 ₩100,000 소인·₩120,000 대인 / 트리플 ₩179,000.
+     - **예약·환불 규칙(공식)**: 온라인권은 지정 방문일·선택 시간대 입장(늦으면 입장 거절 가능), 입장 후 폐장까지 체류 가능, **재입장 불가**. 일정 변경은 방문 전날까지 최대 5회(원 방문일 -7일~+35일, 같은 요금 날짜만), 당일 변경 불가. 취소는 방문 전날까지(당일 취소 불가), 환불 약 7일 소요. 한 예약번호의 여러 장은 부분 사용·부분 취소 불가. 할인 중복 불가. 외국인 결제 Visa/Mastercard/JCB. 장애인 요금은 증빙 제시 시 현장 구매(동반자 할인 없음).
+     - **전시·공연(공식 feeds-talks·zones)**: 상어 먹이주기 14:00(B3 열대 해양), 인어공주 공연 11:00/13:00/15:00/16:30(주말·공휴일 17:30 추가, B3), 펭귄 먹이 11:30/15:30(B2), 아기수달 먹이 10:30/14:30(B2), 상어 생태 설명 12:00(B2), 가오리 세션 16:00(B3). 모두 입장권 포함·전 연령. 존: 상어존(B2)·바다거북 구조대(B3)·해마왕국(B3)·밤의 바다(B2), 270도 해저터널, 락풀체험. Klook 설명: 250종·1만여 마리.
+     - **교통·주차·편의(공식 directions·accessibility·FAQ)**: 지하철 2호선 해운대역 3번 또는 5번 출구 도보 약 10분. 부산역발 버스 1001·1003, 공항발 307 → 해운대해수욕장 하차. 주차: 수족관 주차장 30분당 ₩1,000(유료) / 해운대해수욕장 대형 주차장(그랜드호텔 건너편, 도보 5~7분) 최초 1시간 30분 무료 이후 30분당 ₩1,500, 입구 매표소·기념품점에서 주차 스탬프. 유모차 대여 없음(지참 가능·엘리베이터), 휠체어 매표소 선착순 대여, B1 장애인 화장실, 장애인 전용 주차석, 무장애 문의 051-740-1822.
+     - **Visit Busan Pass(공식 attractions 목록 18:12 KST 확인)**: 목록에 SEA LIFE 부산 아쿠아리움 **없음(미포함)** → "패스로 무료"라고 쓰지 않았고, '패스 무료 대상 아님·별도 티켓 필요'로 안내.
+     - **Klook activity/1251**(공개 리스팅·검색 인덱스로 확인. 18:10 KST Klook 실페이지는 봇 차단·web_fetch 504로 직접 열람 실패): 상품명 "Busan SEA LIFE Aquarium / Brickman Admission Ticket", 4.7/5(4.1K 리뷰)·100K+ booked, Klook 전용 스킵더라인 레인, 1~3시간, 2026-08-03부터 일부 공연 시간 변경 공지. 가격은 날짜·옵션별 변동이라 단정하지 않음.
+  2) **제휴 CTA**: Klook `cta-sealife-busan-ticket`(activity **1251**, `aff_adid=1546323`, `#ticket-options` 직전, 3개 언어) + Trip.com 숙소 `agoda-stay-sealife-busan-haeundae`(`#where-to-stay` 직전, 3개 언어, Allianceid=11560207&SID=337360108).
+  3) **사진(라이선스 확인, 신규 verified 2장 등록)**: 커버·og:image Wikimedia Commons `Sea_Life_Busan_Aquarium_12.jpg`(Ryan Bodenstein, 2015-02-21, CC BY 2.0, Flickr review passed — 수족관 내부 수조의 가오리), 본문 `Sea_Life_Busan_Aquarium_18.jpg`(Joamm Tall, 2011-05-05, CC BY-SA 2.0, Flickr review passed — 점박이 가오리), 해운대 배경 `Busan_City_Haeundae_Beach.jpg`(부산광역시, 2024-09-15, KOGL Type 1, 기등록 verified). 두 수족관 사진은 2011·2015년 과거 전시 사진으로 캡션·편집 메모에 명시. 공식·Klook 사진은 쓰지 않음.
+  4) **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-21)·`assets/data/search-index.json` 3건(322 entries cover 319 sitemap guide pages)·가이드 인덱스 EN/JA/zh-TW 각 1줄·역링크 12파일: `haeundae-neighborhood-guide` 3개 언어(본문+관련 가이드), `busan-rainy-day-guide`(JA·zh-TW는 `rainy-day`) 3개 언어, `busan-winter-travel-guide` 3개 언어, `busan-with-kids` 3개 언어, `zh-tw/guides/busan-family-travel` 1파일.
+- **검증(Go2Busan)**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 122/122`, `Hotel (Trip.com) CTAs injected: 90 placements`, `search-index coverage ok`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 342 pages 0 findings, `seo-audit` 신규 페이지 WARN/ERROR 0, `sitemap-hreflang-audit`, `outbound-link-image-audit`, `homepage-food-image-audit`, `image-credit-audit --strict` 0 errors, `analytics-navigation-audit`, `build-social-calendar --check`, `social-content-audit`, `language-switch-audit`, `guide-directory-hreflang-audit`, `inject-affiliate-cta/transfer-compare/agoda-cta/place-maps --check`, `enhance-images/enhance-social-meta --check public`, `node --check assets/js/*.js`) · 빌드본 3페이지 HTML 태그 밸런스·JSON-LD(BreadcrumbList·Article·FAQPage) 파싱 ok·FAQ 6문항 visible/JSON-LD 일치·Klook CTA/Trip.com CTA 각 1개 주입 확인·로컬 링크 깨짐 0. 로컬 Playwright 없음 → 레이아웃은 GitHub CI에서 확인.
+- **좋은날 운세 PR**: `content/tw-2027-caiwei-20261221` → `/tw/2027/caiwei/` 「2027 財位與招財擺設」 신규. `public/sitemap.xml`·`api/`·가격·결제 코드 미변경, #194·#195·#196과 파일 겹침 없음. 2027 流年財位(東南 八白財星·中宮 九紫·西南 六白), 明財位 vs 流年財位 vs 宅盤 구분, 현실적 배치 팁, 유파·집 구조 차이·"효과 보장 아님·참고" 고지. 내부 링크 `/tw/2027/`·`caiyun`·`lucky-color`·`kaoyun`·`an-taisui` 등 + 무료→NT$99 리포트 CTA.
+
+### Claude 남은 일
+1. **이 PR 리뷰·머지 판단** — SEA LIFE 부산 아쿠아리움 가이드 3개 언어 + Klook 1251·Trip.com CTA + 사진 3장(신규 verified 2·기존 1) + 사이트맵/검색인덱스/가이드 인덱스 + 역링크 12파일 + HANDOFF. 머지·배포 후 `/guides/sealife-busan-aquarium/`(및 ja/zh-tw) 200·sitemap 반영 확인.
+2. **좋은날 PR 리뷰·머지 판단** — `/tw/2027/caiwei/` 신규 페이지(사이트맵 미변경). 머지 후 `/tw/2027/caiwei/` 200 확인.
+3. 이전 항목 그대로: #194·#195·#196 승인 대기(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지), #946·#948·#960 판단, 전환 추적·AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+
+### 다음 회차(12/22 확인할 것)
+- 부산교통공사 12/31 연장·증편 시각표(18:05 미공고), 부산일보 '이번주에뭐볼까' 12/15호(18:06 미게재).
+- SNS 저녁 Threads 예약분 `d48-jp-2`(20:00 KST)·`d47-tw-2`(21:00)·`d48-us-1`(22:00) 발행 상태. 내일 Instagram 12:00 JP·13:00 TW 예약분.
+- 12/31 카운트다운 SNS 초안 6건 `draft`/`needs_check` 그대로.
+- 남은 P1 후보: `guides/busan-yacht-tour/`(요트투어), P2 맛집/미쉐린 후보. GA4 12/21 데이터 반영 시 #961 fallback CTA ID(`klook-activity-5825` 등)·`(not set)` 감소 확인.
+
 ## 2026-12-21 15:45 KST — 피클: 클럽디 오아시스(해운대 LCT) 3개 언어 신규 가이드 + 티켓·숙소 CTA PR 1건 (머지 승인 대기)
 
 - 기준: `main` `c8ea5ce4`(#963 머지 지점, 15:23). 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 PR이 추가됐고, #946(docs 1)·#960(docs 1)·#948(scripts/instagram 2)과 파일이 겹치지 않는다. `main` 직접 머지·배포는 하지 않았다.
