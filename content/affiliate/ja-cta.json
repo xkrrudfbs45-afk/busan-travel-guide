@@ -436,6 +436,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
       "button": "Klookでクラブディオアシスのチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/sealife-busan-aquarium/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-sealife-busan-ticket",
+      "product": "ticket",
+      "kicker": "海雲台ビーチ・SEA LIFE釜山のチケット",
+      "title": "SEA LIFE釜山アクアリウムのチケットを出発前に比較",
+      "body": "Klookは釜山SEA LIFEアクアリウム／Brickman入場券を独自の商品ページ（アクティビティ番号1251）で販売しています。Klookは運営会社ではなく第三者販売会社です。2026年12月21日確認の公式チケットページでは、通常券は子どもオンライン ₩19,000〜（現地 ₩27,500）、大人のオンライン料金は日付によって変わります。購入前に、選ぶプラン（通常券にBrickmanは含まれません）、入場時間枠、日付、キャンセル条件を確認し、公式の予約ページと比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/1251-sea-life-aquarium-busan/",
+      "button": "KlookでSEA LIFE釜山のチケットを確認 ↗"
     }
   ]
 }

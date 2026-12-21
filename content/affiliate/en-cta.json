@@ -379,6 +379,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/98838-clubd-oasis-spa-water-park-admission-busan/",
       "button": "Check CLUBD OASIS tickets on Klook ↗"
+    },
+    {
+      "path": "guides/sealife-busan-aquarium/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-sealife-busan-ticket",
+      "product": "ticket",
+      "kicker": "HAEUNDAE BEACH · SEA LIFE BUSAN TICKET",
+      "title": "Compare SEA LIFE Busan Aquarium tickets before you buy",
+      "body": "Klook lists the Busan SEA LIFE Aquarium / Brickman Admission Ticket on its own product page (activity 1251). Klook is a third-party seller, not the operator. The operator's ticket page, checked on 21 December 2026, shows child online prices from ₩19,000 for the standard ticket against ₩27,500 on-site; the adult online price varies by date. Before you buy, check which option you are choosing (the standard ticket does not include Brickman), the entry time slot, the date and the cancellation terms, and compare them with the operator's official booking page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/1251-sea-life-aquarium-busan/",
+      "button": "Check SEA LIFE Busan tickets on Klook ↗"
     }
   ]
 }
