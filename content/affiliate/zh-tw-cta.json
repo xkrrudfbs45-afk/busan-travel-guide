@@ -163,7 +163,7 @@
     {
       "path": "zh-tw/guides/gwangalli-drone-show-viewing-tips/index.html",
       "en_counterpart": "guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h2 id=\"weather\"",
+      "before": "<h2 id=\"schedule\">1. 每週六幾點開始？</h2>",
       "id": "cta-drone-yacht",
       "kicker": "廣安里・海上觀賞",
       "title": "想從海上看廣安大橋與夜景嗎？",
@@ -257,7 +257,7 @@
     },
     {
       "path": "zh-tw/guides/taejongdae/index.html",
-      "before": "<h2 id=\"nearby\">4. 只搭配一個附近景點</h2>",
+      "before": "<h2 id=\"before\">1. 先了解地形</h2>",
       "id": "cta-taejongdae-daytour",
       "kicker": "一日遊・太宗臺",
       "title": "不想自己排接駁車和上下坡路線？",
@@ -404,7 +404,7 @@
     },
     {
       "path": "zh-tw/guides/bukangi-busan-north-port-shark/index.html",
-      "before": "<h2 id=\"visit\">",
+      "before": "<h2 id=\"timeline\">最新時間線</h2>",
       "id": "cta-bukangi-aquarium",
       "kicker": "想看鯊魚・海雲台水族館",
       "title": "北港看不到부캉이，想確實看到鯊魚嗎？",
@@ -495,7 +495,7 @@
     },
     {
       "path": "zh-tw/guides/solo-dining-busan/index.html",
-      "before": "<h2 id=\"meal-format\">一個人用餐時，先從這些料理找起</h2>",
+      "before": "<h2 id=\"why-minimums\">為什麼有些餐廳規定至少點兩人份？</h2>",
       "id": "cta-solodining-esim",
       "product": "esim",
       "kicker": "出發前・手機上網",

@@ -219,7 +219,7 @@
     {
       "path": "ja/guides/gwangalli-drone-show-viewing-tips/index.html",
       "en_counterpart": "guides/gwangalli-drone-show-viewing-tips/index.html",
-      "before": "<h2 id=\"weather\"",
+      "before": "<h2 id=\"schedule\">1. 何時から？冬と夏で時間が変わる</h2>",
       "id": "cta-drone-yacht",
       "kicker": "広安里・夜のクルーズ",
       "title": "海から広安大橋の夜景を見たい方へ",
@@ -388,6 +388,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/29068-busan-air-cruise-cable-car-ticket/",
       "button": "Klookで松島ケーブルカーのチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/busan-spa-land-guide/index.html",
+      "before": "<h2 id=\"where\">1. スパランドはどこ？</h2>",
+      "id": "cta-spaland-ticket",
+      "product": "ticket",
+      "kicker": "センタムシティ・スパランド",
+      "title": "スパランドのチケットを買う前に比べる",
+      "body": "Klook はスパランド（センタムシティ）のチケットを専用ページで販売しています。購入前に、利用日と営業時間、チケットに含まれる内容、4時間制限、キャンセル条件を確認し、現地料金と比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/33180-spa-land-centum-city-ticket-busan/",
+      "button": "Klookでスパランドのチケットを見る ↗"
     }
   ]
 }
