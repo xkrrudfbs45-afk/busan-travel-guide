@@ -343,6 +343,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/5825-airport-luggage-services-busan",
       "button": "Check Busan luggage service options on Klook ↗"
+    },
+    {
+      "path": "guides/gyeongju-day-trip-from-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">Compare guided day tours and independent travel</h2>",
+      "id": "cta-gyeongju-daytour-book",
+      "product": "tour",
+      "kicker": "GYEONGJU · DAY TOUR FROM BUSAN",
+      "title": "Compare Gyeongju day tours from Busan before you book",
+      "body": "Klook lists several Gyeongju day tours that depart from Busan, including the UNESCO World Heritage Day Tour (9–12 hours) and smaller-group or private options. Before booking, check the pick-up point and time, the guide language, which admission fees and meals are included, the itinerary and the cancellation terms. Tour prices and available dates change day by day.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/11062-gyeongju-unesco-world-heritage-site-day-trip-busan/",
+      "button": "Check Gyeongju day tours on Klook ↗"
     }
   ]
 }
