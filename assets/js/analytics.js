@@ -304,8 +304,11 @@
       if (ctaPanel?.dataset.ctaId) eventParams.affiliate_cta_id = ctaPanel.dataset.ctaId;
       else if (placementPanel?.dataset.affiliatePlacement) eventParams.affiliate_cta_id = placementPanel.dataset.affiliatePlacement;
       else {
-        const derivedCtaId = derivedAffiliateCtaId(affiliateUrl, affiliatePartner);
-        if (derivedCtaId) eventParams.affiliate_cta_id = derivedCtaId;
+        // Same fallback order as ux.js partnerViews: a labelled section, then a URL-derived id.
+        const labelledId = link.closest('section[aria-labelledby]')?.getAttribute('aria-labelledby');
+        const derivedCtaId = labelledId ? '' : derivedAffiliateCtaId(affiliateUrl, affiliatePartner);
+        if (labelledId) eventParams.affiliate_cta_id = labelledId.slice(0, 80);
+        else if (derivedCtaId) eventParams.affiliate_cta_id = derivedCtaId;
       }
       if (ctaPanel?.dataset.affiliateProduct) eventParams.affiliate_product = ctaPanel.dataset.affiliateProduct;
       const ctaPosition = affiliateCtaPosition(link);
