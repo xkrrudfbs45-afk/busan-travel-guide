@@ -210,6 +210,35 @@ test("a failed reply never undoes or reposts the main post; retried next run", a
   assert.equal(base.calls.filter((c) => c.includes("threads_publish")).length, 2); // 1 post + 1 reply
 });
 
+test("a reply publish rejected with 400 Fatal is retried with a fresh container", async () => {
+  const base = fakeApi(); const log = { posts: {} }; const sch = withReplies(approved()); const now = new Date("2026-11-04T23:05:00Z");
+  let replyContainer = null; let fatalOnce = true; let replyCreates = 0;
+  const f = async (u, init = {}) => {
+    const body = String(init.body || "");
+    if (String(u).endsWith("/threads") && init.method === "POST" && body.includes("reply_to_id")) {
+      replyCreates++;
+      const res = await base.fetchImpl(u, init); const j = await res.json(); replyContainer = j.id;
+      return { ok: true, status: 200, json: async () => j };
+    }
+    if (String(u).includes("threads_publish") && body.includes("creation_id=" + replyContainer) && fatalOnce) {
+      fatalOnce = false;
+      return { ok: false, status: 400, json: async () => ({ error: { message: "Fatal" } }) };
+    }
+    return base.fetchImpl(u, init);
+  };
+  await run({ now, schedule: sch, log, env: ENV, fetchImpl: f, waitMs: 0, out: quiet });
+  let e = log.posts["d01-jp-1"];
+  assert.equal(e.status, "published");
+  assert.equal(e.reply_status, "retry_pending");
+  assert.equal(e.reply_error, "400: Fatal");
+  assert.equal(e.reply_creation_id, null);
+  await run({ now: new Date("2026-11-04T23:20:00Z"), schedule: sch, log, env: ENV, fetchImpl: f, waitMs: 0, out: quiet });
+  e = log.posts["d01-jp-1"];
+  assert.equal(e.reply_status, "done");
+  assert.equal(replyCreates, 2); // fresh container on the retry
+  assert.equal(base.calls.filter((c) => c.includes("threads_publish")).length, 2); // main publish + the successful retry reply publish
+});
+
 // ---- Taiwan ----
 const twMd = readFileSync(CALENDAR_TW_MD, "utf8");
 const allMd = md + "\n" + twMd;

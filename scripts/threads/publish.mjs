@@ -75,7 +75,12 @@ export async function run({ now = new Date(), schedule, log, env = process.env, 
         summary.replies.push(`${p.id} -> reply ${pub.id}`);
       } catch (err) {
         e.reply_error = redact(err.message);
-        e.reply_status = err.retryable && e.reply_attempts < MAX_ATTEMPTS ? "retry_pending" : "failed";
+        // Threads intermittently rejects publishing an already-created reply container with 400 "Fatal"
+        // (10 times since Nov 2026). The container cannot be reused, so drop it and let the next run
+        // create a fresh reply container; the existing-replies check above still prevents duplicates.
+        const transientContainerError = err.status === 400 && /Fatal/i.test(err.message);
+        if (transientContainerError) { e.reply_creation_id = null; e.reply_container_created_at = null; }
+        e.reply_status = (err.retryable || transientContainerError) && e.reply_attempts < MAX_ATTEMPTS ? "retry_pending" : "failed";
         persist(); summary.failed.push(`${p.id}: reply ${e.reply_error} (${e.reply_status})`);
       }
     };
