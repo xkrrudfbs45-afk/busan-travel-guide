@@ -403,6 +403,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/111721-the-bay-101-public-yacht-in-busan/",
       "button": "Check The Bay 101 yacht tickets on Klook ↗"
+    },
+    {
+      "path": "guides/arte-museum-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-arte-museum-busan-klook",
+      "product": "ticket",
+      "kicker": "YEONGDO · ARTE MUSEUM BUSAN",
+      "title": "Compare Arte Museum Busan tickets before you buy",
+      "body": "Klook lists Busan Arte Museum admission as activity 122464 (4.5/5 from 15 reviews, open 10:00–20:00 with last admission 19:00, about 1–2 hours). Klook is a third-party seller, not the operator. The operator's official ticket table, checked on 22 December 2026, shows adult admission at ₩19,000 on weekdays and ₩22,000 on weekends and public holidays (₩22,000 and ₩25,000 struck through beside them), with lower rates for youth, children and eligible discounts. Visit Busan Pass lists the museum as a Group B (BLUE) free attraction. Before you buy, compare the date, what is included and the cancellation terms on the listing with the museum's official prices.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/122464-busan-artemuseum/",
+      "button": "Check Arte Museum Busan tickets on Klook ↗"
     }
   ]
 }

@@ -460,6 +460,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/111721-the-bay-101-public-yacht-in-busan/",
       "button": "KlookでThe Bay 101のヨットチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/arte-museum-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">チケットの買い方を比較する</h2>",
+      "id": "cta-arte-museum-busan-klook",
+      "product": "ticket",
+      "kicker": "影島・ARTE MUSEUM 釜山",
+      "title": "ARTE MUSEUM 釜山のチケットを買う前に比べる",
+      "body": "Klookは釜山アールテミュージアムの入場券をアクティビティ122464として販売しています（評価4.5／5・口コミ15件、10:00〜20:00・最終入場19:00、所要1〜2時間）。Klookは運営会社ではなく第三者販売会社です。2026年12月22日確認の公式料金表では、大人は平日₩19,000・土日祝₩22,000（₩22,000・₩25,000が取り消し線で併記）で、青少年・子ども・割引対象者にはより低い料金があります。ビジット釜山パスではBグループ（BLUE）の無料対象です。購入前に、日付・含まれる内容・掲載のキャンセル条件を公式料金と比べてください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/122464-busan-artemuseum/",
+      "button": "Klookで釜山アールテミュージアムの入場券を確認 ↗"
     }
   ]
 }
