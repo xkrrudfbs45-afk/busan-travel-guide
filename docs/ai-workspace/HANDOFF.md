@@ -1,3 +1,38 @@
+## 2026-12-22 15:00 KST — 피클: ARTE MUSEUM 釜山(영도) 3개 언어 신규 가이드 PR 1건 + this-week 겨울 행사 2건(온천천 빛 축제·크리스마스 라운지 광안)
+
+- 기준: `main` `ca2ed34f`(#967 머지 지점). 15:05 KST `https://go2busan.com/version.txt` = `ca2ed34f…`로 일치. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#968**이 추가됐고 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `d775e7c9`(#208 머지 지점), 열린 PR **#194·#195(CONFLICTING)·#196** 그대로. `main` 직접 머지·배포는 하지 않았다.
+- **이번 회차 PR**: Go2Busan [#968](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/968)(브랜치 `content/arte-museum-busan-20261222`, 커밋 `d0e62c6a` + HANDOFF 커밋) — `guides/arte-museum-busan/`·`ja/guides/arte-museum-busan/`·`zh-tw/guides/arte-museum-busan/` 신규 + Klook 122464 CTA + Trip.com 숙소 CTA + 사이트맵/검색 인덱스/가이드 인덱스 + 역링크 10파일 + `this-week-in-busan` 3개 언어 겨울 행사 2건.
+- **15:05~15:15 KST 실측·상태 점검**:
+  - **부산교통공사**: 공지 목록 최신 **2096(2026-12-22) 「12.24.(목), 트리축제 행사일 1호선 열차 증편운행 알림」** 그대로 → **12/31 연말연시 연장·증편 시각표는 아직 미공고**(15:05).
+  - **코리아그랜드세일 부산 웰컴센터**(2026-12-23 개막): 공식 `en.koreagrandsale.co.kr/welcomecenter_busan`(15:06 확인) 운영시간 여전히 **"Details will be announced at a later date"**. 장소 광복로 분수광장, 기간 12/23~2/13 그대로.
+  - **기상**: 기상청 특보 통보문(15:05) "발표된 자료가 없습니다" → **발효 중 특보 없음**. 11:00 단기예보 통보문: "글피(25일) 강풍과 풍랑 유의", 25일 부산 앞바다 파고 **0.5~2.0m**(오늘~24일 0.5~1.0m), 25일 아침 최저 -1~5℃·낮 최고 6~9℃.
+  - **송도해상케이블카**: 공지 목록 최신 **134(12/20) 2027년 1월 1일 해맞이 조기 개장**·133(11/17) 동계 영업시간 → **운휴 공지 없음**. 오늘 운영 09:00~20:00(매표 마감 19:30). **해운대블루라인파크**: 최신 공지 idx 1643(2027 새해맞이 해맞이 특별열차) 그대로 → **운휴 공지 없음**.
+  - **SNS(15:10 KST)**: Instagram `ig-dec20-1222-jp` **12:01 KST 발행**(https://www.instagram.com/p/DhPCk42nI38/) · `ig-dec20-1222-tw` **13:01 KST 발행**(https://www.instagram.com/p/DhPJbPIjD90/), 실패 0. Threads 오늘 `d49-jp-1`(08:01)·`d48-us-2`(08:01)·`d48-tw-1`(09:00) 발행·답글 모두 done, 실패 0. 오늘 남은 예약: `d49-jp-2`(20:00)·`d48-tw-2`(21:00)·`d49-us-1`(22:00 KST). GitHub Actions 최근 실행 모두 success.
+  - **GA4(`p561839877`)**: **12/22 일별 데이터는 아직 보고서에 미반영** — 이벤트 보고서 '지난 7일'이 12/15~12/21 그대로(이벤트 2,042·사용자 409·`affiliate_cta_view` 146/86명·`page_view` 486·총수익 ₩0). 12/21 하루: 사용자 84·이벤트 373·`affiliate_cta_view` 23(12명). `affiliate` 검색 필터에 `affiliate_cta_view`만 나오고 **`affiliate_click`은 7일 창 0건** → **`Affiliate placement` 값은 아직 수집 표본 없음**(첫 클릭이 생겨야 확인 가능). 12/22 데이터는 내일(12/23) 오전 확인.
+- **이번 PR 변경(Go2Busan #968)**:
+  1) **신규 페이지 3개**: `guides/arte-museum-busan/`·`ja/guides/arte-museum-busan/`·`zh-tw/guides/arte-museum-busan/` — ARTE MUSEUM 釜山(영도 동삼동) 통합 가이드.
+  2) **공식 1차 확인값(2026-12-22 15:00~15:10 KST, kr.artemuseum.com/BUSAN·artemuseum.com/busan 직접 확인)**: 주소 영도구 해양로247번길 29 · 문의 1899-5008 · **매일 10:00~20:00, 입장 마감 19:00, 연중무휴** · **요금(정가 취소선 → 현재 표시가)**: 성인(1963~2007년생) 평일 22,000→**19,000** / 주말·공휴일 25,000→**22,000**, 청소년(2008~2013) 18,000→15,000 / 21,000→18,000, 어린이(2014~2019) 15,000→12,000 / 18,000→15,000, 할인(아동·경로·장애인·유공자·군인) 13,000→10,000 / 16,000→13,000, 유아(2023년 이후 출생) 무료 · **할인 대상**: 아동 2020~2022년생, 경로 1962년 이전 출생, 장애인(동반 1인까지), 유공자, 군인(병장 이하 의무복무자); 유아는 보호자 1인당 2명(가족 제한 없음·증명서); 20인 이상 단체 -2,000원, 부산시민 -2,000원(현장 증빙); 모든 할인 현장 증빙·중복 불가 · **영문 페이지는 부산시민 할인을 "residents of Yeongdo-gu"로 표기 → 두 표기 병기 + 창구 확인 안내** · 전시 Attraction(ETERNAL NATURE)·Garden(GARDEN OF LIGHT); 크리스마스 배너 11/28~12/27 · 부산시 Visit Busan 페이지에서 d'strict·국내 4호점(제주·여수·강릉 다음)·세계 최대 규모·CIRCLE·WATERFALL INFINITE(7m)·STARRY BUSAN 확인.
+  3) **Visit Busan Pass**: 공식 명소 목록(12/22) **FREE, BLUE(B그룹)**. 24H/48H 1회, BIG3/BIG5는 B그룹 슬롯 1개. 외국인 전용.
+  4) **교통·무장애**: 남포역 8번 출구 → 영도대교 정류장 17·186번 → 아르떼뮤지엄·미창석유 하차 도보 3분(부산시 Visit Busan). 한국관광공사 무장애(12/18 갱신): 휠체어·유모차 대여, 수유실, 가족화장실·기저귀 교환대, 음성안내. 주차장 있음(요금 미확인 → 단정 안 함).
+  5) **제휴 CTA**: Klook `cta-arte-museum-busan-klook`(activity **122464**, aff_adid 1546323, `#ticket-options` 직전 3개 언어) + Trip.com 숙소 `agoda-stay-arte-museum-yeongdo`(`#where-to-stay` 직전 3개 언어).
+  6) **사진**: 신규 등록 없음(기존 verified 2장 재사용, note 갱신) — 커버/og `Huinnyeoul_culture_village,_Busan_on_October_25th,_2019.jpg`(Choi2451, CC0 1.0, 영도 흰여울문화마을), 본문 `Busan_Yeongdo-gu.jpg`(Michiel1972, CC BY-SA 3.0, 송도에서 본 영도). 둘 다 미술관 사진이 아닌 영도 문맥 사진임을 캡션에 명시. ARTE MUSEUM 부산 자체의 자유 라이선스 사진은 Commons에서 못 찾음.
+  7) **연결**: `sitemap.xml` 3 URL(hreflang 4종, lastmod 2026-12-22, **340→343**) · `search-index.json` 3건(**328 entries cover 325 sitemap guide pages**) · 가이드 인덱스 3개 언어 각 1줄 · 역링크 10파일: rainy-day 3개 언어(외부 ARTE 링크→내부 가이드), yeongdo-one-day EN·zh-TW, yeongdo-half-day EN·JA·zh-TW, visit-busan-pass-guide EN.
+  8) **`this-week-in-busan` 3개 언어에 1차 검증 겨울 행사 2건 추가**: ① **제4회 온천천 빛 축제**(동래구 공식, 12/18~2027-02-10, 동래역 4번 출구 하부~수안초 앞 1.1km, 매일 17:00~23:00 무료, 12/31까지 인공눈 17:00~20:00·버스킹 18:00~19:00·자가발전 자전거·푸드트럭 7대 14:00~22:00, 051-550-6642) ② **크리스마스 라운지 광안**(부산교통공사 공지 2090, 12/15~2027-01-15, 메트로 라운지 광안=광안역 지하 1층, 도시철도 이용 시민 무료 포토존, 12/19 리스·콘서트는 사전 신청 마감, 051-640-7009). 부산현대미술관 《세상은 어떻게 읽히는가》는 이미 this-week EN/JA/zh-TW에 "The Labor of Reading the World"로 소개되어 있어 중복 추가하지 않음.
+  9) **미검증으로 뺀 것**: KKday발 정류소·주차 2시간 무료·현장발권·일부 전시실 휠체어 제한 — 공식 확인 안 되어 쓰지 않음. Klook 가격은 인용하지 않음.
+- **검증**: `sh scripts/build-static.sh` exit 0(`affiliate-cta: injected 128/128`, `Hotel (Trip.com) CTAs injected: 96 placements`, `search-index coverage ok: 328 entries cover 325 sitemap guide pages`, `sitemap lastmod ok`) · CI 감사 체인 전부 exit 0(`public-quality-audit public` 0 findings, `seo-audit` 신규 3페이지 ERROR/WARN 0 — EN 타이틀 67자 WARN을 58자로 축약 후 해소, `sitemap-hreflang-audit`, `outbound-link-image-audit`, `homepage-food-image-audit`, `image-credit-audit --strict` 0 errors, `analytics-navigation-audit`, `build-social-calendar --check`, `social-content-audit`, `language-switch-audit`, `guide-directory-hreflang-audit`, `inject-affiliate-cta/transfer-compare/agoda-cta/place-maps --check`, `enhance-images/enhance-social-meta --check public`) · 빌드본 3페이지 h1 1개·JSON-LD(BreadcrumbList·Article·FAQPage) 파싱 ok·FAQ 6문항 visible/JSON-LD 일치·Klook/Trip.com CTA 각 1개 주입·로컬 링크 깨짐 0.
+
+### Claude 남은 일
+1. **PR #968 리뷰·머지 판단** — ARTE MUSEUM 釜山 3개 언어 가이드 + Klook 122464·Trip.com CTA + 사이트맵 3 URL(343)·검색 인덱스 3건 + 역링크 10파일 + `this-week-in-busan` 3개 언어 겨울 행사 2건 + HANDOFF. 머지·배포 후 `/guides/arte-museum-busan/`(ja/zh-tw) 200·sitemap 반영 확인.
+2. 이전 항목 그대로: 좋은날 #194·#195(CONFLICTING)·#196 승인 대기(#195→#196 순서, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지), #946·#948·#960 판단, AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+
+### 다음 회차(12/22 18:00) 확인할 것
+- GA4 12/22 데이터 반영 여부와 `affiliate_click` / `Affiliate placement` 값(15:10 기준 12/22 미반영, 7일 창 클릭 0건).
+- 부산교통공사 12/31 연말연시 연장·증편 시각표(15:05 미공고).
+- 코리아그랜드세일 부산 웰컴센터 운영시간 공개 여부(공식 페이지 '추후 안내' 유지).
+- 12/25 강풍·풍랑 전망(기상청 11:00 예보 '강풍과 풍랑 유의', 부산 앞바다 0.5~2.0m)과 송도해상케이블카·블루라인파크·요트 운휴 공지(15:05 기준 운휴 없음).
+- 오늘 남은 SNS 예약: Threads `d49-jp-2`(20:00)·`d48-tw-2`(21:00)·`d49-us-1`(22:00 KST).
+- 남은 P1 후보: 없음(아르떼뮤지엄 반영 완료). P2 후보: `guides/national-maritime-museum-busan/`(국립해양박물관, 아르떼뮤지엄과 영도 동선), `guides/busan-beaches-guide/`, 미쉐린 신규 `거대 돼지국밥`·`디어벨류`.
+
 ## 2026-12-22 11:00 KST — 피클: 부산 요트투어(The Bay 101) 3개 언어 신규 가이드 PR 1건 + 12/24 1호선 8회 증편 반영 + Threads reply 400: Fatal 진단
 
 - 기준: `main` `2f6ee1c1`(#965 머지 지점, 21:46). 11:15 KST `https://go2busan.com/version.txt` = `2f6ee1c1…`로 일치. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#966**이 추가됐고, #946(docs 1)·#960(docs 1)·#948(scripts/instagram 2)과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `181fc3da`(#207 머지 지점), 열린 PR **#194·#195·#196** 그대로. `main` 직접 머지·배포는 하지 않았다.
