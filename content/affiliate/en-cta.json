@@ -391,6 +391,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/1251-sea-life-aquarium-busan/",
       "button": "Check SEA LIFE Busan tickets on Klook ↗"
+    },
+    {
+      "path": "guides/busan-yacht-tour/index.html",
+      "before": "<h2 id=\"ticket-options\">Ticket options to compare before you buy</h2>",
+      "id": "cta-busan-yacht-tour-klook",
+      "product": "ticket",
+      "kicker": "HAEUNDAE · THE BAY 101 YACHT TOUR",
+      "title": "Compare The Bay 101 yacht tour tickets before you buy",
+      "body": "Klook lists The Bay 101's public yacht tour as 'Haeundae Gwangalli The Bay 101 Yacht in Busan' (activity 111721): 50 minutes from The Bay 101, 52 Dongbaek-ro. Klook is a third-party seller, not the operator. The operator's official fare page, checked on 22 December 2026, shows adult rates as a standard fare and a lower online rate — Day ₩48,000 → ₩24,000, Sunset & Peak ₩80,000 → ₩40,000, Night ₩70,000 → ₩35,000, Drone Show ₩94,000 → ₩47,000. Before you buy, compare the sailing time (Saturday drone-show sailings leave at 18:30 and 20:30), what is included, and the cancellation terms on the listing with the operator's official booking page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/111721-the-bay-101-public-yacht-in-busan/",
+      "button": "Check The Bay 101 yacht tickets on Klook ↗"
     }
   ]
 }
