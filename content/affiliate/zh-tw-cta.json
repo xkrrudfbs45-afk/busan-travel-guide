@@ -624,6 +624,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/122464-busan-artemuseum/",
       "button": "在 Klook 查看 ARTE MUSEUM 釜山門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"pass\">Visit Busan Pass：B 組的 4D 影院免費</h2>",
+      "id": "cta-national-maritime-museum-vbp",
+      "product": "ticket",
+      "kicker": "影島・國立海洋博物館",
+      "title": "安排 4D 影院前先比較 Visit Busan Pass",
+      "body": "常設展和水族館免費，館內唯一要買票的是 4D 影院（個人 ₩5,000，僅限當天現場購票）。官方 Visit Busan Pass 景點清單把國立海洋博物館 4D 影院列為 FREE、BLUE（B 組）：24H／48H Pass 免費一次，BIG3、BIG5 則用掉一個 B 組名額。Klook 有自己的 Pass 商品頁；購買前請把 Pass 種類和整趟行程要去的景點一起比較，確認目前價格、啟用規則與日期對應的取消條件。Pass 只賣給外國旅客。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/81576-visit-busan-pass/",
+      "button": "在 Klook 比較 Visit Busan Pass ↗"
     }
   ]
 }
