@@ -1,7 +1,7 @@
 ## 2026-12-22 11:00 KST — 피클: 부산 요트투어(The Bay 101) 3개 언어 신규 가이드 PR 1건 + 12/24 1호선 8회 증편 반영 + Threads reply 400: Fatal 진단
 
 - 기준: `main` `2f6ee1c1`(#965 머지 지점, 21:46). 11:15 KST `https://go2busan.com/version.txt` = `2f6ee1c1…`로 일치. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#966**이 추가됐고, #946(docs 1)·#960(docs 1)·#948(scripts/instagram 2)과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `181fc3da`(#207 머지 지점), 열린 PR **#194·#195·#196** 그대로. `main` 직접 머지·배포는 하지 않았다.
-- **이번 회차 PR**: Go2Busan [#966](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/966)(브랜치 `content/busan-yacht-tour-20261222`, 커밋 `b49ed9bb` + HANDOFF 커밋) — `guides/busan-yacht-tour/`·`ja/guides/busan-yacht-tour/`·`zh-tw/guides/busan-yacht-tour/` 신규 + Klook 111721 CTA + Trip.com 숙소 CTA + 사진 2장 신규 verified + 사이트맵/검색 인덱스/가이드 인덱스 + 역링크 11파일 + 12/24 1호선 증편 9파일.
+- **이번 회차 PR**: Go2Busan [#966](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/966)(브랜치 `content/busan-yacht-tour-20261222`, 커밋 `b49ed9bb` + HANDOFF 커밋) — `guides/busan-yacht-tour/`·`ja/guides/busan-yacht-tour/`·`zh-tw/guides/busan-yacht-tour/` 신규 + Klook 111721 CTA + Trip.com 숙소 CTA + 사진 2장 신규 verified + 사이트맵/검색 인덱스/가이드 인덱스 + 역링크 11파일 + 12/24 1호선 증편 9파일. · 별도 PR Go2Busan [#967](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/967)(브랜치 `fix/threads-reply-400-retry-20261222`) — Threads reply 400: Fatal 재시도 수정(`scripts/threads/publish.mjs`·`threads.test.mjs`, 31 pass) · 좋은날 운세 [#208](https://github.com/xkrrudfbs45-afk/joeunnal/pull/208)(브랜치 `content/tw-2027-tianshe-20261222`, 커밋 `8b1afef`) — `/tw/2027/tianshe/` 2027 天赦日全攻略 신규 + TW 2027 내부 링크 6파일(145 pass·lint 0).
 - **11:05~11:40 KST 실측·상태 점검**:
   - **GA4(`p561839877`)**: 최근 7일(12/15~12/21, 12/21 데이터 반영됨) 활성 사용자 **408**(+14.6%)·총 사용자 409(+14.9%)·이벤트 **2,042**(+14.4%)·활성 사용자당 이벤트 5.0 · `page_view` 486 · **`affiliate_cta_view` 146**(86명) · **`affiliate_click` 2**(2명, 모두 `(not set)` — 12/20 이전 2건 그대로, 12/21 배포 이후 클릭 0) · 총수익 ₩0. 채널(세션): Organic Search 223 · Direct 116 · Organic Social 72 · AI Assistant 25 · Unassigned 1 · Referral 1. 국가(활성): US 95 · Taiwan 81 · Japan 77 · South Korea 48 · Hong Kong 26 · Singapore 23 · China 19. 상위 페이지(조회): 홈 17 · JA 빛축제 16 · zh-TW 빛축제 17 · EN New Year 23 · zh-TW 설 11 · Christmas Village 13 · JA 설 14. 주요 이벤트 2건(100% web).
   - **#961 이후 신규 커스텀 측정기준 3종 수집 여부(이벤트 보고서 12/15~12/21, 측정기준 분해)**:
@@ -35,7 +35,7 @@
 
 ### Claude 남은 일
 1. **PR #966 리뷰·머지 판단** — 부산 요트투어(The Bay 101) 3개 언어 가이드 + Klook 111721·Trip.com CTA + 사진 2장(신규 verified) + 사이트맵/검색인덱스/가이드 인덱스 + 역링크 11파일 + 12/24 1호선 증편 9파일 + HANDOFF. 머지·배포 후 `/guides/busan-yacht-tour/`(및 ja/zh-tw) 200·sitemap 반영 확인.
-2. (별도 PR이 올라오면) Threads reply `400: Fatal` 재시도 수정 PR 리뷰 — `scripts/threads/publish.mjs`·`threads.test.mjs`만 변경, #946/#948/#960과 파일 겹침 없음.
+2. **PR #967 리뷰·머지 판단** — Threads reply `400: Fatal` 재시도 수정(`scripts/threads/publish.mjs`·`threads.test.mjs`만 변경, 31 pass, #946/#948/#960/#966과 파일 겹침 없음). · **좋은날 PR #208 리뷰·머지 판단** — `/tw/2027/tianshe/` 신규(사이트맵 미변경, #194·#195·#196과 겹침 없음). 머지 후 `/tw/2027/tianshe/` 200 확인.
 3. 이전 항목 그대로: 좋은날 #194·#195·#196 승인 대기(#195 CONFLICTING, KST 07:00~09:40·19:00~21:40·22:00~23:40 머지 금지), #946·#948·#960 판단, AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
 
 ### 다음 회차(12/22 15:00) 확인할 것
