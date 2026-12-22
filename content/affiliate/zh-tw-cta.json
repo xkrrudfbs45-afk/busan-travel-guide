@@ -612,6 +612,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/111721-the-bay-101-public-yacht-in-busan/",
       "button": "在 Klook 查看 The Bay 101 遊艇票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/arte-museum-busan/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-arte-museum-busan-klook",
+      "product": "ticket",
+      "kicker": "影島・ARTE MUSEUM 釜山",
+      "title": "出發前先比較 ARTE MUSEUM 釜山門票",
+      "body": "Klook 將釜山 ARTE MUSEUM 入場券列為商品編號 122464（4.5／5、15 則評論，10:00–20:00・最後入場 19:00，預估 1–2 小時）。Klook 是第三方賣家，不是營運方。2026年12月22日確認的官方票價表顯示，成人平日 ₩19,000、週末與公眾假期 ₩22,000（ ₩22,000、₩25,000 以刪除線並列），青少年、兒童與優惠對象另有較低票價。Visit Busan Pass 將這裡列為 B 組（BLUE）免費景點。購買前請把日期、包含內容與取消條件跟官方票價比較。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/122464-busan-artemuseum/",
+      "button": "在 Klook 查看 ARTE MUSEUM 釜山門票 ↗"
     }
   ]
 }

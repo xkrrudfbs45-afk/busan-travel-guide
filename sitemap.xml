@@ -2306,4 +2306,28 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-yacht-tour/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-yacht-tour/" />
   </url>
+  <url>
+    <loc>https://go2busan.com/guides/arte-museum-busan/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/arte-museum-busan/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ja/guides/arte-museum-busan/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/arte-museum-busan/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/zh-tw/guides/arte-museum-busan/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/arte-museum-busan/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/arte-museum-busan/" />
+  </url>
 </urlset>
