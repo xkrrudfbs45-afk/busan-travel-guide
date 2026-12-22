@@ -415,6 +415,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/122464-busan-artemuseum/",
       "button": "Check Arte Museum Busan tickets on Klook ↗"
+    },
+    {
+      "path": "guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"pass\">Visit Busan Pass: the 4D theater is free in Group B</h2>",
+      "id": "cta-national-maritime-museum-vbp",
+      "product": "ticket",
+      "kicker": "YEONGDO · NATIONAL MARITIME MUSEUM",
+      "title": "Compare Visit Busan Pass before you plan the 4D theater",
+      "body": "The museum's permanent galleries and aquarium are free, so the only ticket here is the 4D theater (₩5,000 per person, sold on the day at the museum only). The official Visit Busan Pass attraction list names the Korea National Maritime Museum 4D Theater as FREE, BLUE (Group B) — once per pass on a 24H or 48H pass, or one Group B choice on a BIG3 or BIG5 pass. Klook sells the pass on its own page; before buying, compare the pass options with all the attractions you plan to visit, check the current price and the activation rules, and confirm the cancellation terms for your dates. The pass is for international visitors only.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/81576-visit-busan-pass/",
+      "button": "Compare Visit Busan Pass on Klook ↗"
     }
   ]
 }

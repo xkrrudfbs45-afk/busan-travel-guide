@@ -472,6 +472,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/122464-busan-artemuseum/",
       "button": "Klookで釜山アールテミュージアムの入場券を確認 ↗"
+    },
+    {
+      "path": "ja/guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"pass\">ビジット釜山パス：Bグループで4D映像館が無料</h2>",
+      "id": "cta-national-maritime-museum-vbp",
+      "product": "ticket",
+      "kicker": "影島・国立海洋博物館",
+      "title": "4D映像館を計画する前にビジット釜山パスを比べる",
+      "body": "常設展示と水族館は無料なので、館内でチケットが必要なのは4D映像館（個人₩5,000、当日現地販売のみ）だけです。公式のビジット釜山パス施設一覧では、国立海洋博物館 4D映像館がFREE、BLUE（Bグループ）に載っています。24時間・48時間パスは1回無料、BIG3・BIG5ではBグループの枠を1つ使います。Klookは独自の商品ページでパスを販売しています。購入前に、行きたい施設全体とパスの種類を比べ、現在の価格・有効化のルール・日程のキャンセル条件を確認してください。パスは外国人旅行者専用です。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/81576-visit-busan-pass/",
+      "button": "Klookでビジット釜山パスを比較 ↗"
     }
   ]
 }

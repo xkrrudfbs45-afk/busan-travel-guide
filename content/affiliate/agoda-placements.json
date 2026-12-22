@@ -865,6 +865,33 @@
       "title": "ARTE MUSEUM 釜山與影島周邊住宿，依日期比較",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示影島。請先把目的地設為釜山（或中區、南浦），再比較到前往美術館的公車站步行距離、房型、含稅總價與取消規定。南浦洞與札嘎其是過橋前往影島的公車起點；海雲台、Centum City 則位於市區另一側。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near the National Maritime Museum and Yeongdo</h2>",
+      "id": "agoda-stay-national-maritime-museum-yeongdo",
+      "locale": "en",
+      "title": "Hotels near the National Maritime Museum and Yeongdo",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Yeongdo-only list. Set the destination to Busan (or Jung-gu / Nampo), then compare the walk to the bus stop for the museum, the room type, the total price with taxes and the cancellation terms before booking. Nampo-dong and Jagalchi across the bridge are the nearest metro and bus hubs for Yeongdo; Centum City or Haeundae is on the other side of the city.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">国立海洋博物館と影島の近くに泊まるなら</h2>",
+      "id": "agoda-stay-national-maritime-museum-yeongdo",
+      "locale": "ja",
+      "title": "国立海洋博物館と影島へ行きやすいホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、影島だけの検索結果ではありません。目的地を釜山（または中区・南浦）に設定してから、博物館へ向かうバス停までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。南浦洞・チャガルチは影島へ渡るバスの起点に近く、海雲台やセンタムシティは市内の反対側です。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/national-maritime-museum-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">國立海洋博物館與影島附近住哪裡</h2>",
+      "id": "agoda-stay-national-maritime-museum-yeongdo",
+      "locale": "zh-tw",
+      "title": "國立海洋博物館與影島周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示影島。請先把目的地設為釜山（或中區、南浦），再比較到前往博物館的公車站步行距離、房型、含稅總價與取消規定。南浦洞與札嘎其是過橋前往影島的公車起點；海雲台、Centum City 則位於市區另一側。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
