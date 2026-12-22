@@ -600,6 +600,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/1251-sea-life-aquarium-busan/",
       "button": "在 Klook 查看 SEA LIFE 釜山門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-yacht-tour/index.html",
+      "before": "<h2 id=\"ticket-options\">購票方式怎麼比較</h2>",
+      "id": "cta-busan-yacht-tour-klook",
+      "product": "ticket",
+      "kicker": "海雲台・The Bay 101 遊艇",
+      "title": "出發前先比較 The Bay 101 遊艇票券",
+      "body": "Klook 將 The Bay 101 的大眾遊艇行程列為「Haeundae Gwangalli The Bay 101 Yacht in Busan」（商品編號 111721），從 The Bay 101（冬柏路52）出發約 50 分鐘。Klook 是第三方賣家，不是營運公司。2026年12月22日確認的官方票價頁上，成人並列定價與線上價 — 白天 ₩48,000 → ₩24,000、日落 ₩80,000 → ₩40,000、夜景 ₩70,000 → ₩35,000、無人機秀 ₩94,000 → ₩47,000。購買前請把出航時間（週六無人機秀班次 18:30、20:30）、包含內容與商品頁的取消條件，跟官方預約頁比較。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/111721-the-bay-101-public-yacht-in-busan/",
+      "button": "在 Klook 查看 The Bay 101 遊艇票券 ↗"
     }
   ]
 }

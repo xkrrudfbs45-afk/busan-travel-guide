@@ -811,6 +811,33 @@
       "title": "海雲台海水浴場周邊住宿，依日期比較",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到海雲台站或海邊路的步行距離、房型、含稅總價與取消規定。住海灘一側，SEA LIFE 釜山水族館、燈光節與沙灘都在步行範圍內；Centum City 在2號線往西幾站。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-yacht-tour/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near The Bay 101 and Haeundae</h2>",
+      "id": "agoda-stay-the-bay-101-haeundae",
+      "locale": "en",
+      "title": "Hotels near The Bay 101 and Haeundae Beach",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae, then compare the walk to Dongbaekseom and the beach road, the room type, the total price with taxes and the cancellation terms before booking. Staying on the Haeundae beach side puts The Bay 101 within a short walk; Centum City is a few metro stops west on Line 2, and Gwangalli or Marine City is closer to the Gwangalli Beach and Suyeong Bay yacht docks.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-yacht-tour/index.html",
+      "before": "<h2 id=\"where-to-stay\">The Bay 101と海雲台の近くに泊まるなら</h2>",
+      "id": "agoda-stay-the-bay-101-haeundae",
+      "locale": "ja",
+      "title": "The Bay 101と海雲台海水浴場周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。目的地を海雲台に設定してから、冬柏島や海辺路までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。海雲台のビーチ側ならThe Bay 101まで徒歩圏内です。センタムシティは2号線で数駅西側、広安里やマリンシティは広安里海水浴場・水営湾のヨット乗り場に近くなります。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-yacht-tour/index.html",
+      "before": "<h2 id=\"where-to-stay\">The Bay 101 與海雲台附近住哪裡</h2>",
+      "id": "agoda-stay-the-bay-101-haeundae",
+      "locale": "zh-tw",
+      "title": "The Bay 101 與海雲台海水浴場周邊住宿，依日期比較",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到冬柏島或海邊路的步行距離、房型、含稅總價與取消規定。住海雲台海灘側，The Bay 101 在步行範圍內；Centum City 在2號線往西幾站，廣安里或 Marine City 則更靠近廣安里海水浴場與水營灣的遊艇碼頭。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
