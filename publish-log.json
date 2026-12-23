@@ -920,6 +920,16 @@
       "permalink": "https://www.instagram.com/p/DhQiuTKoO4X/",
       "published_at": "2026-12-22T17:01:33.914Z",
       "last_error": null
+    },
+    "ig-dec20-1223-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-23T03:01:29.672Z",
+      "creation_id": "18165000460516320",
+      "media_id": "17959675743337725",
+      "permalink": "https://www.instagram.com/p/DhRnYSDFQ2Z/",
+      "published_at": "2026-12-23T03:01:29.672Z",
+      "last_error": null
     }
   }
 }
