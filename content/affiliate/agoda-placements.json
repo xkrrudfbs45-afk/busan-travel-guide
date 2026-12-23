@@ -892,6 +892,33 @@
       "title": "國立海洋博物館與影島周邊住宿，依日期比較",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示影島。請先把目的地設為釜山（或中區、南浦），再比較到前往博物館的公車站步行距離、房型、含稅總價與取消規定。南浦洞與札嘎其是過橋前往影島的公車起點；海雲台、Centum City 則位於市區另一側。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/haeundae-polar-bear-festival-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay near Haeundae Beach for the festival</h2>",
+      "id": "agoda-stay-polar-bear-haeundae",
+      "locale": "en",
+      "title": "Hotels near Haeundae Beach for the Polar Bear Festival",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae, then compare the walk to the beach and Haeundae Station, the room type, the total price with taxes and the cancellation terms before booking. A hotel within walking distance makes the 8 a.m. start easier; Centum City is a couple of Line 2 stops west and adds malls and Spa Land.",
+      "button": "See Haeundae stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/haeundae-polar-bear-festival-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">海雲台の祭りに合わせて泊まるなら</h2>",
+      "id": "agoda-stay-polar-bear-haeundae",
+      "locale": "ja",
+      "title": "海雲台北極熊まつりに合わせて海雲台周辺のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。目的地を海雲台に設定してから、ビーチや海雲台駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。8:00開始なので徒歩圏内の宿だと朝が楽です。センタムシティは2号線で数駅西側で、モールやスパランドもあります。",
+      "button": "海雲台周辺の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/haeundae-polar-bear-festival-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">配合極熊節，住海雲台哪裡方便</h2>",
+      "id": "agoda-stay-polar-bear-haeundae",
+      "locale": "zh-tw",
+      "title": "配合海雲台北極熊節，依日期比較海雲台周邊住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到海灘與海雲台站的步行距離、房型、含稅總價與取消條件。活動 08:00 開始，住步行範圍內會輕鬆很多；Centum City 在 2 號線往西幾站，還有商場與 Spa Land。",
+      "button": "查看海雲台住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
