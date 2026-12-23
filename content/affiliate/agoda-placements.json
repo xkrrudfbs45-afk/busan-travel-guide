@@ -919,6 +919,33 @@
       "title": "配合海雲台北極熊節，依日期比較海雲台周邊住宿",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請先把目的地設為海雲台，再比較到海灘與海雲台站的步行距離、房型、含稅總價與取消條件。活動 08:00 開始，住步行範圍內會輕鬆很多；Centum City 在 2 號線往西幾站，還有商場與 Spa Land。",
       "button": "查看海雲台住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-art-museums/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for the art museums</h2>",
+      "id": "agoda-stay-art-museums-haeundae",
+      "locale": "en",
+      "title": "Hotels in Haeundae or Centum City for the art museums",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae (or Centum City) for the Busan Museum of Art; for the Busan Museum of Contemporary Art in Saha-gu, Hadan Station on Line 1 or Nampo are closer. Compare the walk to the metro, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-art-museums/index.html",
+      "before": "<h2 id=\"where-to-stay\">美術館に合わせて泊まるなら</h2>",
+      "id": "agoda-stay-art-museums-haeundae",
+      "locale": "ja",
+      "title": "美術館に合わせて海雲台・センタムシティのホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。釜山市立美術館なら目的地を海雲台（またはセンタムシティ）に設定してから、駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。沙下区の釜山現代美術館へは、1号線の下端駅周辺か南浦が近いです。",
+      "button": "釜山のホテルを見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-art-museums/index.html",
+      "before": "<h2 id=\"where-to-stay\">配合美術館住哪裡？</h2>",
+      "id": "agoda-stay-art-museums-haeundae",
+      "locale": "zh-tw",
+      "title": "配合美術館，依日期比較海雲台或 Centum City 的住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。要去釜山市立美術館，請把目的地設為海雲台（或 Centum City），再比較到地鐵站的步行距離、房型、含稅總價與取消條件；要去沙下區的釜山現代美術館，地鐵 1 號線下端站周邊或南浦較近。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

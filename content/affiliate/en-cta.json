@@ -439,6 +439,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/",
       "button": "Check Blueline Park tickets on Klook ↗"
+    },
+    {
+      "path": "guides/busan-art-museums/index.html",
+      "before": "<h2 id=\"nearby\">What to see after the museum</h2>",
+      "id": "cta-art-museums-xthesky",
+      "product": "ticket",
+      "kicker": "HAEUNDAE · AFTER THE MUSEUM",
+      "title": "After the free museum: BUSAN X the SKY in Haeundae",
+      "body": "BUSAN X the SKY is the observation deck at the top of the Haeundae LCT tower, two stops from BEXCO on Line 2. Klook sells dated admission tickets on its own listing; before buying, compare the ticket type (adult or child), the price and the cancellation terms with the operator's official prices, and check the weather — visibility decides the view.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
+      "button": "Check BUSAN X the SKY tickets on Klook ↗"
     }
   ]
 }
