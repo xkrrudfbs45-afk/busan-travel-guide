@@ -648,6 +648,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/133293-haeundae-blueline-park-ticket-in-busan/",
       "button": "在 Klook 查看 Blue Line Park 票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-art-museums/index.html",
+      "before": "<h2 id=\"nearby\">看完美術館，附近還能去哪</h2>",
+      "id": "cta-art-museums-xthesky",
+      "product": "ticket",
+      "kicker": "海雲台・看完美術館後",
+      "title": "免費美術館之後：到海雲台的 BUSAN X the SKY 看夜景",
+      "body": "BUSAN X the SKY 是海雲台 LCT 大樓頂樓的觀景台，搭地鐵 2 號線從 BEXCO 站過去兩站。Klook 在自己的頁面販售指定日期入場券；購買前請把票種（成人、兒童）、價格與取消條件，和營運單位的官方票價比較，並確認當天天氣——能見度會影響景色。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
+      "button": "在 Klook 查看 BUSAN X the SKY 門票 ↗"
     }
   ]
 }
