@@ -427,6 +427,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/81576-visit-busan-pass/",
       "button": "Compare Visit Busan Pass on Klook ↗"
+    },
+    {
+      "path": "guides/haeundae-polar-bear-festival-2027/index.html",
+      "before": "<h2 id=\"afterwards\">After the plunge: warm up around Haeundae</h2>",
+      "id": "cta-polar-bear-blueline",
+      "product": "ticket",
+      "kicker": "HAEUNDAE · AFTER THE SWIM",
+      "title": "After the cold water: Haeundae Blueline Park along the coast",
+      "body": "Once you are changed and warm, Haeundae Blueline Park runs the Beach Train and the Sky Capsule along the coast from Mipo, east of Haeundae Beach. Klook sells dated tickets on its own listing; before buying, compare the ticket type (Beach Train or Sky Capsule), the time slot, the price and the cancellation terms on the listing with the operator’s official prices, and check that the slot fits the rest of your festival day.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Check Blueline Park tickets on Klook ↗"
     }
   ]
 }

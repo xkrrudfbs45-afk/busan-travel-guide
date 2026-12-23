@@ -484,6 +484,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/81576-visit-busan-pass/",
       "button": "Klookでビジット釜山パスを比較 ↗"
+    },
+    {
+      "path": "ja/guides/haeundae-polar-bear-festival-2027/index.html",
+      "before": "<h2 id=\"afterwards\">入水のあと：海雲台周辺で温まる</h2>",
+      "id": "cta-polar-bear-blueline",
+      "product": "ticket",
+      "kicker": "海雲台・入水のあと",
+      "title": "冷水のあとは、海雲台ブルーラインパークで海岸沿いを",
+      "body": "着替えて温まったら、海雲台ブルーラインパークのビーチトレインやスカイカプセルはいかがですか。Klookは独自のページで日付指定チケットを販売しています。購入前に、券種（ビーチトレインかスカイカプセル）、時間帯、料金、キャンセル条件をKlookの記載と運営会社の公式料金で比べ、その時間帯が残りの行程に合うか確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/133293-haeundae-blueline-park-ticket-in-busan/",
+      "button": "Klookでブルーラインパークのチケットを見る ↗"
     }
   ]
 }
