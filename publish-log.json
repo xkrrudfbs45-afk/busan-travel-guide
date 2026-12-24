@@ -4069,6 +4069,17 @@
       "reply_container_created_at": "2026-12-23T23:01:08.610Z",
       "reply_id": "18111095546347436",
       "reply_error": null
+    },
+    "d50-tw-1": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T00:00:52.789Z",
+      "creation_id": "18086154512504979",
+      "container_created_at": "2026-12-24T00:00:52.789Z",
+      "thread_id": "18367377634216611",
+      "permalink": "https://www.threads.com/@go2busan.tw/post/DhT3dinI-vi",
+      "published_at": "2026-12-24T00:00:52.789Z",
+      "last_error": null
     }
   }
 }
