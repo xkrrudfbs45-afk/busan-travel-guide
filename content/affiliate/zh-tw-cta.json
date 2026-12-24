@@ -660,6 +660,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
       "button": "在 Klook 查看 BUSAN X the SKY 門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/monet-impressionism-busan-2027/index.html",
+      "before": "<h2 id=\"nearby\">看展之後：龍頭山公園與南浦洞</h2>",
+      "id": "cta-monet-busan-tower",
+      "product": "ticket",
+      "kicker": "東區・看展之後",
+      "title": "看展之後，到龍頭山公園的釜山塔",
+      "body": "會場在地鐵 1 號線上，從釜山鎮站搭 3 站到南浦站，就是龍頭山公園與釜山塔。Klook 商品頁有販售釜山塔觀景台的優惠門票；購買前請確認所選方案的日期與有效期限、包含內容與取消規定，並和塔的售票櫃檯、Visit Busan Pass 的條件一起比較。景觀會受天氣與能見度影響，出發前先看當天天氣。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/224552-busan-tower-discount-ticket/",
+      "button": "在 Klook 查看釜山塔門票 ↗"
     }
   ]
 }

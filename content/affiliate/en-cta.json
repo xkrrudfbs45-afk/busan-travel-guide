@@ -451,6 +451,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
       "button": "Check BUSAN X the SKY tickets on Klook ↗"
+    },
+    {
+      "path": "guides/monet-impressionism-busan-2027/index.html",
+      "before": "<h2 id=\"nearby\">Yongdusan Park and Nampo after the exhibition</h2>",
+      "id": "cta-monet-busan-tower",
+      "product": "ticket",
+      "kicker": "DONG-GU · AFTER THE EXHIBITION",
+      "title": "After the exhibition: Busan Tower in Yongdusan Park",
+      "body": "The gallery is on Line 1, three stops from Nampo Station, where Yongdusan Park and Busan Tower stand above the market district. Klook lists a Busan Tower discount ticket for the observatory on its own product page; before buying, check the date and validity rule shown for your choice, what the ticket includes and the cancellation terms, and compare with the tower counter and the Visit Busan Pass conditions. Check the weather before you go — the view changes with visibility and wind.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/224552-busan-tower-discount-ticket/",
+      "button": "Check Busan Tower tickets on Klook ↗"
     }
   ]
 }
