@@ -420,8 +420,8 @@
 .home-refresh .trend-jagalchi{background-image:url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Inside_Jagalchi_Fish_Market%2C_Busan.jpg/960px-Inside_Jagalchi_Fish_Market%2C_Busan.jpg")}
 .home-refresh .trend-songjeong{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Songjeong_Beach.jpg?width=1000")}
 .home-refresh .trend-hotel{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Paradise_Hotel_Busan.JPG?width=1000")}
-.home-refresh .trend-itinerary{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=1000")}
-.home-refresh .trend-rainy{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Busan_city_office_Korea_20090222.jpg?width=1000")}.trend-winter{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/A_snow_day_in_Busan_-_panoramio.jpg?width=1000")}.trend-spa{background:linear-gradient(135deg,#d7e7e2 0%,#f4e8d3 52%,#b8d0ca 100%)}.spa-photo{margin:1.5rem auto 2rem;max-width:1100px}.spa-photo img{display:block;width:100%;height:auto;border-radius:12px}.spa-photo figcaption{margin-top:.5rem;font-size:.82rem;line-height:1.5;color:var(--muted,#64748b)}.winter-photo{margin:1.5rem 0 2rem}.winter-photo img{display:block;width:100%;height:auto;border-radius:12px}.winter-photo figcaption{margin-top:.5rem;font-size:.82rem;line-height:1.5;color:var(--muted,#64748b)}
+.home-refresh .trend-itinerary{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Cliffs_of_Taejongdae_1.jpg?width=1000");background-position:center 48%}
+.trend-winter{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/A_snow_day_in_Busan_-_panoramio.jpg?width=1000")}.trend-spa{background-color:#e6ebef;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Shinsegye_Dept_store_Centum_city.JPG?width=1000");background-size:cover;background-position:center 46%}.spa-photo{margin:1.5rem auto 2rem;max-width:1100px}.spa-photo img{display:block;width:100%;height:auto;border-radius:12px}.spa-photo figcaption{margin-top:.5rem;font-size:.82rem;line-height:1.5;color:var(--muted,#64748b)}.winter-photo{margin:1.5rem 0 2rem}.winter-photo img{display:block;width:100%;height:auto;border-radius:12px}.winter-photo figcaption{margin-top:.5rem;font-size:.82rem;line-height:1.5;color:var(--muted,#64748b)}
 .home-refresh .trend-credit{position:absolute;z-index:2;left:8px;right:8px;bottom:6px;font-size:7px;line-height:1.25;color:#fff;text-shadow:0 1px 5px #0f172a;opacity:.92}
 .home-refresh .trend-image .trend-tag{z-index:3}
 .editorial-badge{display:inline-flex;align-items:center;gap:6px;margin:0 0 10px;padding:5px 10px;border-radius:999px;background:#fff7d6;border:1px solid #f5d76e;color:#7a4a00;font-size:10px;line-height:1.4;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
@@ -436,7 +436,6 @@
 /* Topic-matched card imagery for localized homepages and specialty guides.
    Keep each card image aligned with the guide topic; do not reuse the pork-soup image as a generic fallback. */
 .trend-local-food{background-image:url("/assets/busan-local-food-illustration.svg")}
-.trend-three-days{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=1000")}
 .trend-transit{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Busan-subway-095-Dadaepo-beach-station-platform-20180401-135958.jpg?width=1000")}
 .trend-ktx{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/KTX_in_Seoul.jpg?width=1200");background-position:center 48%}
 .trend-bukangi{background-image:url("/assets/bukangi-illustration.svg");background-size:contain;background-repeat:no-repeat;background-color:#eaf5fb;background-position:center}
@@ -583,8 +582,8 @@
 
 
 /* Homepage editorial photography: replace repeated decorative illustrations with distinct, subject-matched imagery. */
-.trend-dialect{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Nampo-dong_Busy_Street.JPG?width=1200");background-position:center 48%}
-.trend-local-culture-photo{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Busan_street.jpg?width=1200");background-position:center 42%}
+.trend-dialect{background-image:url("/assets/busan-dialect-illustration.svg");background-position:center 46%}
+.trend-local-traits{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Food_vendor_at_the_Bupyeong_Kkangtong_Night_Market.jpg?width=1000");background-position:center 42%}
 
 /* Mobile overflow guards (360px audit, Nov 2026) */
 .footer-inner>*{min-width:0}
@@ -602,7 +601,7 @@
    Do not use .trend-food as a generic fallback for multiple cards. */
 .home-refresh .trend-pnu-food{background-image:url("/assets/busan-pnu-food-illustration.svg");background-position:center 52%}
 .home-refresh .trend-nakgopsae{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Chakhan_Nakji_Busan_(30809010757).jpg?width=1000");background-position:center 52%}
-.home-refresh .trend-food-stories{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Inside_Jagalchi_Fish_Market%2C_Busan.jpg?width=1000");background-position:center 52%}
+.home-refresh .trend-food-stories{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Korea-Busan-Pupyeong_Market-Eomuk_and_tteokbokgi-01.jpg?width=1000");background-position:center 52%}
 .home-refresh .trend-milmyeon{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Busan_Milmyeon_20200522_001.jpg?width=1000");background-position:center 52%}
 .home-refresh .trend-eomuk{background-image:url("/assets/busan-eomuk-illustration.svg");background-position:center 52%}
 .home-refresh .trend-makgeolli{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Geumjeongsanseong_Makgeolli_03.jpg?width=1000");background-position:center 52%}
@@ -654,12 +653,6 @@
   background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Paradise_Hotel_Busan.JPG?width=1400");
   background-position:center 54%;
 }
-.home-refresh .trend-market,
-.home-refresh .trend-jagalchi,
-.home-refresh .trend-food-stories{
-  background-image:url("https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Inside_Jagalchi_Fish_Market%2C_Busan.jpg/960px-Inside_Jagalchi_Fish_Market%2C_Busan.jpg");
-  background-position:center 48%;
-}
 .home-refresh .trend-pnu-food{
   background-image:url("/assets/busan-pnu-food-illustration.svg");
   background-position:center 52%;
@@ -667,10 +660,6 @@
 
 
 /* Correct mismatched food-card photography: every image should match the linked Busan topic. */
-.home-refresh .trend-local-food{
-  background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Inside_Jagalchi_Fish_Market%2C_Busan.jpg?width=1000");
-  background-position:center 48%;
-}
 .home-refresh .trend-pnu-food{
   background-image:url("/assets/busan-pnu-food-illustration.svg");
   background-position:center 52%;
@@ -699,6 +688,14 @@
 /* Distinct homepage food card images for reliable auditing and cache refresh. */
 .home-refresh .trend-pork-soup{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Dwaeji_Gukbap_a0.jpg?width=1000");background-position:center 52%}
 .home-refresh .trend-neighborhood-food{background-image:url("/assets/busan-local-food-illustration.svg");background-position:center 52%}
+
+/* Homepage card image uniqueness (2026-12-24): one dedicated class and one image per card. */
+.home-refresh .trend-things-to-do{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Haedong_Yonggungsa_Temple_near_Busan.jpg?width=1000");background-position:center 48%}
+.home-refresh .trend-gamcheon-rules{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village_in_Busan%2C_South_Korea.jpg?width=1000");background-position:center 50%}
+.home-refresh .trend-choryang-walk{background-image:url("https://visitbusan.net/archive/upload/2025/02/19/20250219170715007342_m.png");background-position:center 50%}
+.home-refresh .trend-kids{background-image:url("https://visitbusan.net/archive/upload/2025/08/11/20250811155312943863_m.png");background-position:center 50%}
+.home-refresh .trend-rainy-day{background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Rainy_street_in_Haeundae_%2834014053390%29.jpg?width=1000");background-position:center 50%}
+.home-refresh .trend-busan-pass{background-image:url("https://visitbusan.net/archive/upload/2025/02/20/20250220153350426481_m.png");background-position:center 48%}
 
 /* Neighborhood planner and booking discovery cards */
 .neighborhood-planner{padding-top:54px;padding-bottom:60px}
