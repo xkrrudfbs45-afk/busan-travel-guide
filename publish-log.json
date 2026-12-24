@@ -970,6 +970,16 @@
       "media_id": "18084229661755700",
       "permalink": "https://www.instagram.com/p/DhUWddrjvjT/",
       "published_at": "2026-12-24T04:31:29.376Z"
+    },
+    "ig-dec20-1224-us": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-24T17:01:30.353Z",
+      "creation_id": "18143475352745304",
+      "media_id": "18135353182874535",
+      "permalink": "https://www.instagram.com/p/DhVsTdhG-Yt/",
+      "published_at": "2026-12-24T17:01:30.353Z",
+      "last_error": null
     }
   }
 }
