@@ -1027,6 +1027,33 @@
       "title": "配合看展，依日期比較釜山鎮站、釜山站或南浦周邊住宿",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示東區。請把目的地設為釜山站或南浦，再比較到最近地鐵 1 號線站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/yangsan-line-busan-metro/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Yangsan Line trip</h2>",
+      "id": "agoda-stay-yangsan-line-busan-metro",
+      "locale": "en",
+      "title": "Where to stay near the Yangsan Line in Busan",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a Yangsan-only list. The Yangsan Line meets Line 1 at Nopo and Line 2 at Yangsan Jungang, so set the destination to Busan (or Yangsan) and compare the walk to the nearest Line 1 or Line 2 station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/yangsan-line-busan-metro/index.html",
+      "before": "<h2 id=\"where-to-stay\">梁山線を使うときの宿泊エリア</h2>",
+      "id": "agoda-stay-yangsan-line-busan-metro",
+      "locale": "ja",
+      "title": "梁山線を使うなら釜山の宿を駅から選ぶ",
+      "body": "このリンクは釜山全体のホテル検索を開き、梁山だけの検索結果ではありません。梁山線は老圃駅で1号線、梁山中央駅で2号線とつながるので、目的地を釜山（または梁山）に設定してから、最寄りの1号線・2号線駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/yangsan-line-busan-metro/index.html",
+      "before": "<h2 id=\"where-to-stay\">搭乘梁山線時的住宿區域</h2>",
+      "id": "agoda-stay-yangsan-line-busan-metro",
+      "locale": "zh-tw",
+      "title": "配合梁山線，依地鐵站選釜山住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示梁山。梁山線在老圃站連接1號線、在梁山中央站連接2號線，請把目的地設為釜山（或梁山），再比較到最近1號線或2號線站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
