@@ -520,6 +520,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/224552-busan-tower-discount-ticket/",
       "button": "Klookで釜山タワーのチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"guided-tour\">ガイドと歩きたい場合</h2>",
+      "id": "cta-huinnyeoul-morning-trek",
+      "kicker": "ツアー・チャガルチ〜ヒンニョウル",
+      "title": "チャガルチ市場からヒンニョウル文化村へ、午前2時間のガイド付きウォーク",
+      "body": "Klookには、チャガルチ市場を06:00または09:20に出発し、南港大橋を渡ってヒンニョウル文化村とカンカンイ芸術村を歩き、影島大橋を渡って終わる2時間のトレッキングツアーがあります。約10kmをやや速いペースで歩き、英語または韓国語のガイドが同行します。ベビーカー・車いすや歩行に不安のある方には向かず、参加は12歳以上です。予約前に最新の行程・集合場所・キャンセル条件を確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
+      "button": "Klookでヒンニョウル午前トレッキングツアーを見る ↗",
+      "product": "tour"
     }
   ]
 }

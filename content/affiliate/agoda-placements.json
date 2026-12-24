@@ -1054,6 +1054,33 @@
       "title": "配合梁山線，依地鐵站選釜山住宿",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示梁山。梁山線在老圃站連接1號線、在梁山中央站連接2號線，請把目的地設為釜山（或梁山），再比較到最近1號線或2號線站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Huinnyeoul visit</h2>",
+      "id": "agoda-stay-huinnyeoul-culture-village",
+      "locale": "en",
+      "title": "Where to stay near Huinnyeoul Culture Village",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a Yeongdo-only list. Yeongdo has no metro station: the village is reached by bus from Nampo Station (Line 1) or Busan Station. Set the destination to Busan and compare the walk to the nearest bus stop, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"where-to-stay\">ヒンニョウル文化村に行くときの宿泊エリア</h2>",
+      "id": "agoda-stay-huinnyeoul-culture-village",
+      "locale": "ja",
+      "title": "ヒンニョウル文化村へ行くなら釜山の宿をバス停から選ぶ",
+      "body": "このリンクは釜山全体のホテル検索を開き、影島だけの検索結果ではありません。影島に地下鉄はなく、村へは南浦駅（1号線）か釜山駅からのバスになります。目的地を釜山に設定してから、最寄りのバス停までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"where-to-stay\">去白淺灘文化村住哪裡？</h2>",
+      "id": "agoda-stay-huinnyeoul-culture-village",
+      "locale": "zh-tw",
+      "title": "配合白淺灘文化村，依公車站選釜山住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示影島。影島沒有地鐵，前往白淺灘文化村要從南浦站（1號線）或釜山站搭公車。請把目的地設為釜山，再比較到最近公車站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

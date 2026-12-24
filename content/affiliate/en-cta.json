@@ -463,6 +463,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/224552-busan-tower-discount-ticket/",
       "button": "Check Busan Tower tickets on Klook ↗"
+    },
+    {
+      "path": "guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"guided-tour\">If you would rather join a guided walk</h2>",
+      "id": "cta-huinnyeoul-morning-trek",
+      "kicker": "TOUR · JAGALCHI–HUINNYEOUL",
+      "title": "A 2-hour morning walk from Jagalchi to Huinnyeoul with a guide",
+      "body": "Klook lists a 2-hour trekking tour that leaves Jagalchi Market at 06:00 or 09:20, crosses Namhang Bridge, walks through Huinnyeoul Culture Village and Kangkangee Arts Village, and ends over Yeongdo Bridge. It covers about 10 km at a brisk pace with an English or Korean guide, so it is not suitable for strollers, wheelchairs or anyone with limited mobility (minimum age 12). Check the current itinerary, meeting point and cancellation terms before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
+      "button": "See the Huinnyeoul morning trekking tour on Klook ↗",
+      "product": "tour"
     }
   ]
 }
