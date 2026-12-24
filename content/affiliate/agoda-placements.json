@@ -3,6 +3,33 @@
   "city": "253",
   "pages": [
     {
+      "path": "guides/winter-hotel-dining-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a hotel-dining evening</h2>",
+      "id": "agoda-stay-winter-hotel-dining-haeundae",
+      "locale": "en",
+      "title": "Hotels in Haeundae for a winter hotel-dining evening",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a Haeundae-only list. Set the destination to Haeundae, then compare the walk to Haeundae Beach and the nearest Line 2 station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Haeundae stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/winter-hotel-dining-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">ホテルダイニングに合わせて泊まるなら</h2>",
+      "id": "agoda-stay-winter-hotel-dining-haeundae",
+      "locale": "ja",
+      "title": "冬のホテルダイニングに合わせて海雲台のホテルを日程で比較",
+      "body": "このリンクは釜山全体のホテル検索を開き、海雲台だけの検索結果ではありません。目的地を海雲台に設定してから、海雲台ビーチと最寄りの2号線駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "海雲台周辺の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/winter-hotel-dining-busan/index.html",
+      "before": "<h2 id=\"where-to-stay\">配合飯店餐飲，住哪裡？</h2>",
+      "id": "agoda-stay-winter-hotel-dining-haeundae",
+      "locale": "zh-tw",
+      "title": "配合冬季飯店餐飲，依日期比較海雲台住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示海雲台。請把目的地設為海雲台，再比較到海雲台海灘與最近地鐵 2 號線站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看海雲台住宿（Trip.com）"
+    },
+    {
       "path": "guides/busan-x-the-sky/index.html",
       "before": "<h2 id=\"where-to-stay\">Where to stay near Haeundae</h2>",
       "id": "agoda-stay-haeundae-xthesky",
