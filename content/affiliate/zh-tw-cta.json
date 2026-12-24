@@ -684,6 +684,18 @@
       "dest": "https://www.klook.com/zh-TW/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
       "button": "在Klook查看白淺灘上午健行團 ↗",
       "product": "tour"
+    },
+    {
+      "path": "zh-tw/guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"beyond\">沙灘之外：各座海灘可以加什麼</h2>",
+      "id": "cta-beaches-songdo-cablecar",
+      "product": "ticket",
+      "kicker": "松島・海上纜車",
+      "title": "搭松島海上纜車，從海上渡過松島灣",
+      "body": "松島海水浴場是7座海灘之一，也是松島海上纜車往來松林公園與岩南公園的所在。Klook 在自家商品頁銷售釜山 Air Cruise 票券：購買前請確認是 Air Cruise（一般車廂）還是 Crystal Cruise（透明地板）、來回或單程、可使用日期與取消條件。現場也售票，強風時可能停駛。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "在 Klook 比較松島海上纜車票券 ↗"
     }
   ]
 }

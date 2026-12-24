@@ -2522,4 +2522,28 @@
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/huinnyeoul-culture-village/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/huinnyeoul-culture-village/" />
   </url>
+  <url>
+    <loc>https://go2busan.com/guides/busan-beaches-guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-beaches-guide/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ja/guides/busan-beaches-guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-beaches-guide/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/zh-tw/guides/busan-beaches-guide/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-beaches-guide/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-beaches-guide/" />
+  </url>
 </urlset>
