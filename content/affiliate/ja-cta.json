@@ -508,6 +508,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/81280-busan-haeundae-lct-x-the-sky-admission-ticket/",
       "button": "Klookで BUSAN X the SKY のチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/monet-impressionism-busan-2027/index.html",
+      "before": "<h2 id=\"nearby\">展示のあとに：龍頭山公園と南浦洞</h2>",
+      "id": "cta-monet-busan-tower",
+      "product": "ticket",
+      "kicker": "東区・展示のあとに",
+      "title": "展示のあとは、龍頭山公園の釜山タワーへ",
+      "body": "会場は1号線沿いで、南浦駅まで3駅です。南浦には龍頭山公園と釜山タワーがあります。Klookの商品ページでは釜山タワー展望台の割引チケットが販売されています。購入前に、選んだプランの日付・有効期限、含まれる内容、キャンセル規定を確認し、塔の窓口やビジット釜山パスの条件とも見比べてください。見晴らしは天候や視界に左右されるので、当日の天気も確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/224552-busan-tower-discount-ticket/",
+      "button": "Klookで釜山タワーのチケットを確認 ↗"
     }
   ]
 }
