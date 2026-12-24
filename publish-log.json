@@ -962,11 +962,14 @@
       "last_error": null
     },
     "ig-dec20-1224-tw": {
-      "status": "retry_pending",
-      "attempts": 1,
-      "last_attempt_at": "2026-12-24T04:01:24.673Z",
-      "creation_id": "18124330984946342",
-      "last_error": "IG POST /17841428390236092/media_publish 400: Media ID is not available"
+      "status": "published",
+      "attempts": 2,
+      "last_attempt_at": "2026-12-24T04:31:29.376Z",
+      "creation_id": "18124334656946342",
+      "last_error": null,
+      "media_id": "18084229661755700",
+      "permalink": "https://www.instagram.com/p/DhUWddrjvjT/",
+      "published_at": "2026-12-24T04:31:29.376Z"
     }
   }
 }
