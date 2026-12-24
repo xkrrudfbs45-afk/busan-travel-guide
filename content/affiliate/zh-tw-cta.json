@@ -672,6 +672,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/224552-busan-tower-discount-ticket/",
       "button": "在 Klook 查看釜山塔門票 ↗"
+    },
+    {
+      "path": "zh-tw/guides/huinnyeoul-culture-village/index.html",
+      "before": "<h2 id=\"guided-tour\">想跟導遊走的話</h2>",
+      "id": "cta-huinnyeoul-morning-trek",
+      "kicker": "一日遊・札嘎其～白淺灘",
+      "title": "從札嘎其市場走到白淺灘文化村：2小時上午健行團",
+      "body": "Klook上有2小時的健行團，06:00或09:20從札嘎其市場出發，經南港大橋走訪白淺灘文化村與깡깡이藝術村，最後走過影島大橋。全程約10公里、步速約每小時5公里，英文或韓文導遊陪同，不建議攜帶嬰兒車、輪椅或行動不便者參加，參加年齡12歲以上。預訂前請確認最新行程、集合地點與取消規定。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
+      "button": "在Klook查看白淺灘上午健行團 ↗",
+      "product": "tour"
     }
   ]
 }
