@@ -1,3 +1,33 @@
+## 2026-12-24 10:25 KST — 피클: 두 사이트 성장 5대 과제 — Go2Busan 신규 가이드 PR 3건(모네전·겨울 호텔 다이닝·디어벨류) + SEO 정정 PR(이 PR) + 좋은날 TW 光明燈 PR (머지 승인 대기)
+
+- 기준: `main` `415f6eb2`(#973 머지 지점, 12-23 20:42). 10:25 KST 열린 PR은 Draft **#946·#948·#960** 그대로에 오늘 **#974**(모네와 인상파 레플리카展), **#975**(겨울 호텔 다이닝), **#976**(디어벨류), **이 PR(SEO 정정)**이 추가됐다. 4건 모두 `main` 기준 독립 브랜치이며 머지·배포는 하지 않았다.
+- **오늘 아침 리서치(`research/daily-candidates.md`, 09:03~09:45) 핵심**:
+  - **긴급 공식 공지 없음**: 부산교통공사 최신 2098(12/23) — 12/31 전 구간 연장·증편 시각표 아직 미공고. 광안리 드론쇼 12/26 정기공연(19:00·21:00) 취소·지연 공지 없음. 송도해상케이블카(최신 133)·블루라인파크(최신 idx 1643) 새 운휴 공지 없음.
+  - **도시철도 양산선 12/31 개통**(부산시 보도자료 2026-12-11): 노포~북정 11.43km·7역·약 25분, 정식 영업운행 2026-12-31(목) 첫차 노포 05:15·북정 05:16, 개통식 12/30 14:00 양산중앙역 야외무대. 1호선 노포 연결, 2호선은 양산역~양산중앙역 연결 구간. ⚠️ **국문 보도자료("양산중앙역 연결")와 영문 번역("transfer … at Yangsan Station")의 환승역 표기가 혼재** — 게시 전 부산교통공사 노선도·공지로 재확인 필요. 역명 7개(노포–사송–내송–양산시청–양산중앙–신기–북정)도 제3자 보도 기준, 2호선 종착·운행 변경은 미확인. 사이트·검색 인덱스에 양산선 0건 → 12/31 전 `guides/yangsan-line-busan-metro/` 신규 후보.
+  - **날씨(기상청 09:03)**: 발효 특보 없음. 24일 밤~25일 아침 비(5mm 미만) → **25일 오전부터 서해안·밤부터 경상권동해안 강풍**, **26일 -10~-5 / -3~1℃ 한파**, 부산 앞바다 25일 0.5~2.0m·26일 1.0~2.5m, 25일부터 부산 동쪽 해안 너울. 풍랑특보 발표 가능성. 12/26 드론쇼·해상 케이블카·요트·블루라인은 당일 오전 공지 재확인.
+  - 기타: Reddit r/koreatravel 새 글 2건은 모두 교통·요금 계산 글 → 새 URL 불필요. 진역밀면·해풍횟집·신창국밥·100.1.Pyeongnaeng 등은 가격·시간 출처 충돌로 보류. 롯데호텔 부산 무궁화·시그니엘 차오란·빌라쥬 드 아난티는 오늘 공식 페이지 재확인 실패 → 이번 콘텐츠에서 제외.
+- **이번 PR(SEO·정확성 정정, `seo/food-picks-meta-index-sync-20261224`)**:
+  1) `guides/busan-local-food-picks/index.html`: `<title>`(Busan Local Food Guide: Gukbap, Milmyeon & Local Picks) / `og:title`·`twitter:title`(Busan Local Food Picks: Chicken, Nakgopsae, Milmyeon &amp; Market Snacks) / Article `headline`·H1(Busan Local Food Picks: Where to Eat Beyond the Usual List)이 서로 달랐던 것을 **`Busan Local Food: Gukbap, Milmyeon &amp; Local Picks` 한 세트로 정렬**(title·og:title·twitter:title·headline·H1, title은 ` | Go2Busan` 포함 63자). 상단 guide-choice의 "Three pork soup spots chosen by public vote" 링크는 별도 `/guides/busan-local-food-guide/`(38,194표) 페이지로 가는 정상 링크라 건드리지 않았다(오탐).
+  2) `assets/data/search-index.json`: `/guides/this-week-in-busan/` EN·JA·zh-TW 3건이 "Busan Events Dec 12–20" 구버전으로 남아 있던 제목·요약·태그를 **라이브 페이지의 `<title>`·description(Dec 17–27)** 에 맞춰 동기화. 함께 `/guides/busan-local-food-picks/` 인덱스 제목도 새 제목으로 정렬(요약은 유지).
+- **같은 회차 Go2Busan 신규 콘텐츠 PR 3건** (`sitemap.xml`·`search-index.json`·`agoda-placements.json`·가이드 목록의 삽입 위치를 PR마다 다르게 잡아 서로 충돌하지 않게 설계):
+  - **#974** `content/monet-impressionism-busan-2027-20261224` — `guides/monet-impressionism-busan-2027/` EN·JA·zh-TW. 동구 문화플랫폼 《모네와 인상파 : 빛이 머문 순간들》 **레플리카展(약 60점, 제목·첫 문단에 명시)**, 2027-01-02~03-21, 10:00~19:00(입장 마감 18:00), 월요일·2/7·2/10·3/2 휴관, 성인 ₩12,000·청소년 ₩10,000·어린이 ₩9,000, **얼리버드 ₩8,400(판매 2026-12-11~2027-01-01, 사용 ~2027-01-31)**, 무료 도슨트 14:00·15:30·17:00, 부산진역 8번 출구 도보 1분, 부산진역 공영주차장 1시간 무료. Klook `cta-monet-busan-tower`(부산타워 224552, aff_adid 1546323) + Trip.com `agoda-stay-monet-busanjin`, 3개 언어. 사진은 기존 verified `Busan-subway-115-Busanjin-station-8-entrance.jpg`(LERK, CC BY 3.0). 동구 공식 공지 2026-12-24 확인.
+  - **#975** `content/winter-hotel-dining-busan-20261224` — `guides/winter-hotel-dining-busan/` EN·JA·zh-TW. 그랜드 조선 부산 팔레드 신(한계심미 코스 ₩200,000/인·2인부터, 돌솥수주우육 ₩130,000, 설해 굴울면 ₩35,000, 12/1~2027-02-28)·아리아(L층, 12/1~2/28, 일부 12/18~1/2 특별 뷔페), 웨스틴 조선 부산 까밀리아(L층, 12/1~2/28, 크리스마스 특선 뷔페 12/24~25 **칠면조 스페셜만** — 서울 아리아의 비프 웰링턴·슈톨렌은 넣지 않음), 파라다이스 호텔 부산 남풍(12/1~2/28)·사까에(12/7~2/28, 런치 코스). 가격 미표기 4곳은 가격을 쓰지 않음. Trip.com `agoda-stay-winter-hotel-dining-haeundae`, 3개 언어. 사진은 기존 verified `Haeundae_Busan_South_Korea_01.jpg`(CC0 1.0)·`Paradise_Hotel_Busan.JPG`(public domain).
+  - **#976** `content/dearvalue-haeundae-20261224` — `guides/dearvalue-haeundae/` EN·JA·zh-TW. 디어벨류(해운대구 달맞이길 2-2, 1~3층), 매일 11:00~22:30·평일 15~17시 브레이크(주말 없음)·라스트오더 21:00, **2026-12-24~2027-01-10 예약 방문 와인 2종 30% 할인**, 연말 메뉴 할인(12월 말까지)·신년 메뉴 할인(2027-01-01~31), 전화 051-312-1688·캐치테이블, 건물 내 무료주차(만차 시 1시간 지원). 공식 메뉴 페이지에 가격 미표기 → 가격 미기재. Trip.com `agoda-stay-dearvalue-haeundae`, 3개 언어. 사진은 기존 verified `Dongbaekseom,_Busan_(2).jpg`·`Sky_Capsule_train_at_Haeundae_Blueline_Park,_Busan.jpg`(각 CC BY-SA 4.0).
+- **좋은날 운세 PR(같은 회차, `content/tw-2027-guangmingdeng-20261224`)**: TW `/tw/2027/guangmingdeng/` 「2027 光明燈」 신규 — 艋舺龍山寺 공식(2027 丁未年度 網路 2026-11-23 10:00~, 現場 2026-12-03 07:00~, 網路는 카드만·4시간 내 결제·결제 후 48시간 내 환불 신청, 農曆生日·時辰 필수(모르면 吉時), 陽世만 가능), 行天宮은 光明燈 없음(공식 FAQ 「祭元辰」 안내), 松山慈祐宮 116 年度 2027-01-01 접수·正月初九 2027-02-14 08:30 開燈(官網行事表 정리). 금액은 공식 페이지에 없어 단정하지 않음. `public/sitemap.xml`·`api/`·결제 코드 미변경. 열린 PR #194~#196과 겹치는 파일 없음.
+- **검증(로컬, CI와 같은 명령)**: 4개 Go2Busan 브랜치 각각 `sh scripts/build-static.sh` exit 0 + `seo-audit`(SEO_AUDIT_STRICT=1)·`public-quality-audit`·`sitemap-hreflang-audit`·`outbound-link-image-audit`·`image-credit-audit --strict`·`language-switch-audit`·`guide-directory-hreflang-audit`·`inject-affiliate-cta --check`·`inject-agoda-cta --check`·`inject-transfer-compare --check`·`inject-place-maps --check`·`enhance-images --check`·`enhance-social-meta --check` 모두 통과. 좋은날은 `node --test` 통과. 머지·배포는 미실시.
+
+### Claude 남은 일
+1. **PR #974·#975·#976·이 PR 리뷰·머지 판단** — #974~#976은 모두 `main`(`415f6eb2`) 기준 독립 브랜치이고 `sitemap.xml`·`search-index.json`·`agoda-placements.json`·가이드 목록 EN/JA/zh-TW의 삽입 위치를 PR마다 다르게 잡아 **어느 순서로 머지해도 자동 병합**되도록 설계했다. 이 PR(`search-index.json` this-week 3건·food-picks 제목)은 오늘 다른 PR들이 건드리지 않는 위치만 수정한다. 머지 순서는 자유 — 머지 뒤 남은 PR은 `Update branch`로 `main`을 받아 CI 재확인 권장.
+2. **양산선 12/31 개통 글** — 부산교통공사 노선도·공지로 **환승역 표기(양산역 vs 양산중앙역)** 와 역명 7개(제3자 보도 기준)를 재확인한 뒤 `guides/yangsan-line-busan-metro/` 신규 가이드 후보.
+3. **12/24 밤~26일 강풍·한파** — 25일 밤부터 경상권동해안 강풍, 26일 낮 영하권(-3~1℃)·부산 앞바다 1.0~2.5m·동해안 너울. 12/26 드론쇼·해상 케이블카·요트·블루라인 운휴 여부는 당일 오전 공지 재확인.
+4. 이전 항목 그대로: 좋은날 #194·#195(CONFLICTING)·#196 판단, Draft #946·#948·#960, AdSense `go2busan.com` '준비 중', 12/31 도시철도 전 구간 시각표(미공고).
+
+### 다음 회차(12/24 11:00 이후) 확인할 것
+- 12/31 도시철도 연말연시 연장·증편 시각표 공지(부산교통공사 게시판) — 나오면 카운트다운·드론쇼·교통카드 가이드에 동시 반영.
+- 12/25~26 강풍·풍랑·한파 특보 발효 여부와 송도·블루라인·드론쇼 운휴 공지.
+- 1/1 오륙도 시민 자율 해맞이(07:32)·모네전 얼리버드 판매 마감(1/1), 1/2 모네전 개막 — `this-week-in-busan` 1월호 반영.
+- 12/28 해운대 북극곰축제 등록 마감 18:00, 12/30 양산선 개통식 14:00.
+
 ## 2026-12-23 18:00 KST — 피클: 부산 미술관(시립미술관·부산현대미술관) 3개 언어 신규 가이드 PR 1건 + 좋은날 TW 開工吉日 PR 1건 (머지 승인 대기)
 
 - 기준: `main` `3a275ce7`(#972 머지 지점, 16:15). 18:05 KST `https://go2busan.com/version.txt` = `3a275ce782ce…`로 일치, 사이트맵 **349 URL**. 열린 PR은 Draft **#960·#948·#946** 3건 그대로에 이번 **#973**이 추가됐고 #973은 #946·#948·#960(docs만 수정)과 파일이 겹치지 않는다. 좋은날 운세는 `origin/main` `c1d4d46`(#212 머지 지점, 사이트맵 101 URL), 열린 PR **#194·#195(CONFLICTING)·#196** 그대로에 이번 18시 회차의 좋은날 PR **#213**이 추가됐다. `main` 직접 머지·배포는 하지 않았다.
