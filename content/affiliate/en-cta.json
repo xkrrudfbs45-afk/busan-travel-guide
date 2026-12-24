@@ -475,6 +475,18 @@
       "dest": "https://www.klook.com/en-US/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
       "button": "See the Huinnyeoul morning trekking tour on Klook ↗",
       "product": "tour"
+    },
+    {
+      "path": "guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"beyond\">Beyond the sand: what to add at each beach</h2>",
+      "id": "cta-beaches-songdo-cablecar",
+      "product": "ticket",
+      "kicker": "SONGDO · OVERWATER CABLE CAR",
+      "title": "Ride the Songdo Marine Cable Car over the bay",
+      "body": "Songdo Beach is one of the seven beaches and also where the Songdo Marine Cable Car crosses the water between Songnim Park and Amnam Park. Klook lists the Busan Air Cruise ticket on its own page: before buying, check whether it is the Air Cruise (standard floor) or the Crystal Cruise (glass floor), round trip or one way, the date it can be used and the cancellation terms. Tickets are also sold on site, and service can stop in strong wind.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "Compare Songdo cable car tickets on Klook ↗"
     }
   ]
 }

@@ -532,6 +532,18 @@
       "dest": "https://www.klook.com/ja/activity/230336-busan-jagalchi-market-huinnyeoul-village-2-hour-active-walk/",
       "button": "Klookでヒンニョウル午前トレッキングツアーを見る ↗",
       "product": "tour"
+    },
+    {
+      "path": "ja/guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"beyond\">砂浜のほかに：ビーチごとに足せる立ち寄り</h2>",
+      "id": "cta-beaches-songdo-cablecar",
+      "product": "ticket",
+      "kicker": "松島・海上ケーブルカー",
+      "title": "松島の海の上を、松島海上ケーブルカーで渡る",
+      "body": "松島海水浴場は7ヶ所のビーチのひとつで、松林公園と岩南公園の間を海の上で結ぶ松島海上ケーブルカーのある場所でもあります。Klookは釜山エアクルーズの乗車券を独自の商品ページで販売しています。購入前に、エアークルーズ（一般キャビン）かクリスタルクルーズ（透明な床）か、往復か片道か、利用できる日付、キャンセル条件を確認してください。現地窓口でも販売しており、強風時は運休することがあります。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/29068-busan-air-cruise-cable-car-ticket/",
+      "button": "Klookで松島ケーブルカーのチケットを比較 ↗"
     }
   ]
 }

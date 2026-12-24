@@ -1081,6 +1081,33 @@
       "title": "配合白淺灘文化村，依公車站選釜山住宿",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示影島。影島沒有地鐵，前往白淺灘文化村要從南浦站（1號線）或釜山站搭公車。請把目的地設為釜山，再比較到最近公車站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for Busan's beaches</h2>",
+      "id": "agoda-stay-busan-beaches",
+      "locale": "en",
+      "title": "Pick a base near the beaches you want",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a single beach district. Stay in Haeundae (Line 2) for Haeundae and Songjeong, Gwangalli (Line 2, Gwangan) for bridge views, Seomyeon (the Line 1/2 interchange) for several beaches, or Nampo and Jagalchi (Line 1) for Songdo and Dadaepo. Set the destination to Busan and compare the walk to the nearest station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"where-to-stay\">釜山のビーチに行くなら宿泊エリア</h2>",
+      "id": "agoda-stay-busan-beaches",
+      "locale": "ja",
+      "title": "行きたいビーチに近い宿泊エリアを選ぶ",
+      "body": "このリンクは釜山全体のホテル検索を開き、ひとつのビーチ地区に絞った結果ではありません。海雲台と松亭なら海雲台（2号線）、橋の眺めなら広安里（2号線 広安駅）、複数のビーチへ動くなら西面（1・2号線の乗換駅）、松島と多大浦なら南浦・チャガルチ（1号線）が便利です。目的地を釜山に設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-beaches-guide/index.html",
+      "before": "<h2 id=\"where-to-stay\">去釜山海灘住哪裡？</h2>",
+      "id": "agoda-stay-busan-beaches",
+      "locale": "zh-tw",
+      "title": "挑一個離想去的海灘近的住宿區",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示單一海灘區。想逛海雲台與松亭就住海雲台（2號線）；看大橋夜景住廣安里（2號線廣安站）；要跑多座海灘住西面（1、2號線交會）；去松島與多大浦則住南浦、札嘎其（1號線）。請把目的地設為釜山，再比較到最近車站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
