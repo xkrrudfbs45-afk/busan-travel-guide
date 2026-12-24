@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { spawnSync } from "node:child_process";
 
 const home = fs.readFileSync("index.html", "utf8");
 const css = fs.readFileSync("assets/styles.css", "utf8");
@@ -57,3 +58,14 @@ if (duplicates.length) {
   process.exit(1);
 }
 console.log("Homepage food-card image audit passed: " + cards.length + " cards, " + seen.size + " distinct image URLs.");
+
+// Recurrence guard: homepage-wide image uniqueness audit (EN/JA/zh-TW, 0 duplicate photos).
+// Runs from this already-registered audit step so .github/workflows/seo-audit.yml and the growth-ops
+// scan enforce it even before the standalone step is added to the workflow YAML (the GitHub App token
+// used for PR pushes cannot edit .github/workflows without the workflows permission).
+const uniqueness = spawnSync(process.execPath, ["scripts/homepage-image-uniqueness-audit.mjs", "public"], { stdio: "inherit" });
+if (uniqueness.error) {
+  console.error("homepage-image-uniqueness-audit could not run:", uniqueness.error.message);
+  process.exit(1);
+}
+process.exit(uniqueness.status ?? 1);
