@@ -5433,50 +5433,93 @@
       "釜山冬天"
     ]
   },
-{
-  "title": "Busan Beaches Compared: 7 Beaches, Season, Transport",
-  "url": "/guides/busan-beaches-guide/",
-  "summary": "Busan's seven public beaches compared — Haeundae, Gwangalli, Songjeong, Songdo, Dadaepo, Ilgwang and Imrang — with 2026 season dates, metro and bus routes and winter rules.",
-  "tags": [
-    "Busan beaches",
-    "Haeundae Beach",
-    "Gwangalli Beach",
-    "Songjeong Beach",
-    "Songdo Beach",
-    "Dadaepo Beach",
-    "Ilgwang Beach",
-    "Imrang Beach"
-  ]
-},
-{
-  "title": "釜山の海水浴場7ヶ所を比較：選び方・開場日程・アクセス",
-  "url": "/ja/guides/busan-beaches-guide/",
-  "summary": "釜山の公設海水浴場7ヶ所（海雲台・広安里・松亭・松島・多大浦・日光・林浪）を、砂浜、2026年の開場日程、地下鉄・バスのアクセス、冬季のルールで比較。",
-  "tags": [
-    "釜山 海水浴場",
-    "海雲台",
-    "広安里",
-    "松亭",
-    "松島",
-    "多大浦",
-    "日光",
-    "林浪",
-    "釜山 ビーチ"
-  ]
-},
-{
-  "title": "釜山7大海水浴場比較：怎麼選、開放日程與交通",
-  "url": "/zh-tw/guides/busan-beaches-guide/",
-  "summary": "釜山7座公設海水浴場（海雲台、廣安里、松亭、松島、多大浦、日光、林浪）比較：沙灘規模、2026年開放日程、地鐵與公車交通、冬季入水規則一次整理。",
-  "tags": [
-    "釜山海水浴場",
-    "海雲台海水浴場",
-    "廣安里海水浴場",
-    "松亭海水浴場",
-    "松島海水浴場",
-    "多大浦海水浴場",
-    "日光海水浴場",
-    "林浪海水浴場"
-  ]
-}
+  {
+    "title": "Busan Beaches Compared: 7 Beaches, Season, Transport",
+    "url": "/guides/busan-beaches-guide/",
+    "summary": "Busan's seven public beaches compared — Haeundae, Gwangalli, Songjeong, Songdo, Dadaepo, Ilgwang and Imrang — with 2026 season dates, metro and bus routes and winter rules.",
+    "tags": [
+      "Busan beaches",
+      "Haeundae Beach",
+      "Gwangalli Beach",
+      "Songjeong Beach",
+      "Songdo Beach",
+      "Dadaepo Beach",
+      "Ilgwang Beach",
+      "Imrang Beach"
+    ]
+  },
+  {
+    "title": "釜山の海水浴場7ヶ所を比較：選び方・開場日程・アクセス",
+    "url": "/ja/guides/busan-beaches-guide/",
+    "summary": "釜山の公設海水浴場7ヶ所（海雲台・広安里・松亭・松島・多大浦・日光・林浪）を、砂浜、2026年の開場日程、地下鉄・バスのアクセス、冬季のルールで比較。",
+    "tags": [
+      "釜山 海水浴場",
+      "海雲台",
+      "広安里",
+      "松亭",
+      "松島",
+      "多大浦",
+      "日光",
+      "林浪",
+      "釜山 ビーチ"
+    ]
+  },
+  {
+    "title": "釜山7大海水浴場比較：怎麼選、開放日程與交通",
+    "url": "/zh-tw/guides/busan-beaches-guide/",
+    "summary": "釜山7座公設海水浴場（海雲台、廣安里、松亭、松島、多大浦、日光、林浪）比較：沙灘規模、2026年開放日程、地鐵與公車交通、冬季入水規則一次整理。",
+    "tags": [
+      "釜山海水浴場",
+      "海雲台海水浴場",
+      "廣安里海水浴場",
+      "松亭海水浴場",
+      "松島海水浴場",
+      "多大浦海水浴場",
+      "日光海水浴場",
+      "林浪海水浴場"
+    ]
+  },
+  {
+    "title": "Demon Slayer Exhibition Busan 2027: Tickets, Hours",
+    "url": "/guides/demon-slayer-exhibition-busan-2027/",
+    "summary": "Demon Slayer: Total Concentration Exhibition at CommaPlay Museum, Osiria, Busan, 1 Jan–31 Mar 2027: 10:00–20:00 (last entry 19:00), closed 1 March, Early Bird ₩18,500 and general ₩23,000, Donghae Line Osiria Station.",
+    "tags": [
+      "Demon Slayer",
+      "귀멸의 칼날 전집중展",
+      "CommaPlay Museum",
+      "Osiria",
+      "Gijang",
+      "Busan exhibition",
+      "anime exhibition",
+      "Busan 2027"
+    ]
+  },
+  {
+    "title": "鬼滅の刃 全集中展 釜山2027：チケット・時間・行き方",
+    "url": "/ja/guides/demon-slayer-exhibition-busan-2027/",
+    "summary": "釜山・オシリアのコマプレイミュージアムで2027年1月1日〜3月31日開催の「鬼滅の刃 全集中展」釜山。10:00〜20:00（最終入場19:00）、3月1日休館、アーリーバード₩18,500、東海線オシリア駅から徒歩約0.9km。",
+    "tags": [
+      "鬼滅の刃",
+      "全集中展",
+      "釜山 展示会",
+      "オシリア",
+      "コマプレイミュージアム",
+      "機張",
+      "釜山 2027"
+    ]
+  },
+  {
+    "title": "鬼滅之刃 全集中展 釜山2027：門票、時間、交通",
+    "url": "/zh-tw/guides/demon-slayer-exhibition-busan-2027/",
+    "summary": "釜山機張奧西利亞 CommaPlay 美術館2027年1月1日至3月31日《鬼滅之刃 全集中展》釜山場。10:00～20:00（最後入場19:00）、3月1日休館、早鳥票₩18,500、東海線奧西利亞站步行約0.9公里。",
+    "tags": [
+      "鬼滅之刃",
+      "全集中展",
+      "釜山展覽",
+      "奧西利亞",
+      "CommaPlay",
+      "機張",
+      "釜山 2027"
+    ]
+  }
 ]

@@ -544,6 +544,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/29068-busan-air-cruise-cable-car-ticket/",
       "button": "Klookで松島ケーブルカーのチケットを比較 ↗"
+    },
+    {
+      "path": "ja/guides/demon-slayer-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"nearby\">オシリア団地内で組み合わせる</h2>",
+      "id": "cta-demonslayer-osiria-luge",
+      "product": "ticket",
+      "kicker": "オシリア · スカイラインリュージュのチケット",
+      "title": "同じ団地で：スカイラインリュージュ釜山を展示とセットで",
+      "body": "スカイラインリュージュ釜山は、コマプレイミュージアムと同じオシリア観光団地内にあり、展示と組み合わせやすい施設です。Klookではスカイラインリュージュ釜山のチケットを単独の商品ページで販売しています。運営会社によると、Klookなどの第三者プラットフォームで購入したチケットは、利用前に現地チケットカウンターで紙のチケットと交換が必要です。購入前に、回数、含まれる内容（各ルージュ利用にスカイライドのリフト1回が付きます）、有効期間、キャンセル条件を運営会社の公式ページと比べてください。強風や雨で運休することがあるため、当日の営業時間と天候の案内も確認を。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/95929-skyline-luge-ticket-busan/",
+      "button": "Klookでスカイラインリュージュ釜山のチケットを確認 ↗"
     }
   ]
 }
