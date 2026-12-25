@@ -1108,6 +1108,33 @@
       "title": "挑一個離想去的海灘近的住宿區",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示單一海灘區。想逛海雲台與松亭就住海雲台（2號線）；看大橋夜景住廣安里（2號線廣安站）；要跑多座海灘住西面（1、2號線交會）；去松島與多大浦則住南浦、札嘎其（1號線）。請把目的地設為釜山，再比較到最近車站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/demon-slayer-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for an Osiria exhibition day</h2>",
+      "id": "agoda-stay-demon-slayer-osiria",
+      "locale": "en",
+      "title": "Where to stay near Osiria for the exhibition day",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not an Osiria-only list. Osiria is in Gijang-gun at the north-eastern end of the Donghae Line. Set the destination to Busan (or Haeundae / Songjeong) and compare the walk to the nearest Donghae Line or Line 2 station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/demon-slayer-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">オシリアで展示を見る日の宿泊エリア</h2>",
+      "id": "agoda-stay-demon-slayer-osiria",
+      "locale": "ja",
+      "title": "オシリアで展示を見る日に泊まるなら",
+      "body": "このリンクは釜山全体のホテル検索を開き、オシリアだけの検索結果ではありません。オシリアは東海線の北東端にあたる機張郡にあります。目的地を釜山（または海雲台・松亭）に設定してから、最寄りの東海線・2号線駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/demon-slayer-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">看展那幾天住哪裡</h2>",
+      "id": "agoda-stay-demon-slayer-osiria",
+      "locale": "zh-tw",
+      "title": "看展日住哪裡：奧西利亞一帶住宿怎麼選",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示奧西利亞。奧西利亞位於東海線東北端的機張郡。請把目的地設為釜山（或海雲台、松亭），再比較到最近東海線或地鐵2號線站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

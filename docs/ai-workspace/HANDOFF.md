@@ -1,3 +1,53 @@
+## 2026-12-25 11:00 KST — 피클: 귀멸의 칼날 전집중展 부산 2027 3개 언어 신규 가이드 PR(#983) + 카운트다운 1/1 해맞이 보강 PR(#984) (머지 승인 대기)
+
+- 기준: `main` `c6400a00`(#982 머지 지점, 12/25 08:34 KST). 11:05 KST `https://go2busan.com/version.txt` = `c6400a0056ad…` 일치, 사이트맵 **370 URL**. 11:00 KST 열린 PR은 Draft **#946·#948·#960** 그대로에 이번 **#983**(귀멸의 칼날 전집중展 부산 2027, EN·JA·zh-TW)과 **#984**(countdown 1/1 해맞이 3개 언어 보강)가 추가됐다. 두 PR은 로컬에서 병합 테스트해 **파일 충돌 0건** 확인(#983은 `sitemap.xml` 끝에 3 URL 추가, #984는 countdown lastmod 3줄만 수정). 좋은날 `main` = `4aa2b494`(#215), 오픈 PR **#194·#196 MERGEABLE·#195 CONFLICTING** 그대로. **main 머지·배포는 하지 않았다.** CI: **#983·#984 모두 2/2 SUCCESS · MERGEABLE/CLEAN**(11:50 KST 확인).
+- **어제(12/24) 18시 회차 요약**:
+  - **PR #981**(`busan-beaches-guide` 부산 해수욕장 7곳 비교, EN·JA·zh-TW, Klook 29068 송도 케이블카·Trip.com CTA, 사이트맵 367→370, 검색 인덱스 352→355, 역링크 13파일) 18:25 오픈 → **22:11 KST #980(홈 중복 이미지 0건)·#981 함께 머지**, **#982**(zh-TW `busan-local-food-picks` 제목 정렬) 12/25 08:34 머지·배포. #980은 이후 HANDOFF 미기재였음(이번에 상단에 요약 함께 기록).
+  - 공지(18:05): 부산교통공사 최신 2098(12/23) — 12/31 시각표 미공고 · 해운대블루라인파크 94/idx 1643 · 송도해상케이블카 133 · 광안리 드론쇼 최신 12/22(연장 운행), 12/26 취소·지연 공지 없음.
+  - 기상(18:00): 발효 특보 없음. 예비특보(17:00) 강풍 12/25 밤 경북·울산, 풍랑 12/25 오후~밤 동해남부앞바다(울산·경북) — 부산 미포함. 17:00 통보문: 26일 -9~-5 / -3~1℃, 27일 -10~-6 / 2~3℃, 28일 -4~1 / 5~8℃, 부산 앞바다 26일 1.0~2.5m.
+  - SNS(18:05): 오후 예약분 없음(워크플로 success). Threads 당일 `d51-jp-1`·`d50-us-2`(08:00), `d50-tw-1`(09:00) / IG `ig-dec20-1224-jp` 12:01, `ig-dec20-1224-tw` 13:31(attempts 2) 발행. 이후 12/24 20:00 `d51-jp-2`, 21:00 `d49-tw-2`, 22:00 `d50-us-1` 발행, IG US `ig-dec20-1224-us` 12/25 02:01 KST 발행(publish-log 확인).
+  - HANDOFF: 어제 18시 회차 기록이 미반영이었고, 이번 상단 기록으로 함께 반영.
+- **오늘(12/25) 11:00~11:40 KST 실측·점검**:
+  - **GA4(`p561839877`) 12/24(목) 하루 전체**: 이벤트 **344**·총 사용자 **67**·`page_view` 76(66명)·`session_start` 73(67)·`first_visit` 62·`guide_scroll` 40(19명)·**`affiliate_cta_view` 37(19명)**·`user_engagement` 33(31)·`scroll` 8·`click` 5·`outbound_click` 4·`in_page_nav_click` 3·`lang_suggest_click` 2·**`affiliate_click` 1(1명)**. → **#961(12/21) 배포 이후 첫 추적 클릭**. 클릭 1건은 **`/zh-tw/guides/christmas-village-busan-2026/` · klook · CTA position top · Affiliate placement `1546323`(aff_adid)**.
+  - 12/24 `Affiliate partner`(CTA view): klook 26(17명)·agoda 9(9명)·tripcom 2(1명).
+  - **7일 창(12/18~12/24)**: 이벤트 **2,329**·총 사용자 **472**·`page_view` 554(472명)·`session_start` 508·`first_visit` 469·`guide_scroll` 229(134명)·`user_engagement` 208·**`affiliate_cta_view` 202**(CTA position: `(not set)` 90·middle 58(43명)·top 38(35명)·bottom 16(14명) / partner: `(not set)` 86·klook 83(60명)·agoda 31(31명)·tripcom 2(1명))·`affiliate_click` **3**(klook top 1 + `(not set)` 2 = #961 이전 클릭)·`click` 27·`outbound_click` 26·`in_page_nav_click` 13·`lang_suggest_click` 9·`map_click` 5·`related_guide_click` 4.
+  - **Search Console(`sc-domain:go2busan.com`, 최신 7일 12/17~12/23, 3.5시간 전 업데이트)**: 클릭 **183**·노출 **8,100**·CTR **2.3%**·평균 게재순위 **10.9**. 상위 검색어: `busan new year countdown 2027`(3클릭/16노출)·`松島海上ケーブルカー`(2/16)·`busan christmas market`(2/11)·`busan countdown 2027`(2/10)·`釜山 イルミネーション 2026`(2/6)·`釜山鯊魚還在嗎`(1/28)·`釜山電影殿堂聖誕節`(1/16)·`釜山腔`(1/10)·`釜山耶誕城`(1/10)·`plan a fan-focused travel itinerary for jimin's hometown of busan`(1/9).
+  - **AdSense(`pub-6014933023248071`)**: `go2busan.com` **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 2026-12-18 22:47 KST) 그대로. `gooddayunse.com` '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음'(10/26) 그대로.
+  - **공식 공지(브라우저·웹 직접 확인, 11:15~11:25)**: 부산교통공사 최신 **2098**(12/23 모바일 앱 회원 혜택) → **12/31 전 구간 연장·증편 시각표 아직 미공고** · 해운대블루라인파크 최신 94/idx 1643 그대로 · 송도해상케이블카 최신 133 그대로 · 광안리 M 드론×레이저쇼 최신 12/22(도시철도 연장) → **12/26 정기공연 취소·지연 공지 없음**.
+  - **기상(11:00 발표, 11:20 확인) — 새 특보**: 기상청 특보현황 11:00 발표에서 **한파주의보가 부산광역시(부산동부·부산중부·부산서부)에 신규 발효(발표 11:00, 발효 21:00)** — 부산은 09:30까지 특보 없음이었음(변동). 같은 시각 한파주의보는 대구·울산·경남 등에도 발효. **강풍주의보는 부산 미포함**(서해5도·충남·전북·전남·제주·인천 등), 예비특보 강풍 12/25 밤 울산(동부·서부)·경북(포항·경주동부)·풍랑 예비특보 12/25 밤 동해남부앞바다(울산앞바다·경북남부·경북북부) — **부산 앞바다 예비특보 없음**.
+  - 기상청 **11:00 예보 통보문(부산)**: 26일 맑음 -10~-5 / -3~1℃, 27일 -10~-5 / 1~3℃, 28일 -4~1 / 6~8℃, 오늘 최고 5~9℃ · 부산 앞바다 파고 25일 1.0~2.0m·26일 1.0~2.5m·27일 0.5~2.0m·28일 0.5~1.5m (울산 앞바다 25일 1.0~3.5m·26일 1.5~4.0m).
+  - Apple Weather(11:17, 35.1553,129.1186): 8℃ 흐림·체감 3℃·습도 64%·서풍 17km/h·일출 07:29·일몰 17:17. 오늘 13시~밤 Windy 26~31km/h, 26일 -1/-5℃ Windy 33km/h, 27일 2/-5℃ 17km/h. AirKorea 광안동(11:00) PM10 11·PM2.5 7㎍/㎥ 좋음.
+  - **SNS(오전 발행분, publish-log 확인)**: Threads **12/25 08:00 KST `d52-jp-1`**(https://www.threads.com/@go2busan.jp/post/DhWVZC8CdTM)·**`d51-us-2`**(https://www.threads.com/@go2busan.us/post/DhWVdaIiQ1T), **09:00 `d51-tw-1`**(https://www.threads.com/@go2busan.tw/post/DhWcQcKGxgu) — 모두 published·attempts 1·오류 없음. 12/24 밤 `d50-tw-2`(21:00)·`d51-us-1`(22:00)도 정상. Instagram 최신 `ig-dec20-1224-us` 12/25 02:01 KST published(https://www.instagram.com/p/DhVsTdhG-Yt/), 오류 없음. 다음 IG: 12/25 12:01 JP·13:31 TW 예정.
+- **이번 회차 Go2Busan PR [#983](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/983)** — 브랜치 `content/demon-slayer-exhibition-busan-2027-20261225`, 커밋 `ad284bdb` + HANDOFF 커밋. 머지·배포 미실시.
+  - **신규 페이지 3개**: `guides/demon-slayer-exhibition-busan-2027/`·`ja/guides/…`·`zh-tw/guides/…` — 「귀멸의 칼날: 전집중展 부산 2027: 티켓·시간·오시리아」. 사이트·검색 인덱스에 귀멸/Demon Slayer/CommaPlay 0건 확인 후 첫 전용 가이드.
+  - **공식·1차 확인값(12/25)**: 2027-01-01~03-31 매일, **10:00~20:00(입장 마감 19:00)**, **휴관 3/1(월, 삼일절)만** — Ticketlink 67539 공지(국문·Global 영문 직접 확인). 장소 콤마플레이 뮤지엄(부산 기장군 기장읍 동부산관광1로 60, 오시리아 관광단지). **층 표기 충돌: 주최 발표·연합뉴스(12/10)=2·3층 / Ticketlink 공지=2층** → 둘 다 본문에 분리. 주최 (주)다날엔터테인먼트·(주)유피웍스, 서울에 이어 국내 두 번째·비수도권 첫, 콤마플레이 뮤지엄 개관작. 공간: 후지카사네 산·귀살대 본부·혈귀의 방·무한열차(연합) + 나타구모 산 전투(NewsFlix 11/26). 예매 Ticketlink(국문·Global 영문)·Naver(주최), **날짜·시간 지정 없음**(Global "There are no option for date and time"), 예매수수료 ₩0, 취소 3/30 17:00까지, 문의 1588-7890(국문)·1644-3850(영문).
+  - **가격**: 슈퍼 얼리버드 ₩17,000(12/11~24, 종료) · **얼리버드 ₩18,500(12/25~31, Ticketlink Global 12/25 표시)** · 일반 ₩23,000(1/1~) · VIP A ₩26,000(미니 L홀더 랜덤 1종)·VIP B ₩43,000(8종 세트, 1/1~ 온라인·현장) — 일반·VIP는 와우투데이 12/12 보도 기준임을 명시하고 결제 화면 확인 안내.
+  - **교통·주차**: 동해선 오시리아역(K122) 도보 약 0.9km(10~15분) · 부산역 1호선→부전 환승→동해선 · BEXCO 2호선→동해선 · 시내버스 185·100·38·39·40·63·139·182·200·1001·1003(정류소 명칭 출처별 차이 명시) · 타바라 08:00~22:00 — 부산도시공사 오시리아·기장군 직접 확인. **박물관 전용 주차 안내는 Ticketlink·오시리아 안내에 없음** → 단정하지 않고 "각 시설 자체 주차장, 주말 혼잡"으로 표기.
+  - **사진(Commons, 신규 verified 2건)**: 커버 `Korail-Donghae-line-K122-OSIRIA-station-entrance-20180331-095002.jpg`(LERK, 2018-03-31, 4000×2250, CC BY-SA 4.0) · 본문 `KORAIL Donghae Line OSIRIA Station Night.jpg`(阿貴, 2018-02-10, 4656×3492, CC BY-SA 4.0) — **전시 사진이 아닌 오시리아역 자료사진임을 캡션·본문에 명시**, 전시 포스터·작품 이미지 미사용. `image-credits.json` 142→144.
+  - **제휴 CTA(3개 언어)**: Klook `cta-demonslayer-osiria-luge` — Skyline Luge Busan **activity 95929**(aff_adid 1546323), `#nearby` 직전 · Trip.com `agoda-stay-demon-slayer-osiria`, `#where-to-stay` 직전.
+  - **연결**: `sitemap.xml` **370→373** URL(lastmod 2026-12-25) · `search-index.json` **355→358** · 가이드 목록 3개 언어 각 1줄 · 역링크 9파일(`deep-busan-conan-exhibition`·`skyline-luge-busan`·`lotte-world-adventure-busan` 관련 가이드 EN·JA·zh-TW).
+  - **검증(로컬, CI와 같은 명령 전부 exit 0)**: build(`search-index coverage ok: 358 entries cover 355 sitemap guide pages`, `affiliate-cta: injected 149/149`, `Hotel (Trip.com) CTAs injected: 126 placements`) · `public-quality-audit public` 378p 0 findings · `seo-audit` ERROR 0(WARN 14 = 기존과 동일, 신규 0) · `sitemap-hreflang-audit` 기존 WARN 3 · `image-credit-audit --strict` 0 errors(136 in use/144 registered, WARN 8 미사용 등록 기존) · `language-switch-audit` 1,193 links 0 · `guide-directory-hreflang-audit` · `inject-affiliate-cta --check` 149 · `inject-agoda-cta --check` 126 · `enhance-social-meta --check public` 0 gaps 등. 빌드본 3개 언어 h1 1개·FAQ 8문항 화면=JSON-LD 일치·Klook·Trip.com CTA 각 1회 주입·내부 링크 전부 존재.
+- **같은 회차 Go2Busan PR [#984](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/984)** — 브랜치 `fix/countdown-sunrise-district-20261225`, 커밋 `b2053c31`. `busan-new-year-countdown-2027` 3개 언어 "1 January: sunrise" 섹션 보강.
+  - **동구 「2027 동구 북항, 새해를 열다」** — 1/1 06:30 북항친수공원 조망데크 일원, 개청 70주년, 일출 07:32, 동구민·부산시민 누구나, 축하공연·일출감상·부대행사, 문의 051-440-6101 (동구 주민센터 공고 2026-12-17 직접 확인).
+  - **영도구 「2027 정미년 소망기원 해맞이」** — 1/1 06:40~08:00 한국해양대학교 승선생활관 앞 주차장, 기념식·축하공연·해맞이 퍼포먼스·소망등·포토존·먹거리, 문의 051-419-4032 — **영도구 원문 공지 미확인**을 본문·출처에 명시(부산진 12/18 목록 + 같은 장소 구 등록 1365 자원봉사 공고 05:30~08:30으로 확인).
+  - **기장군 죽성드림세트장 전면통제** — 2026-12-31 17:00~2027-01-01 09:00, 주요 진출입로 3개소 (기장군 문화관광과 공문 2026-12-11, 한국여행업협회 12-14 게시 직접 확인) — 경고 콜아웃.
+  - 12/25 11:00 **한파주의보 부산(동부·중부·서부)** 신규 발표(21:00 발효)도 해맞이 문단에 반영. article-meta·eyebrow·편집 메모 12/25로 수정, 출처 3건 추가, `sitemap.xml` countdown 3개 URL lastmod만 2026-12-25로 갱신. 로컬 build·audit 전부 통과, #983과 병합 테스트 충돌 0.
+- **좋은날 운세(상태만)**: `main` `4aa2b494`(#215), 오픈 PR **#194·#196 MERGEABLE**, **#195 CONFLICTING** 그대로 — 변동 없음. 새 페이지 없음.
+
+### Claude 남은 일
+1. **PR #983 리뷰·머지 판단** — 귀멸의 칼날 전집중展 부산 2027 3개 언어 신규 가이드 + Commons 사진 2장(신규 verified, 오시리아역 자료사진) + Klook 95929·Trip.com CTA + 사이트맵 373·검색 인덱스 358 + 역링크 9파일 + HANDOFF(어제 18시·오늘 11시). 머지·배포 후 `/guides/demon-slayer-exhibition-busan-2027/`(ja/zh-tw) 200·sitemap 373 확인.
+2. **PR #984 리뷰·머지 판단** — countdown 3개 언어 해맞이 섹션(동구·영도·기장 죽성 통제·한파주의보) + countdown lastmod 3줄. #983과 어느 순서로 머지해도 충돌 없음. 머지 후 1/1 해맞이 정보 최신 확인.
+3. 이전 항목 그대로: 좋은날 #194·#195(CONFLICTING)·#196, Draft #946·#948·#960, AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+4. **첫 추적 제휴 클릭 발생(12/24)**: `/zh-tw/guides/christmas-village-busan-2026/` Klook top CTA 1건. `Affiliate placement` 값 1546323(aff_adid)이 처음 수집됨 — CTA 위치별 클릭 추이를 15·18시에 계속 확인.
+5. 12/31 도시철도 전 구간 연장·증편 시각표(부산교통공사 11:00 기준 최신 2098, 미공고) — 나오면 카운트다운·드론쇼·교통카드 가이드 동시 반영.
+
+### 다음 회차(12/25 15:00) 확인할 것
+- **한파주의보(부산, 25일 21:00 발효) 유지·강풍·풍랑 특보의 부산 확대 여부**, 12/26 드론쇼·송도해상케이블카·블루라인 운휴 공지(드론쇼 12/26 '산타와 친구들' 19:00·21:00).
+- 12/31 도시철도 전 구간 시각표 공지(부산교통공사 게시판), 광안리 드론쇼·블루라인·송도 신규 공지.
+- GA4 12/25 부분값·`affiliate_click` 추가 발생 여부, SNS 12:01 JP·13:31 TW 인스타 발행.
+- 남은 콘텐츠 후보: `guides/busan-michelin-guide-2027/`(미쉐린 빕 구르망 2026 신규 3곳+New 2곳), `guides/busan-two-days/`, `guides/busan-ice-rinks-winter/`, KGS 서면 이동형 팝업(부산시 보도자료 원문 확인 후), `this-week-in-busan` 다음 호(12/31~1/10).
+- `korea-grand-sale-2027` 서면 이동형 팝업(12/28~31)은 부산시 보도자료 원문 확인 전까지 제외 유지.
+
 ## 2026-12-24 17:45 KST — 피클: 홈페이지 중복 이미지 0건 교체 PR(#980) + 중복 감사 스크립트 (머지 승인 대기)
 
 - 기준: `main` `5fe537a2`(#979 흰여울문화마을 머지 지점, 15:26). 이번 회차 Go2Busan PR **[#980](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/980)** — 브랜치 `fix/homepage-unique-images-20261224`, 커밋 `d31d0c26` + HANDOFF 커밋. **main 머지·배포는 하지 않았다.**
