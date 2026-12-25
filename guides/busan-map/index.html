@@ -49,6 +49,23 @@
 .g2b-place-show{padding:7px 14px;border-radius:8px;border:1px solid #1769e0;background:#fff;color:#145bc5;font-weight:700;cursor:pointer}
 .g2b-place-show:hover{background:#f2f7ff}
 .g2b-map-count{margin:0;font-size:.88rem;color:#617084}
+.g2b-savedbar{display:grid;gap:8px;border:1px solid #dce5ef;border-radius:14px;padding:12px 14px;background:#fff}
+.g2b-savedbar-count{margin:0;font-size:.88rem;font-weight:700;color:#0a192f}
+.g2b-savedbar-actions{display:flex;flex-wrap:wrap;gap:8px}
+.g2b-savedbar-btn{min-height:40px;display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;border:1px solid #dce5ef;background:#fff;color:#344256;font:inherit;font-size:.86rem;font-weight:650;cursor:pointer}
+.g2b-savedbar-btn:hover:not(:disabled){border-color:#1769e0;color:#1769e0}
+.g2b-savedbar-btn.is-active{background:#0a192f;border-color:#0a192f;color:#fff}
+.g2b-savedbar-btn:disabled{opacity:.55;cursor:not-allowed}
+.g2b-savedbar-route{border-color:#1769e0;color:#145bc5;text-decoration:none}
+.g2b-savedbar-hint{margin:0;font-size:.8rem;color:#617084;line-height:1.5}
+.g2b-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}
+.g2b-map-share{min-height:40px;padding:6px 13px;border-radius:999px;border:1px dashed #c6d5e8;background:#fff;color:#344256;font:inherit;font-size:.82rem;font-weight:650;cursor:pointer}
+.g2b-map-share:hover{border-color:#1769e0;color:#1769e0}
+.g2b-map-share-status{font-size:.8rem;color:#145bc5}
+.g2b-place-save{padding:7px 14px;border-radius:8px;border:1px solid #dce5ef;background:#fff;color:#344256;font-weight:650;cursor:pointer}
+.g2b-place-save:hover{border-color:#1769e0;color:#1769e0}
+.g2b-place-save[aria-pressed="true"]{border-color:#1769e0;background:#eef5ff;color:#145bc5}
+.g2b-place.is-saved{border-color:#1769e0}
 .g2b-map-layout [hidden]{display:none!important}
 @media (max-width:899px){.g2b-filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:3px 0 7px;scrollbar-width:thin}.g2b-filter-row button{flex:0 0 auto}.g2b-map-sticky{position:relative}}
 @media (min-width:900px){.g2b-map-layout{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:start;gap:28px}.g2b-map-sticky{position:sticky;top:94px}.g2b-map-frame{height:560px}}
@@ -59,7 +76,7 @@
 <header class="site-header"><div class="shell nav-wrap"><a class="brand" href="/"><span class="brand-mark brand-mark-image"><img src="/assets/go2busan-mark.svg" alt=""></span><span>Go2Busan</span></a><nav aria-label="Main navigation"><a href="/guides/">Travel guides</a><a href="/about.html">Our approach</a></nav><div style="display:flex;gap:8px;align-items:center"><a class="language-pill" href="/ja/guides/busan-map/" lang="ja">日本語</a><a class="language-pill" href="/zh-tw/guides/busan-map/" lang="zh-Hant-TW">繁體中文</a></div></div></header>
 <main id="main">
 <section class="article-hero shell"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/guides/">Travel guides</a> / Busan map</div><p class="eyebrow">TRIP PLANNING · MAP</p><h1>Busan Map: Local Food, Markets and Sights from Our Guides</h1><p class="article-deck">Every place on this map appears in a Go2Busan guide. Filter by area or type, open a place in Google Maps for directions, then read the guide before you go.</p><div class="article-meta"><span>30 PLACES</span><span>8 AREAS</span><span>CHECK HOURS BEFORE VISITING</span></div></section>
-<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>“Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li></ul></section>
+<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>“Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li><li>Tap “Save” on any place to keep your own list on this device. “Open route in Google Maps” links your saved places in the order you added them, and the page address keeps your filter (for example #area=nampo&amp;cat=food) so you can copy the link and share it.</li></ul></section>
 <div class="shell g2b-map-layout">
 <div class="g2b-map-sticky">
 <div class="g2b-map-panel" data-map-panel>
@@ -78,6 +95,17 @@
 <div class="g2b-filter-row" role="group" aria-label="Filter by area"><button type="button" class="is-active" data-filter-area="all" aria-pressed="true">All areas</button><button type="button" data-filter-area="haeundae" aria-pressed="false">Haeundae</button><button type="button" data-filter-area="seomyeon" aria-pressed="false">Seomyeon</button><button type="button" data-filter-area="nampo" aria-pressed="false">Nampo &amp; Jung-gu</button><button type="button" data-filter-area="dongnae" aria-pressed="false">Dongnae &amp; Oncheonjang</button><button type="button" data-filter-area="beomil" aria-pressed="false">Beomil-dong</button><button type="button" data-filter-area="pnu" aria-pressed="false">Pusan National University</button><button type="button" data-filter-area="west" aria-pressed="false">Gamcheon, Songdo &amp; Saha</button><button type="button" data-filter-area="yeongdo" aria-pressed="false">Yeongdo</button></div>
 <div class="g2b-filter-row" role="group" aria-label="Filter by type"><button type="button" class="is-active" data-filter-cat="all" aria-pressed="true">All types</button><button type="button" data-filter-cat="food" aria-pressed="false">Restaurants</button><button type="button" data-filter-cat="market" aria-pressed="false">Markets</button><button type="button" data-filter-cat="cafe" aria-pressed="false">Cafés</button><button type="button" data-filter-cat="sight" aria-pressed="false">Sights</button><button type="button" data-filter-cat="spa" aria-pressed="false">Hot springs</button></div>
 <p class="g2b-map-count" aria-live="polite" data-map-count>30 places</p>
+<div class="g2b-savedbar" data-saved-bar>
+<p class="g2b-savedbar-count" aria-live="polite" data-saved-count>Saved places: 0</p>
+<div class="g2b-savedbar-actions">
+<button type="button" class="g2b-savedbar-btn" data-saved-only aria-pressed="false" disabled>Show saved only (0)</button>
+<a class="g2b-savedbar-btn g2b-savedbar-route" data-saved-route target="_blank" rel="noopener noreferrer" hidden>Open route in Google Maps</a>
+<button type="button" class="g2b-savedbar-btn" data-saved-clear disabled>Clear</button>
+</div>
+<p class="g2b-savedbar-hint" data-saved-hint>Tap “Save” on a place to add it to your list. Saved on this device only.</p>
+<p class="g2b-savedbar-hint" data-saved-note hidden></p>
+<p class="g2b-share-row"><button type="button" class="g2b-map-share" data-map-share>Copy link to this view</button><span class="g2b-map-share-status" role="status" aria-live="polite" data-map-share-status hidden></span></p>
+</div>
 </div>
 <h2 id="all-places">Explore all 30 places</h2>
 <h2 class="section-title">Browse 30 places in Busan</h2>
@@ -87,7 +115,7 @@
 <h3>Haeundae Beach <span lang="ko">해운대해수욕장</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>Busan’s best-known beach and the base for an east-coast day.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-three-days/#day-two">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-three-days/#day-two">Read the guide</a></div>
 </li>
 
 
@@ -96,7 +124,7 @@
 <h3>Haeundae Market <span lang="ko">해운대시장</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>Casual market bites a short walk from the beach.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Traditional+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Traditional+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#market">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Traditional+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Traditional+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#market">Read the guide</a></div>
 </li>
 
 
@@ -105,7 +133,7 @@
 <h3>Haeundae Food Stall Town <span lang="ko">해운대 포장마차촌</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>Seafood by the shore in the evening. Check the menu and total price first.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Food+Stall+Town+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Food+Stall+Town+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#seafood">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeundae+Food+Stall+Town+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeundae+Food+Stall+Town+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#seafood">Read the guide</a></div>
 </li>
 
 
@@ -114,7 +142,7 @@
 <h3>Haeridan-gil <span lang="ko">해리단길</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>Cafés and independent restaurants behind Haeundae Station.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeridan-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeridan-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#haeridan">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Haeridan-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Haeridan-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#haeridan">Read the guide</a></div>
 </li>
 
 
@@ -123,7 +151,7 @@
 <h3>Palpal Yangdaechang <span lang="ko">팔팔양대창</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>Grilled beef offal for a Korean barbecue dinner.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8C%94%ED%8C%94%EC%96%91%EB%8C%80%EC%B0%BD+%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%ED%8C%94%ED%8C%94%EC%96%91%EB%8C%80%EC%B0%BD+%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bbq">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%8C%94%ED%8C%94%EC%96%91%EB%8C%80%EC%B0%BD+%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%ED%8C%94%ED%8C%94%EC%96%91%EB%8C%80%EC%B0%BD+%ED%95%B4%EC%9A%B4%EB%8C%80%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bbq">Read the guide</a></div>
 </li>
 
 
@@ -132,7 +160,7 @@
 <h3>Geumsubokguk <span lang="ko">금수복국</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>A long-running Haeundae specialist for bokguk (Korean pufferfish soup).</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B8%88%EC%88%98%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EC%A4%91%EB%8F%991%EB%A1%9C43%EB%B2%88%EA%B8%B8+23" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B8%88%EC%88%98%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EC%A4%91%EB%8F%991%EB%A1%9C43%EB%B2%88%EA%B8%B8+23" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bokguk">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B8%88%EC%88%98%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EC%A4%91%EB%8F%991%EB%A1%9C43%EB%B2%88%EA%B8%B8+23" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B8%88%EC%88%98%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EC%A4%91%EB%8F%991%EB%A1%9C43%EB%B2%88%EA%B8%B8+23" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bokguk">Read the guide</a></div>
 </li>
 
 
@@ -141,7 +169,7 @@
 <h3>Seomyeon food streets <span lang="ko">서면</span></h3>
 <p class="g2b-place-area">Seomyeon</p>
 <p>A central base for pork soup and casual meals.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Seomyeon+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Seomyeon+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-neighborhood-food-guide/#seomyeon">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Seomyeon+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Seomyeon+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-neighborhood-food-guide/#seomyeon">Read the guide</a></div>
 </li>
 
 
@@ -150,7 +178,7 @@
 <h3>Nampo-dong &amp; BIFF Square <span lang="ko">남포동·BIFF광장</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>Street snacks such as ssiat hotteok while you browse.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Nampo-dong+BIFF+Square+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Nampo-dong+BIFF+Square+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-neighborhood-food-guide/#nampo">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Nampo-dong+BIFF+Square+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Nampo-dong+BIFF+Square+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-neighborhood-food-guide/#nampo">Read the guide</a></div>
 </li>
 
 
@@ -159,7 +187,7 @@
 <h3>Jagalchi Market <span lang="ko">자갈치시장</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>Busan’s seafood market. Confirm weight, price and cooking fees before you order.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Jagalchi+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Jagalchi+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/jagalchi-market-no-surprise-bill/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Jagalchi+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Jagalchi+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/jagalchi-market-no-surprise-bill/">Read the guide</a></div>
 </li>
 
 
@@ -168,7 +196,7 @@
 <h3>Bupyeong Kkangtong Market <span lang="ko">부평깡통시장</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>Market lanes and a night market for local food.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Bupyeong+Kkangtong+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Bupyeong+Kkangtong+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Bupyeong+Kkangtong+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Bupyeong+Kkangtong+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/">Read the guide</a></div>
 </li>
 
 
@@ -177,7 +205,7 @@
 <h3>Kkang Dwaehu <span lang="ko">깡돼후</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>Busan-style fried pork galbi near Kkangtong Market.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%A1%EB%8F%BC%ED%9B%84+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B9%A1%EB%8F%BC%ED%9B%84+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#kkangdwaehu">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%A1%EB%8F%BC%ED%9B%84+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B9%A1%EB%8F%BC%ED%9B%84+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#kkangdwaehu">Read the guide</a></div>
 </li>
 
 
@@ -186,7 +214,7 @@
 <h3>Kkangtong Golmok Halmae Yubu Jeongol <span lang="ko">깡통골목할매유부전골</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>A warm bowl of yubu-jeongol (fried tofu pockets in broth).</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%A1%ED%86%B5%EA%B3%A8%EB%AA%A9%ED%95%A0%EB%A7%A4%EC%9C%A0%EB%B6%80%EC%A0%84%EA%B3%A8" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B9%A1%ED%86%B5%EA%B3%A8%EB%AA%A9%ED%95%A0%EB%A7%A4%EC%9C%A0%EB%B6%80%EC%A0%84%EA%B3%A8" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#market-favorites">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B9%A1%ED%86%B5%EA%B3%A8%EB%AA%A9%ED%95%A0%EB%A7%A4%EC%9C%A0%EB%B6%80%EC%A0%84%EA%B3%A8" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EA%B9%A1%ED%86%B5%EA%B3%A8%EB%AA%A9%ED%95%A0%EB%A7%A4%EC%9C%A0%EB%B6%80%EC%A0%84%EA%B3%A8" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#market-favorites">Read the guide</a></div>
 </li>
 
 
@@ -195,7 +223,7 @@
 <h3>Nampo Jjukkumi <span lang="ko">남포쭈꾸미</span></h3>
 <p class="g2b-place-area">Nampo &amp; Jung-gu</p>
 <p>Seasoned small octopus with moderate, not overwhelming, heat.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%A8%ED%8F%AC%EC%AD%88%EA%BE%B8%EB%AF%B8+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EB%82%A8%ED%8F%AC%EC%AD%88%EA%BE%B8%EB%AF%B8+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#market-favorites">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%82%A8%ED%8F%AC%EC%AD%88%EA%BE%B8%EB%AF%B8+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EB%82%A8%ED%8F%AC%EC%AD%88%EA%BE%B8%EB%AF%B8+%EB%B6%80%EC%82%B0" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/kkangtong-market-food-guide/#market-favorites">Read the guide</a></div>
 </li>
 
 
@@ -204,7 +232,7 @@
 <h3>Hurshimchung <span lang="ko">허심청</span></h3>
 <p class="g2b-place-area">Dongnae &amp; Oncheonjang</p>
 <p>A large traditional hot-spring bathing facility in Oncheonjang.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Hurshimchung+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hurshimchung+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#hurshimchung">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Hurshimchung+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hurshimchung+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#hurshimchung">Read the guide</a></div>
 </li>
 
 
@@ -213,7 +241,7 @@
 <h3>Dongnae Eupseong <span lang="ko">동래읍성</span></h3>
 <p class="g2b-place-area">Dongnae &amp; Oncheonjang</p>
 <p>A historic fortress site for a walk through local history.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dongnae+Eupseong+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dongnae+Eupseong+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#history">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dongnae+Eupseong+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dongnae+Eupseong+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#history">Read the guide</a></div>
 </li>
 
 
@@ -222,7 +250,7 @@
 <h3>Dongnae Market <span lang="ko">동래시장</span></h3>
 <p class="g2b-place-area">Dongnae &amp; Oncheonjang</p>
 <p>Browse the stalls and pick a tteokbokki snack that looks good.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dongnae+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dongnae+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#dongnae-market">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dongnae+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dongnae+Market+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#dongnae-market">Read the guide</a></div>
 </li>
 
 
@@ -231,7 +259,7 @@
 <h3>Mimiru <span lang="ko">미미루</span></h3>
 <p class="g2b-place-area">Dongnae &amp; Oncheonjang</p>
 <p>A popular Chinese restaurant known for jjajangmyeon and sweet-and-sour pork.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Mimiru+91-1+Oncheonjang-ro+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Mimiru+91-1+Oncheonjang-ro+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#food">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Mimiru+91-1+Oncheonjang-ro+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Mimiru+91-1+Oncheonjang-ro+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/dongnae-hot-spring-half-day/#food">Read the guide</a></div>
 </li>
 
 
@@ -240,7 +268,7 @@
 <h3>MOMOS Coffee Oncheon Flagship <span lang="ko">모모스커피 온천장 본점</span></h3>
 <p class="g2b-place-area">Dongnae &amp; Oncheonjang</p>
 <p>The café where the MOMOS brand began, near Oncheonjang Station.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=MOMOS+COFFEE+Oncheon+Flagship+Store+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=MOMOS+COFFEE+Oncheon+Flagship+Store+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-coffee-guide/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=MOMOS+COFFEE+Oncheon+Flagship+Store+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=MOMOS+COFFEE+Oncheon+Flagship+Store+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-coffee-guide/">Read the guide</a></div>
 </li>
 
 
@@ -249,7 +277,7 @@
 <h3>Gaemi-jip (Beomil-dong) <span lang="ko">개미집 범일동</span></h3>
 <p class="g2b-place-area">Beomil-dong</p>
 <p>Nakgopsae: a spicy Busan hot pot of octopus, beef intestines and shrimp.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Gaemi-jip+Beomil-dong+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Gaemi-jip+Beomil-dong+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#gaemijip">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Gaemi-jip+Beomil-dong+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Gaemi-jip+Beomil-dong+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#gaemijip">Read the guide</a></div>
 </li>
 
 
@@ -258,7 +286,7 @@
 <h3>60-Year-Old Traditional Halmae Gukbap <span lang="ko">60년전통할매국밥</span></h3>
 <p class="g2b-place-area">Beomil-dong</p>
 <p>An everyday bowl of pork soup with rice, where locals queue.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=60%EB%85%84%EC%A0%84%ED%86%B5%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+Busan+Beomil-dong" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=60%EB%85%84%EC%A0%84%ED%86%B5%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+Busan+Beomil-dong" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#halmae-gukbap">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=60%EB%85%84%EC%A0%84%ED%86%B5%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+Busan+Beomil-dong" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=60%EB%85%84%EC%A0%84%ED%86%B5%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+Busan+Beomil-dong" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-local-food-picks/#halmae-gukbap">Read the guide</a></div>
 </li>
 
 
@@ -267,7 +295,7 @@
 <h3>Hoho Chicken House <span lang="ko">호호닭집</span></h3>
 <p class="g2b-place-area">Pusan National University</p>
 <p>Curry-seasoned chicken near Pusan National University.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Hoho+Chicken+House+68+Geumgang-ro+335beon-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hoho+Chicken+House+68+Geumgang-ro+335beon-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#hoho">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Hoho+Chicken+House+68+Geumgang-ro+335beon-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Hoho+Chicken+House+68+Geumgang-ro+335beon-gil+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#hoho">Read the guide</a></div>
 </li>
 
 
@@ -276,7 +304,7 @@
 <h3>Tonshou <span lang="ko">톤쇼우</span></h3>
 <p class="g2b-place-area">Pusan National University</p>
 <p>Japanese-style tonkatsu with long queues.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Tonshou+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tonshou+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#tonshou">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Tonshou+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Tonshou+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#tonshou">Read the guide</a></div>
 </li>
 
 
@@ -285,7 +313,7 @@
 <h3>Yamabento <span lang="ko">야마벤또</span></h3>
 <p class="g2b-place-area">Pusan National University</p>
 <p>Japanese-style home cooking for a simple set meal.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Yamabento+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Yamabento+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#yamabento">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Yamabento+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Yamabento+Pusan+National+University+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/pusan-national-university-food-guide/#yamabento">Read the guide</a></div>
 </li>
 
 
@@ -294,7 +322,7 @@
 <h3>Gamcheon Culture Village <span lang="ko">감천문화마을</span></h3>
 <p class="g2b-place-area">Gamcheon, Songdo &amp; Saha</p>
 <p>Colorful hillside streets. Go earlier in the day and wear comfortable shoes.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Gamcheon+Culture+Village+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Gamcheon+Culture+Village+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-three-days/#day-three">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Gamcheon+Culture+Village+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Gamcheon+Culture+Village+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-three-days/#day-three">Read the guide</a></div>
 </li>
 
 
@@ -303,7 +331,7 @@
 <h3>Songdo Beach <span lang="ko">송도해수욕장</span></h3>
 <p class="g2b-place-area">Gamcheon, Songdo &amp; Saha</p>
 <p>The Songdo waterfront, with coastal attractions nearby.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Songdo+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Songdo+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/songdo-beach-local-breakfast/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Songdo+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Songdo+Beach+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/songdo-beach-local-breakfast/">Read the guide</a></div>
 </li>
 
 
@@ -312,7 +340,7 @@
 <h3>Soksihwonhae Daegutang (Songdo) <span lang="ko">속시원해대구탕 송도본점</span></h3>
 <p class="g2b-place-area">Gamcheon, Songdo &amp; Saha</p>
 <p>Codfish soup for breakfast near Songdo Beach.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%8D%EC%8B%9C%EC%9B%90%ED%95%B4%EB%8C%80%EA%B5%AC%ED%83%95+%EC%86%A1%EB%8F%84%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EC%86%8D%EC%8B%9C%EC%9B%90%ED%95%B4%EB%8C%80%EA%B5%AC%ED%83%95+%EC%86%A1%EB%8F%84%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/songdo-beach-local-breakfast/#breakfast">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%86%8D%EC%8B%9C%EC%9B%90%ED%95%B4%EB%8C%80%EA%B5%AC%ED%83%95+%EC%86%A1%EB%8F%84%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EC%86%8D%EC%8B%9C%EC%9B%90%ED%95%B4%EB%8C%80%EA%B5%AC%ED%83%95+%EC%86%A1%EB%8F%84%EB%B3%B8%EC%A0%90" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/songdo-beach-local-breakfast/#breakfast">Read the guide</a></div>
 </li>
 
 
@@ -321,7 +349,7 @@
 <h3>Dadaepo Beach <span lang="ko">다대포해수욕장</span></h3>
 <p class="g2b-place-area">Gamcheon, Songdo &amp; Saha</p>
 <p>A broad beach known for its sunset atmosphere.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dadaepo+Beach%2C+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dadaepo+Beach%2C+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/bts-in-busan/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=Dadaepo+Beach%2C+Busan" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Dadaepo+Beach%2C+Busan" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/bts-in-busan/">Read the guide</a></div>
 </li>
 
 
@@ -330,7 +358,7 @@
 <h3>MOMOS Coffee Yeongdo Roastery <span lang="ko">모모스커피 영도 로스터리</span></h3>
 <p class="g2b-place-area">Yeongdo</p>
 <p>Coffee with the atmosphere of Busan’s old harbor district.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=MOMOS+COFFEE+Yeongdo+Roastery+Coffee+Bar" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=MOMOS+COFFEE+Yeongdo+Roastery+Coffee+Bar" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-coffee-guide/">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=MOMOS+COFFEE+Yeongdo+Roastery+Coffee+Bar" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=MOMOS+COFFEE+Yeongdo+Roastery+Coffee+Bar" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/busan-coffee-guide/">Read the guide</a></div>
 </li>
 
 
@@ -339,7 +367,7 @@
 <h3>Park Okhee Halmaejip Original Bokguk <span lang="ko">박옥희할매집원조복국</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>A Haeundae bokguk specialist near Dalmaji-gil; confirm fish type and price before ordering.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B0%95%EC%98%A5%ED%9D%AC%ED%95%A0%EB%A7%A4%EC%A7%91%EC%9B%90%EC%A1%B0%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B862%EB%B2%88%EA%B8%B8+28" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EB%B0%95%EC%98%A5%ED%9D%AC%ED%95%A0%EB%A7%A4%EC%A7%91%EC%9B%90%EC%A1%B0%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B862%EB%B2%88%EA%B8%B8+28" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bokguk">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B0%95%EC%98%A5%ED%9D%AC%ED%95%A0%EB%A7%A4%EC%A7%91%EC%9B%90%EC%A1%B0%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B862%EB%B2%88%EA%B8%B8+28" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%EB%B0%95%EC%98%A5%ED%9D%AC%ED%95%A0%EB%A7%A4%EC%A7%91%EC%9B%90%EC%A1%B0%EB%B3%B5%EA%B5%AD+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EB%8B%AC%EB%A7%9E%EC%9D%B4%EA%B8%B862%EB%B2%88%EA%B8%B8+28" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#bokguk">Read the guide</a></div>
 </li>
 
 
@@ -348,7 +376,7 @@
 <h3>Haeundae Wonjo Halmae Gukbap <span lang="ko">해운대원조할매국밥</span></h3>
 <p class="g2b-place-area">Haeundae</p>
 <p>A local-recommended stop for beef and seonji gukbap. Confirm the address at number 33.</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%9B%90%EC%A1%B0%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EA%B5%AC%EB%82%A8%EB%A1%9C21%EB%B2%88%EA%B8%B8+33" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%9B%90%EC%A1%B0%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EA%B5%AC%EB%82%A8%EB%A1%9C21%EB%B2%88%EA%B8%B8+33" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#gukbap">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%9B%90%EC%A1%B0%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EA%B5%AC%EB%82%A8%EB%A1%9C21%EB%B2%88%EA%B8%B8+33" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=%ED%95%B4%EC%9A%B4%EB%8C%80%EC%9B%90%EC%A1%B0%ED%95%A0%EB%A7%A4%EA%B5%AD%EB%B0%A5+%EB%B6%80%EC%82%B0+%ED%95%B4%EC%9A%B4%EB%8C%80%EA%B5%AC+%EA%B5%AC%EB%82%A8%EB%A1%9C21%EB%B2%88%EA%B8%B8+33" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="/guides/haeundae-food-guide/#gukbap">Read the guide</a></div>
 </li>
 </ul>
 <p data-map-empty hidden>No places match both filters. Try “All areas” or “All types”.</p>
