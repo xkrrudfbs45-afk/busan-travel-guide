@@ -107,11 +107,14 @@ LANGS = {
   how='このマップの使い方',
   tips=['厳選した短いリストで、釜山のすべての店を網羅したものではありません。「地元おすすめ」は、ガイドで釜山在住の寄稿者のおすすめとして紹介している場所です。',
         '「ルート」を押すと、その場所を目的地にしたGoogleマップが開き、地下鉄・バス・タクシー・徒歩から選べます。',
-        '営業時間・価格・行列は変わります。出発前に最新の情報を確認してください。'],
+        '営業時間・価格・行列は変わります。出発前に最新の情報を確認してください。',
+        '各場所の「保存」で自分だけのリストを作れます。「Googleマップでルートを開く」は保存した順につながるルートを開きます。ページのアドレスには絞り込み条件（例：#area=nampo&cat=food）が残るので、リンクをコピーして共有できます。'],
   interactive='インタラクティブマップ', status='マップを読み込むと、このページ内にGoogleマップが表示されます。読み込み時にGoogle独自のCookieが設定される場合があります。',
   loadbtn='インタラクティブマップを表示', openbusan='Googleマップで釜山を開く',
   note=('表示中：', '。各場所の「地図で表示」を押すと地図が移動します。'),
   filt_place='場所を絞り込む', filt_area='エリアで絞り込む', filt_cat='種類で絞り込む', all_areas='すべてのエリア', all_cats='すべての種類',
+  save_btn='保存', saved_btn='保存済み ✓', saved_count='保存した場所：{n}', saved_only='保存した場所だけ表示（{n}）', route_btn='Googleマップでルートを開く', clear_btn='クリア',
+  saved_hint='各場所の「保存」を押すと、この端末にだけ保存されます。', share_btn='この表示のリンクをコピー',
   count='{n}件', empty='両方の条件に合う場所はありません。「すべてのエリア」または「すべての種類」を試してください。',
   plan='エリア別に計画する',
   plan_links=[('haeundae-neighborhood-guide', '海雲台エリアガイド'), ('seomyeon-neighborhood-guide', '西面エリアガイド'), ('where-to-stay-busan', '釜山の宿の選び方：西面・海雲台・広安里を比較'), ('local-food-by-neighborhood', 'エリア別・釜山の食べ歩きガイド'), ('three-days', '釜山3日間モデルコース（エリア別）'), ('transit-card', '釜山の交通カードと公共交通')],
@@ -168,11 +171,14 @@ LANGS = {
   how='如何使用這張地圖',
   tips=['這是精選的簡短清單，並未涵蓋釜山所有店家。「在地推薦」是指南中標示為釜山在地作者推薦的地點。',
         '點選「路線」會開啟 Google 地圖並以該地點為目的地，可選擇地鐵、公車、計程車或步行。',
-        '營業時間、價格與排隊情況會變動，出發前請查看最新資訊。'],
+        '營業時間、價格與排隊情況會變動，出發前請查看最新資訊。',
+        '點選任一地點的「收藏」即可建立自己的清單。「在 Google 地圖開啟路線」會依收藏順序串起這些地點；頁面網址也會保留篩選條件（例如 #area=nampo&cat=food），方便複製連結分享。'],
   interactive='互動地圖', status='載入地圖後，Google 地圖會顯示在此頁面內。載入時 Google 可能會設定自己的 Cookie。',
   loadbtn='顯示互動地圖', openbusan='在 Google 地圖開啟釜山',
   note=('目前顯示：', '。點選任一地點的「在地圖上顯示」即可移動地圖。'),
   filt_place='篩選地點', filt_area='依地區篩選', filt_cat='依類型篩選', all_areas='所有地區', all_cats='所有類型',
+  save_btn='收藏', saved_btn='已收藏 ✓', saved_count='收藏的地點：{n}', saved_only='只顯示收藏的地點（{n}）', route_btn='在 Google 地圖開啟路線', clear_btn='清除',
+  saved_hint='點選地點的「收藏」即可加入清單（只儲存在這台裝置）。', share_btn='複製這個檢視的連結',
   count='{n} 個地點', empty='沒有同時符合兩個條件的地點，請試試「所有地區」或「所有類型」。',
   plan='依地區規劃行程',
   plan_links=[('haeundae-neighborhood-guide', '海雲臺地區指南'), ('seomyeon-neighborhood-guide', '西面地區指南'), ('where-to-stay-busan', '釜山住哪裡：西面、海雲臺與廣安里比較'), ('local-food-by-neighborhood', '釜山各區美食指南'), ('three-days', '釜山三天兩夜行程（依地區安排）'), ('transit-card', '釜山交通卡與大眾運輸')],
@@ -184,7 +190,7 @@ LANGS = {
 # The existing JA and zh-TW maps intentionally retain their own visual system.
 # Keep this shared CSS in sync with both localized map pages; EN has a separate design.
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-STYLE_JA_TW = "\n.g2b-map-layout{display:grid;gap:20px;padding-bottom:48px}\n.g2b-map-panel{border:1px solid rgba(0,0,0,.1);border-radius:16px;overflow:hidden;background:#eef3f2}\n.g2b-map-frame{display:block;width:100%;height:min(60vh,420px);border:0}\n.g2b-map-placeholder{padding:20px;display:grid;gap:12px;min-height:180px;align-content:center}\n.g2b-map-placeholder p{margin:0}\n.g2b-map-load{justify-self:start;min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:#155e57;color:#fff;font:inherit;font-weight:600;cursor:pointer}\n.g2b-map-note{font-size:.9rem;opacity:.8;margin:0;padding:10px 14px;background:#fff}\n.g2b-filters{display:grid;gap:10px}\n.g2b-filter-row{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-filter-row button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.92rem;cursor:pointer}\n.g2b-filter-row button.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-place-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}\n.g2b-place{border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:14px 16px;background:#fff}\n.g2b-place.is-selected{border-color:#155e57;box-shadow:0 0 0 2px rgba(21,94,87,.25)}\n.g2b-place h3{margin:6px 0 2px;font-size:1.1rem;overflow-wrap:anywhere}\n.g2b-place h3 span{font-weight:400;font-size:.9rem;opacity:.75;word-break:keep-all;display:inline-block}\n.g2b-place p{margin:4px 0}\n.g2b-place-area{font-size:.88rem;opacity:.75}\n.g2b-place-top{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}\n.g2b-place-badge{padding:2px 8px;border-radius:999px;background:#eef3f2}\n.g2b-place-badge.is-local{background:#fde7c8}\n.g2b-place-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;align-items:center}\n.g2b-place-actions a,.g2b-place-actions button{min-height:40px;display:inline-flex;align-items:center;font:inherit;font-size:.95rem}\n.g2b-place-show{padding:6px 14px;border-radius:999px;border:1px solid #155e57;background:#fff;color:#155e57;font-weight:600;cursor:pointer}\n.g2b-map-count{margin:0;font-size:.92rem}\n.g2b-map-layout [hidden]{display:none!important}\n@media (max-width:899px){.g2b-filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:thin}.g2b-filter-row button{flex:0 0 auto}}\n@media (min-width:900px){.g2b-map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}.g2b-map-sticky{position:sticky;top:84px}.g2b-map-frame{height:560px}}\n"
+STYLE_JA_TW = "\n.g2b-map-layout{display:grid;gap:20px;padding-bottom:48px}\n.g2b-map-panel{border:1px solid rgba(0,0,0,.1);border-radius:16px;overflow:hidden;background:#eef3f2}\n.g2b-map-frame{display:block;width:100%;height:min(60vh,420px);border:0}\n.g2b-map-placeholder{padding:20px;display:grid;gap:12px;min-height:180px;align-content:center}\n.g2b-map-placeholder p{margin:0}\n.g2b-map-load{justify-self:start;min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:#155e57;color:#fff;font:inherit;font-weight:600;cursor:pointer}\n.g2b-map-note{font-size:.9rem;opacity:.8;margin:0;padding:10px 14px;background:#fff}\n.g2b-filters{display:grid;gap:10px}\n.g2b-filter-row{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-filter-row button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.92rem;cursor:pointer}\n.g2b-filter-row button.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-place-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}\n.g2b-place{border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:14px 16px;background:#fff}\n.g2b-place.is-selected{border-color:#155e57;box-shadow:0 0 0 2px rgba(21,94,87,.25)}\n.g2b-place h3{margin:6px 0 2px;font-size:1.1rem;overflow-wrap:anywhere}\n.g2b-place h3 span{font-weight:400;font-size:.9rem;opacity:.75;word-break:keep-all;display:inline-block}\n.g2b-place p{margin:4px 0}\n.g2b-place-area{font-size:.88rem;opacity:.75}\n.g2b-place-top{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}\n.g2b-place-badge{padding:2px 8px;border-radius:999px;background:#eef3f2}\n.g2b-place-badge.is-local{background:#fde7c8}\n.g2b-place-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;align-items:center}\n.g2b-place-actions a,.g2b-place-actions button{min-height:40px;display:inline-flex;align-items:center;font:inherit;font-size:.95rem}\n.g2b-place-show{padding:6px 14px;border-radius:999px;border:1px solid #155e57;background:#fff;color:#155e57;font-weight:600;cursor:pointer}\n.g2b-map-count{margin:0;font-size:.92rem}\n.g2b-savedbar{display:grid;gap:8px;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:12px 14px;background:#fff}\n.g2b-savedbar-count{margin:0;font-size:.9rem;font-weight:600}\n.g2b-savedbar-actions{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-savedbar-btn{min-height:40px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.9rem;cursor:pointer}\n.g2b-savedbar-btn:disabled{opacity:.55;cursor:not-allowed}\n.g2b-savedbar-btn.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-savedbar-route{border-color:#155e57;color:#155e57;text-decoration:none}\n.g2b-savedbar-hint{margin:0;font-size:.82rem;opacity:.75;line-height:1.5}\n.g2b-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}\n.g2b-map-share{min-height:40px;padding:6px 13px;border-radius:999px;border:1px dashed rgba(0,0,0,.25);background:#fff;font:inherit;font-size:.82rem;cursor:pointer}\n.g2b-map-share-status{font-size:.82rem;color:#155e57}\n.g2b-place-save{padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font-weight:600;cursor:pointer}\n.g2b-place-save[aria-pressed=\"true\"]{border-color:#155e57;background:#e7f1ef;color:#155e57}\n.g2b-place.is-saved{border-color:#155e57}\n.g2b-map-layout [hidden]{display:none!important}\n@media (max-width:899px){.g2b-filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:thin}.g2b-filter-row button{flex:0 0 auto}}\n@media (min-width:900px){.g2b-map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}.g2b-map-sticky{position:sticky;top:84px}.g2b-map-frame{height:560px}}\n"
 
 def build(code, L):
     locale_page_path = os.path.join(ROOT, L['dir'], 'guides', 'busan-map', 'index.html')
@@ -219,7 +225,7 @@ def build(code, L):
 <h3>{e(name_out)} <span lang="ko">{e(ko)}</span></h3>
 <p class="g2b-place-area">{e(area_out)}</p>
 <p>{e(L['why'][i-1])}</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>{e(L['show'])}</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>{e(L['open'])}</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>{e(L['dirs'])}</a><a href="{e(href)}"{lang_attr}>{e(label)}</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">{e(L['save_btn'])}</button><button type="button" class="g2b-place-show" data-map-show hidden>{e(L['show'])}</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>{e(L['open'])}</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>{e(L['dirs'])}</a><a href="{e(href)}"{lang_attr}>{e(label)}</a></div>
 </li>''')
         items.append({"@type": "ListItem", "position": i, "name": name_out, "url": B + href})
     area_chips = f'<button type="button" class="is-active" data-filter-area="all" aria-pressed="true">{e(L["all_areas"])}</button>' + ''.join(f'<button type="button" data-filter-area="{k}" aria-pressed="false">{e(L["areas"][j])}</button>' for j, (k, _) in enumerate(AREAS))
@@ -276,6 +282,17 @@ def build(code, L):
 <div class="g2b-filter-row" role="group" aria-label="{e(L['filt_area'])}">{area_chips}</div>
 <div class="g2b-filter-row" role="group" aria-label="{e(L['filt_cat'])}">{cat_chips}</div>
 <p class="g2b-map-count" aria-live="polite" data-map-count>{e(L['count'].format(n=len(P)))}</p>
+<div class="g2b-savedbar" data-saved-bar>
+<p class="g2b-savedbar-count" aria-live="polite" data-saved-count>{e(L['saved_count'].format(n=0))}</p>
+<div class="g2b-savedbar-actions">
+<button type="button" class="g2b-savedbar-btn" data-saved-only aria-pressed="false" disabled>{e(L['saved_only'].format(n=0))}</button>
+<a class="g2b-savedbar-btn g2b-savedbar-route" data-saved-route target="_blank" rel="noopener noreferrer" hidden>{e(L['route_btn'])}</a>
+<button type="button" class="g2b-savedbar-btn" data-saved-clear disabled>{e(L['clear_btn'])}</button>
+</div>
+<p class="g2b-savedbar-hint" data-saved-hint>{e(L['saved_hint'])}</p>
+<p class="g2b-savedbar-hint" data-saved-note hidden></p>
+<p class="g2b-share-row"><button type="button" class="g2b-map-share" data-map-share>{e(L['share_btn'])}</button><span class="g2b-map-share-status" role="status" aria-live="polite" data-map-share-status hidden></span></p>
+</div>
 </div>
 <ul class="g2b-place-list" data-place-list>
 {chr(10).join(cards)}

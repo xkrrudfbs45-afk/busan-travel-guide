@@ -74,7 +74,7 @@ for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
 <h3>{e(name)} <span lang="ko">{e(ko)}</span></h3>
 <p class="g2b-place-area">{e(AREA[area])}</p>
 <p>{e(why)}</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="{e(guide)}">Read the guide</a></div>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="{e(guide)}">Read the guide</a></div>
 </li>''')
     items.append({"@type": "ListItem", "position": i, "name": name, "url": B + guide})
 
@@ -139,6 +139,23 @@ page = f'''<!doctype html>
 .g2b-place-show{{padding:7px 14px;border-radius:8px;border:1px solid #1769e0;background:#fff;color:#145bc5;font-weight:700;cursor:pointer}}
 .g2b-place-show:hover{{background:#f2f7ff}}
 .g2b-map-count{{margin:0;font-size:.88rem;color:#617084}}
+.g2b-savedbar{{display:grid;gap:8px;border:1px solid #dce5ef;border-radius:14px;padding:12px 14px;background:#fff}}
+.g2b-savedbar-count{{margin:0;font-size:.88rem;font-weight:700;color:#0a192f}}
+.g2b-savedbar-actions{{display:flex;flex-wrap:wrap;gap:8px}}
+.g2b-savedbar-btn{{min-height:40px;display:inline-flex;align-items:center;padding:7px 14px;border-radius:999px;border:1px solid #dce5ef;background:#fff;color:#344256;font:inherit;font-size:.86rem;font-weight:650;cursor:pointer}}
+.g2b-savedbar-btn:hover:not(:disabled){{border-color:#1769e0;color:#1769e0}}
+.g2b-savedbar-btn.is-active{{background:#0a192f;border-color:#0a192f;color:#fff}}
+.g2b-savedbar-btn:disabled{{opacity:.55;cursor:not-allowed}}
+.g2b-savedbar-route{{border-color:#1769e0;color:#145bc5;text-decoration:none}}
+.g2b-savedbar-hint{{margin:0;font-size:.8rem;color:#617084;line-height:1.5}}
+.g2b-share-row{{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}}
+.g2b-map-share{{min-height:40px;padding:6px 13px;border-radius:999px;border:1px dashed #c6d5e8;background:#fff;color:#344256;font:inherit;font-size:.82rem;font-weight:650;cursor:pointer}}
+.g2b-map-share:hover{{border-color:#1769e0;color:#1769e0}}
+.g2b-map-share-status{{font-size:.8rem;color:#145bc5}}
+.g2b-place-save{{padding:7px 14px;border-radius:8px;border:1px solid #dce5ef;background:#fff;color:#344256;font-weight:650;cursor:pointer}}
+.g2b-place-save:hover{{border-color:#1769e0;color:#1769e0}}
+.g2b-place-save[aria-pressed="true"]{{border-color:#1769e0;background:#eef5ff;color:#145bc5}}
+.g2b-place.is-saved{{border-color:#1769e0}}
 .g2b-map-layout [hidden]{{display:none!important}}
 @media (max-width:899px){{.g2b-filter-row{{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:3px 0 7px;scrollbar-width:thin}}.g2b-filter-row button{{flex:0 0 auto}}.g2b-map-sticky{{position:relative}}}}
 @media (min-width:900px){{.g2b-map-layout{{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:start;gap:28px}}.g2b-map-sticky{{position:sticky;top:94px}}.g2b-map-frame{{height:560px}}}}
@@ -149,7 +166,7 @@ page = f'''<!doctype html>
 <header class="site-header"><div class="shell nav-wrap"><a class="brand" href="/"><span class="brand-mark brand-mark-image"><img src="/assets/go2busan-mark.svg" alt=""></span><span>Go2Busan</span></a><nav aria-label="Main navigation"><a href="/guides/">Travel guides</a><a href="/about.html">Our approach</a></nav><div style="display:flex;gap:8px;align-items:center"><a class="language-pill" href="/ja/guides/busan-map/" lang="ja">日本語</a><a class="language-pill" href="/zh-tw/guides/busan-map/" lang="zh-Hant-TW">繁體中文</a></div></div></header>
 <main id="main">
 <section class="article-hero shell"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/guides/">Travel guides</a> / Busan map</div><p class="eyebrow">TRIP PLANNING · MAP</p><h1>{e(h1)}</h1><p class="article-deck">Every place on this map appears in a Go2Busan guide. Filter by area or type, open a place in Google Maps for directions, then read the guide before you go.</p><div class="article-meta"><span>{len(P)} PLACES</span><span>8 AREAS</span><span>CHECK HOURS BEFORE VISITING</span></div></section>
-<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>“Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li></ul></section>
+<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>“Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li><li>Tap “Save” on any place to keep your own list on this device. “Open route in Google Maps” links your saved places in the order you added them, and the page address keeps your filter (for example #area=nampo&amp;cat=food) so you can copy the link and share it.</li></ul></section>
 <div class="shell g2b-map-layout">
 <div class="g2b-map-sticky">
 <div class="g2b-map-panel" data-map-panel>
@@ -168,6 +185,17 @@ page = f'''<!doctype html>
 <div class="g2b-filter-row" role="group" aria-label="Filter by area">{area_chips}</div>
 <div class="g2b-filter-row" role="group" aria-label="Filter by type">{cat_chips}</div>
 <p class="g2b-map-count" aria-live="polite" data-map-count>{len(P)} places</p>
+<div class="g2b-savedbar" data-saved-bar>
+<p class="g2b-savedbar-count" aria-live="polite" data-saved-count>Saved places: 0</p>
+<div class="g2b-savedbar-actions">
+<button type="button" class="g2b-savedbar-btn" data-saved-only aria-pressed="false" disabled>Show saved only (0)</button>
+<a class="g2b-savedbar-btn g2b-savedbar-route" data-saved-route target="_blank" rel="noopener noreferrer" hidden>Open route in Google Maps</a>
+<button type="button" class="g2b-savedbar-btn" data-saved-clear disabled>Clear</button>
+</div>
+<p class="g2b-savedbar-hint" data-saved-hint>Tap “Save” on a place to add it to your list. Saved on this device only.</p>
+<p class="g2b-savedbar-hint" data-saved-note hidden></p>
+<p class="g2b-share-row"><button type="button" class="g2b-map-share" data-map-share>Copy link to this view</button><span class="g2b-map-share-status" role="status" aria-live="polite" data-map-share-status hidden></span></p>
+</div>
 </div>
 <h2 id="all-places">Explore all {len(P)} places</h2>
 <h2 class="section-title">Browse {len(P)} places in Busan</h2>
