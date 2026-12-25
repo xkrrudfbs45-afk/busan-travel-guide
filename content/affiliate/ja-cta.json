@@ -556,6 +556,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/95929-skyline-luge-ticket-busan/",
       "button": "Klookでスカイラインリュージュ釜山のチケットを確認 ↗"
+    },
+    {
+      "path": "ja/guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"how-to-plan\">ミシュラングルメの一日の組み方</h2>",
+      "id": "cta-michelin-busan-esim",
+      "product": "esim",
+      "kicker": "出発前・モバイルデータ",
+      "title": "住所検索もメニュー翻訳も、現地でネットがあると便利",
+      "body": "釜山でミシュランの店を回るには、NAVERマップやKakaoMapでの住所検索、営業時間の確認、メニューの翻訳などにスマートフォンを使います。掲載店はエリアが離れていることも多いです。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMプランを確認 ↗"
     }
   ]
 }
