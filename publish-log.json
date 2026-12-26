@@ -1030,6 +1030,16 @@
       "permalink": "https://www.instagram.com/p/DhZcok0Dbod/",
       "published_at": "2026-12-26T04:01:35.490Z",
       "last_error": null
+    },
+    "ig-dec20-1226-us": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-26T17:01:42.642Z",
+      "creation_id": "18143883736745304",
+      "media_id": "18095320391715345",
+      "permalink": "https://www.instagram.com/p/Dha16ITlJOe/",
+      "published_at": "2026-12-26T17:01:42.642Z",
+      "last_error": null
     }
   }
 }
