@@ -40,6 +40,12 @@ for (const file of pages) {
     if (!/name="twitter:image"/.test(h)) f.push(`${rel}: missing twitter:image`);
   }
   if (/^(ja|zh-tw)\/guides\/[^/]+\/index\.html$/.test(rel) && h.includes('class="breadcrumbs"') && !h.includes("BreadcrumbList")) f.push(`${rel}: breadcrumb without BreadcrumbList`);
+  // Reader feedback box (scripts/enhance-reader-feedback.mjs): every indexable EN/JA/zh-TW guide carries exactly one
+  // mailto box to the public contact address at the end of <main>.
+  if (/^(?:(?:ja|zh-tw)\/)?guides\/[^/]+\/index\.html$/.test(rel) && !noindex) {
+    const boxes = h.split('data-reader-feedback=').length - 1;
+    if (boxes !== 1 || !/<section class="shell reader-feedback"[^>]*>[\s\S]*?href="mailto:go2busan\.travel@gmail\.com\?subject=/.test(h)) f.push(`${rel}: missing or duplicate reader feedback mailto box`);
+  }
 }
 for (const need of ["sw.js", "manifest.webmanifest", "offline.html", "assets/js/offline.js", "ads.txt"]) if (!existsSync(join(PUB, need))) f.push(`missing ${need} in build`);
 if (existsSync(join(PUB, "ads.txt")) && !readFileSync(join(PUB, "ads.txt"), "utf8").includes("google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0")) f.push("ads.txt: missing Google AdSense line");

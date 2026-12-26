@@ -247,6 +247,21 @@
         }
       }
 
+      // Reader feedback box on guides (scripts/enhance-reader-feedback.mjs): a mailto link that opens the visitor's mail app.
+      // Records which guide path and language prompted the message. Not a partner or booking click.
+      const readerFeedback = link.closest('[data-reader-feedback]');
+      if (readerFeedback && /^mailto:/i.test(link.getAttribute('href') || '')) {
+        window.gtag('event', 'reader_feedback_click', {
+          guide_locale: readerFeedback.getAttribute('data-reader-feedback') || '',
+          reader_feedback_placement: 'guide_bottom',
+          page_path: window.location.pathname,
+          page_location: window.location.href,
+          link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0, 100),
+          transport_type: 'beacon'
+        });
+        return;
+      }
+
       const guidePlacement = link.closest('[data-local-experience-card]')
         ? 'local_experience_card'
         : (link.closest('.trend-card')

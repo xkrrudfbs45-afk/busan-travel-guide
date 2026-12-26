@@ -65,6 +65,8 @@ node scripts/enhance-images.mjs public
 # Complete share-preview tags (twitter:title/description/image:alt, localized og:image:alt, image size) after covers are set.
 node scripts/enhance-social-meta.mjs public
 node scripts/enhance-public-ux.mjs public
+# Quiet reader question / spot tip box (mailto) at the bottom of every EN/JA/zh-TW guide.
+node scripts/enhance-reader-feedback.mjs public
 # One header navigation, one language switcher and one footer link row per locale (audit PR D).
 node scripts/enhance-nav-footer.mjs public
 
