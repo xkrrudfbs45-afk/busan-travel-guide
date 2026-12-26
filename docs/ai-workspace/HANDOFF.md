@@ -24,6 +24,8 @@
   - 검증(로컬): build exit 0(`search-index coverage ok: 364 entries cover 361 sitemap guide pages` · `affiliate-cta: injected 155/155` · `Hotel (Trip.com) CTAs injected: 132 placements`) · public-quality-audit 0 · seo-audit ERROR 0 · image-credit-audit --strict 0 errors(140 in use/148 registered) · language-switch 0 · affiliate-cta 155 · agoda 132 · social-meta 0 gaps · analytics-navigation pass · social-content 0.
   - 넣지 않은 것: Reddit 개인 보고(대기 2시간 등), K-ETA 면제 2027-12-31 연장(외교부 원문 미확인), 재개 시각(공지에 날짜만).
 
+- **CI 결과(12:05)**: PR **#987** 2/2 SUCCESS(`Crawl local SEO hygiene`·`Rendered layout`) · MERGEABLE/CLEAN(head `c0f0f93f`) · PR **#988** 2/2 SUCCESS · MERGEABLE/CLEAN(head `41f8fdab`, base `content/busan-michelin-guide-2027-20261225`). 로컬 `git merge-tree`로 #986+#987 병합 충돌 0 확인, #986(26파일)과 #987(6파일) 파일 겹침 0.
+
 ### Claude 남은 일
 1. **PR #987 리뷰·머지 판단** — e-Arrival Card 점검 긴급 안내(기존 6페이지). **#986·#988 어느 것과도 파일이 겹치지 않아 무충돌·독립**. 머지·배포 후 `/guides/busan-arrival-kit/`(ja·zh-tw) 앵커 `#e-arrival-card` 확인.
 2. **PR #988 리뷰·머지 판단** — 신규 가이드 3개 언어 + Klook eSIM·Trip.com CTA + 사이트맵 379·검색 인덱스 364. **#986 머지 후 → #988 머지 순서**. #986 머지 후 `/guides/korea-e-arrival-card-paper-2027/`(ja·zh-tw) 200·sitemap 379 확인.
