@@ -702,7 +702,7 @@
 .neighborhood-planner-heading{max-width:720px;margin-bottom:24px}
 .neighborhood-planner-heading h2{font-size:clamp(28px,3.8vw,40px);line-height:1.15;letter-spacing:-.045em;margin:0 0 12px;color:#142538}
 .neighborhood-planner-heading>p:last-child{max-width:650px;color:#6a7989;font-size:14px;margin:0}
-.neighborhood-planner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.neighborhood-planner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
 .neighborhood-planner-grid details{border:1px solid #dfe7ee;border-radius:8px;background:#fff;padding:0 18px 17px;box-shadow:0 6px 20px #172e4208}
 .neighborhood-planner-grid summary{cursor:pointer;list-style:none;padding:17px 24px 15px 0;font-size:16px;font-weight:800;color:#172b3d;position:relative}
 .neighborhood-planner-grid summary::-webkit-details-marker{display:none}
@@ -1865,6 +1865,15 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
 .now-busan__text{font-size:.95rem;font-weight:600}
 @media(max-width:560px){.now-busan__grid{grid-template-columns:1fr}}
 
+
+/* Core UI fixes (2026-12-27): the light guide footer stacks in one column on phones.
+   Without this the 1fr/auto grid collapses the brand + social column to 0px at 390px
+   and overlaps the logo with the link row. The dark homepage footer already stacks. */
+@media(max-width:680px){
+  body:not(.home-refresh) .site-footer .footer-inner{grid-template-columns:1fr;gap:16px}
+  body:not(.home-refresh) .site-footer .footer-links{flex-wrap:wrap}
+  body:not(.home-refresh) .site-footer .footer-inner>p{grid-column:auto}
+}
 
 /* Saveable transit navigation checklist */
 .article-body ul.check-list{list-style:none;padding-left:0}

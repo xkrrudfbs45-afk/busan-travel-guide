@@ -206,6 +206,14 @@ export function pageQuality(html, url, loc) {
     body = body.slice(0, first) + nav + body.slice(first);
     bump("14 contents lists");
   }
+  // h2. One external-link arrow only: ux.css appends ↗ (::after) to article links that have no class (except Klook/Agoda),
+  // so an inline ↗ already written at the end of such a link rendered as ↗↗. Drop the inline copy here.
+  body = body.replace(/(<a\b(?![^>]*\bclass=)[^>]*\btarget="_blank"[^>]*>)([\s\S]*?)(<\/a>)/g, (m, open, inner, close) => {
+    if (/href="[^"]*(?:klook|agoda)/i.test(open)) return m;
+    const cleaned = inner.replace(/(?:\s*↗)+\s*$/u, "");
+    if (cleaned === inner) return m;
+    bump("14 duplicate arrow removed"); return `${open}${cleaned}${close}`;
+  });
   // i. New-tab links in article text say so to screen readers (partner links keep their text for analytics).
   body = body.replace(/(<a\b[^>]*target="_blank"[^>]*>)([\s\S]*?)(<\/a>)/g, (m, open, inner, close) => {
     if (/klook|agoda|trip\.com/i.test(open) || inner.includes("g2b-sr")) return m;
