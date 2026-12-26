@@ -1162,6 +1162,33 @@
       "title": "跑釜山米其林餐廳住哪裡",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示米其林餐廳周邊。釜山的上榜餐廳集中在海雲台（Marine City、迎月路）、靠近廣安里的水營，以及西面、田浦所在的釜山鎮區。請把目的地設為釜山（或海雲台、西面），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/korea-e-arrival-card-paper-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for your arrival night</h2>",
+      "id": "agoda-stay-e-arrival-card-guide",
+      "locale": "en",
+      "title": "Where to stay for your arrival night in Busan",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a single-neighbourhood list. Set the destination to your area — Seomyeon, Haeundae or Nampo — then compare the walk to the nearest metro station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/korea-e-arrival-card-paper-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">到着日の宿泊エリア</h2>",
+      "id": "agoda-stay-e-arrival-card-guide",
+      "locale": "ja",
+      "title": "到着日・釜山で泊まるエリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、特定の地区だけの結果ではありません。目的地を西面・海雲台・南浦などのエリアに設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/korea-e-arrival-card-paper-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">抵達當晚住哪裡</h2>",
+      "id": "agoda-stay-e-arrival-card-guide",
+      "locale": "zh-tw",
+      "title": "抵達當晚住哪裡：釜山住宿怎麼選",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示單一區域。請先把目的地設為西面、海雲台或南浦，再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
