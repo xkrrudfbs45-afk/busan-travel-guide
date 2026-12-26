@@ -568,6 +568,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMプランを確認 ↗"
+    },
+    {
+      "path": "ja/guides/korea-e-arrival-card-paper-2027/index.html",
+      "before": "<h2 id=\"getting-to-busan\">金海空港から市内へ</h2>",
+      "id": "cta-e-arrival-card-esim",
+      "product": "esim",
+      "kicker": "出発前 · 韓国eSIM",
+      "title": "着陸前に通信手段を用意",
+      "body": "紙の入国申告書の記入はすぐ終わりますが、金海空港に着いてから地図やバスを使うには通信があると安心です。このKlook商品はデータ専用で、韓国の電話番号は含まれません。購入前にデータ量、利用期間、開通方法を渡航日に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMのプランを見る ↗"
     }
   ]
 }
