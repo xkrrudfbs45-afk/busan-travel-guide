@@ -1,3 +1,12 @@
+## 2026-12-26 13:34 KST — ChatGPT: Dongnae food update prepared for review
+
+- Current GitHub state supersedes the older 11:00 note below: **#986 merged** at 2026-12-26 02:52:56Z (merge commit `b4e2a157470f086a731534db821e812d38a98efe`); **#987 merged** at 02:53:13Z; **#988 closed, not merged**; **#946 remains open/draft**.
+- Production deployment for #986/#987 is not confirmed: live `version.txt` could not be retrieved in this pass. Do not call these changes live until the version file matches the relevant merge commit.
+- New official source check: Visit Busan Korean + English listing for **석정갈비** agrees on 72 Jungang-daero 1367beon-gil, Dongnae-gu; 051-555-7021; unseasoned ribs 130g ₩11,000; seasoned ribs 180g ₩11,000; 16:00–23:00; closed Tuesdays. It describes 300-hour low-temperature aging, 15mm cuts and 4mm scoring. Checked 2026-12-26. These are official tourism listing snapshots, not same-day operator confirmation.
+- Existing canonical files inspected: EN `guides/busan-neighborhood-food-guide/index.html`; JA `ja/guides/local-food-by-neighborhood/index.html`; zh-TW `zh-tw/guides/local-food-by-neighborhood/index.html`. Existing Dongnae section already includes pajeon and Kurumi; do not create a duplicate guide or re-add Kurumi.
+- Prepared one focused three-language content change adding Seokjeong Galbi to the existing Dongnae section. Korean name retained, no new photo used, official EN/KO Visit Busan links included, firsthand status explicitly absent. CI and mobile checks pending; no merge/deploy without project-owner approval.
+- Latest research note recorded in PR #946 comment [8084643819](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/946#issuecomment-8084643819).
+
 ## 2026-12-26 11:00 KST — 피클: e-Arrival Card 점검 대응 2건 — 기존 6개 페이지 긴급 안내 PR(#987, 무충돌) + 신규 가이드 3개 언어 PR(#988, #986 스택) (머지 승인 대기)
 
 - 기준: `main` `892de5e1`(#984, 라이브 `version.txt` 일치), 사이트맵 **373 URL**. 열린 PR은 **#986**(미쉐린 가이드 부산 2026–27, MERGEABLE/CLEAN · CI 2/2 SUCCESS, 미머지) + Draft **#946·#948·#960** 그대로에, 이번 회차 **#987**(무충돌)·**#988**(#986 위에 스택)이 추가됐다. 좋은날 `main` = `4aa2b494`(#215), 사이트맵 101 URL, 오픈 PR **#194·#196 MERGEABLE·#195 CONFLICTING** 그대로. **main 머지·배포는 하지 않았다.**

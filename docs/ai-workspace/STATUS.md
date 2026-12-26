@@ -435,3 +435,12 @@ _Last checked: 2026-11-18 13:50 KST_
 - Sitemap: hand-written `<lastmod>` raised to 2026-12-15 for the three transit URLs and to 2026-12-14 for the three winter-lights URLs, which already showed "UPDATED DECEMBER 14, 2026".
 - Merge gate run locally on the branch head: build-static, public-quality, seo-audit, sitemap-hreflang (3 known WARNs for the noindex `busan-december-winter-events` merge stubs), outbound-link-image, homepage-food-image, image-credit --strict, analytics-navigation, build-social-calendar --check, social-content (+self-test), language-switch, guide-directory-hreflang, the four inject --checks, enhance-images/enhance-social-meta --checks and the first-trip checklist test all pass. Rendered-layout (Playwright) is CI-only and was not run locally.
 - No merge, no deployment, no SNS change.
+
+
+## 2026-12-26 13:34 KST — Dongnae food content: Seokjeong Galbi
+
+- Rechecked the canonical neighborhood-food guide set before editing: EN `guides/busan-neighborhood-food-guide/`, JA `ja/guides/local-food-by-neighborhood/`, zh-TW `zh-tw/guides/local-food-by-neighborhood/`. No new URL is proposed.
+- Visit Busan Korean and English official listings for **석정갈비 (Sukjung Galbi)** agree on address, phone, menu prices, hours and Tuesday closure: 72 Jungang-daero 1367beon-gil, Dongnae-gu; 051-555-7021; unseasoned ribs 130g ₩11,000; seasoned ribs 180g ₩11,000; 16:00–23:00; closed Tuesday. The listing describes 300-hour low-temperature aging, 15mm cuts and 4mm scoring. Checked 2026-12-26.
+- Editorial status: cross-checked official tourism listing; not personally visited; not directly operator-confirmed on the day. Treat hours/prices as listing snapshots and ask readers to call before a special trip. No Visit Busan photo reused; commercial image rights not established.
+- Prepared a focused EN/JA/zh-TW update to the existing Dongnae section, with Korean business name preserved and no new image assets or URL. Local build, SEO/mobile audits and CI have not yet been run in this GitHub-only pass.
+- PR #986 merged 2026-12-26 02:52:56Z (merge commit `b4e2a157470f086a731534db821e812d38a98efe`); PR #987 merged 02:53:13Z; PR #988 closed without merge. PR #946 remains open/draft documentation-only. Production deployment for #986/#987 has not been verified against live `version.txt`.
