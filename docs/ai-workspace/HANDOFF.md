@@ -1,3 +1,49 @@
+## 2026-12-25 18:00 KST — 피클: 미쉐린 가이드 부산 2026–27 3개 언어 신규 가이드 PR(#986) + 15시 점검·15:42 머지·배포 기록 + 18시 실측 (머지 승인 대기)
+
+- 기준: `main` `892de5e1`(#984, 15:37 머지·15:41 배포 완료). 라이브 `version.txt` = `892de5e1…`(15:40 확인), 사이트맵 **373 URL**. 열린 PR은 Draft **#946·#948·#960** 그대로에 이번 **#986**(미쉐린 가이드 부산 2026–27, EN·JA·zh-TW)가 추가됐다(일반 PR 1건). 좋은날 `main` = `4aa2b494`(#215), 오픈 PR **#194·#196 MERGEABLE·#195 CONFLICTING** 그대로. **main 머지·배포는 하지 않았다.**
+- **오늘 15:00 회차 요약** (15시 기록이 HANDOFF에 없어 함께 기록):
+  - **PR #985** — 부산 지도(EN·JA·zh-TW)에 장소 저장(찜)·저장한 곳만 보기·저장 순서대로 구글 지도 경로·필터 주소(`#area=…&cat=…`) 공유. `localStorage` 키 `g2b-saved-places-v1`, 경로 최대 11곳, GA4 `map_place_save`·`map_saved_filter`·`map_saved_clear`·`map_route_open`·`map_filter_share`. CI 2/2 SUCCESS·MERGEABLE/CLEAN.
+  - GA4 12/25 15:15 부분값: 이벤트 181·총 사용자 36·page_view 43(35명)·`affiliate_cta_view` 16(klook 10·8명 / agoda 6·6명)·`affiliate_click` 0.
+  - 15:00 공지·기상: 변동 없음(한파주의보 부산 11:00 발표·21:00 발효, 강풍·풍랑 부산 미포함).
+- **15:36~15:42 KST 머지·배포 결과** (별도 작업 `🚀-go2busan-983-984-985-머지-배포`):
+  - #985 지도 저장 기능 `c9757f83`(15:36:40) → #983 귀멸의 칼날 전집중展 부산 2027 가이드 `9c72d361`(15:37:05) → #984 카운트다운 2027 해맞이·죽성 통제·한파주의보 `892de5e1`(15:37:27, main HEAD). 셋 다 스쿼시 머지·원격 브랜치 삭제 완료.
+  - `Technical SEO audit`(push, main) 3건 SUCCESS, `Deploy to Render` SUCCESS(15:41:19) — 라이브 커밋 일치, 사이트맵 373 URL 전부 200, IndexNow 66 URL 통보(HTTP 200).
+  - 라이브 200 확인: `/guides/demon-slayer-exhibition-busan-2027/`(ja·zh-tw) · `/guides/busan-new-year-countdown-2027/` 3개 언어(동구·영도·기장 죽성·한파주의보) · `/guides/busan-map/` 3개 언어(저장 바·`busan-map.js`).
+- **오늘 18:00~18:20 KST 실측·점검**:
+  - **기상청 18:03 특보현황**: **한파주의보 부산(부산동부·중부·서부) 유지** — 11:00 발표, **21:00 발효**. **강풍·풍랑 특보는 부산 미포함** — 강풍주의보 울산(17:00)·경북(포항·경주 14~15시)·경남 하동·산청·합천(17:05~18:00)으로 확대, 풍랑주의보 울산앞바다(16:00 발표·18:00 발효). 예비특보(18:03) 풍랑 경북남부·북부앞바다(25일 밤)·대설 중부·전북·전남 등 — **부산 예비특보 없음**.
+  - **기상청 17:00 예보 통보문(부산)**: 26일 맑음 **-10~-5 / -3~1℃**, 27일 -10~-5 / 1~3℃, 28일 -4~2 / 5~8℃, 29일 -4~1 / 4~7℃ · 부산 앞바다 파고 **25일 1.0~2.5m**(11시 1.0~2.0m에서 상향)·26일 1.0~2.5m·27일 0.5~2.0m·28일 0.5~1.5m (울산 앞바다 25일 1.0~3.5m·26일 1.5~4.0m).
+  - **공식 공지 변동 없음**: 부산교통공사 최신 **2098**(12/23) → **12/31 전 구간 연장·증편 시각표 미공고** · 해운대블루라인파크 최신 94/idx 1643 · 송도해상케이블카 최신 133 · 광안리 M 드론×레이저쇼 최신 12/22(연장 운행) → **12/26 정기공연 취소·지연·운휴 공지 없음**.
+  - **GA4(`a414338597p561839877`) 12/25 18:20 부분값**: 이벤트 **298** · 총 사용자 **51** · `page_view` 71(50명) · `session_start` 54(51) · `first_visit` 48 · `guide_scroll` 36(21명) · `user_engagement` 34(26) · **`affiliate_cta_view` 34**(klook 22·17명 / agoda 12·12명) · `scroll` 7 · `in_page_nav_click` 5 · `click` 3 · `outbound_click` 2 · `related_guide_click` 2 · **`affiliate_click` 1(klook, 1명)** · `lang_suggest_click` 1.
+    - **오늘의 클릭 1건**(탐색 분석, 오늘): `/guides/christmas-village-busan-2026/`(EN) · klook. 크리스마스 빌리지 마지막 날(11:00~22:00)에 어제(`/zh-tw/…` 1건)에 이어 이틀 연속 클릭. `Affiliate placement` 값은 이번에는 확인하지 않음.
+    - 오늘 이벤트 상위 페이지: `/zh-tw/guides/deep-busan-conan-exhibition/` 10 · `christmas-village-busan-2026` EN 7(클릭 1) · `ja/…winter-lights-christmas-2026` 6 · `busan-winter-travel-guide` 5 · `busan-winter-lights-christmas-2026` 4 · `club-d-oasis` 4 · `zh-tw/…christmas-village-busan-2026` 4 · `zh-tw/…gwangalli-drone-show-viewing-tips` 4.
+  - **AdSense(`pub-6014933023248071`)**: `go2busan.com` **'준비 중'**·상태 세부정보 '—'·Ads.txt **'승인됨'**(최종 업데이트 2026-12-18 22:47 KST) 그대로. `gooddayunse.com` '주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음'(10/26) 그대로.
+  - **SNS(오후~18시, publish-log)**: 오늘 발행분 Threads `d52-jp-1`·`d51-us-2`(08:00 KST)·`d51-tw-1`(09:00 KST) — 이후 새 발행 없음(다음 예약 20:00 JP `d52-jp-2`·TW `d51-tw-2`). Instagram `ig-dec20-1225-jp` 12:01 KST(https://www.instagram.com/p/DhWw9u8Dstw/) · `ig-dec20-1225-tw` 13:01 KST(https://www.instagram.com/p/DhW31-Ol9nj/) — 모두 published·attempts 1. GitHub Actions 오늘 Threads·Instagram 실행 모두 success, 실패 0.
+  - **Draft #946**: 최신 코멘트 17:34(오늘 Michelin 재점검 — 2027 선공개 3곳과 디렉터리 New 라벨 분리) 이후 신규 코멘트 없음.
+- **이번 회차 Go2Busan PR [#986](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/986)** — 브랜치 `content/busan-michelin-guide-2027-20261225`, 커밋 `528e429f` + HANDOFF 커밋. 머지·배포 미실시.
+  - **신규 페이지 3개**: `guides/busan-michelin-guide-2027/`·`ja/guides/…`·`zh-tw/guides/…` — 「미쉐린 가이드 부산 2026–27: 빕 구르망 20곳과 신규 식당」. Michelin 전용 페이지 0건 확인 후 첫 페이지. h1 1개·BreadcrumbList·Article·FAQPage(7문항, 화면=JSON-LD 일치).
+  - **공식 확인값(2026-12-25, guide.michelin.com 직접 확인)**:
+    - 2026 빕 구르망(2/26 발표): 서울·부산 71곳(서울 51·부산 20), 신규 8곳 중 부산 3곳 — **뫼밀집**(메밀국수·₩·해운대구 마린시티3로 23 오렌지프라자 2층·+82 51-744-9944·월 휴무·화~일 11:30–15:30/17:00–20:30) · **송헌집**(한식·₩·수영구 민락로 19번길 18·+82 51-711-4648·수 휴무·월·화·목~일 11:00–20:00) · **평양집**(만두·₩·북구 금곡대로20번길 21·+82 51-331-5455·일 휴무·월~토 10:30–15:30). 빕 구르망 = 1인당 ₩45,000 이하의 한 끼(2026 기사). 2026 스타 발표는 3월 5일 부산 예정이라고 기사에 명시.
+    - **출처 충돌 2건 병기**: 평양집 종료 15:30(미쉐린) vs 16:00(비짓부산) · 송헌집 11:00–20:00 연속(미쉐린) vs 부산시 영문 자료의 점심/저녁 분리 — 단정하지 않음.
+    - **2027 선공개(8/20 기사, 부산 3곳)**: **거대 돼지국밥**(해운대구 달맞이길 16-2·+82 10-4311-0553·월~금 09:00–21:00·토·일 08:00–21:00·₩) · **모먼트 로컬**(해운대구 달맞이길 239-16·+82 10-5854-5664·₩₩₩·영업시간 미게시) · **양경옥**(수영구 민락본동로 31번길 16·+82 10-9937-4997·₩·영업시간 미게시). '2027 등급·수상'으로 쓰지 않고 '선공개 추가'로만 표기.
+    - **디렉터리 'New' 라벨(별도 그룹)**: 유진옥(부산진구 서전로57번길 7·+82 50-71431-9477·₩) · 부산효자국밥(부산진구 전포대로 226-13·+82 10-2384-6784·₩) · 쥬가정효(해운대구 해운대로 620 라뮤에뜨 빌딩 3층·+82 51-741-3515·₩₩₩). **영업시간은 미쉐린 페이지에 없어 미표기**(제3자 플랫폼마다 다름·확인 필요로 명시). Draft #946의 13:39·13:42·13:45·17:34 코멘트(2027 선공개 3곳 vs New 라벨 구분, 쥬가정효 HOLD)를 반영해 오귀속을 피함.
+    - **빕 구르망 20곳 전체 표**: 정짓간·뫼밀집·백일평냉·한월관·코르 파스타바·해목(₩₩)·나가하마 만게츠·슌사이 쿠보·아르프·송헌집·비비재·동경밥상·안목·부다면옥·피리피리·합천국밥집·바오하우스·평양집·뉴러우멘관즈·야키토리 온정 — 목록 페이지의 요리·가격대 그대로(해목만 ₩₩). 미쉐린 설명은 인용이 아닌 요약, 메뉴 가격은 공식 페이지에 없어 미기재.
+  - **사진(모두 일반 요리 사진, 특정 식당 사진 아님을 캡션·본문에 명시)**: 커버 `Dwaeji_Gukbap_a0.jpg`(기존 verified, CYAN·CC BY-SA 4.0) + 신규 Commons verified 4장 — `Korean noodle-Memil guksu-01.jpg`(cube300·CC BY-SA 2.0) · `Tteok-galbi 1.jpg`(anokarina·CC BY-SA 2.0) · `Korean.cuisine-Manduguk-01.jpg`(avlxyz·CC BY-SA 2.0) · `Pyongyang Naengmyeon 20190608 001.jpg`(Mobius6·CC BY-SA 4.0). `image-credits.json` 144→148.
+  - **제휴 CTA(3개 언어)**: Klook `cta-michelin-busan-esim` — 한국 eSIM activity **109354**(aff_adid 1546323, 기존 음식 가이드와 동일 패턴, 미쉐린 전용 Klook 상품은 확인 안 됨) · Trip.com `agoda-stay-michelin-busan-guide`(Allianceid 11560207, `#where-to-stay` 앞).
+  - **연결**: `sitemap.xml` **373→376** URL(lastmod 2026-12-25) · `search-index.json` **358→361** · 가이드 목록 EN/JA/zh-TW 각 1줄 · 음식 관련 12개 페이지 역링크 한 줄(EN `busan-local-food-guide`·`busan-local-food-picks`·`busan-dwaeji-gukbap-history`·`haeundae-food-guide`·`busan-neighborhood-food-guide` / JA `local-food-by-neighborhood`·`busan-dwaeji-gukbap-history`·`haeundae-food-guide` / zh-TW `busan-local-food-picks`·`busan-dwaeji-gukbap-history`·`haeundae-food-guide`·`local-food-by-neighborhood`).
+  - **검증(로컬, CI와 같은 명령 전부 exit 0)**: `sh scripts/build-static.sh` exit 0(`search-index coverage ok: 361 entries cover 358 sitemap guide pages`, `sitemap lastmod ok`, `affiliate-cta: injected 152/152`, `Hotel (Trip.com) CTAs injected: 129 placements`) · `public-quality-audit public` 381p **0 findings** · `seo-audit` **ERROR 0**(WARN 14 = 기존과 동일, 신규 0) · `sitemap-hreflang-audit` 기존 WARN 3 · `outbound-link-image-audit` INFO만 · `homepage-food-image-audit`(+uniqueness 0/0) · `image-credit-audit --strict` **0 errors**(140 in use / 148 registered, WARN 8 미사용 등록 기존) · `analytics-navigation-audit` · `build-social-calendar --check` · `social-content-audit` · `language-switch-audit` 1,211 links 0 findings · `guide-directory-hreflang-audit` · `inject-affiliate-cta --check` 152 · `inject-transfer-compare --check` · `inject-agoda-cta --check` 129 · `inject-place-maps --check` · `enhance-images --check` · `enhance-social-meta --check public` 0 gaps · 빌드본 3페이지 title 63/45/39자·h1 1개·FAQ 7문항 화면=JSON-LD 일치·Klook CTA·Trip.com CTA 각 1회 주입(`rel="sponsored"` 2건) · GitHub CI **2/2 SUCCESS**(`Crawl local SEO hygiene`, `Rendered layout`)·**MERGEABLE/CLEAN**(18:36 KST 확인).
+
+### Claude 남은 일
+1. **PR #986 리뷰·머지 판단** — 미쉐린 가이드 부산 2026–27 3개 언어 신규 가이드 + Commons 사진 4장(신규 verified, 일반 요리 사진) + Klook eSIM·Trip.com CTA + 사이트맵 376·검색 인덱스 361 + 역링크 12파일 + HANDOFF(15시·머지·18시). 머지·배포 후 `/guides/busan-michelin-guide-2027/`(ja·zh-tw) 200·sitemap 376 확인.
+2. 이전 항목 그대로: 좋은날 #194·#195(CONFLICTING)·#196, Draft #946·#948·#960, AdSense `go2busan.com` '준비 중'·Ads.txt '승인됨'.
+3. **12/25 오늘 제휴 클릭 1건 추가**(EN `/guides/christmas-village-busan-2026/` · klook) — 어제 zh-TW 1건에 이어 크리스마스 빌리지 페이지에서 이틀 연속 클릭. `Affiliate placement` 값 수집 추이 확인 권장.
+4. 12/31 도시철도 전 구간 연장·증편 시각표(부산교통공사 18:00 기준 최신 2098, 미공고) — 나오면 카운트다운·드론쇼·교통카드 가이드 동시 반영.
+5. 12/26 드론쇼('산타와 친구들' 19:00·21:00)·송도해상케이블카·블루라인 운휴 공지 — 당일 오전 확인. 한파주의보 21:00 발효·강풍·풍랑 부산 확대 여부.
+
+### 다음 회차(12/26 11:00) 확인할 것
+- 12/26 한파(-10~-5 / -3~1℃)·강풍·풍랑 특보 부산 확대 여부, 12/26 드론쇼 취소·지연 및 송도·블루라인 운휴 공지, 12/31 도시철도 시각표.
+- GA4 12/25 하루 전체(최종)·`affiliate_click` 추이, SNS 12/25 저녁(20:00 JP·TW)·12/26 발행분.
+- 남은 콘텐츠 후보: `guides/busan-two-days/`, `guides/busan-ice-rinks-winter/`, `this-week-in-busan` 다음 호(12/31~1/10), KGS 서면 이동형 팝업(부산시 보도자료 원문 확인 후), `korea-grand-sale-2027` 서면 팝업 한 줄.
+
 ## 2026-12-25 11:00 KST — 피클: 귀멸의 칼날 전집중展 부산 2027 3개 언어 신규 가이드 PR(#983) + 카운트다운 1/1 해맞이 보강 PR(#984) (머지 승인 대기)
 
 - 기준: `main` `c6400a00`(#982 머지 지점, 12/25 08:34 KST). 11:05 KST `https://go2busan.com/version.txt` = `c6400a0056ad…` 일치, 사이트맵 **370 URL**. 11:00 KST 열린 PR은 Draft **#946·#948·#960** 그대로에 이번 **#983**(귀멸의 칼날 전집중展 부산 2027, EN·JA·zh-TW)과 **#984**(countdown 1/1 해맞이 3개 언어 보강)가 추가됐다. 두 PR은 로컬에서 병합 테스트해 **파일 충돌 0건** 확인(#983은 `sitemap.xml` 끝에 3 URL 추가, #984는 countdown lastmod 3줄만 수정). 좋은날 `main` = `4aa2b494`(#215), 오픈 PR **#194·#196 MERGEABLE·#195 CONFLICTING** 그대로. **main 머지·배포는 하지 않았다.** CI: **#983·#984 모두 2/2 SUCCESS · MERGEABLE/CLEAN**(11:50 KST 확인).

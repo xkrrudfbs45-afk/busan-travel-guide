@@ -1135,6 +1135,33 @@
       "title": "看展日住哪裡：奧西利亞一帶住宿怎麼選",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示奧西利亞。奧西利亞位於東海線東北端的機張郡。請把目的地設為釜山（或海雲台、松亭），再比較到最近東海線或地鐵2號線站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Michelin food trip</h2>",
+      "id": "agoda-stay-michelin-busan-guide",
+      "locale": "en",
+      "title": "Where to stay for a Michelin food trip in Busan",
+      "body": "This link opens Trip.com’s Busan-wide hotel search, not a Michelin-only list. Michelin’s Busan restaurants cluster in Haeundae (Marine City and Dalmaji-gil), Suyeong near Gwangalli, and Busanjin-gu around Seomyeon and Jeonpo. Set the destination to Busan (or Haeundae / Seomyeon) and compare the walk to the nearest metro station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan hotels on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">ミシュランを巡る旅の宿泊エリア</h2>",
+      "id": "agoda-stay-michelin-busan-guide",
+      "locale": "ja",
+      "title": "ミシュランを巡る釜山旅の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、ミシュランの店だけの検索結果ではありません。釜山の掲載店は海雲台（マリンシティ・タルマジギル）、広安里に近い水営、西面・田浦がある釜山鎮区に集まっています。目的地を釜山（または海雲台・西面）に設定してから、最寄りの地下鉄駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">跑米其林餐廳的住宿選擇</h2>",
+      "id": "agoda-stay-michelin-busan-guide",
+      "locale": "zh-tw",
+      "title": "跑釜山米其林餐廳住哪裡",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示米其林餐廳周邊。釜山的上榜餐廳集中在海雲台（Marine City、迎月路）、靠近廣安里的水營，以及西面、田浦所在的釜山鎮區。請把目的地設為釜山（或海雲台、西面），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

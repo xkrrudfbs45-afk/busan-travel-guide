@@ -708,6 +708,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/95929-skyline-luge-ticket-busan/",
       "button": "在 Klook 查看 Skyline Luge 釜山票券 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"how-to-plan\">怎麼排一天的米其林美食行程</h2>",
+      "id": "cta-michelin-busan-esim",
+      "product": "esim",
+      "kicker": "出發前・手機上網",
+      "title": "查地址、看菜單、翻譯都需要行動網路",
+      "body": "在釜山跑米其林餐廳，常會用 Naver Map 或 KakaoMap 查地址、確認營業時間，或現場翻譯菜單，而且名單上的店分散在不同街區。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期比較流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
     }
   ]
 }
