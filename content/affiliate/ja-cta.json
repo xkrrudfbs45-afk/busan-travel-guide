@@ -592,6 +592,19 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMのプランを見る ↗"
+    },
+    {
+      "path": "ja/guides/attack-on-titan-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"plan\">展覧会と合わせて回る</h2>",
+      "id": "cta-attack-on-titan-esim",
+      "product": "esim",
+      "kicker": "出発前 · モバイルデータ",
+      "title": "チケット・地図・営業時間の確認に通信があると安心",
+      "body": "予約ページは韓国語が中心で、田浦駅3番出口からの道順では地図も使います。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMのプランを見る ↗"
     }
+
   ]
 }

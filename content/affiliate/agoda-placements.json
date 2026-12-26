@@ -1216,7 +1216,35 @@
       "title": "看展當天住哪裡：Centum City 與海雲台住宿",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示展場周邊。Centum City 的 BEXCO 與 Centum City 站旁有飯店，海雲台海水浴場在2號線往東兩站。請先把目的地設為釜山（或 Centum City、海雲台），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/attack-on-titan-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Seomyeon exhibition day</h2>",
+      "id": "agoda-stay-attack-on-titan-busan-guide",
+      "locale": "en",
+      "title": "Where to stay for a Seomyeon exhibition day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near DUEX Busan. Seomyeon is where Metro Lines 1 and 2 cross, one stop from Jeonpo Station. Set the destination to Busan (or Seomyeon) and compare the walk to the nearest station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/attack-on-titan-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">西面で展示を見る日の宿泊</h2>",
+      "id": "agoda-stay-attack-on-titan-busan-guide",
+      "locale": "ja",
+      "title": "展示を見る日の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、DUEX Busanの近くだけの結果ではありません。西面は1号線と2号線が交わる場所で、田浦駅まで1駅です。目的地を釜山（または西面）に設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/attack-on-titan-exhibition-busan-2027/index.html",
+      "before": "<h2 id=\"where-to-stay\">以西面為住宿據點</h2>",
+      "id": "agoda-stay-attack-on-titan-busan-guide",
+      "locale": "zh-tw",
+      "title": "看展當天住哪裡：西面與周邊住宿",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示 DUEX Busan 周邊。西面是1號線與2號線交會處，距田浦站一站。請先把目的地設為釜山（或西面），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
+
   ],
   "allianceid": "11560207",
   "sid": "337360108"
