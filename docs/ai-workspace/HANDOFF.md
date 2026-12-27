@@ -1,3 +1,32 @@
+## 2026-12-27 15:00 KST — 피클: 부산 평양냉면 가이드 신규 3개 언어 PR [#1000](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1000) (머지 승인 대기)
+
+- 기준: `main` `7681cc64`(#997·#998·#999 머지 후, 라이브 `version.txt` 일치, 사이트맵 **388 URL**). 브랜치 `content/busan-pyeongyang-naengmyeon-20261227`. **main 머지·배포는 하지 않았다.**
+- **오늘 머지 확인**: #997(디자인 감사 UI) · #998(횟집 가이드) · #999(KGS 서면 팝업) 모두 main 반영, 라이브 `version.txt` 7681cc64 · 사이트맵 388.
+- **15:00 실측**:
+  - **GA4(`a414338597p561839877`) 12/27 15:15 부분값**: 이벤트 **140** · 총 사용자 **30** · `page_view` 36(29명) · `session_start` 30 · `first_visit` 27 · `guide_scroll` 13 · **`affiliate_cta_view` 11(7명)** · `user_engagement` 7 · `click` 5(2) · `outbound_click` 5(2) · `in_page_nav_click` 1 · `lang_suggest_click` 1 · `scroll` 1. **`affiliate_click` 0 · `reader_feedback_click` 0** (오늘 아직 클릭 없음). 채널(신규 사용자): Organic Search 17 · Direct 7 · Organic Social 2 · AI Assistant 1. 국가: Japan 8 · Korea 5 · Taiwan 4 · Singapore 2.
+  - **Search Console(`sc-domain:go2busan.com`, 최신 7일 12/19~12/25)**: 클릭 **243** · 노출 **11,123** · CTR **2.2%** · 평균 게재순위 **10.0** — 11:00과 동일(12/26 미반영). 상위 검색어: 釜山鯊魚還在嗎 2/130 · plan a fan-focused travel itinerary to jimin's favorite spots in busan 6/548 · 廣安里無人機表演時間 6/268 · busan countdown 2027 4/33 · busan new year countdown 2027 4/25.
+  - **AdSense(`pub-6014933023248071`)**: `go2busan.com` ‘준비 중’ · Ads.txt 상태 **‘찾을 수 없음’** · 최종 업데이트 2026-12-18 22:47 KST 그대로 — 라이브 `https://go2busan.com/ads.txt` **200 OK** (`google.com, pub-6014933023248071, DIRECT, f08c47fec0942fa0`). `gooddayunse.com` ‘주의 필요/가치가 별로 없는 콘텐츠/찾을 수 없음’(10/26).
+  - **공식 공지(15:00 직접 확인)**: 부산교통공사 최신 **2098**(12/23) → **12/31 전 구간 연장·증편 시각표 아직 미공고** · 광안리 M 드론×레이저쇼 최신 **12/22**(도시철도 연장)·12/17(카운트다운 특별공연) → 취소·지연 공지 없음 · 해운대블루라인파크 최신 **94**(해맞이 특별열차) · 송도해상케이블카 최신 **133**(12/20 해맞이 조기 개장) → 운휴 없음.
+  - **기상청 특보현황(발표·발효 12/27 15:00)**: **부산 특보 없음** — 대설주의보 경기(안산·김포·화성)·인천(강화·옹진·인천영종)·충남(태안·서산·보령도서)·제주도·서해5도 / 강풍주의보 전남광주(흑산도·홍도)·울릉도독도 / 풍랑주의보 동해남부·동해중부·서해남부·서해중부·남해동부(바깥)·제주도 해상 / 건조주의보 강원 동해안·경북 영덕·포항·울진. **너울(동해안·부산·거제 동쪽 해안)·조고는 27일까지 유의.** 오늘 낮 -4~3℃, 내일 아침 -8~3℃, 31일(목) 전라권·경남권·제주도 비 또는 눈 가능성(중기 12/26 18:10).
+  - **SNS(인스타그램 publish-log)**: **`ig-dec20-1227-jp` published 1회차 12:01 KST** https://www.instagram.com/p/Dhb6jR9kfXi/ · **`ig-dec20-1227-tw` published 1회차 13:01 KST** https://www.instagram.com/p/DhcBaHyoPMs/ — 실패 0.
+- **오늘 회차 Go2Busan PR [#1000](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1000)** — 브랜치 `content/busan-pyeongyang-naengmyeon-20261227`, base main.
+  - **신규 가이드 3개 언어: `guides/busan-pyeongyang-naengmyeon/`** — EN "Busan Pyeongyang Naengmyeon: Haeundae & Suyeong Cold Noodles" · JA 「釜山 平壌冷麺ガイド：海雲台・水営で食べる冷麺」 · zh-TW 「釜山平壤冷麵指南：海雲台與水營的冷麵」.
+  - **거대곰탕(해운대) — Visit Busan 공식 한·영 직접 확인(27일)**: 해운대구 해운대해변로 163 · 051-731-0157 · **07:00–21:00** · **명절 휴무** · 일반주차장 · **고기곰탕(맑은육수/뽀얀육수) ₩19,000** · **한우수육 ₩67,000 / ₩87,000**. 최단역 동백역(2호선) 1번 출구 약 460m·도보 7–8분(지도 정보). **평냉 가격은 공식 목록에 없어 미기재.**
+  - **미쉐린 가이드 서울&부산 2026 빕 구르망(12/25 확인)**: **백일평냉**(수영구, 목록 No.3 — 6/12 기사에서 평냉 전문·팝업 출신, 공개 스냅샷 2026-11-11: 남천해변로10번길 29·051-625-5515·11:30–21:00, 브레이크 15:30–17:30) · **부다면옥**(No.14 — 주소·시간 미확인, 미슐랭 페이지 참고 안내만) · **뫼밀집**(해운대 마린시티 오렌지프라자 2층 · +82 51-744-9944 · 월 휴무 · 화~일 11:30–15:30/17:00–20:30 · 반려동물 불가·에어컨·카드; **일간지 목록의 '무휴'와 충돌 병기**). **2027 사전 발표(8/20)**: **양경옥**(수영구 민락본동로 31번길 16 · +82 10-9937-4997 · 냉면 · 등급 미발표 · 시간 미기재).
+  - 기사 문장 복사·기자 이름 없음. 부산일보 ONNA 6/12 기사는 '보도'로 인용(거대갈비 2013 → 거대곰탕 2018 → 서초 2025, 수냉면 메밀 100%→80%). 편집 메모에 "실제 방문 아님" 명시.
+  - 사진: 기존 verified `Pyongyang Naengmyeon 20190608 001.jpg`(Mobius6, CC BY-SA 4.0) · `Haeundae_Busan_South_Korea_01.jpg`(Hankook12, CC0 1.0) + **신규 Commons 1장** `Mul-naengmyeon 1.jpg`(chomjong, CC BY 2.0, 2017-06-24, 3024×3024) `image-credits.json` **152→153**. 모두 일반 요리/해변 사진이라고 캡션에 명시.
+  - CTA: Klook eSIM `cta-busan-naengmyeon-esim` ×3언어 + Trip.com `agoda-stay-busan-pyeongyang-naengmyeon-guide` ×3언어. `sitemap.xml` **388→391 URL**(lastmod 2026-12-27) · `search-index.json` **373→376** · 가이드 목록 3개 언어 각 1줄 · 역링크: `busan-michelin-guide-2027`(3) · `busan-milmyeon-history`(3) · `haeundae-neighborhood-guide`(3).
+  - 검증(로컬): build exit 0(affiliate-cta **167/167** · Trip.com **144** · reader-feedback 369쪽) · public-quality-audit 396p **0 findings** · seo-audit **ERROR 0**(WARN 14 = 기존과 동일) · image-credit-audit --strict **0 errors**(145 in use/153 registered) · language-switch 1,301 0 · guide-directory-hreflang pass · sitemap-hreflang 기존 WARN 3 · social-meta 0 gaps · analytics-navigation pass · inject-affiliate-cta --check 167 · inject-agoda-cta --check 144 · enhance-images --check 33 · Playwright 3언어×1280/390/360 가로 넘침 0·h1 1·JS 오류 0·CTA/독자 피드백 박스 확인.
+  - **미확인**: 머지·배포 후 라이브 렌더·색인.
+- **좋은날 운세**: 라이브 `321c026`(오전 #194·#195·#196 머지 후), 사이트맵 105 · 열린 PR **#217**(사이트맵 14페이지, MERGEABLE·CI SUCCESS, 머지 대기). 이번 회차 **PR [#218](https://github.com/xkrrudfbs45-afk/joeunnal/pull/218)** (브랜치 `growth/tw-tarot-bridge-20261227`): `/tw/tarot/`에 **免費 → 完整解讀 브리지**(`#pay` 안, NT$69 위) · 신뢰 줄 `PayPal・可刷卡・免註冊・單次付款 · 未顯示可全額退費` · K-Saju 2027(NT$99) 연결(상단 배너·하단 버튼·FAQ 1문항+JSON-LD) · `/tw/k-saju/`에 문장·meta/og에 NT$99 명시. `npm test` **158 통과**(신규 `tests/tw-tarot-bridge.test.js` 6). 사이트맵·가격·결제·`api/` 미변경.
+
+### Claude 남은 일
+1. **이번 PR #1000 리뷰·머지 판단** — 부산 평양냉면 3개 언어 신규 가이드 + 신규 Commons 사진 1장 + Klook eSIM·Trip.com CTA + sitemap 391·검색 인덱스 376 + 역링크 9파일. 머지·배포 후 `/guides/busan-pyeongyang-naengmyeon/`(ja·zh-tw) 200 · 사이트맵 391 확인.
+2. 좋은날 **#217**(사이트맵 14개) · **#218**(TW 타롯 전환 브리지) 머지 판단 — 둘 다 사이트맵 파일 안 겹침(#218은 사이트맵 미변경).
+3. 남은 콘텐츠 후보: ① 야키토리 해공(민락, 17:30–23:30·일 휴무·오마카세 59,000) ② `busan-newspaper-food-picks` EN/JA 신설(기존 zh-TW 기사 링크 노출 정책 결정 선행) ③ 12/28 KGS 서면 이동형 팝업 개시·해운대 북극곰축제 등록 마감 18:00 ④ 12/31 도시철도 전 구간 시각표(나오면 반영)·당일 운휴 공지.
+4. AdSense `go2busan.com` ‘준비 중’ · Ads.txt 상태 표시 ‘찾을 수 없음’ 재확인. GA4 `reader_feedback_click` 추이(오늘 0).
+5. 12/27 18:00: humetro 12/31 시각표 · 광안리·블루라인·송도 공지 · 기상청 특보 · 오늘 저녁 SNS 발행 · GA4 12/27 저녁값.
+
 ## 2026-12-27 08:50 KST — 피클: 디자인·UI 감사(12/26) 핵심 UI 버그 수정 PR [#997](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/997) (머지 승인 대기)
 
 - 기준: `main` `7fa421fb`(#995 머지 후, 라이브 `version.txt` 일치). 브랜치 `fix/core-ui-bugs-20261227`, 커밋 `d2e5c172`(+이 HANDOFF). 열린 PR은 Draft #946·#948·#960뿐이었다. **main 머지·배포는 하지 않았다.**

@@ -1270,6 +1270,33 @@
       "title": "廣安里或南浦美食之夜的住宿區域",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這兩家店周邊。想逛海灘與民樂洞可住廣安里，想逛札嘎其市場與寶水洞可住南浦洞。請先把目的地設為釜山（或廣安里、南浦洞），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Haeundae or Suyeong noodle trip</h2>",
+      "id": "agoda-stay-busan-pyeongyang-naengmyeon-guide",
+      "locale": "en",
+      "title": "Where to stay for a Haeundae or Suyeong noodle trip",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near these restaurants. Haeundae suits the beach, Marine City and Geodae Gomtang; Gwangalli / Suyeong suits Baekil Pyeongnaeng and Minrak. Set the destination to Busan (or Haeundae / Gwangalli) and compare the walk to the nearest station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">海雲台・水営で冷麺を食べる日の宿泊</h2>",
+      "id": "agoda-stay-busan-pyeongyang-naengmyeon-guide",
+      "locale": "ja",
+      "title": "海雲台・水営で冷麺を食べる日の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、掲載店の近くだけの結果ではありません。ビーチとマリンシティ、거대곰탕なら海雲台、백일평냉と民楽洞なら広安里・水営が動きやすいです。目的地を釜山（または海雲台・広安里）に設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">海雲台或水營吃冷麵的住宿選擇</h2>",
+      "id": "agoda-stay-busan-pyeongyang-naengmyeon-guide",
+      "locale": "zh-tw",
+      "title": "海雲台或水營吃冷麵的住宿區域",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些店周邊。想逛海灘、Marine City 和거대곰탕可住海雲台；想吃백일평냉、逛民樂洞可住廣安里・水營。請先把目的地設為釜山（或海雲台、廣安里），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

@@ -616,6 +616,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMのプランを見る ↗"
+    },
+    {
+      "path": "ja/guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"plan\">釜山で平壌冷麺をはしごする一日プラン</h2>",
+      "id": "cta-busan-naengmyeon-esim",
+      "product": "esim",
+      "kicker": "出発前 · モバイルデータ",
+      "title": "地図・営業時間・電話の確認に通信があると安心",
+      "body": "冷麺店の営業時間や定休日、メニュー表記は韓国語が中心で、東柏駅からの道順やマリンシティ周辺では地図も使います。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMのプランを見る ↗"
     }
   ]
 }
