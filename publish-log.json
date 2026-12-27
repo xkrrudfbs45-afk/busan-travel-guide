@@ -4347,6 +4347,33 @@
       "permalink": "https://www.threads.com/@go2busan.us/post/Dhc_I8EG4aH",
       "published_at": "2026-12-27T13:01:08.962Z",
       "last_error": null
+    },
+    "d55-jp-1": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T23:00:53.290Z",
+      "creation_id": "18022076369796884",
+      "container_created_at": "2026-12-27T23:00:53.290Z",
+      "thread_id": "17919284808475282",
+      "permalink": "https://www.threads.com/@go2busan.jp/post/DheDxj3FRFG",
+      "published_at": "2026-12-27T23:00:53.290Z",
+      "last_error": null,
+      "reply_attempts": 1,
+      "reply_status": "retry_pending",
+      "reply_creation_id": null,
+      "reply_container_created_at": null,
+      "reply_error": "400: Fatal"
+    },
+    "d54-us-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-27T23:00:53.290Z",
+      "creation_id": "18056288927656190",
+      "container_created_at": "2026-12-27T23:00:53.290Z",
+      "thread_id": "18161231446533955",
+      "permalink": "https://www.threads.com/@go2busan.us/post/DheD9t9laqV",
+      "published_at": "2026-12-27T23:00:53.290Z",
+      "last_error": null
     }
   }
 }
