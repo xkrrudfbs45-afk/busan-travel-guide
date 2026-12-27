@@ -1,3 +1,22 @@
+## 2026-12-27 08:50 KST — 피클: 디자인·UI 감사(12/26) 핵심 UI 버그 수정 PR [#997](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/997) (머지 승인 대기)
+
+- 기준: `main` `7fa421fb`(#995 머지 후, 라이브 `version.txt` 일치). 브랜치 `fix/core-ui-bugs-20261227`, 커밋 `d2e5c172`(+이 HANDOFF). 열린 PR은 Draft #946·#948·#960뿐이었다. **main 머지·배포는 하지 않았다.**
+- 감사 문서 `/workspace/research/ui-design-audit-20261226.md`(12/26)의 "작은 PR" 중 핵심 UI 버그 8건을 뿌리에서 수정.
+- **수정 내용**:
+  1. **모바일 가이드 푸터 붕괴**(390px `footer-inner` `0px 344px`) → `assets/styles.css`에 `@media(max-width:680px){body:not(.home-refresh) .site-footer .footer-inner{grid-template-columns:1fr;gap:16px}}` 추가. 390px 실측 `356px` 1열, 700px 이상은 2열 유지.
+  2. **닫힌 아코디언 stretch**(Haeundae 259px 빈 박스) → `.neighborhood-planner-grid{…;align-items:start}`. Seomyeon 259 / Haeundae·Nampo-dong·Gwangalli 98.
+  3. **'Busan with Kids' 설명-화살표 겹침** → `.home-refresh .trend-copy>p:not(.trend-category){padding-right:42px}` (글자 끝 421px < 화살표 442px).
+  4. **겨울 카드 사진 위 비대칭 적갈색 띠**(539×460 vs 프레임 539×568) → `.home-refresh .busan-now-art img{position:absolute;inset:0;…object-fit:cover}` + 700px 이하 `.busan-now-art{height:220px;padding:0}`. 태그·크레딧은 사진 위 오버레이.
+  5. **외부링크 `↗↗` 중복 358곳(66쪽)** → `scripts/enhance-public-ux.mjs`에서 ux.css `::after` 화살표가 붙는 본문 링크(클래스 없음·Klook/Agoda 제외) 끝의 인라인 `↗` 제거(`14 duplicate arrow removed: 358`). 화살표 없는 3,743곳은 CSS 화살표 그대로 → 빌드본 중복 0.
+  6. **만료 행사 카드**(EN/JA/zh-TW 홈) → Now in Busan 12/19 피날레 → **Gwangbok-ro winter lights(1/31까지, 매일 17:30–22:30)**, 12/25 크리스마스 빌리지 → **Haeundae Polar Bear Festival(1/16–17, 신청 12/28 18:00 마감, ₩30,000)**, M 드론 카드의 지난 12/26 문구 → "Winter Saturday shows at 19:00 and 21:00… Dec 31… 00:00–00:10". 겨울 밴드 문단·강조줄(11/26–12/25 → 12/4–1/31 광복로), **시즌 카드의 DEC 19 피날레 카드도 만료여서** 광복로 라이트트리 축제로 교체(기존 남포동 일러스트 사진·크레딧 유지). 모든 값은 `busan-winter-lights-christmas-2026`·`haeundae-polar-bear-festival-2027`·`gwangalli-drone-show-viewing-tips` 가이드 확인값.
+  7. **JA 홈 H1 `釜山を、ローカ/ルのように。`** → `html[lang="ja"] .home-refresh .home-hero h1{word-break:keep-all;…font-size:clamp(58px,5.6vw,76px)}`(+600px 이하 기존 모바일 크기 유지). 360~1440px 전 폭에서 `釜山を、` / `ローカルのように。` 2줄, 넘침 0.
+  8. (선택) 홈 모바일 `mobile-travel-dock`(z 90, `g2b-bar` z 950 밑에 깔린 죽은 레이어) 3개 언어 마크업 제거 → 하단 바 1개.
+  - CSS `?v=` 문자열을 `20261227-core-ui-fixes`로 갱신(index·ja·zh-tw·zh-cn의 styles.css·homepage-showcase.css).
+- **검증(로컬)**: `sh scripts/build-static.sh` exit 0 · public-quality 390p 0 · seo-audit strict ERROR 0 · sitemap-hreflang 기존 WARN 3 · outbound-link-image 0 · homepage-food-image / homepage-image-uniqueness 0 · image-credit --strict 0 errors · analytics-navigation pass · social-content 0 + self-test 9/9 · language-switch 1,265 0 · guide-directory-hreflang pass · inject-affiliate-cta 161 · transfer-compare 6 · agoda 138 · place-maps 24 · enhance-images 33 · social-meta 0 gaps · generate-busan-map diff 0 · `node --check` 전체 JS 통과 · **visual-overlap-audit 17p×3폭 0 problems**(로컬 Playwright 1.48.2).
+- **렌더 실측(Playwright 로컬)**: 아코디언 259/98/98/98 · Kids 카드 겹침 0 · Busan Now 사진 539×592(모바일 312×220) cover · JA H1 11개 폭 모두 2줄·넘침 0 · 빌드본 화살표 중복 0 · Now/시즌/겨울 밴드 3개 언어 지난 날짜 0. 스크린샷 30장: `downloads/ui-fix-20261227/after-*.png` (핵심: after-01, after-02/07, after-03/08, after-04/05, after-12/16, after-25/27, after-29/30).
+- **이번 PR에서 안 한 것(후속)**: ① **운영(Render) `GOOGLE_MAPS_EMBED_KEY` 설정** — 이번 PR에서 env는 건드리지 않음. 키가 없을 때 지도 페이지 대체 UI(감사 G: 빈 스티키 박스·중복 H2·40px 필터 칩)도 별도 PR. ② 제휴 CTA 위계 통일(감사 3, 큰 작업 C; three-days 중간 CTA는 EN에만 있는 수기 `.callout`, food-guide는 검증된 CTA 데이터 없음). ③ 가이드 모바일 137px 헤더 1행화·44px 탭 타깃(감사 1, 큰 작업 A/B). ④ 타이포그래피 통일(H2 3서체·카드 설명 10px·크레딧 7px·zh-TW 제목 keep-all). ⑤ food-guide `article-deck` 정렬·"6 MIN READ"·모바일 프로모 순서(감사 E).
+- **미확인**: 머지·배포 후 라이브 렌더는 배포 시 확인 필요. 실제 기기(iOS/Android) CJK 폰트 폴백 모양은 로컬 Linux Chromium과 다를 수 있음.
+
 ## 2026-12-26 21:45 KST — 피클: Go2Busan 1단계 참여형 창구 — 가이드 하단 '질문·추천' 메일 박스 3개 언어 PR (머지 승인 대기)
 
 - 기준: `main` `02d18a84`(#993 진격의 거인展 머지 후). 브랜치 `feat/reader-feedback-mailto-20261226`. **main 머지·배포는 하지 않았다.**
