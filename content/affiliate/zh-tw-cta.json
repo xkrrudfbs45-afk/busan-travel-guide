@@ -780,6 +780,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "在 Klook 查看韓國 eSIM 方案 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-yakitori-guide/index.html",
+      "before": "<h2 id=\"plan\">夜晚行程：燒鳥與廣安里夜景</h2>",
+      "id": "cta-busan-yakitori-esim",
+      "product": "esim",
+      "kicker": "出發前 · 手機上網",
+      "title": "查地圖、營業時間與打電話訂位都需要行動網路",
+      "body": "燒鳥店的資訊、菜單，以及民樂洞與田浦巷弄的地址以韓文為主，找路時也需要地圖。這款 Klook 韓國 eSIM 僅提供行動數據，不含韓國電話號碼。購買前請確認手機支援 eSIM、沒有電信商鎖定，並依旅行日期比較流量方案與啟用條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "在 Klook 查看韓國 eSIM 方案 ↗"
     }
   ]
 }

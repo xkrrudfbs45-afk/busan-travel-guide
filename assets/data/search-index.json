@@ -762,9 +762,9 @@
     ]
   },
   {
-    "title": "KTX Booking Guide",
+    "title": "Seoul to Busan KTX: Booking, Tickets & Sold-Out Tips",
     "url": "/guides/ktx-booking-guide/",
-    "summary": "Plan Seoul–Busan KTX tickets, sold-out options and large-suitcase storage on board, then compare luggage storage at Busan Station.",
+    "summary": "How to book Seoul–Busan KTX tickets on Korail: sale dates (2 months ahead, 07:00 KST), sold-out waitlist and standing tickets, overseas cards, KTX luggage space and Busan Station arrival.",
     "tags": [
       "train",
       "seoul",
@@ -1293,9 +1293,9 @@
     ]
   },
   {
-    "title": "ソウルから釜山へKTX予約ガイド｜外国人旅行者向け",
+    "title": "ソウル→釜山 KTX 予約方法・チケット購入｜満席時の対処と荷物",
     "url": "/ja/guides/ktx-booking/",
-    "summary": "ソウルから釜山へのKTX予約、満席時の対処法、大型スーツケースの置き場、釜山駅の荷物預かりを紹介。",
+    "summary": "ソウルから釜山へのKTX予約方法、チケット購入（予約は2か月前から・午前7時）、満席時の予約待ち・キャンセル席の確認、大型スーツケースの置き場所、釜山駅の荷物預かりを公式情報で整理。",
     "tags": [
       "ソウルから釜山へKTX予約ガイド｜外国人旅行者向け",
       "外国人旅行者向けにソウルから釜山へのKTX予約方法を紹介。公式予約サイト、乗車駅、チケット確認、荷物の注意点をまとめました。",
@@ -1527,9 +1527,9 @@
     ]
   },
   {
-    "title": "首爾到釜山 KTX 訂票指南｜海外旅客適用",
+    "title": "首爾到釜山 KTX 訂票教學：票價、開賣時間與售完候補",
     "url": "/zh-tw/guides/ktx-booking/",
-    "summary": "整理首爾到釜山 KTX 訂票、售完候補、大型行李箱車廂置放方式，以及抵達釜山站後的寄物選項。",
+    "summary": "首爾到釜山 KTX 訂票：Korail 官方訂票、預售期 2 個月（上午 7 點開賣）、售完候補與取消座位查詢、大型行李箱置放與釜山站寄物，整理自官方資訊。",
     "tags": [
       "首爾到釜山 KTX 訂票指南｜海外旅客適用",
       "提供海外旅客首爾到釜山 KTX 訂票指南，整理官方訂票網站、出發車站、車票確認與行李注意事項。",
@@ -5788,6 +5788,57 @@
       "양경옥",
       "海雲台 冷麵",
       "韓國 冷麵"
+    ]
+  },
+  {
+    "title": "Busan Yakitori Guide: Yakitori Haegong in Millak-dong and Yakitori Onjung",
+    "url": "/guides/busan-yakitori-guide/",
+    "summary": "Busan yakitori: Michelin-listed Yakitori Haegong in Millak-dong (17:30–23:30, closed Sunday, native chicken yakitori omakase ₩59,000) and Bib Gourmand Yakitori Onjung in Jeonpo — hours, addresses and how to order.",
+    "tags": [
+      "busan yakitori",
+      "yakitori busan",
+      "Yakitori Haegong",
+      "야키토리 해공",
+      "Millak-dong",
+      "Yakitori Onjung",
+      "야키토리 온정",
+      "Jeonpo",
+      "Michelin Guide Busan",
+      "Busan chicken skewers"
+    ]
+  },
+  {
+    "title": "釜山 焼き鳥ガイド：民楽洞の해공とチョンポの온정",
+    "url": "/ja/guides/busan-yakitori-guide/",
+    "summary": "釜山で焼き鳥を食べるなら。ミシュラン・セレクテッドの야키토리 해공（民楽洞・17:30〜23:30・日曜休・おまかせ₩59,000）とビブグルマンの야키토리 온정（チョンポ）の営業時間・住所・注文のしかたを公式情報から整理。",
+    "tags": [
+      "釜山 焼き鳥",
+      "焼き鳥 釜山",
+      "야키토리 해공",
+      "民楽洞",
+      "야키토리 온정",
+      "チョンポ",
+      "ミシュラン 釜山",
+      "広安里 焼き鳥",
+      "釜山 グルメ",
+      "韓国 焼き鳥"
+    ]
+  },
+  {
+    "title": "釜山燒鳥指南：民樂洞的야키토리 해공與田浦的야키토리 온정",
+    "url": "/zh-tw/guides/busan-yakitori-guide/",
+    "summary": "釜山燒鳥：米其林精選的야키토리 해공（民樂洞・17:30–23:30・週日公休・土雞おまかせ₩59,000）與必比登的야키토리 온정（田浦），整理營業時間、地址與點餐方式。",
+    "tags": [
+      "釜山 燒鳥",
+      "焼き鳥 釜山",
+      "야키토리 해공",
+      "民樂洞",
+      "야키토리 온정",
+      "田浦",
+      "米其林 釜山",
+      "廣安里 燒鳥",
+      "釜山 美食",
+      "烤雞肉串"
     ]
   }
 ]
