@@ -31,6 +31,7 @@ const LOCALES = {
     footer: [
       ["All guides", "/guides/"],
       ["About", "/about.html"],
+      ["Editorial policy", "/editorial-policy.html"],
       ["Disclosure", "/disclosure.html"],
       ["Privacy", "/privacy.html"],
     ],
@@ -48,6 +49,7 @@ const LOCALES = {
     footer: [
       ["ガイド一覧", "/ja/guides/"],
       ["運営方針", "/ja/about.html"],
+      ["編集方針", "/ja/editorial-policy.html"],
       ["広告表記", "/ja/disclosure.html"],
       ["プライバシー", "/ja/privacy.html"],
     ],
@@ -65,6 +67,7 @@ const LOCALES = {
     footer: [
       ["指南總覽", "/zh-tw/guides/"],
       ["關於我們", "/zh-tw/about.html"],
+      ["編輯方針", "/zh-tw/editorial-policy.html"],
       ["廣告揭露", "/zh-tw/disclosure.html"],
       ["隱私權", "/zh-tw/privacy.html"],
     ],
