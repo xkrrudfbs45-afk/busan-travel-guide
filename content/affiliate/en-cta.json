@@ -595,6 +595,114 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Compare Korea eSIM plans on Klook ↗"
+    },
+    {
+      "path": "guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"sources\">Sources and editorial note</h2>",
+      "id": "cta-michelin-cooking-class",
+      "product": "tour",
+      "kicker": "Between Michelin meals · Cooking class & market tour",
+      "title": "Between Michelin meals: cook Busan dishes with a local chef",
+      "body": "This is not a Michelin restaurant experience: Klook lists a 4-hour group cooking class in English, led by a professional Korean food chef, with a tour of 100-year-old Bupyeong Food Market. The class covers four dishes — a main dish, seafood pancake, seaweed soup and a seasonal dish — plus a homemade sauce tasting, a Korean tea ceremony and a recipe PDF. Check the menu, meeting point, what is included and the cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/74475-korea-busan-cooking-class/",
+      "button": "See the Busan cooking class on Klook ↗"
+    },
+    {
+      "path": "guides/busan-vegan-restaurants/index.html",
+      "before": "<h2 id=\"order\">How to ask for vegan food in Busan</h2>",
+      "id": "cta-vegan-cooking-class",
+      "product": "tour",
+      "kicker": "Busan · Vegan & gluten-free cooking class",
+      "title": "Want to cook vegan Korean food, not just order it?",
+      "body": "Klook lists a Busan Korean cooking class whose title names vegan and gluten-free options, and whose listing says vegetarian recipes are provided on request. It runs about 5 hours: a market walk first, then you choose three dishes to cook (two banchan and one stew or soup) from a list. The 7pm class does not include the market tour. Confirm with the operator what can be adapted for your diet, and check the meeting point and cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/98477-cooking-class-busan/",
+      "button": "See the vegan-friendly cooking class on Klook ↗"
+    },
+    {
+      "path": "guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"tips\">Before you go</h2>",
+      "id": "cta-naengmyeon-market-tour",
+      "product": "tour",
+      "kicker": "Nampo · Chef-led market walking tour",
+      "title": "Beyond the noodle bowl: a chef-led tasting walk through Busan's old markets",
+      "body": "This is not a naengmyeon tour and it is not in Haeundae or Suyeong: Klook lists an English-guided food walking tour in the Nampo old downtown, led by a Korean chef, that visits Jagalchi Market, BIFF Square, Gukje Market and Bupyeong Kkangtong Market with three or more tastings (dishes such as live octopus, ssiat hotteok, fish cake or tteokbokki, depending on the day). The listing shows about 2–3 hours and a meeting point at Jagalchi Station. Check the start time, what is included and the cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/74498-jagalchi-fish-market-korean-food-market-tour-busan-cultural-tour/",
+      "button": "See the chef-led market tour on Klook ↗"
+    },
+    {
+      "path": "guides/busan-yakitori-guide/index.html",
+      "before": "<h2 id=\"tips\">Before you go</h2>",
+      "id": "cta-yakitori-pub-crawl",
+      "product": "tour",
+      "kicker": "Gwangalli & Seomyeon · Friday and Saturday nights",
+      "title": "After the yakitori: keep the night going on a Busan pub crawl",
+      "body": "If yakitori is only the start of your evening, Klook lists a 4.5-hour English-guided pub crawl that visits four or more bars and clubs — Gwangalli Beach on Fridays and Seomyeon on Saturdays. It is a nightlife tour, not a food tour. The listing sets age rules (born in or before 2006 and not older than 45), requires a physical ID and a casual dress code, and says a session can be cancelled up to two hours before the start if fewer than six guests join. Check the meeting point and cancellation terms on the page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/33053-absolute-busan-pub-crawl-experience-seomyeon-haeundae/",
+      "button": "See the Busan pub crawl on Klook ↗"
+    },
+    {
+      "path": "guides/busan-local-food-picks/index.html",
+      "before": "<h2 id=\"plan-by-area\">Plan your food stops by area</h2>",
+      "id": "cta-foodpicks-kbbq-buddy",
+      "product": "tour",
+      "kicker": "Nampo-dong · Korean BBQ with a local",
+      "title": "Korean BBQ without going alone: dinner with a Busan food buddy",
+      "body": "Klook lists a 90-minute Korean BBQ dinner in the Nampo-dong area with a Busan-born local food buddy who speaks Korean and English. It is a meal, not a tour: the group grills pork — samgyeopsal, hangjeongsal or moksal, rotating monthly — at a neighbourhood spot, with fresh banchan, ssam wraps, rice and soup; drinks are not included. The listing says it suits solo travellers. Check the exact meeting point, the menu for your date and the cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/152446-busan-local-k-bbq-experience-with-a-food-buddy/",
+      "button": "See the Korean BBQ dinner on Klook ↗"
+    },
+    {
+      "path": "guides/jagalchi-market-no-surprise-bill/index.html",
+      "before": "<h2 id=\"before-you-buy\">2. Ask these questions before choosing seafood</h2>",
+      "id": "cta-jagalchi-seafood-tour",
+      "product": "tour",
+      "kicker": "Jagalchi · Seafood tour & dinner",
+      "title": "Would rather let a local guide handle the ordering?",
+      "body": "Klook lists a seafood tour and dinner at Jagalchi Market with a local guide called Busan Oppa, listed at 2 to 4.5 hours. The page says you see and touch local seafood at the fish market and seaside park, then eat dishes such as steamed scallops, stir-fried comb pen shell, raw small octopus, clam soup and sashimi tailored to your taste; if someone in your group does not eat seafood, the listing offers beef, pork or chicken dishes instead. A Haeundae ocean-view dinner option does not include the market tour. Check the price, what is included and the meeting point on the page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/98482-busan-seafood-tour/",
+      "button": "See the Jagalchi seafood tour on Klook ↗"
+    },
+    {
+      "path": "guides/kkangtong-market-food-guide/index.html",
+      "before": "<h2 id=\"visit\">4. How to get there</h2>",
+      "id": "cta-kkangtong-evening-tour",
+      "product": "tour",
+      "kicker": "Jagalchi & Kkangtong · Evening small-group tour",
+      "title": "Visit after dark: a small-group food tour of Jagalchi and Bupyeong Kkangtong",
+      "body": "Kkangtong's night-market stalls are an evening affair, and Klook lists an evening small-group tour (17:00–20:00, 1–10 people) that covers Jagalchi Market and Bupyeong Kkangtong Market with an English- or Chinese-speaking guide. The listing shows free cancellation up to 24 hours before the activity date and names 29 December 2026 as the next available date (checked 28 December 2026). Check the current price, meeting point and what is included on the booking page.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/172716-jagalchi-market-bupyeong-kkangtong-market-half-day-local-food-small-group-tour/",
+      "button": "See the evening market tour on Klook ↗"
+    },
+    {
+      "path": "guides/nampo-neighborhood-guide/index.html",
+      "before": "<h2 id=\"see-and-do\">See and do nearby</h2>",
+      "id": "cta-nampo-market-tour",
+      "product": "tour",
+      "kicker": "Nampo · Chef-led market tasting walk",
+      "title": "Taste your way through Jagalchi, BIFF, Gukje and Kkangtong with a local chef",
+      "body": "The four stops in this Nampo guide are the same ones Klook lists on a chef-led English walking tour: Jagalchi Market, BIFF Square, Gukje Market and Bupyeong Kkangtong Market, with three or more tastings depending on the day (for example live octopus, ssiat hotteok, fish cake and tteokbokki). The listing gives about 2–3 hours and a meeting point at Jagalchi Station. Check the start time, what is included and the cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/74498-jagalchi-fish-market-korean-food-market-tour-busan-cultural-tour/",
+      "button": "See the chef-led Nampo market tour on Klook ↗"
+    },
+    {
+      "path": "guides/solo-dining-busan/index.html",
+      "before": "<h2 id=\"checklist\">Solo dining checklist</h2>",
+      "id": "cta-solodining-kbbq-buddy",
+      "product": "tour",
+      "kicker": "Nampo-dong · Korean BBQ for solo travellers",
+      "title": "Solo in Busan? Join a Korean BBQ dinner with a local food buddy",
+      "body": "Korean BBQ is usually a share-the-table meal, which is why it can be hard to order alone. Klook lists a 90-minute dinner in the Nampo-dong area with a Busan-born food buddy and other travellers: samgyeopsal, hangjeongsal or moksal with banchan, ssam, rice and soup; drinks are not included. The listing names solo travellers as the type of guest it suits. Check the meeting point, the menu for your date and the cancellation terms on the page before booking.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/152446-busan-local-k-bbq-experience-with-a-food-buddy/",
+      "button": "See the Korean BBQ dinner on Klook ↗"
     }
   ]
 }
