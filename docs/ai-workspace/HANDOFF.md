@@ -1,3 +1,54 @@
+## 2026-12-28 15:00 KST — 피클: 12/31 지하철 공식안으로 예약 SNS 문구 수정 PR [#1005](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1005) + 부산역·부산진역 가성비 한 끼 가이드 신규 PR [#1006](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1006) + AdSense ‘가치가 별로 없는 콘텐츠’ 정밀 진단 (둘 다 머지 승인 대기)
+
+- 기준: `main` `f644708c`(#1004 머지 후, 라이브 `version.txt` = `f644708c`, 사이트맵 **397 URL**). 브랜치 `content/nye-metro-sns-update-20261228`(#1005) · `content/busan-budget-eats-20261228`(#1006). **main 머지·배포는 하지 않았다.** 열린 PR: 비Draft **#1005·#1006** + Draft **#946·#948·#960·#996**. 좋은날 `main` = `f99f5bb`(#224 머지 후, 사이트맵 120 URL, 오픈 PR 0건) → 이번 회차 **PR [#225](https://github.com/xkrrudfbs45-afk/joeunnal/pull/225)** 생성.
+- **15:00 실측 (Go2Busan)**:
+  - **GA4(`a414338597p561839877`) 오늘(12/28 15:15 부분값)**: 이벤트 **219** · 총 사용자 **43** · `page_view` 52(43) · `session_start` 43 · `first_visit` 41 · `guide_scroll` 28(16) · `user_engagement` 27(24) · **`affiliate_cta_view` 21** = klook 13(11명)·agoda 7(7)·tripcom 1(1) · `in_page_nav_click` 2 · `scroll` 2 · `click` 1 · `lang_suggest_click` 1 · `outbound_click` 1 · **`affiliate_click` 0 · `reader_feedback_click` 0**. #1004 푸드투어 CTA는 별도 이벤트가 아니라 기존 `affiliate_cta_view`/`affiliate_click`(product=tour)로 전송돼 오늘 표에서 개별 구분 불가 — 오늘 `affiliate_cta_view` 21건 중 klook 13건(11명)이 그 일부. 최근 7일(12/21~27)은 11:00과 동일: 이벤트 약 3천(+41.2%) · 총 사용자 587(+34.3%) · `affiliate_cta_view` 306(+111%).
+  - **Search Console(`sc-domain:go2busan.com`, 최신 7일 12/20~12/26)**: 클릭 **270** · 노출 **12,779** · CTR **2.1%** · 평균 게재순위 **9.5** — 11:00과 동일(12/27 미반영). 전체 기간(11/1~12/26) 941클릭·43,248노출·2.2%·11.6위.
+  - **AdSense(`pub-6014933023248071`) 정책 센터 정밀 확인 (브라우저 직접 확인, 15:06~15:08 KST)**:
+    - **정책 센터 화면: “현재 정책 위반 문제 없음 — 현재 사이트에 광고 게재를 중지하거나 제한하는 문제가 없습니다.”** (계정 단위 정책 위반 목록에는 없음.)
+    - **사이트 목록·세부정보**: `go2busan.com` — 상태 **주의 필요**, 사유 **‘가치가 별로 없는 콘텐츠’**, Ads.txt **승인됨**, 최종 업데이트 **2026-12-28 06:27 KST**. 세부 화면 문구: “광고 게재가 준비되지 않은 사이트”, “정책 위반이 발견되었습니다. 사이트가 애드센스 프로그램 정책을 준수해야 합니다. 문제를 해결하고 나면 사이트 검토를 요청할 수 있습니다.” → **가치가 별로 없는 콘텐츠** 본문: “건전하고 신뢰할 수 있는 광고 생태계를 유지하기 위해 파트너는 명확한 품질 및 운영 표준을 충족해야 합니다. 광고를 게재하려면 사이트가 충분한 고유 가치를 제공하고, 웹에서 꾸준히 운영되며, 상업적 광고 파트너십을 지원하는 수준의 사용자 관심을 받고 있음을 보여야 합니다.” 체크리스트 3줄(신뢰할 수 있는 고품질 정보·도구·서비스 제공 / 지속적인 콘텐츠 큐레이션 및 구조적 유지관리 / 실제적인 사용자 관심 유도·유지), 참고 링크 3개(애드센스 콘텐츠 및 사용자 환경 · 빈약한 콘텐츠에 대한 Google의 스팸 정책 · Google 웹 검색의 스팸 정책), **‘문제를 수정했음을 확인합니다.’ 체크박스 + 파란 ‘검토 요청’ 버튼 활성 상태(미클릭 — 계정 상태가 바뀌는 요청이라 스미스님 승인 후)**. 스크린샷: `browser/adsense-go2busan-detail-20261228-2026-12-28-150635.png`, `browser/adsense-policy-center-20261228-2026-12-28-150706.png`.
+    - `gooddayunse.com` — ‘주의 필요 / 가치가 별로 없는 콘텐츠 / Ads.txt 찾을 수 없음 / 2026-10-26 13:11 KST’ 그대로(세부 화면 문구·검토 요청 버튼 동일).
+    - 해석(추정): 정책 센터는 계정 단위 위반만 표시하고, 사이트별 ‘주의 필요(가치가 별로 없는 콘텐츠)’는 사이트 심사 상태로 별도 표시된다. Ads.txt가 ‘승인됨’으로 바뀐 것은 12-22 광고 코드/ads.txt 반영이 인식된 것으로 보이며, 이제 **콘텐츠 가치 심사** 단계다. ‘검토 요청’은 보강 후 1회만 누르는 것이 안전.
+  - **저장소 구조 점검(읽기 전용, ‘가치가 별로 없는 콘텐츠’ 원인 후보)**:
+    - 규모: 사이트맵 **400 URL**, 가이드 **381쪽**(EN 133 · JA 113 · zh-TW 135) — 거의 모든 가이드가 3개 언어 동일 템플릿·번역 쌍둥이. 2026-11~12 두 달 사이 380쪽 이상이 만들어진 신규 사이트라 “꾸준히 운영·실제 사용자 관심” 기준에 취약할 수 있음.
+    - 본문 길이(article-body 기준): EN 단어 수 중앙값 **1,413**, 하위 10% **536**; 400단어 미만 EN 가이드 7쪽(387~598단어: suyuk-baekban·jaecheopguk·geumjeongsanseong-makgolli·haedong-yonggungsa·geumjeongsanseong-village-food·catchtable·busan-local-culture 등). JA는 1,500자 미만 **13/113**, zh-TW는 1,500자 미만 **25/135** — CJK 쪽이 상대적으로 얇음.
+    - 非 article-body 템플릿 4쪽(`busan-map` 도구, `ochoryang-historic-house`, `busan-december-winter-events`, `busan-fireworks-festival-fair-price-stays`) — 앞 2개는 도구/방문안내 성격으로 문제 아님 확인 필요.
+    - 투명성: `about.html`(418단어·mailto 있음)·`disclosure.html`(240)·`privacy.html`(692)가 모든 가이드 푸터에 링크됨(양호). 다만 **저자·편집 정책(취재·검증 방법, AI 사용 여부) 페이지가 따로 없고** About에도 “어떻게 확인하는지”가 얕음. 모든 Article JSON-LD는 author=Organization.
+    - 수익화 밀도: Klook CTA **199 placements** · Trip.com **153 placements** — 짧은 글에도 CTA가 붙어 광고 대비 본문 가치가 낮아 보일 수 있음. (AdSense 광고 스크립트는 전 페이지에 이미 삽입됨 — 자동 광고 상태 확인은 다음에.)
+    - 고유성: 같은 지역 사진 재사용 다수(seo-audit INFO), 같은 FAQ/템플릿 문장 반복. 새 가이드는 1차 공식 출처·실측값·실패 사례를 더 넣을수록 유리.
+  - **재심사 전 보강 우선순위 체크리스트(제안)**:
+    1. **지금 ‘검토 요청’ 누르지 않기** — 아래 1~3을 먼저 하고 1회만 요청(스미스님 승인 필요).
+    2. **얇은 페이지 보강**: JA 13·zh-TW 25쪽(1,500자 미만) + EN 7쪽(400단어 미만)에 공식 사실·FAQ 2~3개·지도/교통·요금을 채워 2,000자/700단어 이상으로. 1일 1~2쪽씩 PR.
+    3. **편집 투명성 페이지 신설**: “How we make our guides(Editorial standards)” — 공식 1차 출처·확인일 표기·방문 안 한 곳은 방문한 척 안 함·제휴 고지·이미지 출처·업데이트 정책·AI 미사용(또는 사용 범위) 명시, About·푸터에서 링크. About에 운영 주체 소개 보강.
+    4. **고유 가치 콘텐츠**: 날짜·요금·현장 상황처럼 다른 곳에 없는 로컬 정보(이번 주/당일 운휴·현금 없는 버스·행사)를 계속 늘리고, “공식 페이지 요약”만 있는 글은 원문에 없는 실용 팁(지하철 출구·환승·요일별 시간·유의사항)을 최소 1개 고유 섹션으로.
+    5. **수익화 정리**: 400단어 미만 글은 CTA 1개 이하, 본문 중간 CTA는 긴 글에만. 자동 광고 배치가 첫 화면을 덮지 않는지 확인.
+    6. **색인 상태 확인**: GSC ‘색인 생성 > 미색인 사유’(12/26엔 미생성 31) — 사이트맵 400 URL이 모두 색인·크롤 가능한지 다음 회차에 점검.
+- **공식 공지·기상 (15:10~15:20 직접 확인)**:
+  - **부산교통공사**: 12/28 공지사항 **「연말연시 행사 관련 열차증편 및 영업연장 알림」(2026.12.28)** 게시 확인 + 보도자료 **「연말연시 대규모 인파 대비 특별수송대책」(2026.12.28)** 게시(data.humetro.busan.kr 메인 ‘알찬 소식’에서 확인 — 11시 로딩 지연 해소). 내용은 11시 반영값과 동일(1~4호선 최대 104분 연장·48회 증편, 남포 다대포행 01:43·노포행 01:13, 광안 장산행 01:47·양산중앙행 01:10, 1/1 06:00부터 22회 증편, 5개역 안전인력 59명).
+  - 광안리 M 드론×레이저쇼: 공지 최신 **12/22**(도시철도 연장 안내)·12/17(카운트다운 특별공연) → **취소·지연 없음**. 해운대블루라인파크: **오늘 정상 운행중**(해변열차·스카이캡슐), 공지 최신 12/14 해맞이 특별열차 → 운휴 없음. 송도해상케이블카: 오늘 09:00~20:00(매표마감 19:30), 공지 최신 **133**(12/20 해맞이 조기 개장) → 운휴 없음.
+  - 기상청 특보현황(12/28 15:10): **부산 특보 없음** — 강풍 울릉도·독도, 풍랑 동해 4개 해구, 한파 강원(철원·화천 등), 건조 강원 동해안·경북(영덕·포항·울진). Apple Weather 부산 15:10 6℃ 흐림. **12/31 비 94%**(주간 92%·밤 drizzle 74%, 8℃/2℃), **1/1 drizzle 41%·주간 바람 26km/h·최저 -6℃** — 11시(비 95%)와 사실상 동일.
+  - **12/28 새 메일(14:47 이후)**: TableJourney(Elliot Marsh) **14:50 회신** — 보류 통보에 “이해, 파트너 프로그램은 다시 언급 않겠다, 부산 관련 협업 아이디어 있으면 연락 달라”는 정중한 답장. 조치 불필요.
+  - 연구 메모 정정: `research/daily-candidates.md`의 “부산역에서 1호선 한 정거장”은 오류 — 부산역(113)→초량(114)→부산진(115) **2정거장**(1.6km). 이번 가이드는 2정거장으로 썼고 리서치 파일도 18:00 회차에 고쳐 주세요.
+- **이번 회차 Go2Busan PR [#1005](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1005)** — 브랜치 `content/nye-metro-sns-update-20261228`, base main.
+  - Threads `d58-jp-1`(494자)·`d58-us-1`(484자, 500자 제한 유지)·**`d57-tw-1`(440자, 같은 옛 문구라 함께 수정)** — “수영구 발표 90분 연장·시각표 미발표” → “부산교통공사 12/28 발표: 1~4호선 최대 104분 연장·48본 증편, 남포多大浦 01:43·노포 01:13, 광안 장산 01:47·양산중앙 01:10, 1/1 06:00부터 22본”. `marketing/threads-december-2026-calendar.md` 동일하게 수정 + CHANGELOG 2026-12-28 항목. verification issues/note 갱신, status draft/needs_check 유지.
+  - Instagram `ig-ny2027-1231-us/jp/tw` 캡션·Source 줄·checked_on(12/28)·verification note 갱신, `source-register.json` facts 갱신.
+  - 검증: `node scripts/threads/build-schedule.mjs --check` → 348 posts OK · threads.test 31 pass · instagram.test 29 pass · social-content-audit 0 findings.
+- **이번 회차 Go2Busan PR [#1006](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1006)** — 브랜치 `content/busan-budget-eats-20261228`, base main.
+  - 신규 `guides/busan-budget-eats/` (EN·JA·zh-TW): EN “Busan Budget Eats: Gogwan Hambak, a ₩6,900 Hambak Steak Near Busan Station” · JA 「釜山の節約グルメ：釜山駅近くのコグァンハムバク（고관함박）の土鍋ハンバーグステーキ」 · zh-TW 「釜山平價美食：釜山站附近的고관함박（Gogwan Hambak）陶鍋漢堡排」.
+  - **고관함박(동구 수정동) Visit Busan 공식 페이지 직접 재확인(15:20)**: 동구 중앙대로349번길 14 · 051-911-8484 · 매일 11:00–21:00(브레이크 15:30–16:30, LO 20:30) · 1호선 부산진역 1번 출구 도보 1분 · **뚝배기 함박스텍 6,900원**(함박+크림스프+밥) · “모든 메뉴 9,000원 이하” · 고관정식·고관까스·파스타함박스텍·고추함박스텍 · 셀프바 반찬 자유 · **2024 택슐랭 선정** · 국내산 재료·1등급 돼지고기(공식 설명). 방문 전 확인 문구·공휴일 영업 미표기(전화 확인 안내)·3자 가격 미혼용·기자명/기사문장 0건·“not a visit” 명시. **돼지고기 경고**(비건 가이드로 안내) 포함.
+  - 사진: 기존 verified Commons 2장 재사용(`Busan_Station_20200523_001.jpg` Mobius6 CC BY-SA 4.0 · `Busan-subway-115-Busanjin-station-8-entrance.jpg` LERK CC BY 3.0 — 8번 출구 사진이라 “레스토랑은 1번 출구, 이 사진은 8번 출구” 캡션 명시). 신규 등록 0.
+  - Klook eSIM `cta-busan-budget-eats-esim` ×3 · Trip.com `agoda-stay-busan-budget-eats-guide` ×3 · `sitemap.xml` **397→400** · `assets/data/search-index.json` **382→385** · 가이드 목록 3개 언어 각 1줄 · 역링크 11파일: sujeong-market-pork-head-suyuk(3)·busan-station-local-walk(3)·busan-dwaeji-gukbap-history(3)·busan-travel-budget(EN·zh-TW).
+  - 검증: build exit 0(affiliate-cta 199/199 · Trip.com 153 · reader-feedback 378쪽) · public-quality **405p 0 findings** · seo-audit **ERROR 0 · WARN 16**(전부 기존, 신규 0 — 첫 시도에서 JA/zh-TW 로컬 슬러그 5개 깨짐 발견·수정) · image-credit --strict 0 errors · language-switch 0 · guide-directory-hreflang pass · sitemap-hreflang 기존 WARN 3 그대로 · 기타 감사 통과.
+- **이번 회차 좋은날 운세 PR [#225](https://github.com/xkrrudfbs45-afk/joeunnal/pull/225)** — 이번 회차 작업 후 CI 결과는 아래 ‘Claude 남은 일’ 참고(아래 번호는 15:30 기준).
+- **좋은날 운세 `/admin/` 실측(15:10, 브라우저 로그인 세션 사용)**: **오늘** 방문자 9 · 페이지뷰 11 · 결제 0/0원(어제 3명). **최근 14일** 방문자 합 122(고유 110) · 매출 4,200원/1건(12/17 `intl_en_sin27`·구글). **최근 30일** 방문자 합 558(고유 532) · 매출 4,200원/1건. **누적** 방문자 1,536 · 매출 22,000원/12건. 30일 채널: 바로 접속 504·구글 111·스레드(대만) 14·기타 9·광고 1. 30일 진입: 일본 타로 **111**·메인 74·일본 첫 화면 71·고민 입구 58·대만 2027 58·일본 2027 56. **깔때기 30일: 타로 무료 35 → 확인창 0(0%) · 신년 무료 4 → 0 · 이름·작명 1 → 0.** AI 정상(응답 1.3초), 30일 해외 무료 번역 5성공·유료 6성공·실패 0.
+
+### Claude 남은 일
+1. **이번 PR #1005·#1006 리뷰·머지 판단** — #1005(SNS 예약분: Threads d58-jp-1·d58-us-1·d57-tw-1 + Instagram ig-ny2027-1231 3개, 28일 발표 104분·48회·주요 막차·1/1 22회) / #1006(`busan-budget-eats` 3개 언어 신규 가이드, 고관함박). 머지·배포 후 `/guides/busan-budget-eats/`(ja·zh-tw) 200 · 사이트맵 **400** · search-index 385 확인.
+2. **AdSense ‘가치가 별로 없는 콘텐츠’ 대응** — 정책 센터는 위반 0, 사이트 상태만 ‘주의 필요’, Ads.txt 승인됨(12/28 06:27), 검토 요청 버튼 활성. **검토 요청은 스미스님 승인 후 1회만.** 위 보강 체크리스트 2~5(얇은 페이지 45쪽 보강 → 편집 정책 페이지 → CTA 밀도 정리)를 먼저 하는 것을 제안.
+3. 좋은날 **#225** 머지 판단 — `/ja/tarot/` 무료 3장 결과 직후 유료 전체 감정·2027 신년운세 브리지(확인창 0 병목 대응).
+4. 다음 회차 후보: 얇은 JA/zh-TW 가이드 보강(1일 1~2쪽) · 베이커리1997(현대 공식 12/21~2/28)·WANT 2027(다봄 공식·무료·~1/12)·사상아트갤러리(~1/10) 행사 가이드 · 12/31 운휴·기상 재확인 · GSC 미색인 사유 점검 · `research/daily-candidates.md` 부산역→부산진역 2정거장 정정.
+5. 12/29: (특별한 일정 없음) 12/30 양산선 개통식 14:00 · 부산박물관 겨울교육 접수 10:00.
+
 ## 2026-12-28 11:00 KST — 피클: 1/1 현금 없는 버스·12/31 지하철 연장 공식안·GSC 탐색경로 상대 URL 수정 PR [#1002](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1002) + 부산 비건·채식 가이드 신규 PR [#1003](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1003) (둘 다 머지 승인 대기)
 
 - 기준: `main` `19c8fba0`(#1001 머지 후, 라이브 `version.txt` = `19c8fba0` 일치, 사이트맵 **394 URL**). 브랜치 `fix/cashless-bus-nye-breadcrumb-20261228`(#1002) · `content/vegan-guide-20261228`(#1003). **main 머지·배포는 하지 않았다.** 열린 PR: 이번 회차 비Draft **#1002·#1003** + Draft **#946·#948·#960·#996**. 좋은날 `main` = `5c005fc`(#223 12/28 09:42 머지 후, 사이트맵 119 URL) → 이번 회차 **PR [#224](https://github.com/xkrrudfbs45-afk/joeunnal/pull/224)** 생성.
