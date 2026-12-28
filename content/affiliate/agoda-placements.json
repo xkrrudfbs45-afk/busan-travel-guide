@@ -1351,6 +1351,33 @@
       "title": "素食小旅行的住宿區域",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些店周邊。以 베지나랑 和海灘為主可住廣安里・水營區；要搭公車去影島與 ARP，可住南浦・中區或釜山站附近。請先把目的地設為釜山，再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-budget-eats/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a budget food trip in Busan</h2>",
+      "id": "agoda-stay-busan-budget-eats-guide",
+      "locale": "en",
+      "title": "Where to stay for a budget food trip in Busan",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near this restaurant. Busan Station / Dong-gu puts the KTX, Choryang and this meal within a walk or two Line 1 stops; Seomyeon or Nampo-dong gives you more evening restaurants. Set the destination to Busan and compare the walk to the nearest station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-budget-eats/index.html",
+      "before": "<h2 id=\"where-to-stay\">節約旅の宿泊エリア</h2>",
+      "id": "agoda-stay-busan-budget-eats-guide",
+      "locale": "ja",
+      "title": "節約旅の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、この店の近くだけの結果ではありません。釜山駅・東区ならKTXや草梁、この食事まで徒歩か1号線で2駅。夜の選択肢を増やすなら西面か南浦洞が便利です。目的地を釜山に設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-budget-eats/index.html",
+      "before": "<h2 id=\"where-to-stay\">平價美食之旅的住宿區域</h2>",
+      "id": "agoda-stay-busan-budget-eats-guide",
+      "locale": "zh-tw",
+      "title": "平價美食之旅的住宿區域",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住釜山站・東區，KTX、草梁和這頓飯都在步行或地鐵1號線兩站內；想晚上有更多餐廳選擇，可住西面或南浦洞。請先把目的地設為釜山，再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

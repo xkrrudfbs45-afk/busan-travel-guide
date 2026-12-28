@@ -703,6 +703,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/en-US/activity/152446-busan-local-k-bbq-experience-with-a-food-buddy/",
       "button": "See the Korean BBQ dinner on Klook ↗"
+    },
+    {
+      "path": "guides/busan-budget-eats/index.html",
+      "before": "<h2 id=\"plan\">How to fit Gogwan Hambak into a Busan day</h2>",
+      "id": "cta-busan-budget-eats-esim",
+      "product": "esim",
+      "kicker": "BEFORE YOU GO · MOBILE DATA",
+      "title": "Maps, a Korean menu and a call to check holiday hours",
+      "body": "Gogwan Hambak is a one-minute walk from Busanjin Station Exit 1 and the menu is in Korean; a map app and Korean text on screen make finding the exit and showing what you want much easier. This Klook Korea eSIM is data-only with no Korean phone number. Compare data allowances, validity and activation terms for your dates before buying.",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/en-US/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Compare Korea eSIM plans on Klook ↗"
     }
   ]
 }
