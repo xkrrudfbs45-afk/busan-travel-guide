@@ -4392,6 +4392,23 @@
       "reply_container_created_at": "2026-12-28T00:00:57.948Z",
       "reply_id": "18131181742904868",
       "reply_error": null
+    },
+    "d55-jp-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-28T11:00:58.545Z",
+      "creation_id": "18022174148796884",
+      "container_created_at": "2026-12-28T11:00:58.545Z",
+      "thread_id": "18102497102691980",
+      "permalink": "https://www.threads.com/@go2busan.jp/post/DhfWLm7nN5B",
+      "published_at": "2026-12-28T11:00:58.545Z",
+      "last_error": null,
+      "reply_attempts": 1,
+      "reply_status": "done",
+      "reply_creation_id": "18022174385796884",
+      "reply_container_created_at": "2026-12-28T11:00:58.545Z",
+      "reply_id": "17974800495206276",
+      "reply_error": null
     }
   }
 }
