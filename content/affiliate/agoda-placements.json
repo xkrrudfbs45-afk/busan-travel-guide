@@ -1324,6 +1324,33 @@
       "title": "吃燒鳥的晚上住哪裡",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些店周邊。想住해공與海灘附近可選廣安里・水營區；想逛온정與田浦巷弄可選西面・釜山鎮區。請先把目的地設為釜山（或廣安里、西面），再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-vegan-restaurants/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a vegan food trip in Busan</h2>",
+      "id": "agoda-stay-busan-vegan-restaurants-guide",
+      "locale": "en",
+      "title": "Where to stay for a vegan food trip in Busan",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near these restaurants. Gwangalli / Suyeong-gu suits Vegenarang and the beach; Nampo / Jung-gu or Busan Station suits the bus ride to ARP and Yeongdo. Set the destination to Busan and compare the walk to the nearest station, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-vegan-restaurants/index.html",
+      "before": "<h2 id=\"where-to-stay\">ヴィーガン旅の宿泊エリア</h2>",
+      "id": "agoda-stay-busan-vegan-restaurants-guide",
+      "locale": "ja",
+      "title": "ヴィーガン旅の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、掲載店の近くだけの結果ではありません。ベジナランとビーチなら広安里・水営区、影島とARPへのバスなら南浦・中区か釜山駅周辺が動きやすいです。目的地を釜山に設定してから、最寄り駅までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-vegan-restaurants/index.html",
+      "before": "<h2 id=\"where-to-stay\">素食小旅行的住宿區域</h2>",
+      "id": "agoda-stay-busan-vegan-restaurants-guide",
+      "locale": "zh-tw",
+      "title": "素食小旅行的住宿區域",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些店周邊。以 베지나랑 和海灘為主可住廣安里・水營區；要搭公車去影島與 ARP，可住南浦・中區或釜山站附近。請先把目的地設為釜山，再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
