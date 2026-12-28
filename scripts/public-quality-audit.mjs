@@ -15,6 +15,14 @@ for (const file of pages) {
     let d; try { d = JSON.parse(m[1]); } catch { f.push(`${rel}: invalid JSON-LD`); continue; }
     for (const k of ["datePublished", "dateModified"]) if (d && d[k] && !/^\d{4}-\d{2}-\d{2}/.test(d[k])) f.push(`${rel}: bad ${k} ${d[k]}`);
     if (d && d.datePublished && d.dateModified && d.dateModified < d.datePublished) f.push(`${rel}: dateModified before datePublished`);
+    // BreadcrumbList item URLs must be absolute (Search Console flagged relative items as an invalid URL in 'item').
+    for (const node of (d && d["@graph"] ? d["@graph"] : [d])) {
+      if (!node || node["@type"] !== "BreadcrumbList") continue;
+      for (const it of node.itemListElement || []) {
+        const v = it && it.item; const url = typeof v === "string" ? v : v && v["@id"];
+        if (typeof url !== "string" || !/^https:\/\/go2busan\.com\//.test(url)) f.push(`${rel}: BreadcrumbList item is not an absolute go2busan.com URL (${url})`);
+      }
+    }
   }
   if (!/name="theme-color"/.test(h)) f.push(`${rel}: missing theme-color`);
   if (!/name="google-adsense-account" content="ca-pub-6014933023248071"/.test(h)) f.push(`${rel}: missing google-adsense-account meta`);
