@@ -804,6 +804,102 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/zh-TW/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "在 Klook 查看韓國 eSIM 方案 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-michelin-guide-2027/index.html",
+      "before": "<h2 id=\"sources\">出處與編輯說明</h2>",
+      "id": "cta-michelin-cooking-class",
+      "product": "tour",
+      "kicker": "米其林餐廳之間 · 烹飪課與市場導覽",
+      "title": "在米其林餐廳之間：跟當地主廚學做釜山菜",
+      "body": "這不是米其林餐廳的用餐體驗。Klook 在自家商品頁銷售一堂 4 小時的英語團體烹飪課，由韓國料理專業主廚授課，並附一趟百年歷史的富平（Bupyeong）市場導覽。課程會做 4 道菜（主菜、海鮮煎餅、海帶湯、季節料理），含自製韓國醬料試吃、韓國茶道與 PDF 食譜。購買前請在頁面確認菜單、集合地點、包含內容與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/74475-korea-busan-cooking-class/",
+      "button": "在 Klook 查看釜山烹飪課程 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-vegan-restaurants/index.html",
+      "before": "<h2 id=\"order\">在釜山怎麼點素食</h2>",
+      "id": "cta-vegan-cooking-class",
+      "product": "tour",
+      "kicker": "釜山 · 純素與無麩質料理課程",
+      "title": "不只想吃，也想親手做純素韓式料理？",
+      "body": "Klook 在自家商品頁銷售一堂釜山的韓式料理課程，課程名稱註明提供純素與無麩質選擇，頁面也寫明「素食者不用擔心，將為您提供素食食譜」。課程約 5 小時：先逛市場，再從清單中選 2 道小菜與 1 道燉菜或湯（共 3 道）一起動手做。晚上 7 點的課程不含市場導覽。購買前請向營運方確認飲食需求能如何調整，並在頁面確認集合地點與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/98477-cooking-class-busan/",
+      "button": "在 Klook 查看純素友善料理課程 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-pyeongyang-naengmyeon/index.html",
+      "before": "<h2 id=\"tips\">出發前的提醒</h2>",
+      "id": "cta-naengmyeon-market-tour",
+      "product": "tour",
+      "kicker": "南浦 · 主廚帶路的市場美食散步",
+      "title": "吃完冷麵之後：跟韓國主廚逛釜山舊城區市場",
+      "body": "這不是平壤冷麵行程，也不在海雲台或水營。Klook 在自家商品頁銷售一場南浦舊城區的英語導覽美食散步，由韓國料理主廚帶路，走訪札嘎其市場、BIFF 廣場、國際市場與富平罐頭市場，依當日情況提供 3 種以上試吃（例如活章魚、堅果糖餅、魚板或辣炒年糕）。行程約 2–3 小時，集合地點在札嘎其站。購買前請確認開始時間、包含內容與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/74498-jagalchi-fish-market-korean-food-market-tour-busan-cultural-tour/",
+      "button": "在 Klook 查看主廚市場導覽 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-yakitori-guide/index.html",
+      "before": "<h2 id=\"tips\">出發前</h2>",
+      "id": "cta-yakitori-pub-crawl",
+      "product": "tour",
+      "kicker": "廣安里・西面 · 週五與週六夜晚",
+      "title": "吃完燒鳥後：參加釜山酒吧巡禮續攤",
+      "body": "如果燒鳥只是夜晚的開始，Klook 在自家商品頁銷售英語導遊帶領的 4.5 小時酒吧巡禮：每週五在廣安里海灘、週六在西面，走訪 4 間以上酒吧與夜店。這是夜生活體驗，不是美食導覽。商品頁規定年齡為 2006 年或之前出生且不超過 45 歲、須攜帶實體身分證件、服裝以休閒為主（不得穿運動服等），而參加人數未達 6 人時可能於開始前 2 小時取消。購買前請確認集合地點與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/33053-absolute-busan-pub-crawl-experience-seomyeon-haeundae/",
+      "button": "在 Klook 查看釜山酒吧巡禮 ↗"
+    },
+    {
+      "path": "zh-tw/guides/busan-local-food-picks/index.html",
+      "before": "<h2 id=\"plan\">依照街區安排美食</h2>",
+      "id": "cta-foodpicks-kbbq-buddy",
+      "product": "tour",
+      "kicker": "南浦洞 · 與在地人吃韓式烤肉",
+      "title": "一個人也能吃韓式烤肉：和釜山在地美食夥伴共進晚餐",
+      "body": "Klook 在自家商品頁銷售一場約 90 分鐘的韓式烤肉晚餐，地點在南浦洞一帶，由釜山土生土長、會說韓語和英語的美食夥伴帶路。這是一頓飯，不是導覽行程：在每月更換的在地店家烤五花肉、豬頸肉或梅花肉，附新鮮小菜、包飯蔬菜、米飯與湯；飲品不含在內。商品頁標明適合獨自旅行者。購買前請確認集合地點、當日菜單與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/152446-busan-local-k-bbq-experience-with-a-food-buddy/",
+      "button": "在 Klook 查看韓式烤肉晚餐 ↗"
+    },
+    {
+      "path": "zh-tw/guides/kkangtong-market-food-guide/index.html",
+      "before": "<h2 id=\"visit\">5. 怎麼去富平罐頭市場？</h2>",
+      "id": "cta-kkangtong-evening-tour",
+      "product": "tour",
+      "kicker": "札嘎其 & 罐頭市場 · 傍晚小團",
+      "title": "入夜逛市場：札嘎其與富平罐頭市場小團美食行程",
+      "body": "富平罐頭市場的夜市攤位以晚間為主，Klook 在自家商品頁銷售一場傍晚小團行程（17:00–20:00，1–10 人），由英語或中文導覽，走訪札嘎其市場與富平罐頭市場。商品頁標明活動日期前 24 小時可免費取消，並顯示 2026 年 12 月 29 日為最早可預訂日期（2026 年 12 月 28 日確認）。購買前請在預訂頁確認目前價格、集合地點與包含內容。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/172716-jagalchi-market-bupyeong-kkangtong-market-half-day-local-food-small-group-tour/",
+      "button": "在 Klook 查看傍晚市場小團 ↗"
+    },
+    {
+      "path": "zh-tw/guides/nampo-neighborhood-guide/index.html",
+      "before": "<h2 id=\"see-and-do\">周邊景點</h2>",
+      "id": "cta-nampo-market-tour",
+      "product": "tour",
+      "kicker": "南浦 · 主廚帶路市場美食散步",
+      "title": "跟在地主廚吃遍札嘎其、BIFF 廣場、國際市場與罐頭市場",
+      "body": "本指南介紹的南浦四個市場停靠點，正是 Klook 在自家商品頁銷售的英語導遊美食散步會走訪的地方：札嘎其市場、BIFF 廣場、國際市場與富平罐頭市場，依當日情況提供 3 種以上試吃（例如活章魚、堅果糖餅、魚板、辣炒年糕）。行程約 2–3 小時，集合地點在札嘎其站。購買前請確認開始時間、包含內容與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/74498-jagalchi-fish-market-korean-food-market-tour-busan-cultural-tour/",
+      "button": "在 Klook 查看南浦市場導覽 ↗"
+    },
+    {
+      "path": "zh-tw/guides/solo-dining-busan/index.html",
+      "before": "<h2 id=\"checklist\">一人用餐檢查清單</h2>",
+      "id": "cta-solodining-kbbq-buddy",
+      "product": "tour",
+      "kicker": "南浦洞 · 獨旅的韓式烤肉",
+      "title": "獨旅釜山？和在地美食夥伴一起吃韓式烤肉晚餐",
+      "body": "韓式烤肉通常是多人共桌的料理，一個人不太好點。Klook 在自家商品頁銷售一場約 90 分鐘、在南浦洞一帶的晚餐，與釜山土生土長的美食夥伴及其他旅人一起用餐：五花肉、豬頸肉或梅花肉，搭配小菜、包飯蔬菜、米飯與湯（飲品不含在內）。商品頁標明適合獨自旅行者。購買前請確認集合地點、當日菜單與取消條件。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/zh-TW/activity/152446-busan-local-k-bbq-experience-with-a-food-buddy/",
+      "button": "在 Klook 查看韓式烤肉晚餐 ↗"
     }
   ]
 }
