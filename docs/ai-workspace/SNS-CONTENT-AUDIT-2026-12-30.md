@@ -5,7 +5,7 @@ Checked at 2026-12-30 08:51 KST. Scope: rolling 15-day window (through 2027-01-1
 ## Schedule / publish-log reconciliation
 
 - Instagram schedule: 6 records fall in the rolling window: 3 approved Nampo posts (TW/JP/US) scheduled 2026-12-30 03:00/04:00/17:00 UTC, and 3 draft New Year posts scheduled 2026-12-31 03:00/04:00/17:00 UTC. All 3 New Year posts have verification=needs_check.
-- Threads schedule: 13 records fall in the rolling window: 8 approved and 3 draft? [See per-post state in source schedule; this report does not change it.] All listed records currently run only through 2027-01-01; no records were found in the remaining window through Jan 14.
+- Threads schedule: 13 records fall in the rolling window: 10 approved and 3 draft. All listed records currently run only through 2027-01-01; no records were found in the remaining window through Jan 14.
 - Instagram publish-log: 106 published, 13 missed, 0 failed.
 - Threads publish-log: 293 published, 37 missed, 0 failed.
 - The newest Instagram log entries are Dec 29; newest Threads entries are Dec 29. Dec 30 scheduled items were still future at the audit timestamp (UTC 23:51 on Dec 29), so none were classified as missed.
