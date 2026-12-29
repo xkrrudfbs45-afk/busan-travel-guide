@@ -15,7 +15,7 @@
   - ④ `guides/gamcheon-culture-village-guide/` EN·JA·zh-TW: 1/1 정식 시행 문구·제목 갱신 · `guides/gamcheon-culture-village-visiting-rules/` EN·JA·zh-TW: “공지에 지도 가격 없음” 오류 정정(2,000→3,000원 예정).
   - `sitemap.xml` lastmod 2026-12-29(13 URL; lastmod 없던 4 URL은 추가).
   - 검증(로컬, CI 명령): build exit 0 · public-quality-audit 408p 0 findings · seo-audit strict 0 · sitemap-hreflang·outbound·image-credit·analytics-navigation·language-switch·guide-directory·social·affiliate check 통과.
-- **이번 회차 Go2BusAn PR [#1010](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1010)** — 브랜치 `content/gwangalli-drone-show-dec29-refresh-20261229`.
+- **이번 회차 Go2Busan PR [#1010](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1010)** — 브랜치 `content/gwangalli-drone-show-dec29-refresh-20261229`.
   - `guides/gwangalli-drone-show-viewing-tips/` EN·JA·zh-TW: ‘12/26까지 남은 일정’ 문구 최신화(12/29 기준 12월 토요일 전부 종료·12/31 카운트다운만·2027년 1월 프로그램 미공지), 표의 지난 날짜 종료 표시.
   - `zh-tw/guides/busan-street-dialect-guide/`: GSC ‘釜山腔’(18노출·1.8위·0클릭) 대응 — 제목·메타·og/twitter·headline·H1·도입 문장에 釜山腔 추가.
   - 이 HANDOFF 섹션.
