@@ -1,3 +1,35 @@
+## 2026-12-29 11:00 KST — 피클: 1/1 시행 공식 정정 4건 PR [#1009](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1009) + 광안리 드론쇼 12월 일정 최신화·GSC 맞춤 ‘釜山腔’ 제목 PR [#1010](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1010) (둘 다 머지 승인 대기)
+
+- 기준: `main` `d7ba246d`(라이브 `version.txt` = `d7ba246d`, 사이트맵 **403 URL**). **main 머지·배포는 하지 않았다.** 열린 PR: 비Draft **#1009·#1010** + Draft **#946·#948·#960·#996·#1008**. 좋은날 `main` = `d35c677e`(#226 머지 후, 사이트맵 120 URL, 오픈 PR 0건).
+- **11:00 실측 (Go2Busan)**:
+  - **GA4(`a414338597p561839877`) 최근 7일(12/22~28)**: 이벤트 **3,364** · 총 사용자 **644**(+57.5%) · 활성 644 · `page_view` 794 · `session_start` 702 · `first_visit` 640 · `guide_scroll` 322 · **`affiliate_cta_view` 355**(+143.2%) = klook 232(181명)·agoda 105(97)·tripcom 18(13) · `user_engagement` 317 · `scroll` 78 · **`affiliate_click` 7** = klook 6(6명)·tripcom 1(1) · **`reader_feedback_click` 0**. 국가: 일본 133·대만 120·한국 99·미국 95·싱가포르 41·중국 35·홍콩 29. 채널: organic 405·direct 182·organic social 62·AI Assistant 46. **오늘(12/29 11:0x 부분값)**: 이벤트 57 · 사용자 13 · 활성 11 · `page_view` 15 · `affiliate_cta_view` 7(klook 4(3명)·agoda 3(2)) · `affiliate_click` 0 · `reader_feedback_click` 0.
+  - **Search Console(`sc-domain:go2busan.com`)**: 최신 7일(12/21~27) 클릭 **313** · 노출 **14,604** · CTR **2.1%** · 평균 **9.2위**(전 회 270·12,779·2.1%·9.5). 28일(11/30~12/27): 클릭 **809** · 노출 **36,029** · CTR **2.2%** · 평균 **10.8위**. 색인 생성 369·미색인 25(대체 표준 5·리디렉션 3·크롤링됨-미색인 12·발견됨-미색인 5, 최종 업데이트 12/25). **탐색경로(12/27 최신): 잘못됨 0 · 유효 295 · 경고 38건(‘id’ 입력란 URL 잘못됨 — #1002 12/28 배포분 재크롤 전)**.
+  - **저CTR 상위 검색어(7일, 6~15위대)**: 廣安里無人機表演 313노출·3클릭·1%·6.1위 / 廣安里無人機表演時間 135·0·4.6 / 釜山無人機表演時間 70·0·5.6 / 田浦咖啡街 46·0·10.2 / busan tower 43·0·12.7 / busan cherry blossom 2027 34·0·6.3 / 松島ケーブルカー 28·0·10 / arte museum busan 26·0·12.5 / busan dialect 20·0·10.2 / **釜山腔 18·0·1.8** / 釜山港國際客運碼頭 20·0·8. 페이지: zh-tw gwangalli-drone-show 1,222노출·21클릭·1.7%·5.8위 / EN winter-lights 474·1.3%·6.7 / EN haeundae-food-guide 341·1.5%·9 / EN street-dialect 295·0.3%·7 / EN busan-tower 260·0.8%·8.8 / EN bts-in-busan 255·0.8%·5.4 / EN busan-x-the-sky 223·0.4%·8.9 / EN cherry-blossoms 218·0.9%·7.2 / EN arte-museum 217·0.5%·8.4.
+  - **좋은날 운세 `/admin/` 실측(11:0x, 30일)**: 오늘 방문자 1·페이지뷰 1·결제 0 · 어제 10명. 최근 14일 120(고유 109)·매출 4,200원/1건. 최근 30일 560(고유 534)·매출 4,200원/1건. 누적 방문자 1,538·매출 22,000원/12건. 30일 채널: 바로 접속 506·구글 111·스레드(대만) 14·기타 9·광고 1. 30일 진입: 일본 타로 111·메인 74·일본 첫 화면 71·고민 입구(/go) 59·대만 2027 58·일본 2027 57. **깔때기 30일: 타로 무료 35 → 확인창 0(0%) · 신년 무료 4 → 0 · 이름·작명 1 → 0.** AI 정상(응답 2.6초) · 해외 무료 번역 4성공·해외 유료 6성공·실패 0. → 12/28 18:31 배포한 `/ja/tarot/`·`/tw/tarot/` `#resultBridge` 이후 유입이 아직 적어(오늘 1명) 변화 판단 불가.
+  - **메일(go2busan.travel@gmail.com)**: 2일 내 5건. 12/29 09:52 Search Console ‘축하드립니다. 28일 만에 클릭수 800회 달성’(신규). 12/29 08:26 대만 크리에이터 QQ(Yuna) 숙소 협업 문의 — 12/28 15:26 PST에 정중히 거절 회신 완료. 그 외 신규 없음.
+  - **공식 확인(11:05~11:15)**: ① 송도해상케이블카 공지 217(12/29 등록) “2027-01-01부터 연간이용권 신규가입 중단·자유이용권 폐지”(요금 페이지엔 자유이용권 35,000/30,000원 표기 유지) ② 부산항만공사 연안여객터미널 운항정보 “부산↔제주 연안여객선 임시 중단(재개일 미정)” ③ K-ETA 공식 공지(2026-11-23): 면제 2027-12-31까지 연장(2027.1.1~12.31, 대상국 동일) ④ 사하구 고시 제2026-71호 원문: 2026 계도기간 종료·2027-01-01 시행, 단체지도 2,000원(2027-01-01 3,000원 변경 예정).
+- **이번 회차 Go2Busan PR [#1009](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1009)** — 브랜치 `fix/jan1-official-updates-20261229`.
+  - ① `guides/songdo-marine-cable-car/` EN·JA·zh-TW: 자유이용권·연간이용권 변동(공지 217) 반영, 공지 링크·출처 추가, dateModified 2026-12-29, 확인일 갱신.
+  - ② `guides/busan-ferry-terminal-arrival/` EN·JA·zh-TW: 부산–제주 여객선 운항 중단(재개일 미정) 명시 + BPA 출처 링크.
+  - ③ `zh-tw/guides/taiwan-travelers-busan/`: K-ETA 면제 2027-12-31 연장(법무부 11-23) 4곳·공식링크·출처 갱신.
+  - ④ `guides/gamcheon-culture-village-guide/` EN·JA·zh-TW: 1/1 정식 시행 문구·제목 갱신 · `guides/gamcheon-culture-village-visiting-rules/` EN·JA·zh-TW: “공지에 지도 가격 없음” 오류 정정(2,000→3,000원 예정).
+  - `sitemap.xml` lastmod 2026-12-29(13 URL; lastmod 없던 4 URL은 추가).
+  - 검증(로컬, CI 명령): build exit 0 · public-quality-audit 408p 0 findings · seo-audit strict 0 · sitemap-hreflang·outbound·image-credit·analytics-navigation·language-switch·guide-directory·social·affiliate check 통과.
+- **이번 회차 Go2Busan PR [#1010](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1010)** — 브랜치 `content/gwangalli-drone-show-dec29-refresh-20261229`.
+  - `guides/gwangalli-drone-show-viewing-tips/` EN·JA·zh-TW: ‘12/26까지 남은 일정’ 문구 최신화(12/29 기준 12월 토요일 전부 종료·12/31 카운트다운만·2027년 1월 프로그램 미공지), 표의 지난 날짜 종료 표시.
+  - `zh-tw/guides/busan-street-dialect-guide/`: GSC ‘釜山腔’(18노출·1.8위·0클릭) 대응 — 제목·메타·og/twitter·headline·H1·도입 문장에 釜山腔 추가.
+  - 이 HANDOFF 섹션.
+- **AdSense**: ‘검토 요청’ 버튼 계속 미클릭(스미스님 “좀 더 늘리고 하자”). 얇은 글 보강(JA 13·zh-TW 25·EN 400단어 미만 7) 다음 회차에도 이어감.
+- **리서치/백로그(워크스페이스)**: `research/threads-local-food-backlog.md` 1순위 2곳 Visit Busan 공식 페이지 1차 검증(11:2x) — 백화양곱창(중구 자갈치로23번길 6, 051-245-0105, 12:00~24:00(LO 23:30), 첫·셋째·다섯째 주 일요일 휴무, 양곱창 250g 45,000·양모둠 300g 39,000·볶음밥 12,000) · 함흥보쌈사계절냉면(영도구 남항로 42, 051-416-2342, 월-일 10:50-20:00(브레이크 15:20-16:00, LO 19:30), 수요일 휴무, 모둠보쌈·함흥냉면·평양냉면).
+
+### Claude 남은 일
+1. **PR #1009 리뷰·머지 판단** — 1/1 시행 공식 정정 4건(13 URL). 머지·배포 후 송도·페리·타이완·감천 4개 페이지 라이브 반영 확인.
+2. **PR #1010 리뷰·머지 판단** — 광안리 드론쇼 12월 일정 최신화 + 釜山腔 제목/메타(소규모).
+3. **GSC 탐색경로 경고 38건** — #1002(12/28 배포) 재크롤 후 재확인. 색인 미생성 25 추이도 확인.
+4. **AdSense ‘검토 요청’** — 얇은 글 보강이 더 채워진 뒤 스미스님 승인으로 1회만.
+5. 다음 회차 후보(큐): 백화양곱창·함흥보쌈사계절냉면(검증 완료) 신규 가이드/기존 가이드 보강 · Klook 미쉐린 셀렉티드 식사 바우처 5종 · 베이커리1997(~2/28) · WANT 2027(~1/12) · 사상아트갤러리(~1/10) · 1/1 휴점·운휴 · 1/6 e-Arrival Card 점검 종료 후 재확인 · GSC 저CTR 페이지 제목·메타 순차 개선.
+6. 12/30 양산선 개통식 14:00 · 부산박물관 겨울교육 접수 10:00. 12/31 양산선 정식 운행·죽성드림세트장 통제 17:00·시민의 종 타종 23:00·카운트다운 부산 22:00~00:20.
+
 ## 2026-12-28 18:00 KST — 피클: AdSense ‘가치가 별로 없는 콘텐츠’ 재심사 준비 — 편집 정책 페이지 신설(EN·JA·zh-TW) + 얇은 현금·결제 가이드 2쪽 보강 PR [#1007](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1007) (머지 승인 대기)
 
 - 기준: `main` `94102d96`(#1005 SNS 104분·48회 문구 + #1006 `busan-budget-eats` 머지 후, 라이브 `version.txt` = `94102d96`, 사이트맵 **400 URL**). 브랜치 `seo/adsense-readiness-20261228`, 커밋 `b6480b20`. **main 머지·배포는 하지 않았다.** 열린 PR: 비Draft **#1007**(승인 대기) + Draft **#946·#948·#960·#996**. 좋은날 `main` = `49603938`(#225 머지 후, 사이트맵 120 URL, 오픈 PR 0건) → 이번 회차 **PR [#226](https://github.com/xkrrudfbs45-afk/joeunnal/pull/226)** 생성.
