@@ -4471,6 +4471,17 @@
       "reply_container_created_at": "2026-12-28T23:00:56.888Z",
       "reply_id": "17914647645600905",
       "reply_error": null
+    },
+    "d55-tw-1": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-29T00:01:15.776Z",
+      "creation_id": "18087254876504979",
+      "container_created_at": "2026-12-29T00:01:15.776Z",
+      "thread_id": "17929895907461359",
+      "permalink": "https://www.threads.com/@go2busan.tw/post/DhgveqajTXS",
+      "published_at": "2026-12-29T00:01:15.776Z",
+      "last_error": null
     }
   }
 }
