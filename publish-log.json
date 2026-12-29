@@ -1100,6 +1100,16 @@
       "permalink": "https://www.instagram.com/p/Dhf_fY1lL5b/",
       "published_at": "2026-12-28T17:01:39.636Z",
       "last_error": null
+    },
+    "ig-dec20-1229-jp": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-29T03:01:28.902Z",
+      "creation_id": "18166068427516320",
+      "media_id": "18083946767758395",
+      "permalink": "https://www.instagram.com/p/DhhEIb3hG1S/",
+      "published_at": "2026-12-29T03:01:28.902Z",
+      "last_error": null
     }
   }
 }
