@@ -1,3 +1,31 @@
+## 2026-12-29 18:00 KST — 피클: 신규 가이드 '백화양곱창'(자갈치, EN·JA·zh-TW) + 얇은 3개 언어 '서면 가이드' 3배 보강 PR (머지 승인 대기)
+
+- 기준: `main` `d9b809d6`(#1011 머지·배포 후, 라이브 `version.txt` = `d9b809d6`, 사이트맵 **406 URL**). **main 머지·배포는 하지 않았다.** 열린 PR: 이번 회차 PR 1건 + Draft **#946·#948·#960·#996·#1008** 그대로. 좋은날 `main` = `7a559a56`(#228).
+- **18:00 실측 (Go2Busan)**:
+  - **GA4(`a414338597p561839877`) 오늘(12/29 18:0x 부분값)**: 이벤트 **280** · 총 사용자 **60** · 활성 58 · `page_view` 71 · `session_start` 63 · `first_visit` 56 · `user_engagement` 33 · `guide_scroll` 24 · **`affiliate_cta_view` 25** = klook 18(16명)·agoda 7(6명) · `in_page_nav_click` 3 · `scroll` 3 · `lang_suggest_click` 2 · **`affiliate_click` 0 · `reader_feedback_click` 0** (15:00: 이벤트 151·사용자 32·cta 15 → 오후에 2배 가까이 증가). 최근 7일(12/22~28)은 15:00과 동일: 이벤트 3,364·사용자 644·`affiliate_cta_view` 355·클릭 7. 28일(12/1~28) 이벤트 8,522·사용자 1,671·`affiliate_cta_view` 316(201명, klook 242·187명)·`outbound_click` 120(85명)·`click` 114(81명).
+  - **Search Console(`sc-domain:go2busan.com`)**: 최신 7일(12/21~27) 클릭 **313** · 노출 **14,604** · CTR **2.1%** · 평균 **9.2위** — 15:00과 동일(12/28분 미반영).
+  - **좋은날 운세 `/admin/` 실측(18:0x)**: **오늘** 방문자 7·페이지뷰 12·결제 0원(어제 10명). **최근 14일** 방문자 합 126(고유 113)·4,200원/1건. **최근 30일** 방문자 합 566(고유 538)·4,200원/1건. **누적** 1,542명·22,000원/12건. 30일 깔때기 **타로 무료 37 → 확인창 0(0%) · 신년 4 → 0 · 이름·작명 1 → 0**. AI 정상(응답 1.3초). 30일 해외 무료 번역 4성공·해외 유료 6성공·실패 0. 30일 채널: 바로 접속 509·구글 115·스레드(대만) 14·기타 9·광고 2. → `#resultBridge` 배포 후 유입이 아직 적어 효과 판단 보류.
+  - **메일(go2busan.travel@gmail.com)**: `newer_than:1d` 2건 — GSC '28일 만에 클릭 800회' 09:52, Yuna 08:26(12/28 회신 완료). 15:00 이후 신규 없음.
+  - **공식·기상(18:0x)**: 광안리 M 드론×레이저쇼 공지 최신 12/22(도시철도 연장)·12/17(카운트다운 특별공연) → 취소·지연 없음. 해운대블루라인파크 **정상운행**(해변열차 막차 19:00·스카이캡슐 18:00). 송도해상케이블카 **18:03 운영중**(오늘 09:00~20:00, 매표마감 운영마감 30분 전), 최신 공지 134(12/29 연간이용권·자유이용권). Apple Weather 부산 18:00 **2℃ 맑음** · **12/31 Drizzle 67%**(낮 0%·밤 45%, 8℃/2℃) · **1/1 Windy 27km/h·최저 -6℃**.
+- **이번 회차 Go2Busan PR (브랜치 `content/yanggopchang-seomyeon-20261229`, base main)**:
+  - **① 신규 가이드 `guides/busan-yanggopchang/` (EN·JA·zh-TW)** — 「부산 양곱창: 자갈치 백화양곱창」. 본문 EN **3,159단어** · JA **8,385자** · zh-TW **6,266자**.
+    - 공식값 2원 교차: **Visit Busan `uc_seq=2483`**(12/29 재확인) — 부산 중구 자갈치로23번길 6(남포동6가) · 051-245-0105 · 12:00~24:00(LO 23:30) · 첫째·셋째·다섯째 주 일요일 휴무 · 양곱창(250g) 45,000원 · 양모둠(300g, 양념·소금 각) 39,000원 · 볶음밥 12,000원 · "70년 넘는 역사, 1호점~12호점, 연탄불". **1호점 공식 홈페이지(baekhwayanggopchang.com, 12/29 열람)** — 1963년 창업·1호점, 남포동6가 32, 직통 051-257-3352, 같은 영업시간·휴무·가격, 볶음우동 사리 추가 가능(가격은 매장 문의), 소주·맥주 5,000원·음료 2,000원, 방송 출연(백종원의 삼대천왕·한우랩소디·전현무계획·한국의 밥상·한국기행·KNN 맛있다).
+    - **맛·리뷰 보강(스미스님 16:40 지시)**: 「What visitors' reviews say about the taste」 절에서 Google(4.0, 약 1,700~1,800개, 2026-12)·Tripadvisor·食べログ·4travel·한국 블로그를 읽고 **부위별(염통·양·곱창·대창) 식감, 찰진 연탄 불향, 소금 vs 양념(제육볶음 베이스·맵기 약함), 볶음밥·우동사리, 300g 양과 ₩39,000 가격 논조, 단점(연기·냄새·좁은 좌석·노후·여름 더위·웨이팅·현금/계좌이체)** 을 “방문객 리뷰에서는 ~라는 평이 많다” 형식의 객관적 요약으로 정리. 서술어·문장 복사 0건, 1인칭 미방문 체험 서술 0건, 기자명 0건, “not a visit” 명시. FAQ 9문항(FAQPage JSON-LD).
+    - 사진: **`Gopchang and yeomtong 1.jpg`**(donza, CC BY 4.0, 820×615, 2018) 신규 — Wikimedia Commons API 확인, `image-credits.json` verified 등록, “일반 요리 사진, 이 집 음식 아님” 캡션. og:image 동일.
+    - CTA: Klook eSIM ×3(`cta-busan-yanggopchang-esim`, `getting-there` 앞) · Trip.com 숙소 ×3(`agoda-stay-busan-yanggopchang-guide`, `where-to-stay` 앞). `sitemap.xml` 406 → **409 URL** · `search-index.json` 388 → **391** · 가이드 목록 3개 언어 각 1줄.
+  - **② 얇은 가이드 보강 — `seomyeon-neighborhood-guide` EN·JA·zh-TW** (3개 언어 모두 최하위권이던 396단어/715자/525자 → **EN 1,522단어 · JA 3,244자 · zh-TW 2,530자**).
+    - 추가 절: ① **서면역에서 각 노선 직행 목적지 표**(차가르치 9역·남포 8역, 부산역 6역, 동래 3·온천장 4역, 부산대 5역, 전포 1역, 광안 10역, 센텀시티 12역, 해운대 15역, 김해공항 8역+경전철 3역) ② **서면역 출구·지하도상가 3개**(중앙몰=롯데백화점 부산본점 직결, 서면몰, 부전몰 — bisco.or.kr·나무위키)와 롯데백화점 부산본점(Visit Busan, 가야대로 772, 1577-0001) ③ **서면 음식과 맛**(돼지국밥: 흰/빨간 국물·새우젓·부추, 2026 리뷰 ₩9,000~10,000 / 밀면: 물·비빔, 굵은 면, 서면밀면 8번 출구 4분) ④ 저녁·카페·비 오는 날 ⑤ 실용 팁. FAQ 2 → 6문항(빌드가 FAQPage JSON-LD 자동 생성). Article `dateModified` 2026-12-29, sitemap lastmod 3 URL 추가.
+  - **③ `Taejongdae_Park_Danubi.jpg` 저해상(480×854) 교체 후보 재확인 → 대체 사진 없음**: Commons `Taejongdae Park Danubi.jpg` 원본 자체가 480×854가 최대, `Category:Taejongdae` 57개·`Taejongdae` 검색·ko/en/ja 위키백과 문서 이미지에도 더 큰 다누비 열차 사진 없음(12/29 확인). **교체 후보: 없음(▶다음 후보로 공공누리 Visit Busan/한국관광공사 아카이브의 태종대 다누비 사진 라이선스 확인 또는 고해상 태종대 전경(예: `Busan Taejongdae 143.jpg` 3264×2448, Michiel1972, CC BY-SA 3.0)으로 바꾸되 열차 설명과 캡션 불일치 주의)** — 이번 PR에서는 손대지 않음.
+  - **④ HANDOFF**: 이 섹션.
+  - 검증(로컬, CI와 같은 명령): `sh scripts/build-static.sh` exit 0(affiliate-cta 205/205 · Trip.com 159 placements · search-index 391) · public-quality-audit **414p 0 findings** · seo-audit **ERROR 0 · WARN 16**(전부 기존, 신규 0) · sitemap-hreflang 409 URL·WARN 3(기존 `busan-december-winter-events`) · outbound-link-image WARN 3(기존 christmas-village) · homepage-food-image 0 · image-credit --strict **0 errors**(149 in use/157 registered) · analytics-navigation pass · language-switch 0(1,391) · guide-directory-hreflang pass · social-content 0.
+- **AdSense**: ‘검토 요청’ 버튼 **미클릭**. 얇은 글 보강 계속(이번 회차 서면 3개 언어 3배).
+- **리서치·백로그(워크스페이스)**: `research/threads-local-food-backlog.md`에 백화양곱창 **반영 완료(이번 PR)** 기록 · 다음 1순위 **옥생관·신흥반점(부평동 노포 중식)**.
+
+### Claude 남은 일
+1. **이번 PR 리뷰·머지 판단** — ① 신규 `busan-yanggopchang` 3개 언어(+eSIM 3·Trip.com 3·search-index 3·사이트맵 409) ② `seomyeon-neighborhood-guide` 3개 언어 보강(연결 표·지하도상가·돼지국밥/밀면·FAQ 6). 머지·배포 후 `/guides/busan-yanggopchang/`(ja·zh-tw) 200 · 사이트맵 409 · 서면 3개 언어 라이브 반영 확인.
+2. **다음 회차 후보**: 옥생관·신흥반점(부평동 노포 중식) · 백탄·그린파치(`busan-yakitori` 보강) · 나머지 얇은 JA·zh-TW·EN 가이드(예: busan-jaecheopguk-history EN 348단어·JA 879자·zh-TW 695자, busan-suyuk-baekban-guide EN 353단어) 순차 보강 · `Taejongdae_Park_Danubi.jpg` 공공누리 아카이브 대체 후보 조사 · Visit Busan PNG 2~3MB 최적화 · 12/31 운휴·기상 재확인.
+3. 12/30 양산선 개통식 14:00 · 부산박물관 겨울교육 접수 10:00. 12/31 양산선 정식 운행·죽성드림세트장 통제 17:00·시민의 종 타종 23:00·카운트다운 부산 22:00~00:20.
+
 ## 2026-12-29 15:00 KST — 피클: 이미지 정합성·중복 전수 감사(같은 사진 2회 노출 21쪽 정리) + 신규 가이드 '함흥보쌈사계절냉면' PR [#1011](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1011) (머지 승인 대기)
 
 - 기준: `main` `1c145862`(#1009·#1010 머지 후, 라이브 `version.txt` = `1c145862`, 사이트맵 **403 URL**). **main 머지·배포는 하지 않았다.** 열린 PR: 비Draft **#1011** + Draft **#946·#948·#960·#996·#1008**. 좋은날 `main` = `7d29cd4`(#227) → 이번 회차 **PR [#228](https://github.com/xkrrudfbs45-afk/joeunnal/pull/228)** 오픈.
