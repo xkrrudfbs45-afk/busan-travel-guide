@@ -1378,6 +1378,33 @@
       "title": "平價美食之旅的住宿區域",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住釜山站・東區，KTX、草梁和這頓飯都在步行或地鐵1號線兩站內；想晚上有更多餐廳選擇，可住西面或南浦洞。請先把目的地設為釜山，再比較到最近地鐵站的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-bossam-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Yeongdo food day</h2>",
+      "id": "agoda-stay-busan-bossam-naengmyeon-guide",
+      "locale": "en",
+      "title": "Where to stay for a Yeongdo food day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near this restaurant. Nampo-dong / Jung-gu puts Yeongdodaegyo Bridge, Yeongdo and Nampo's food streets within a walk or a short bus ride; Busan Station suits KTX arrivals. Set the destination to Busan and compare the walk to the nearest stop, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-bossam-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">影島グルメ旅の宿泊エリア</h2>",
+      "id": "agoda-stay-busan-bossam-naengmyeon-guide",
+      "locale": "ja",
+      "title": "影島グルメ旅の宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、この店の近くだけの結果ではありません。南浦洞・中区なら影島大橋と影島、南浦の食べ歩きエリアが徒歩か短いバスの距離。釜山駅はKTXの発着に便利です。目的地を釜山に設定してから、最寄り停留所までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-bossam-naengmyeon/index.html",
+      "before": "<h2 id=\"where-to-stay\">影島美食日的住宿區域</h2>",
+      "id": "agoda-stay-busan-bossam-naengmyeon-guide",
+      "locale": "zh-tw",
+      "title": "影島美食日的住宿區域",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住南浦洞・中區，影島大橋、影島和南浦美食街都在步行或短程公車距離內；搭 KTX 則可住釜山站。請先把目的地設為釜山，再比較到最近站牌的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

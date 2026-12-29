@@ -736,6 +736,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMのプランを見る ↗"
+    },
+    {
+      "path": "ja/guides/busan-bossam-naengmyeon/index.html",
+      "before": "<h2 id=\"getting-there\">行き方</h2>",
+      "id": "cta-busan-bossam-naengmyeon-esim",
+      "product": "esim",
+      "kicker": "出発前 · モバイルデータ",
+      "title": "地図アプリと韓国語のメニュー表示に通信があると安心",
+      "body": "함흥보쌈사계절냉면（ハムフンポッサム四季冷麺）は南浦駅からバスですぐ、メニューは韓国語です。地図アプリと、画面で見せられる韓国語があると、南港市場の停留所探しや注文がぐっと楽になります。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMのプランを見る ↗"
     }
   ]
 }
