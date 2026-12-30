@@ -4554,6 +4554,17 @@
       "permalink": "https://www.threads.com/@go2busan.tw/post/DhjUPT6Gp1c",
       "published_at": "2026-12-30T00:00:57.850Z",
       "last_error": null
+    },
+    "d57-jp-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-30T11:00:58.829Z",
+      "creation_id": "18022568522796884",
+      "container_created_at": "2026-12-30T11:00:58.829Z",
+      "thread_id": "18084501740769239",
+      "permalink": "https://www.threads.com/@go2busan.jp/post/DhkfxhEEf8p",
+      "published_at": "2026-12-30T11:00:58.829Z",
+      "last_error": null
     }
   }
 }
