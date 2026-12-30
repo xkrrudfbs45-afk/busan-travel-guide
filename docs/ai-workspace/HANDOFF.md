@@ -1,3 +1,31 @@
+## 2026-12-30 18:00 KST — 피클: Instagram 12/31 초안 3건 갱신 PR [#1018](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1018) + 동래 반나절 가이드 3개 언어 보강(배종관동래삼계탕·석정갈비)·JA 금정산성 마끌리 보강·zh-TW 드론쇼 제목 갱신 PR [#1019](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1019)
+
+- 기준: `main` `668b61df`(라이브, 사이트맵 **415 URL**). **main 머지·배포는 하지 않았다.** 이번 회차 PR 2건(#1018·#1019, 둘 다 base main) + Draft **#946·#948·#960·#996·#1008** 그대로.
+- **18:00 실측 (Go2Busan)**:
+  - **GA4(`a414338597p561839877`) 오늘(12/30 18:1x 부분값)**: 이벤트 **404** · 총 사용자 **78** · `page_view` 98 · `session_start` 84 · `first_visit` 72 · `user_engagement` 45(38명) · `guide_scroll` 39(28명) · **`affiliate_cta_view` klook 27(26명)·agoda 17(16명)=44** · `outbound_click` 6(5명) · `click` 5 · `scroll` 5 · `in_page_nav_click` 3 · `lang_suggest_click` 2 · `related_guide_click` 1 · **`affiliate_click` 0 · `reader_feedback_click` 0**. 11:2x 34명/157 → 15:1x 56명/264 → 18:1x 78명/404(어제 12/29 전체 110명/550).
+  - **Search Console(`sc-domain:go2busan.com`)**: 7일(12/22~28) 클릭 **354** · 노출 **16,247** · CTR **2.2%** · 평균 **9.1위** / 28일(12/1~28) 클릭 **837** · 노출 **37,650** · CTR **2.2%** · **10.6위** (12/29 데이터 여전히 미반영).
+  - **메일(go2busan.travel@gmail.com)**: `newer_than:2d` 2건, **신규 0**(GSC 축하 메일·Yuna 회신 완료분).
+  - **공식·기상(18:10)**: 광안리 M 드론 최신 공지 12/22·12/17 그대로(취소·지연 공지 없음). 해운대블루라인 최신 12/14(해맞이 특별열차) 그대로. 송도해상케이블카 최신 12/29(연간이용권 중단) 그대로. 기상청 16:00 예비특보: **부산 육상 특보 없음**, 남해동부앞바다(부산앞바다 포함) 풍랑 예비특보 12/31 밤. Apple Weather: 12/31 drizzle·49%·1~8℃, 1/1 Windy·−7~2℃·24km/h.
+- **이번 회차 Go2Busan PR [#1018](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1018)** — 브랜치 `content/ig-ny2027-drafts-20261230`, 커밋 `31f95312`, base main. **CI 3/3 pass(SEO hygiene · Instagram validate · Rendered layout) · MERGEABLE.**
+  - `content/social/instagram/schedule.json` — **12/31 초안 `ig-ny2027-1231-{us,jp,tw}` 카드·캡션 최신화**: 5장→6장(용두산 시민의 종·남포역 1번 출구 카드 추가), 시민의 종 확정안(18:00 포토존~00:12~00:16 신년사·축포, 7,000명, 남포역 1번 출구, 부산튜브 23:00~, 남포동 버스 ~01:00), 날씨(12/31 비/눈 가능·1/1 −7℃·강풍) 반영. 캡션 EN 2,195자(≤2,200)·JA 1,166자·TW 1,101자, 해시태그 7, AI 고지 유지. **`status: draft`·`verification.status: needs_check`·approval 없음 그대로 — 승인 전 게시 금지.** art.prompts를 카드 6장에 1:1 재작성(장소명·글자 없음, stylized 유지). `source-register.json` `ig-ny2027-1231` 사실·출처(연합 12/30·문화일보·주최 프로그램 공지)·확인일 2026-12-30 갱신.
+  - 검증: `checkPost` 전 162개 issues 0 · `instagram.test.mjs` 29 pass · `threads --check` OK(348) · threads.test 31 pass · zh-TW 간체자 0 · `あなた/당신/您` 0.
+  - **주의**: 카드 아트 프롬프트가 바뀌어 승인 시 아트 렌더가 새로 필요(spec 변경).
+- **이번 회차 Go2Busan PR [#1019](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1019)** — 브랜치 `content/dongnae-samgyetang-galbi-20261230`, 커밋 `09e58be0`, base main. **CI 2/2 pass(SEO hygiene · Rendered layout) · MERGEABLE.**
+  - **`guides/dongnae-hot-spring-half-day/` EN·JA·zh-TW** — 스레드 백로그 2순위 **배종관동래삼계탕**·**석정갈비** 섹션 추가(미미루·타이빈·동래파전 아래). Visit Busan(visitbusan.net EN·KR / visitbusan.app EN·JA) 2026-12-30 확인: 배종관 — 동래로116번길 39, 051-555-2464, 월·화 휴무, EN/KR 11:00–15:00·17:00–21:00(LO 20:00) vs app 20:30 **병기**, 동래삼계탕 ₩19,000·궁중약계탕 ₩21,000(JA판 18,000/20,000 병기 후 확인 안내). 석정갈비 — 중앙대로1367번길 72, 051-555-7021, 화 휴무, 16:00–23:00, 생갈비(130g)·양념갈비(180g) ₩11,000(2026 지도 표시 약 ₩12,000 병기), 돼지갈비 명시. **방문객 리뷰 요약**(2023~2026 공개 리뷰, 문장 복사 0·1인칭 0): 배종관 — 담백한 국물·부드러운 닭·찹쌀·통밤·파채·겉절이·닭똥집·인삼주·20~40분 웨이팅·포장 시 대기 없음 / 석정갈비 — 부드러운 생갈비(소금)·양념갈비 호불호·감자·₩3,000 통돼지 김치찌개+라면사리·밀면·CatchTable 대기·주차 없음. '고르기' 목록·사이드바·`dateModified`(12/12→12/30)·sitemap lastmod 3 URL 갱신.
+  - **`ja/guides/geumjeongsanseong-makgeolli/`** 1,079자 → **1,639자**(본문): 「金井山城をどう巡るか」(마을 음식 가이드 내부링크)·「持ち帰りたい人へ」·FAQ 4문항(`<details>`) 추가 — 얇은 JA 보강 계속.
+  - **`zh-tw/guides/gwangalli-drone-show-viewing-tips/` 저CTR 제목·메타**(GSC 「廣安里無人機表演」 3/375=0.8%·6.1위): title/h1/og:title/twitter:title → `廣安里無人機表演時間與觀賞位置｜每週六19:00、21:00・12/31跨年場`(50자), description 106자·og:description·twitter:description 정리('免費·每場約 12 分鐘·12/31 入場 1,200 人').
+  - 검증(로컬, CI와 동일): build exit 0 · public-quality-audit **420p 0 findings** · seo-audit **ERROR 0 · WARN 16(기준선)** · sitemap-hreflang WARN 3(기존) · image-credit --strict 0 errors(154/162) · language-switch 0(1,427) · social-content-audit 0 findings.
+- **좋은날 운세 `/admin/` 실측(18:1x)**: 오늘 방문 2·페이지뷰 7·결제 0원(어제 9명). 14일 106명(고유 94)·4,200원/1건. 30일 563명(고유 536)·4,200원/1건. **누적 1,546명·22,000원/12건.** AI 정상(응답 1.4초, 오늘 실패 0). 30일 깔때기: 타로 무료 36→확인창 0, 신년 4→0(관리자 '확인창'은 한국 토스 기준). 해외 `ja_tr_seen` 4·`en_tr_seen` 3 vs 한국 `po_tarot` 2(누적). 진입 상위: 일본 타로 117·메인 75·일본 첫 화면 73·고민 입구 58·대만 2027 58·일본 2027 57.
+- **이번 회차 좋은날 PR [#232](https://github.com/xkrrudfbs45-afk/joeunnal/pull/232)** — 브랜치 `content/internal-links-20261230`, 커밋 `960ecd4`(+HANDOFF `1bf1cc2`), base main. **CI: test pass · Vercel preview OK · MERGEABLE.** 신규 페이지 없이 내부 연결만: `/ja/2027/`에 kinun·renai·kaiunbi·rokuyo·oshogatsu·setsubun·risshun·toshiotoko 8쪽, `/tw/2027/`에 caiyun·ganqing·lichun 3쪽(sitemap 등록 페이지인데 인덱스 링크 0), `/ja/tarot/`에 `/ja/k-saju/` 링크. `tests/internal-links-20261230.test.js` 신설. **`npm test` 219 pass · 0 fail**(`api/`·가격·결제·sitemap 무수정).
+- **AdSense**: ‘검토 요청’ 버튼 **미클릭** 유지. 얇은 글 잔여 JA 6·zh-TW 17(18시 재계산) — 이번 회차 JA 마끌리 1쪽 축소.
+
+### Claude 남은 일
+1. **PR #1018 리뷰·머지** — IG 12/31 초안 3건 갱신. **머지해도 status draft라 게시는 스미스님 승인 후.** 승인 시 아트 렌더 새로 필요.
+2. **PR #1019 리뷰·머지** — 동래 가이드 3개 언어 보강 등. 머지 후 `/guides/dongnae-hot-spring-half-day/` 3개 언어 확인.
+3. **좋은날 PR #232 리뷰·머지** — 내부 링크 정리. 머지 후 `/ja/2027/`·`/tw/2027/` 하단 링크 확인.
+4. **12/31 IG 초안 승인 여부** — 12/31 03:00(JP)/04:00(TW)/17:00(US) UTC 게시 예정. 승인은 소유자 몫.
+5. 12/31 15:00·18:00 점검: 공지 변동(비/눈·한파·강풍 시 지연·취소)·기상특보·오픈 PR. 다음 회차 후보: 맛찬들·하나돈까스(동래) 검증, 얇은 zh-TW 17·JA 6쪽 보강 계속, AdSense ‘검토 요청’은 스미스님 승인 전 미클릭.
+
 ## 2026-12-30 15:00 KST — 피클: 31일 Threads 초안 3건 문구 갱신 PR [#1016](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1016) + 지역 점심 신규 가이드·재첩국 가이드 3배 보강 PR [#1017](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1017) + 좋은날 운세 타로 전환 경로 정리 PR [#231](https://github.com/xkrrudfbs45-afk/joeunnal/pull/231)
 
 - 기준: `main` `7c94ec03`(라이브, 사이트맵 **412 URL**). **main 머지·배포는 하지 않았다.** 이번 회차 PR 2건(#1016·#1017, 둘 다 base main) + Draft **#946·#948·#960·#996·#1008** 그대로. #1017 머지 시 사이트맵 412 → **415 URL**, 좋은날 `main` = `8bbdc12`(#230), 오픈 PR 0 → 이번 회차 **PR #231** 오픈.
