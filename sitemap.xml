@@ -1049,6 +1049,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/guides/busan-jaecheopguk-history/</loc>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-jaecheopguk-history/" />
@@ -1056,6 +1057,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/ja/guides/busan-jaecheopguk-history/</loc>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-jaecheopguk-history/" />
@@ -1063,6 +1065,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/zh-tw/guides/busan-jaecheopguk-history/</loc>
+    <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-jaecheopguk-history/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-jaecheopguk-history/" />
@@ -2890,5 +2893,29 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-old-school-chinese/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-old-school-chinese/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-old-school-chinese/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ja/guides/busan-local-lunch-kalguksu-galbitang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/zh-tw/guides/busan-local-lunch-kalguksu-galbitang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-local-lunch-kalguksu-galbitang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-local-lunch-kalguksu-galbitang/" />
   </url>
 </urlset>
