@@ -760,6 +760,18 @@
       "aff_adid": "1546323",
       "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
       "button": "Klookで韓国eSIMのプランを見る ↗"
+    },
+    {
+      "path": "ja/guides/busan-old-school-chinese/index.html",
+      "before": "<h2 id=\"getting-there\">行き方</h2>",
+      "id": "cta-busan-old-school-chinese-esim",
+      "product": "esim",
+      "kicker": "出発前 · モバイルデータ",
+      "title": "韓国の住所と韓国語のメニュー表示に通信があると安心",
+      "body": "2軒とも旧市街にあり、メニューは韓国語です。地図アプリと、画面で見せられる韓国語があると、店探しや注文のやり取りがぐっと楽になります。このKlookの韓国eSIMはデータ通信専用で、韓国の電話番号は含まれません。購入前に、端末のeSIM対応、データ容量、有効期間、有効化条件を旅行日程に合わせて確認してください。",
+      "aff_adid": "1546323",
+      "dest": "https://www.klook.com/ja/activity/109354-south-korea-esim-high-speed-internet-qr-code-voucher/",
+      "button": "Klookで韓国eSIMのプランを見る ↗"
     }
   ]
 }
