@@ -1,3 +1,10 @@
+## 2026-12-30 09:05 KST — 피클: PR [#1012](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1012) 백화양곱창 3개 언어 **출처 범위 라벨 정리** 커밋 (#946 05:32 코멘트 요구 반영)
+
+- #946 코멘트(2026-12-30 01:33·05:32 KST) 요구: Visit Busan 대표 정보와 1호점 공식 홈페이지 정보를 **출처 범위 라벨로 구분**하고, 전화번호·창업연도를 합치지 말 것. 창업연도는 출처 간 불일치를 명시하고 업주 확인 전 단정 금지.
+- PR #1012 기존 본문은 주소·전화·창업연도를 이미 출처별로 나눠 표기했으나 ① 음료 가격(소주·맥주 5,000원·음료 2,000원)이 두 출처 공통인 것처럼 서술 ② 주소 표의 영업시간에 출처 표시 없음 ③ Visit Busan 노포 목록의 **“1950년대 개업”** 미반영(→ 1963년만 남아 창업연도가 확정된 것처럼 읽힘) ④ 지도 앱 안내가 051-245-0105만 제시.
+- 수정(EN·JA·zh-TW 동일): 음료 가격은 1호점 홈페이지 단독 출처로 명시 · 영업시간 “두 출처 동일” 표기 · **「창업연도」 문단 신설**(1호점 1963 / Visit Busan “70년 이상” / Visit Busan 노포 목록 “1950년대 개업” — 출처별 보존, 업주 미확인 명시) · 지도 앱 안내에 두 번호 용도 구분 · 출처 목록에 Visit Busan 「미식도시 부산」 노포 목록(2026-12-30 확인) 추가 · `dateModified` 2026-12-30 · 사이트맵 lastmod 3 URL 2026-12-30.
+- 검증(로컬): `sh scripts/build-static.sh` exit 0 · public-quality-audit 414p **0 findings** · seo-audit ERROR 0 · sitemap-hreflang WARN 3(기존) · image-credit --strict 0 errors · language-switch 0 · guide-directory pass · affiliate/Trip.com/place-map/enhance-images/social-meta check ok.
+
 ## 2026-12-29 18:00 KST — 피클: 신규 가이드 '백화양곱창'(자갈치, EN·JA·zh-TW) + 얇은 3개 언어 '서면 가이드' 3배 보강 PR [#1012](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1012) (CI 2/2 pass · 머지 승인 대기)
 
 - 기준: `main` `d9b809d6`(#1011 머지·배포 후, 라이브 `version.txt` = `d9b809d6`, 사이트맵 **406 URL**). **main 머지·배포는 하지 않았다.** 열린 PR: 이번 회차 PR 1건 + Draft **#946·#948·#960·#996·#1008** 그대로. 좋은날 `main` = `7a559a56`(#228).
