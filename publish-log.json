@@ -4576,6 +4576,17 @@
       "permalink": "https://www.threads.com/@go2busan.tw/post/Dhkmojrkawx",
       "published_at": "2026-12-30T12:00:55.619Z",
       "last_error": null
+    },
+    "d57-us-1": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-30T13:00:55.548Z",
+      "creation_id": "18056760479656190",
+      "container_created_at": "2026-12-30T13:00:55.548Z",
+      "thread_id": "18112325117632417",
+      "permalink": "https://www.threads.com/@go2busan.us/post/Dhktf-1IVmN",
+      "published_at": "2026-12-30T13:00:55.548Z",
+      "last_error": null
     }
   }
 }
