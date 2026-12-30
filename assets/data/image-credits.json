@@ -2185,6 +2185,20 @@
       "checked_on": "2026-12-29",
       "status": "verified",
       "note": "Commons API checked 2026-12-29: own work by ayustety (Flickr), photographed 13 March 2005, 2272x1704 px, CC BY-SA 2.0, described as bossam (boiled pork slices) with kimchi. Generic dish photo for the Busan bossam and naengmyeon guide (EN/JA/zh-TW); not a photo of any listed restaurant."
+    },
+    {
+      "source": "wikimedia",
+      "file": "Gopchang and yeomtong 1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gopchang_and_yeomtong_1.jpg",
+      "author": "donza",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "commercial_use": true,
+      "attribution_required": true,
+      "modified": "resized via Wikimedia Commons Special:FilePath only",
+      "checked_on": "2026-12-29",
+      "status": "verified",
+      "note": "Commons API checked 2026-12-29: own work by donza (donza.net), photographed 2 August 2018, 820x615 px, CC BY 4.0, described as gopchang (beef small intestine) and yeomtong (beef heart). Generic dish photo for the Busan yanggopchang guide (EN/JA/zh-TW); not a photo of any listed restaurant."
     }
   ]
 }

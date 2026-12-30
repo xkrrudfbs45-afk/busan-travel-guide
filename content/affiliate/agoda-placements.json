@@ -1405,6 +1405,33 @@
       "title": "影島美食日的住宿區域",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住南浦洞・中區，影島大橋、影島和南浦美食街都在步行或短程公車距離內；搭 KTX 則可住釜山站。請先把目的地設為釜山，再比較到最近站牌的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-yanggopchang/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for a Jagalchi yanggopchang night</h2>",
+      "id": "agoda-stay-busan-yanggopchang-guide",
+      "locale": "en",
+      "title": "Where to stay for a Jagalchi yanggopchang night",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near this restaurant. Nampo-dong / Jung-gu puts Jagalchi Market, Nampo and BIFF Square within a short walk; Busan Station suits KTX arrivals. Set the destination to Busan and compare the walk to the nearest exit, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-yanggopchang/index.html",
+      "before": "<h2 id=\"where-to-stay\">チャガルチのヤンコプチャンの夜に泊まるなら</h2>",
+      "id": "agoda-stay-busan-yanggopchang-guide",
+      "locale": "ja",
+      "title": "チャガルチのヤンコプチャンの夜に泊まるなら",
+      "body": "このリンクは釜山全体のホテル検索を開き、この店の近くだけの結果ではありません。南浦洞・中区ならチャガルチ市場、南浦、BIFF広場が徒歩圏内。釜山駅はKTXの発着に便利です。目的地を釜山に設定してから、最寄り出口までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-yanggopchang/index.html",
+      "before": "<h2 id=\"where-to-stay\">吃烤牛腸的夜晚住哪裡</h2>",
+      "id": "agoda-stay-busan-yanggopchang-guide",
+      "locale": "zh-tw",
+      "title": "吃烤牛腸的夜晚住哪裡",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住南浦洞・中區，札嘎其市場、南浦和 BIFF 廣場都在步行距離內；搭 KTX 則可住釜山站。請先把目的地設為釜山，再比較到最近出口的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",

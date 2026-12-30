@@ -476,6 +476,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/guides/seomyeon-neighborhood-guide/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/seomyeon-neighborhood-guide/" />
@@ -483,6 +484,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/ja/guides/seomyeon-neighborhood-guide/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/seomyeon-neighborhood-guide/" />
@@ -490,6 +492,7 @@
   </url>
   <url>
     <loc>https://go2busan.com/zh-tw/guides/seomyeon-neighborhood-guide/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/seomyeon-neighborhood-guide/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/seomyeon-neighborhood-guide/" />
@@ -2839,5 +2842,29 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-bossam-naengmyeon/" />
     <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-bossam-naengmyeon/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-bossam-naengmyeon/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/guides/busan-yanggopchang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-yanggopchang/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ja/guides/busan-yanggopchang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-yanggopchang/" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/zh-tw/guides/busan-yanggopchang/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/guides/busan-yanggopchang/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/guides/busan-yanggopchang/" />
   </url>
 </urlset>
