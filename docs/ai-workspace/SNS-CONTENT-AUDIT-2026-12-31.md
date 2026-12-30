@@ -14,7 +14,7 @@ No active schedule, approved post, state branch, publish log, account variable, 
 ## 1. Active schedule coverage
 Only 10 active records fall in the 15-day window:
 - Instagram: 3 records, all on Dec 31 (US/EN, JP/JA, TW/zh-TW). All are draft and verification=needs_check.
-- Threads: 7 records: TW 4, JP 1, US 2. Six are approved (including evergreen records); one US post is draft/needs_check. The TW Dec 31 08:00 slot is also draft/needs_check.
+- Threads: 7 records: TW 4, JP 1, US 2. Five are approved (including evergreen records); two are draft/needs_check (one TW and one US). The TW Dec 31 08:00 slot is also draft/needs_check.
 - No active schedule records were found for Jan 2–14 on either platform. This is a coverage gap, not a missed-post count.
 
 Local schedule times:
