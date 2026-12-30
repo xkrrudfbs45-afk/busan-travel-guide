@@ -1432,6 +1432,33 @@
       "title": "吃烤牛腸的夜晚住哪裡",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這家餐廳周邊。住南浦洞・中區，札嘎其市場、南浦和 BIFF 廣場都在步行距離內；搭 KTX 則可住釜山站。請先把目的地設為釜山，再比較到最近出口的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-old-school-chinese/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for an old-downtown food day</h2>",
+      "id": "agoda-stay-busan-old-school-chinese-guide",
+      "locale": "en",
+      "title": "Where to stay for an old-downtown food day",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near these restaurants. Nampo-dong / Jung-gu puts both restaurants, Jagalchi Market and Yongdusan Park within a short walk; Busan Station suits KTX arrivals. Set the destination to Busan and compare the walk to the nearest station exit, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-old-school-chinese/index.html",
+      "before": "<h2 id=\"where-to-stay\">旧市街の食べ歩きに泊まるなら</h2>",
+      "id": "agoda-stay-busan-old-school-chinese-guide",
+      "locale": "ja",
+      "title": "旧市街の食べ歩きに泊まるなら",
+      "body": "このリンクは釜山全体のホテル検索を開き、これらの店の近くだけの結果ではありません。南浦洞・中区なら2軒とチャガルチ市場、龍頭山公園が徒歩圏内。釜山駅はKTXの発着に便利です。目的地を釜山に設定してから、最寄り駅・出口までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-old-school-chinese/index.html",
+      "before": "<h2 id=\"where-to-stay\">在舊市區吃一天要住哪裡</h2>",
+      "id": "agoda-stay-busan-old-school-chinese-guide",
+      "locale": "zh-tw",
+      "title": "在舊市區吃一天要住哪裡",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些餐廳周邊。住南浦洞・中區，兩家餐廳、札嘎其市場與龍頭山公園都在步行距離內；搭 KTX 則可住釜山站。請先把目的地設為釜山，再比較到最近車站出口的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
