@@ -3288,9 +3288,9 @@
     ]
   },
   {
-    "title": "釜山田浦咖啡街攻略｜特色咖啡、甜點與巷弄小店",
+    "title": "釜山田浦咖啡街攻略｜田浦站7號出口、咖啡廳甜點與工具街散步",
     "url": "/zh-tw/guides/jeonpo-cafe-street/",
-    "summary": "釜山田浦咖啡街怎麼逛？介紹特色咖啡、甜點店、老工廠改造空間與田浦工具街，附上街區位置與散步建議。",
+    "summary": "釜山田浦咖啡街怎麼逛？從地鐵2號線田浦站7號出口步行約6分鐘，整理特色咖啡、甜點店、老工廠改造空間與田浦工具街，附散步路線與西面串遊建議。",
     "tags": [
       "釜山田浦咖啡街",
       "田浦咖啡街",
@@ -4813,7 +4813,7 @@
     ]
   },
   {
-    "title": "松島海上ケーブルカー：料金・営業時間・アクセス",
+    "title": "釜山 松島海上ケーブルカー｜料金・営業時間・1/1早朝運行・行き方",
     "url": "/ja/guides/songdo-marine-cable-car/",
     "summary": "釜山西区の松島海上ケーブルカー（釜山エアクルーズ）。公式料金と季節の営業時間、2027年1月1日の初日の出早朝営業、エアとクリスタルの違い、行き方、ビジット釜山パスの使い方。",
     "tags": [
@@ -5525,7 +5525,7 @@
   {
     "title": "Michelin Busan 2026–27: Bib Gourmand & New Spots",
     "url": "/guides/busan-michelin-guide-2027/",
-    "summary": "MICHELIN Guide Busan 2026–27: all 20 Bib Gourmand restaurants, the three new 2026 Bib picks (Moemiljip, Songheonjip, Pyeongyangjip) and the three Busan restaurants on Michelin's 2027 pre-release list, with addresses, phones and hours checked 25 December 2026.",
+    "summary": "MICHELIN Guide Busan 2026–27: all 20 Bib Gourmand restaurants, the three new 2026 Bib picks (Moemiljip, Songheonjip, Pyeongyangjip), the three restaurants on Michelin's 2027 pre-release list, and which Jeongjitgan shop Michelin lists (Saha-gu, not the Busan Station namesake) — addresses, phones and hours checked 31 December 2026.",
     "tags": [
       "Michelin Guide Busan",
       "Bib Gourmand",
@@ -5534,13 +5534,15 @@
       "Songheonjip",
       "Pyeongyangjip",
       "Busan food",
-      "Busan restaurants"
+      "Busan restaurants",
+      "Jeongjitgan",
+      "정짓간"
     ]
   },
   {
     "title": "ミシュランガイド釜山 2026–27：ビブグルマン20店と新規掲載店",
     "url": "/ja/guides/busan-michelin-guide-2027/",
-    "summary": "ミシュランガイド釜山2026–27。ビブグルマン20店の一覧、2026年の新規ビブグルマン3店（メミルジプ・ソンホンジプ・ピョンヤンジプ）、2027年先行発表の3店を、公式ページで確認した住所・電話・営業時間つきでまとめます。",
+    "summary": "ミシュランガイド釜山2026–27。ビブグルマン20店の一覧、2026年の新規ビブグルマン3店（メミルジプ・ソンホンジプ・ピョンヤンジプ）、2027年先行発表の3店、そしてミシュランが載せている정짓간は沙下区（新平）の店で釜山駅前の同名店とは別だという点まで、公式ページで確認した住所・電話・営業時間つきでまとめます。",
     "tags": [
       "ミシュランガイド 釜山",
       "ビブグルマン",
@@ -5548,13 +5550,15 @@
       "メミルジプ",
       "ソンホンジプ",
       "ピョンヤンジプ",
-      "釜山 2027"
+      "釜山 2027",
+      "チョンジッカン",
+      "정짓간"
     ]
   },
   {
     "title": "米其林指南釜山 2026–27：必比登20家與新入選餐廳",
     "url": "/zh-tw/guides/busan-michelin-guide-2027/",
-    "summary": "米其林指南釜山 2026–27：必比登推介20家完整名單、2026年新入選3家、2027年先行公布3家，以及官網查得的地址、電話與營業時間整理。",
+    "summary": "米其林指南釜山 2026–27：必比登推介20家完整名單、2026年新入選3家、2027年先行公布3家，並說明米其林收錄的정짓간是沙下區（新平）店、不是釜山站旁同名店，附官網查得的地址、電話與營業時間。",
     "tags": [
       "米其林指南 釜山",
       "必比登",
@@ -5562,7 +5566,9 @@
       "뫼밀집",
       "송헌집",
       "평양집",
-      "釜山 2027"
+      "釜山 2027",
+      "Jeongjitgan",
+      "정짓간"
     ]
   },
   {
