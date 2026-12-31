@@ -1879,3 +1879,13 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
 .article-body ul.check-list{list-style:none;padding-left:0}
 .article-body ul.check-list li{position:relative;padding-left:1.7rem}
 .article-body ul.check-list li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+
+/* ===== Mobile P1 fix — 2026-12-31 mobile UI/design check (390×844) ===== */
+/* G2: guide header on phones is two rows in every language — brand + language pills on top, navigation below — so EN and JA match zh-TW (91px instead of 137px), and the sticky header is opaque so body text no longer shows through it. */
+@media(max-width:600px){
+  body:not(.home-refresh) .site-header{background:#f8fafc;backdrop-filter:none}
+  body:not(.home-refresh) .site-header .nav-wrap,
+  body:not(.home-refresh) .site-header .header-inner{flex-wrap:wrap;gap:2px 12px;row-gap:2px}
+  body:not(.home-refresh) .site-header .header-actions{order:2;margin-left:auto}
+  body:not(.home-refresh) .site-header nav{order:3;flex:0 0 100%;justify-content:flex-start;gap:11px}
+}
