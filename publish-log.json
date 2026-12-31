@@ -4620,6 +4620,17 @@
       "permalink": "https://www.threads.com/@go2busan.tw/post/DhnLc7mm9Wf",
       "published_at": "2026-12-31T12:01:08.505Z",
       "last_error": null
+    },
+    "d58-us-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2026-12-31T23:01:11.774Z",
+      "creation_id": "18057095450656190",
+      "container_created_at": "2026-12-31T23:01:11.774Z",
+      "thread_id": "18123982586607891",
+      "permalink": "https://www.threads.com/@go2busan.us/post/DhoW_V8j7lu",
+      "published_at": "2026-12-31T23:01:11.774Z",
+      "last_error": null
     }
   }
 }
