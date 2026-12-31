@@ -784,3 +784,23 @@ html[lang="ja"] .home-refresh .home-hero h1{word-break:keep-all;overflow-wrap:no
 @media(max-width:600px){
   html[lang="ja"] .home-refresh .home-hero h1{font-size:clamp(34px,9.2vw,48px);letter-spacing:-.02em;line-height:1.22;max-width:calc(100vw - 48px)}
 }
+
+/* ===== Mobile P1 fixes — 2026-12-31 mobile UI/design check (390×844) ===== */
+/* G1: clear the fixed bottom tab bar (61px) so the hero's "all guides" button is no longer half covered at first screen. */
+@media(max-width:720px){
+  .home-refresh .home-hero-inner{padding-top:82px;padding-bottom:10px}
+  .home-refresh .home-hero .hero-script{margin-bottom:8px}
+  .home-refresh .home-hero .hero-intro{margin:14px 0 14px}
+  /* G4: the horizontally scrolling quick-link row now fades at the right edge so the cut-off chip reads as "more to the right". */
+  .home-refresh .search-quick-links{-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent);padding-right:26px;scroll-snap-type:x proximity}
+  /* G3: language pills: 44px tap target and 11px label (earlier showcase rules shrank them to 8px/34px). */
+  .home-refresh .header-actions .language-pill{min-height:44px;min-width:44px;font-size:11px;padding:0 10px}
+}
+@media(max-width:380px){
+  .home-refresh .header-actions .language-pill{min-width:44px;font-size:10px;padding:0 7px}
+}
+/* G5: zh-TW home H1 must not start its second line with the full-width comma. */
+html[lang="zh-Hant-TW"] .home-refresh .home-hero h1,
+html[lang="zh-TW"] .home-refresh .home-hero h1{overflow-wrap:normal;line-break:strict}
+html[lang="zh-Hant-TW"] .home-refresh .home-hero h1 .hero-nowrap,
+html[lang="zh-TW"] .home-refresh .home-hero h1 .hero-nowrap{white-space:nowrap}
