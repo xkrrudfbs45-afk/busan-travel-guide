@@ -1486,6 +1486,33 @@
       "title": "走2號線吃美食要住哪裡",
       "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示這些餐廳周邊。兩家店在地鐵2號線的東西兩端，住中間的西面最方便（也能轉1號線）；想逛舊市區，住釜山站或南浦洞也可以。請先把目的地設為釜山，再比較到最近車站出口的步行距離、房型、含稅總價與取消條件。",
       "button": "查看釜山住宿（Trip.com）"
+    },
+    {
+      "path": "guides/busan-january-2027-winter-events/index.html",
+      "before": "<h2 id=\"where-to-stay\">Where to stay for an indoor January trip</h2>",
+      "id": "agoda-stay-busan-january-2027-winter-events-guide",
+      "locale": "en",
+      "title": "Where to stay for an indoor January trip",
+      "body": "This link opens Trip.com's Busan-wide hotel search, not a list of hotels near any one exhibition. Centum City and Haeundae keep BEXCO, the Busan Museum of Art, Busan Cinema Center and the Haeundae lights in one area; Seomyeon suits the exhibitions there and the transfer to Line 1; Nampo-dong works for Gwangbok-ro. Set the destination to Busan and compare the walk to the nearest station exit, the room type, the total price with taxes and the cancellation terms before booking.",
+      "button": "See Busan stays on Trip.com"
+    },
+    {
+      "path": "ja/guides/busan-january-2027-winter-events/index.html",
+      "before": "<h2 id=\"where-to-stay\">冬の室内観光に便利な宿泊エリア</h2>",
+      "id": "agoda-stay-busan-january-2027-winter-events-guide",
+      "locale": "ja",
+      "title": "冬の室内観光に便利な宿泊エリア",
+      "body": "このリンクは釜山全体のホテル検索を開き、特定の展示の近くだけの結果ではありません。センタムシティ・海雲台ならBEXCO、釜山市立美術館、映画の殿堂、海雲台のイルミネーションが同じエリアにまとまります。西面は西面の展示と1号線への乗り換えに、南浦洞は光復路に便利です。目的地を釜山に設定してから、最寄り駅・出口までの徒歩距離、部屋タイプ、税込総額、キャンセル条件を比べてください。",
+      "button": "釜山の宿を見る（Trip.com）"
+    },
+    {
+      "path": "zh-tw/guides/busan-january-2027-winter-events/index.html",
+      "before": "<h2 id=\"where-to-stay\">1 月室內行程住哪裡</h2>",
+      "id": "agoda-stay-busan-january-2027-winter-events-guide",
+      "locale": "zh-tw",
+      "title": "1 月室內行程住哪裡",
+      "body": "此連結會開啟釜山全市的飯店搜尋，並非只顯示某一展覽周邊。住 Centum City／海雲台，BEXCO、釜山市立美術館、電影殿堂與海雲台燈飾都在同一區；西面方便逛當地展覽並轉 1 號線；南浦洞適合光復路。請先把目的地設為釜山，再比較到最近車站出口的步行距離、房型、含稅總價與取消條件。",
+      "button": "查看釜山住宿（Trip.com）"
     }
   ],
   "allianceid": "11560207",
