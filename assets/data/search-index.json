@@ -1738,14 +1738,17 @@
   {
     "title": "広安里エリアガイド",
     "url": "/ja/guides/gwangalli-neighborhood-guide/",
-    "summary": "広安里ビーチ、広安大橋の夜景、宿の選び方と土曜日のドローンショー。",
+    "summary": "広安里ビーチ、広安大橋の夜景、宿の選び方、土曜日のドローンショー、民楽の海鮮市場とミシュラン掲載の台湾牛肉麺 Yongkangzzie。",
     "tags": [
       "広安里",
       "広安大橋",
       "広安里 ホテル",
       "ドローンショー",
       "エリアガイド",
-      "gwangalli"
+      "gwangalli",
+      "広安里 グルメ",
+      "Yongkangzzie",
+      "民楽"
     ]
   },
   {
@@ -1824,14 +1827,17 @@
   {
     "title": "釜山廣安里一日遊攻略｜海灘、廣安大橋夜景、美食與無人機表演",
     "url": "/zh-tw/guides/gwangalli-neighborhood-guide/",
-    "summary": "釜山廣安里一日遊：廣安站 5 號出口步行約 13 分鐘到海灘；廣安大橋夜景、民樂生魚片市場、冬季週六 19:00・21:00 無人機表演，以及住宿區域怎麼選。",
+    "summary": "釜山廣安里一日遊：廣安站 5 號出口步行約 13 分鐘到海灘；廣安大橋夜景、民樂生魚片市場、米其林收錄的台灣牛肉麵 Yongkangzzie、冬季週六 19:00・21:00 無人機表演，以及住宿區域怎麼選。",
     "tags": [
       "廣安里",
       "廣安大橋",
       "廣安里 住宿",
       "無人機表演",
       "區域指南",
-      "gwangalli"
+      "gwangalli",
+      "廣安里美食",
+      "Yongkangzzie",
+      "米其林"
     ]
   },
   {
@@ -1985,35 +1991,41 @@
   {
     "title": "Where to Eat Near Beomeosa Temple",
     "url": "/guides/beomeosa-food-guide/",
-    "summary": "Find local food around Beomeosa, including duck dishes, mountain vegetable bibimbap and Korean country-style sides.",
+    "summary": "Local food around Beomeosa (duck dishes, sanchae bibimbap, makgeolli), which bus and stop to use from Beomeosa Station, and the hike on to Geumjeongsanseong village.",
     "tags": [
       "Beomeosa food",
       "restaurants near Beomeosa",
       "Busan duck dishes",
       "sanchae bibimbap",
-      "Busan temple trip food"
+      "Busan temple trip food",
+      "Beomeosa bus 90",
+      "Geumjeongsanseong hike"
     ]
   },
   {
     "title": "梵魚寺周辺の食事ガイド",
     "url": "/ja/guides/beomeosa-food-guide/",
-    "summary": "梵魚寺周辺の鴨料理、山菜ビビンバ、チヂミなど山里グルメを紹介。",
+    "summary": "梵魚寺周辺の鴨料理、山菜ビビンバ、マッコリ、梵魚寺駅からのバスと停留所、金井山城マウルまでの登山コース。",
     "tags": [
       "梵魚寺 グルメ",
       "釜山 鴨料理",
       "山菜ビビンバ",
-      "梵魚寺 周辺 食事"
+      "梵魚寺 周辺 食事",
+      "梵魚寺 バス 90番",
+      "金井山城 登山"
     ]
   },
   {
     "title": "梵魚寺周邊吃什麼？鴨肉料理與山菜拌飯",
     "url": "/zh-tw/guides/beomeosa-food-guide/",
-    "summary": "整理梵魚寺周邊的鴨肉料理、山菜拌飯與韓式家常菜。",
+    "summary": "整理梵魚寺周邊的鴨肉料理、山菜拌飯、馬格利酒，從梵魚寺站搭哪班公車、在哪一站下車，以及走到金井山城村的登山路線。",
     "tags": [
       "梵魚寺美食",
       "釜山鴨肉料理",
       "山菜拌飯",
-      "梵魚寺附近餐廳"
+      "梵魚寺附近餐廳",
+      "梵魚寺 90號公車",
+      "金井山城 登山"
     ]
   },
   {
@@ -2788,7 +2800,7 @@
   {
     "title": "Gwangalli Neighborhood Guide",
     "url": "/guides/gwangalli-neighborhood-guide/",
-    "summary": "Beach, Gwangan Bridge views, where to stay and the Saturday drone show.",
+    "summary": "Beach, Gwangan Bridge views, where to stay, the Saturday drone show, and where to eat: the Millak seafood markets and Yongkangzzie, a Michelin-listed Taiwanese beef noodle shop.",
     "tags": [
       "gwangalli",
       "gwangalli beach",
@@ -2797,6 +2809,9 @@
       "drone show",
       "suyeong",
       "neighborhood",
+      "Gwangalli food",
+      "Yongkangzzie",
+      "Millak",
       "廣安里",
       "広安里",
       "광안리"
