@@ -276,6 +276,22 @@
         return;
       }
 
+      // Partner / advertising page inquiry button (partner.html, /ja/partner.html, /zh-tw/partner.html, /ko/partner.html):
+      // a mailto link that opens the visitor's mail app. Records the page language and the button's placement.
+      // Not a partner or booking click.
+      const partnerInquiry = link.closest('[data-partner-inquiry]');
+      if (partnerInquiry && /^mailto:/i.test(link.getAttribute('href') || '')) {
+        window.gtag('event', 'partner_inquiry_click', {
+          partner_inquiry_locale: (document.documentElement.lang || '').slice(0, 12),
+          partner_inquiry_placement: partnerInquiry.getAttribute('data-partner-inquiry') || '',
+          page_path: window.location.pathname,
+          page_location: window.location.href,
+          link_text: (link.innerText || link.getAttribute('aria-label') || '').trim().slice(0, 100),
+          transport_type: 'beacon'
+        });
+        return;
+      }
+
       const guidePlacement = link.closest('[data-local-experience-card]')
         ? 'local_experience_card'
         : (link.closest('.trend-card')

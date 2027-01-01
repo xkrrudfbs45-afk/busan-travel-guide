@@ -76,7 +76,39 @@
   </url>
   <url>
     <loc>https://go2busan.com/partner.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/partner.html" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go2busan.com/ko/partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/partner.html" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ja/partner.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/partner.html" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go2busan.com/ko/partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/partner.html" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/zh-tw/partner.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/partner.html" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go2busan.com/ko/partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/partner.html" />
+  </url>
+  <url>
+    <loc>https://go2busan.com/ko/partner.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go2busan.com/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go2busan.com/ja/partner.html" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go2busan.com/zh-tw/partner.html" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go2busan.com/ko/partner.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go2busan.com/partner.html" />
   </url>
   <url>
     <loc>https://go2busan.com/disclosure.html</loc>

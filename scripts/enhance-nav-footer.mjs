@@ -34,6 +34,7 @@ const LOCALES = {
       ["Editorial policy", "/editorial-policy.html"],
       ["Disclosure", "/disclosure.html"],
       ["Privacy", "/privacy.html"],
+      ["Partner / Ads", "/partner.html"],
     ],
   },
   ja: {
@@ -52,6 +53,7 @@ const LOCALES = {
       ["編集方針", "/ja/editorial-policy.html"],
       ["広告表記", "/ja/disclosure.html"],
       ["プライバシー", "/ja/privacy.html"],
+      ["広告・提携", "/ja/partner.html"],
     ],
   },
   "zh-tw": {
@@ -70,6 +72,7 @@ const LOCALES = {
       ["編輯方針", "/zh-tw/editorial-policy.html"],
       ["廣告揭露", "/zh-tw/disclosure.html"],
       ["隱私權", "/zh-tw/privacy.html"],
+      ["廣告與合作", "/zh-tw/partner.html"],
     ],
   },
   "zh-cn": {
@@ -105,6 +108,7 @@ const LOCALES = {
       ["소개(영문)", "/about.html"],
       ["제휴 안내(영문)", "/disclosure.html"],
       ["개인정보(영문)", "/privacy.html"],
+      ["광고·제휴 문의", "/ko/partner.html"],
     ],
   },
 };
