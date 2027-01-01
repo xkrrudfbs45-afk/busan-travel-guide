@@ -5773,9 +5773,9 @@
     ]
   },
   {
-    "title": "Busan Pyeongyang Naengmyeon: Haeundae & Suyeong Cold Noodles",
+    "title": "Busan Pyeongyang Naengmyeon: Haeundae, Suyeong & Nampo Cold Noodles",
     "url": "/guides/busan-pyeongyang-naengmyeon/",
-    "summary": "Where to eat pyeongyang naengmyeon in Busan: Geodae Gomtang in Haeundae (07:00–21:00, gomtang ₩19,000) plus Michelin Bib Gourmand cold-noodle picks Baekil Pyeongnaeng, Buda Myeonok and Moemiljip, and 2027 pre-release Yangkyungoak.",
+    "summary": "Where to eat pyeongyang naengmyeon in Busan: Geodae Gomtang in Haeundae (07:00–21:00, gomtang ₩19,000), Michelin Bib Gourmand picks Baekil Pyeongnaeng, Buda Myeonok and Moemiljip, 2027 pre-release Yangkyungoak, Dammiok near Nampo (11:00–15:00 and 17:00–21:00) and Gijang Cheot Naengmyeon in Namcheon-dong.",
     "tags": [
       "busan pyeongyang naengmyeon",
       "busan naengmyeon",
@@ -5788,13 +5788,18 @@
       "부다면옥",
       "Moemiljip",
       "뫼밀집",
-      "Haeundae cold noodles"
+      "Haeundae cold noodles",
+      "Dammiok",
+      "담미옥",
+      "Gijang Cheot Naengmyeon",
+      "기장첫냉면",
+      "Nampo naengmyeon"
     ]
   },
   {
-    "title": "釜山 平壌冷麺ガイド：海雲台・水営の冷麺店とビブグルマン",
+    "title": "釜山 平壌冷麺ガイド：海雲台・水営・南浦の冷麺店とビブグルマン",
     "url": "/ja/guides/busan-pyeongyang-naengmyeon/",
-    "summary": "釜山で平壌冷麺を食べるなら。海雲台の거대곰탕（07:00〜21:00・コムタン₩19,000）と、ミシュランのビブグルマン冷麺店（백일평냉・부다면옥・뫼밀집）、2027年先行発表の양경옥を公式情報から整理。",
+    "summary": "釜山で平壌冷麺を食べるなら。海雲台の거대곰탕（07:00〜21:00・コムタン₩19,000）、ミシュランのビブグルマン冷麺店（백일평냉・부다면옥・뫼밀집）、2027年先行発表の양경옥、南浦近くの담미옥、水営区の기장첫냉면を公式情報から整理。",
     "tags": [
       "釜山 平壌冷麺",
       "釜山 冷麺",
@@ -5805,13 +5810,16 @@
       "뫼밀집",
       "양경옥",
       "海雲台 冷麺",
-      "韓国 冷麺"
+      "韓国 冷麺",
+      "담미옥",
+      "기장첫냉면",
+      "南浦 冷麺"
     ]
   },
   {
-    "title": "釜山平壤冷麵指南：海雲台・水營的冷麵與必比登推薦",
+    "title": "釜山平壤冷麵指南：海雲台・水營・南浦的冷麵與必比登推薦",
     "url": "/zh-tw/guides/busan-pyeongyang-naengmyeon/",
-    "summary": "在釜山吃平壤冷麵：海雲台的거대곰탕（07:00–21:00・牛骨湯₩19,000）與米其林必比登的冷麵店（백일평냉・부다면옥・뫼밀집）、2027 先行公布的양경옥，整理自官方資料。",
+    "summary": "在釜山吃平壤冷麵：海雲台的거대곰탕（07:00–21:00・牛骨湯₩19,000）、米其林必比登冷麵店（백일평냉・부다면옥・뫼밀집）、2027 先行公布的양경옥、南浦近的담미옥、水營區的기장첫냉면，整理自官方資料。",
     "tags": [
       "釜山 平壤冷麵",
       "釜山 冷麵",
@@ -5822,7 +5830,10 @@
       "뫼밀집",
       "양경옥",
       "海雲台 冷麵",
-      "韓國 冷麵"
+      "韓國 冷麵",
+      "담미옥",
+      "기장첫냉면",
+      "南浦 冷麵"
     ]
   },
   {
@@ -6276,7 +6287,7 @@
   {
     "title": "범어사 맛집 가이드: 오리불고기·산채비빔밥·가는 길",
     "url": "/ko/guides/beomeosa-food-guide/",
-    "summary": "범어사 가는 길에 먹을 만한 것들. 오리불고기와 산채비빔밥, 파전·도토리묵·막걸리, 90번 버스 타는 곳과 금정산성까지 이어지는 등산 코스를 정리했습니다.",
+    "summary": "범어사 가는 길에 먹을 만한 것들. 금정구 공식 목록의 오리불고기 식당과 산채비빔밥, 파전·도토리묵·막걸리, 90번 버스 타는 곳과 금정산성까지 이어지는 등산 코스를 정리했습니다.",
     "tags": [
       "여행 가이드",
       "범어사",
@@ -6325,7 +6336,7 @@
   {
     "title": "광안리 가이드: 맛집·드론쇼 시간·숙소 고르기",
     "url": "/ko/guides/gwangalli-neighborhood-guide/",
-    "summary": "광안대교를 마주한 광안리 해변. 민락 회센터, 미쉐린 수록 우육탕면집 융캉찌에, 아침 재첩국, 계절별 드론쇼 시간과 귀가 동선까지 정리했습니다.",
+    "summary": "광안대교를 마주한 광안리 해변. 민락회타운·민락어민활어직판장 주문 팁(상차림비·무게·주차), 미쉐린 수록 우육탕면집 융캉찌에, 아침 재첩국, 계절별 드론쇼 시간과 귀가 동선까지 정리했습니다.",
     "tags": [
       "여행 가이드",
       "광안리",
@@ -6339,7 +6350,7 @@
   {
     "title": "해운대 맛집 가이드: 시장·복국·국밥·오반장 숯불구이",
     "url": "/ko/guides/haeundae-food-guide/",
-    "summary": "해운대에서 뭘 먹을지 고민이라면. 해운대시장 분식, 포장마차 해산물, 양대창, 숯불 갈매기살 오반장, 복국, 할매국밥까지 동선별로 정리했습니다.",
+    "summary": "해운대에서 뭘 먹을지 고민이라면. 해운대시장 분식과 곰장어, 포장마차 해산물, 팔팔양대창 메뉴·가격, 오반장 숯불 갈매기살, 금수복국·박옥희할매집 복국, 해운대원조할매국밥까지 동선별로 정리했습니다.",
     "tags": [
       "여행 가이드",
       "해운대",
@@ -6365,7 +6376,7 @@
   {
     "title": "남포동 깡통시장 먹거리: 깡돼후·유부전골·야시장",
     "url": "/ko/guides/kkangtong-market-food-guide/",
-    "summary": "부평깡통시장에서 뭘 먹을까. 깡돼후 돼지갈비튀김, 유부전골, 남포쭈꾸미, 18번완당집, 야시장 시간과 남포 먹거리 산책 코스까지 정리했습니다.",
+    "summary": "부평깡통시장에서 뭘 먹을까. 깡돼후 돼지갈비튀김, 시장 분식, 깡통골목할매유부전골, 남포쭈꾸미, 18번완당집, 야시장 시간과 주차·남포 먹거리 산책 코스까지 정리했습니다.",
     "tags": [
       "여행 가이드",
       "남포동",
