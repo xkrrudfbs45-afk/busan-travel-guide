@@ -82,7 +82,7 @@ for (const file of htmlFiles) {
   const lang = (html.match(/<html\b[^>]*\blang\s*=\s*["']([^"']+)["']/i) || [])[1];
   // CJK characters take roughly twice the SERP width of Latin characters, so the
   // English 70–170 character range would flag almost every Japanese/Chinese page.
-  const cjk = /^(ja|zh)/i.test(lang || "");
+  const cjk = /^(ja|zh|ko)/i.test(lang || "");
   const [descMin, descMax] = cjk ? [35, 110] : [70, 170];
   const description = metaContent(html, "name", "description");
   if (!description) {

@@ -1889,3 +1889,14 @@ body:not(.home-refresh) .site-footer .footer-disclosure{
   body:not(.home-refresh) .site-header .header-actions{order:2;margin-left:auto}
   body:not(.home-refresh) .site-header nav{order:3;flex:0 0 100%;justify-content:flex-start;gap:11px}
 }
+
+/* ===== Korean pill (2027-01 /ko/ pilot): keep the phone header at two rows ===== */
+/* A fourth language pill (한국어) pushed 4-pill pages onto a third header row at 360px. Pills stay 44px tall;
+   they get tighter side padding, and the navigation row scrolls sideways instead of wrapping. */
+@media(max-width:600px){
+  body:not(.home-refresh) .site-header .header-actions{gap:4px}
+  body:not(.home-refresh) .site-header .header-actions .language-pill{padding-inline:7px;font-size:10px}
+  body:not(.home-refresh) .site-header nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  body:not(.home-refresh) .site-header nav::-webkit-scrollbar{display:none}
+  body:not(.home-refresh) .site-header nav a{flex:0 0 auto}
+}

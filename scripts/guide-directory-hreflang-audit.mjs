@@ -1,10 +1,10 @@
 #!/usr/bin/env node
-// Guide-directory language cluster audit (issue #548): EN / JA / zh-TW / zh-CN directory pages must each
+// Guide-directory language cluster audit (issue #548): EN / JA / zh-TW / zh-CN / ko directory pages must each
 // have a self canonical, all four reciprocal hreflang alternates plus x-default (EN), a visible switcher to the
 // other three directories, and one matching reciprocal cluster per URL in sitemap.xml.
 import { readFileSync } from "node:fs";
 const SITE = "https://go2busan.com";
-const PAGES = { en: "/guides/", ja: "/ja/guides/", "zh-TW": "/zh-tw/guides/", "zh-CN": "/zh-cn/guides/" };
+const PAGES = { en: "/guides/", ja: "/ja/guides/", "zh-TW": "/zh-tw/guides/", "zh-CN": "/zh-cn/guides/", ko: "/ko/guides/" };
 const problems = [];
 const file = (p) => p.replace(/^\//, "") + "index.html";
 for (const [lang, path] of Object.entries(PAGES)) {
@@ -32,4 +32,4 @@ for (const path of Object.values(PAGES)) {
   }
 }
 if (problems.length) { for (const p of problems) console.error("guide-directory-hreflang: " + p); process.exit(1); }
-console.log("Guide directory hreflang audit passed: 4 pages, reciprocal EN/JA/zh-TW/zh-CN + x-default, sitemap cluster OK");
+console.log(`Guide directory hreflang audit passed: ${Object.keys(PAGES).length} pages, reciprocal EN/JA/zh-TW/zh-CN/ko + x-default, sitemap cluster OK`);

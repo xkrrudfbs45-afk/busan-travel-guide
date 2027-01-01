@@ -16,7 +16,30 @@
   var pageLang = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
   var isJapanese = pageLang.indexOf('ja') === 0;
   var isTraditionalChinese = pageLang.indexOf('zh-tw') === 0 || pageLang.indexOf('zh-hant') === 0;
-  var T = isJapanese
+  var isKorean = pageLang.indexOf('ko') === 0;
+  var T = isKorean
+    ? {
+        lang: 'ko',
+        frameTitle: '부산 장소를 표시한 인터랙티브 지도',
+        unavailable: '지금은 인터랙티브 지도를 불러올 수 없습니다. 아래 각 장소에서 구글 지도를 열 수 있습니다.',
+        busan: '부산',
+        one: '곳',
+        many: '곳',
+        saveBtn: '저장',
+        savedBtn: '저장됨 ✓',
+        savedCount: '저장한 곳: {n}',
+        savedOnly: '저장한 곳만 보기 ({n})',
+        clearBtn: '비우기',
+        savedHint: '장소의 ‘저장’을 누르면 이 기기에만 저장됩니다.',
+        savedEmpty: '아직 저장한 곳이 없습니다. 장소의 ‘저장’을 눌러 추가하세요.',
+        savedEmptyFilter: '이 조건에 맞는 저장한 곳이 없습니다. ‘전체 지역’이나 ‘전체 종류’를 누르거나 ‘저장한 곳만 보기’를 끄세요.',
+        emptyFilter: '두 조건에 모두 맞는 곳이 없습니다. ‘전체 지역’이나 ‘전체 종류’를 눌러 보세요.',
+        routeLimit: '구글 지도 경로는 최대 11곳까지라서, 저장한 {n}곳 중 처음 11곳으로 경로를 만듭니다.',
+        shareBtn: '이 화면 링크 복사',
+        copied: '링크를 복사했습니다',
+        copyFail: '복사하지 못했습니다. 주소창의 링크를 복사해 주세요.'
+      }
+    : isJapanese
     ? {
         lang: 'ja',
         frameTitle: '釜山のスポットを示すインタラクティブマップ',

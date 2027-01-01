@@ -29,13 +29,13 @@ jobs:
       - name: Verify localized first-trip checklist
         run: node scripts/test-first-trip-checklist.mjs
 
-      - name: Verify deterministic EN/JA/zh-TW Busan map generation
+      - name: Verify deterministic EN/JA/zh-TW/KO Busan map generation
         run: |
           python3 scripts/geocode-busan-map.py --check
           python3 scripts/generate-busan-map.py
-          git diff --exit-code -- guides/busan-map/index.html ja/guides/busan-map/index.html zh-tw/guides/busan-map/index.html
+          git diff --exit-code -- guides/busan-map/index.html ja/guides/busan-map/index.html zh-tw/guides/busan-map/index.html ko/guides/busan-map/index.html
           python3 scripts/generate-busan-map.py
-          git diff --exit-code -- guides/busan-map/index.html ja/guides/busan-map/index.html zh-tw/guides/busan-map/index.html
+          git diff --exit-code -- guides/busan-map/index.html ja/guides/busan-map/index.html zh-tw/guides/busan-map/index.html ko/guides/busan-map/index.html
           python3 - <<'PY'
           import json, re
           from pathlib import Path
@@ -44,6 +44,7 @@ jobs:
               (Path("guides/busan-map/index.html"), ""),
               (Path("ja/guides/busan-map/index.html"), "ja"),
               (Path("zh-tw/guides/busan-map/index.html"), "zh-tw"),
+              (Path("ko/guides/busan-map/index.html"), "ko"),
           ]
           import ast
           src = Path("scripts/generate-busan-map.py").read_text(encoding="utf-8")
