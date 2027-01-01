@@ -21,7 +21,7 @@ WRITE = "--write" in sys.argv[1:]
 SITEMAP = Path("sitemap.xml")
 INDEX = Path("assets/data/search-index.json")
 SITE = "https://go2busan.com"
-LOCALES = ["en", "ja", "zh-tw", "zh-cn"]
+LOCALES = ["en", "ja", "zh-tw", "zh-cn", "ko"]
 
 # Words that carry no search value in a Busan travel guide index.
 STOP = {
@@ -39,7 +39,7 @@ def squash(text: str) -> str:
 
 
 def locale_of(path: str) -> str:
-    match = re.match(r"^/(ja|zh-tw|zh-cn)/", path)
+    match = re.match(r"^/(ja|zh-tw|zh-cn|ko)/", path)
     return match.group(1) if match else "en"
 
 
@@ -51,7 +51,7 @@ def sitemap_guide_paths() -> list[str]:
         loc = loc.strip().replace(SITE, "")
         if not loc.endswith("/"):
             continue
-        if not re.match(r"^/(?:ja|zh-tw|zh-cn)?/?guides/.+", loc):
+        if not re.match(r"^/(?:ja|zh-tw|zh-cn|ko)?/?guides/.+", loc):
             continue
         paths.append(loc)
     return paths
@@ -148,7 +148,7 @@ def main() -> int:
     if WRITE and added:
         # Group the new entries by guide slug so the locales of one guide sit together.
         def sort_key(entry: dict) -> tuple[str, int]:
-            slug = re.sub(r"^/(?:ja|zh-tw|zh-cn)?/?guides/", "", entry["url"])
+            slug = re.sub(r"^/(?:ja|zh-tw|zh-cn|ko)?/?guides/", "", entry["url"])
             return slug, LOCALES.index(locale_of(entry["url"]))
 
         added.sort(key=sort_key)

@@ -22,7 +22,21 @@
   const isTraditionalChinese = language.includes('zh-tw') || language.includes('zh-hant');
   const privacyPath = isJapanese ? '/ja/privacy.html' : (isTraditionalChinese ? '/zh-tw/privacy.html' : '/privacy.html');
   const disclosurePath = isJapanese ? '/ja/disclosure.html' : (isTraditionalChinese ? '/zh-tw/disclosure.html' : '/disclosure.html');
-  const copy = language.startsWith('ja')
+  const copy = language.startsWith('ko')
+    ? {
+        title: '개인정보 설정',
+        body: '사이트 개선을 위해 선택 사항인 방문 분석을 사용할 수 있습니다. 허용하지 않아도 사이트는 그대로 이용할 수 있습니다.',
+        accept: '분석 허용',
+        reject: '거부',
+        privacy: '개인정보 처리방침(영문)',
+        choices: '분석 설정 변경',
+        disclosure: '제휴 링크 안내(영문)',
+        noticeTitle: '방문 분석 안내',
+        noticeBody: '어떤 가이드가 여행자에게 도움이 되는지 알기 위해 Google 애널리틱스를 사용합니다. 광고에는 쓰지 않습니다. 언제든 끌 수 있고, 꺼도 사이트는 똑같이 이용할 수 있습니다.',
+        noticeOk: '확인',
+        noticeOff: '분석 끄기'
+      }
+    : (language.startsWith('ja')
     ? {
         title: 'プライバシー設定',
         body: 'サイトの改善に役立てるため、任意のアクセス解析を利用できます。許可しない場合もサイトは通常どおり利用できます。',
@@ -76,7 +90,7 @@
           noticeBody: 'We use Google Analytics to see which guides help travelers. It is not used for advertising. You can turn it off at any time and the site works the same.',
           noticeOk: 'OK',
           noticeOff: 'Turn off analytics'
-        }));
+        })));
 
   // Opt-in is required where the browser time zone is in Europe (EU/EEA, UK, Switzerland and neighbours).
   // If the time zone cannot be read, fall back to opt-in.
@@ -267,12 +281,12 @@
         : (link.closest('.trend-card')
           ? 'guide_card'
           : (link.closest('.category-tile') ? 'category_tile' : ''));
-      const isGuidePath = /^\/(?:ja\/|zh-tw\/)?guides\//.test(new URL(link.href, window.location.href).pathname);
+      const isGuidePath = /^\/(?:ja\/|zh-tw\/|ko\/)?guides\//.test(new URL(link.href, window.location.href).pathname);
       if (guidePlacement && isGuidePath) {
         const guidePath = new URL(link.href, window.location.href).pathname;
         const guideLocale = guidePath.startsWith('/ja/')
           ? 'ja'
-          : (guidePath.startsWith('/zh-tw/') ? 'zh-TW' : 'en');
+          : (guidePath.startsWith('/zh-tw/') ? 'zh-TW' : (guidePath.startsWith('/ko/') ? 'ko' : 'en'));
         window.gtag('event', 'guide_navigation_click', {
           guide_url: link.href,
           guide_title: (link.querySelector('.trend-copy h3')?.innerText || link.innerText || '').trim().slice(0, 100),

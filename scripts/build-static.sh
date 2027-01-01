@@ -17,7 +17,7 @@ rm -rf public
 mkdir -p public
 
 # Copy only known public website paths. Do not publish the repository root.
-for dir in assets guides ja zh-tw zh-cn; do
+for dir in assets guides ja zh-tw zh-cn ko; do
   if [ ! -d "$dir" ]; then
     echo "Required public directory missing: $dir" >&2
     exit 1
@@ -42,7 +42,7 @@ for path in public/docs public/marketing public/render.yaml public/README.md; do
 done
 
 # Smoke-check the primary entry points and shared assets before deployment.
-for path in public/index.html public/ja/index.html public/zh-tw/index.html public/zh-cn/index.html public/zh-cn/guides/index.html public/zh-cn/guides/first-trip/index.html public/zh-cn/guides/gimhae-airport-to-city/index.html public/zh-cn/guides/where-to-stay-busan/index.html public/zh-cn/guides/local-food-by-neighborhood/index.html public/sitemap.xml public/ads.txt public/assets/styles.css public/assets/js/analytics.js; do
+for path in public/index.html public/ja/index.html public/zh-tw/index.html public/zh-cn/index.html public/zh-cn/guides/index.html public/zh-cn/guides/first-trip/index.html public/zh-cn/guides/gimhae-airport-to-city/index.html public/zh-cn/guides/where-to-stay-busan/index.html public/zh-cn/guides/local-food-by-neighborhood/index.html public/ko/index.html public/ko/guides/index.html public/ko/guides/busan-map/index.html public/sitemap.xml public/ads.txt public/assets/styles.css public/assets/js/analytics.js; do
   if [ ! -f "$path" ]; then
     echo "Required built file missing: $path" >&2
     exit 1

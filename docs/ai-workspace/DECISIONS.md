@@ -1,3 +1,11 @@
+## 2027-01-01 — Open a Korean (/ko/) pilot and a key-free interactive map
+
+- **Decision (owner request, 2027-01-01):** Open a small Korean pilot under `/ko/` because Korea was the #3 country in GA4 for the last 7 days. Phase 1 is 11 URLs: home, guide directory, the Busan food map and 8 guides that reuse the EN slugs. Expand by measured demand (GSC/GA4 on `/ko/` pages), not by bulk translation.
+- **Localization:** Natural Korean written for Korean travellers, not a literal translation. Drop foreigner-only content. Keep venue facts, prices, hours, sources and check dates identical to the EN source page.
+- **hreflang:** Add reciprocal `ko` alternates only inside clusters that have a Korean page. The visible 한국어 pill appears site-wide and falls back to `/ko/` when no Korean counterpart exists.
+- **Map:** Replace the unused Google Maps Embed setup with self-hosted Leaflet and OpenStreetMap tiles. There is no API key, paid service or secret. Pins are drawn only for coordinates verified against the guide's address (`scripts/geocode-busan-map.py`).
+- **Release:** Two PRs (map, then the stacked Korean pilot). No merge or deployment without explicit owner approval.
+
 ## 2026-11-18 — Add a controlled mainland-China market pilot
 
 - **Decision:** Add mainland China as a separate Simplified Chinese (zh-CN) pilot market alongside the Taiwan Traditional Chinese (zh-TW) programme. Taiwan remains the first established growth market; mainland China is now an active expansion track, not a replacement.

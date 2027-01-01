@@ -3,8 +3,9 @@
   'use strict';
   const doc = document;
   const lang = (doc.documentElement.lang || 'en').toLowerCase();
-  const loc = lang.startsWith('ja') ? 'ja' : (lang.includes('zh') ? 'tw' : 'en');
+  const loc = lang.startsWith('ja') ? 'ja' : (lang.startsWith('ko') ? 'ko' : (lang.includes('zh') ? 'tw' : 'en'));
   const L = {
+    ko: { share: '공유', copy: '링크 복사', copied: '링크를 복사했습니다', top: '맨 위로', section: '이 항목 링크 복사', jump: '항목으로 이동', suggest: '이 가이드는 한국어로도 볼 수 있습니다.', suggestBtn: '한국어로 보기', close: '닫기', cont: '이어서 읽기', search: '가이드 검색', ko: '한국어 복사', koDone: '한국어를 복사했습니다', show: '크게 보기', fbQ: '이 가이드가 도움이 됐나요?', fbYes: '네', fbNo: '아니요', fbThanks: '고맙습니다. 가이드를 다듬는 데 참고하겠습니다.' },
     en: { share: 'Share', copy: 'Copy link', copied: 'Link copied', top: 'Back to top', section: 'Copy link to this section', jump: 'Jump to a section', suggest: 'This guide is also available in English.', suggestBtn: 'Read in English', close: 'Close', cont: 'Continue reading', search: 'Search guides', ko: 'Copy Korean', koDone: 'Korean copied', show: 'Show large', fbQ: 'Was this guide helpful?', fbYes: 'Yes', fbNo: 'Not really', fbThanks: 'Thanks — your feedback helps us improve this guide.' },
     ja: { share: '共有', copy: 'リンクをコピー', copied: 'リンクをコピーしました', top: 'ページの先頭へ', section: 'このセクションのリンクをコピー', jump: 'セクションへ移動', suggest: 'この記事は日本語でも読めます。', suggestBtn: '日本語で読む', close: '閉じる', cont: '続きを読む', search: 'ガイドを検索', ko: '韓国語をコピー', koDone: '韓国語をコピーしました', show: '大きく表示', fbQ: 'このガイドは役に立ちましたか？', fbYes: 'はい', fbNo: 'いまひとつ', fbThanks: 'ありがとうございます。ガイドの改善に役立てます。' },
     tw: { share: '分享', copy: '複製連結', copied: '已複製連結', top: '回到頁首', section: '複製此段落連結', jump: '跳到段落', suggest: '這篇文章也有繁體中文版。', suggestBtn: '閱讀繁體中文版', close: '關閉', cont: '繼續閱讀', search: '搜尋指南', ko: '複製韓文', koDone: '已複製韓文', show: '放大顯示', fbQ: '這篇指南對你有幫助嗎？', fbYes: '有幫助', fbNo: '還不夠', fbThanks: '謝謝你的回饋，我們會用來改善指南。' },
@@ -23,8 +24,8 @@
     if (text) n.textContent = text;
     return n;
   };
-  const isGuide = /^\/(?:ja\/|zh-tw\/)?guides\/[^/]+\/?$/.test(location.pathname);
-  const isHome = /^\/(?:ja\/|zh-tw\/)?$/.test(location.pathname);
+  const isGuide = /^\/(?:ja\/|zh-tw\/|ko\/)?guides\/[^/]+\/?$/.test(location.pathname);
+  const isHome = /^\/(?:ja\/|zh-tw\/|ko\/)?$/.test(location.pathname);
   const article = doc.querySelector('.article-body');
 
   // Toast (polite live region) shared by copy actions.
@@ -137,11 +138,14 @@
       if (p.startsWith('en')) break;
       if (p.startsWith('ja') && alts.ja) { target = { key: 'ja', url: alts.ja }; break; }
       if (/^zh-(tw|hant|hk|mo)/.test(p) && alts['zh-tw']) { target = { key: 'tw', url: alts['zh-tw'] }; break; }
+      if (p.startsWith('ko') && alts.ko) { target = { key: 'ko', url: alts.ko }; break; }
     }
     if (!target || new URL(target.url).pathname === location.pathname) return;
     const T = target.key === 'ja'
       ? { text: 'この記事は日本語でも読めます。', btn: '日本語で読む', close: '閉じる', lang: 'ja' }
-      : { text: '這篇文章也有繁體中文版。', btn: '閱讀繁體中文版', close: '關閉', lang: 'zh-TW' };
+      : (target.key === 'ko'
+        ? { text: '이 가이드는 한국어로도 볼 수 있습니다.', btn: '한국어로 보기', close: '닫기', lang: 'ko' }
+        : { text: '這篇文章也有繁體中文版。', btn: '閱讀繁體中文版', close: '關閉', lang: 'zh-TW' });
     const box = el('div', { class: 'g2b-suggest', role: 'region', lang: T.lang, 'aria-label': T.text });
     box.appendChild(el('p', {}, T.text));
     const go = el('a', { class: 'g2b-btn g2b-btn-solid', href: target.url, hreflang: T.lang }, T.btn);

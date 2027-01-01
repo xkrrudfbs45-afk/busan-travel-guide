@@ -89,15 +89,34 @@ const LOCALES = {
       ["隐私权", "/privacy.html"],
     ],
   },
+  // Korean pilot (2027-01): home, guides directory, map and a small set of guides.
+  ko: {
+    prefix: "/ko/",
+    home: "/ko/",
+    navLabel: "주요 메뉴",
+    nav: [
+      ["여행 가이드", "/ko/guides/"],
+      ["맛집 지도", "/ko/guides/busan-map/"],
+      ["해운대 맛집", "/ko/guides/haeundae-food-guide/"],
+      ["광안리", "/ko/guides/gwangalli-neighborhood-guide/"],
+    ],
+    footer: [
+      ["가이드 전체", "/ko/guides/"],
+      ["소개(영문)", "/about.html"],
+      ["제휴 안내(영문)", "/disclosure.html"],
+      ["개인정보(영문)", "/privacy.html"],
+    ],
+  },
 };
 
-const PILL_LABEL = { en: "EN", ja: "日本語", "zh-TW": "繁體中文", "zh-CN": "简体中文" };
-const PILL_LANG = { en: "en", ja: "ja", "zh-TW": "zh-Hant-TW", "zh-CN": "zh-CN" };
+const PILL_LABEL = { en: "EN", ja: "日本語", "zh-TW": "繁體中文", "zh-CN": "简体中文", ko: "한국어" };
+const PILL_LANG = { en: "en", ja: "ja", "zh-TW": "zh-Hant-TW", "zh-CN": "zh-CN", ko: "ko" };
 
 const localeOf = (rel) => {
   if (rel.startsWith("ja/")) return "ja";
   if (rel.startsWith("zh-tw/")) return "zh-tw";
   if (rel.startsWith("zh-cn/")) return "zh-cn";
+  if (rel.startsWith("ko/")) return "ko";
   return "en";
 };
 
@@ -139,7 +158,9 @@ function navHtml(locale, keepId) {
 }
 
 function switcherHtml(locale, alts) {
-  const order = ["en", "ja", "zh-TW", "zh-CN"];
+  // 한국어 is offered on every page: it links to the Korean counterpart when one exists and
+  // otherwise falls back to the Korean home page, so the pill never leads to a missing page.
+  const order = ["en", "ja", "zh-TW", "zh-CN", "ko"];
   const pills = [];
   for (const lang of order) {
     if (lang === (locale === "zh-tw" ? "zh-TW" : locale === "zh-cn" ? "zh-CN" : locale)) continue;
@@ -276,10 +297,21 @@ for (const file of walk(ROOT)) {
     html = html.replace(footerMatch[1], inner);
   }
 
+  // --- Korean pilot: the shared enhancers treat /ko/ as English, so localise what they injected ---
+  if (locale === "ko") {
+    html = html.replace(/<nav class="shell footer-plan"[^>]*>[\s\S]*?<\/nav>/, () => {
+      const links = [["가이드 전체", "/ko/guides/"], ["맛집 지도", "/ko/guides/busan-map/"], ["해운대 맛집", "/ko/guides/haeundae-food-guide/"], ["광안리", "/ko/guides/gwangalli-neighborhood-guide/"], ["깡통시장", "/ko/guides/kkangtong-market-food-guide/"], ["1월 행사", "/ko/guides/busan-january-2027-winter-events/"]]
+        .filter(([, href]) => exists(href))
+        .map(([label, href]) => `<a href="${href}">${label}</a>`).join("");
+      return `<nav class="shell footer-plan" aria-label="여행 준비"><strong>여행 준비</strong>${links}</nav>`;
+    });
+    html = html.replace('<div class="footer-social" aria-label="Follow Go2Busan"><span>Follow Go2Busan</span>', '<div class="footer-social" aria-label="Go2Busan 소식 받기"><span>Go2Busan 소식 받기</span>');
+  }
+
   // --- language roots without a trailing slash -----------------------------------------------
   // /ja and /ja/ both return 200, so a breadcrumb or logo that links to /ja duplicates the
   // canonical /ja/ URL. Normalise the exact hrefs anywhere on the page.
-  for (const root of ["/ja", "/zh-tw", "/zh-cn"]) {
+  for (const root of ["/ja", "/zh-tw", "/zh-cn", "/ko"]) {
     const re = new RegExp(`href="${root}"`, "g");
     if (re.test(html)) {
       html = html.replace(re, `href="${root}/"`);

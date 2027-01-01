@@ -54,6 +54,7 @@ LOC = {
  '/guides/beomeosa-food-guide/': 'beomeosa-food-guide',
 }
 LOC_BY_LANG = {
+ 'ko': {'/guides/haeundae-food-guide/': 'haeundae-food-guide', '/guides/gwangalli-neighborhood-guide/': 'gwangalli-neighborhood-guide', '/guides/kkangtong-market-food-guide/': 'kkangtong-market-food-guide', '/guides/dongnae-hot-spring-half-day/': 'dongnae-hot-spring-half-day', '/guides/yeongdo-half-day-coastal-route/': 'yeongdo-half-day-coastal-route', '/guides/beomeosa-food-guide/': 'beomeosa-food-guide'},
  'ja': {'/guides/songdo-beach-local-breakfast/': 'local-food-by-neighborhood'},
  'zh-tw': {
   '/guides/busan-local-food-picks/': 'busan-local-food-picks',
@@ -85,7 +86,7 @@ PLACE_LOC = {
 
 LANGS = {
  'ja': dict(
-  dir='ja', htmllang='ja', locale='ja_JP', gmaps='ja', pill=[('/guides/busan-map/', 'EN', 'en'), ('/zh-tw/guides/busan-map/', '繁體中文', 'zh-Hant-TW')],
+  dir='ja', htmllang='ja', locale='ja_JP', gmaps='ja', pill=[('/guides/busan-map/', 'EN', 'en'), ('/zh-tw/guides/busan-map/', '繁體中文', 'zh-Hant-TW'), ('/ko/guides/busan-map/', '한국어', 'ko')],
   areas=['海雲台', '西面', '南浦・中区', '東莱・温泉場', '凡一洞', '釜山大学', '甘川・松島・沙下', '影島', '広安里・民楽', '大淵・龍湖', '釜山駅・水晶', '機張の海岸', '梵魚寺'],
   cats=['レストラン', '市場', 'カフェ', '見どころ', '温泉'],
   name_overrides={'Park Okhee Halmaejip Original Bokguk': '朴玉姫ハルメチプ元祖ポックク', 'Haeundae Wonjo Halmae Gukbap': '海雲台元祖ハルメクッパ'},
@@ -179,7 +180,7 @@ LANGS = {
   footer_tag='Go2Busan — 釜山を地元目線で旅するためのガイド', about='Go2Busanについて', privacy='プライバシー', disc='提携リンクについて', lang_names=('English', '日本語', '繁體中文'),
  ),
  'zh-tw': dict(
-  dir='zh-tw', htmllang='zh-Hant-TW', locale='zh_TW', gmaps='zh-TW', pill=[('/guides/busan-map/', 'EN', 'en'), ('/ja/guides/busan-map/', '日本語', 'ja')],
+  dir='zh-tw', htmllang='zh-Hant-TW', locale='zh_TW', gmaps='zh-TW', pill=[('/guides/busan-map/', 'EN', 'en'), ('/ja/guides/busan-map/', '日本語', 'ja'), ('/ko/guides/busan-map/', '한국어', 'ko')],
   areas=['海雲臺', '西面', '南浦洞・中區', '東萊・溫泉場', '凡一洞', '釜山大學', '甘川・松島・沙下', '影島', '廣安里・民樂', '大淵・龍湖', '釜山站・水晶', '機張海岸', '梵魚寺'],
   cats=['餐廳', '市場', '咖啡館', '景點', '溫泉'],
   name_overrides={'Park Okhee Halmaejip Original Bokguk': '朴玉姬奶奶家元祖河豚湯', 'Haeundae Wonjo Halmae Gukbap': '海雲台元祖奶奶湯飯'},
@@ -272,6 +273,40 @@ LANGS = {
   alt_og='從影島望向釜山港大橋',
   footer_tag='Go2Busan — 用在地視角旅行釜山', about='關於 Go2Busan', privacy='隱私權', disc='聯盟連結說明', lang_names=('English', '日本語', '繁體中文'),
  ),
+ 'ko': dict(
+  dir='ko', htmllang='ko', locale='ko_KR', gmaps='ko', pill=[('/guides/busan-map/', 'EN', 'en'), ('/ja/guides/busan-map/', '日本語', 'ja'), ('/zh-tw/guides/busan-map/', '繁體中文', 'zh-Hant-TW')],
+  own_loc_only=True, ko_primary=True,
+  areas=['해운대', '서면·전포', '남포·중구', '동래·온천장', '범일동', '부산대', '감천·송도·사하', '영도', '광안리·민락', '대연·용호', '부산역·수정동', '기장 해안', '범어사'],
+  cats=['맛집', '시장', '카페', '볼거리', '온천'],
+  badge_local='로컬 추천', badge_guide='가이드 수록',
+  show='지도에서 보기', open='구글 지도에서 열기', dirs='길찾기', read='가이드 읽기', read_en='영문 가이드 읽기',
+  why=['부산을 대표하는 해변. 동부산 하루 코스의 출발점으로 좋다.', '해변에서 걸어서 금방인 시장. 떡볶이·어묵 같은 분식을 가볍게 맛보기 좋다.', '바다 앞에서 먹는 저녁 해산물. 주문 전에 메뉴판과 총액을 꼭 확인하자.', '해운대역 뒤편 옛 주택가에 들어선 카페·작은 식당 골목.', '양·대창 등 소 특수부위 구이. 고기 좋아하는 일행의 저녁 선택지.', '해운대 복국의 대표 노포 중 하나. 1층 국 식당은 24시간 운영으로 안내돼 있다.', '돼지국밥과 밀면 등 부산 일상 음식을 먹기 좋은 도심 거점.', '씨앗호떡 같은 길거리 간식을 먹으며 둘러보기 좋은 구도심.', '부산 대표 수산시장. 주문 전 무게·가격·상차림비를 확인하자.', '골목 먹거리와 야시장이 있는 시장.', '깡통시장 근처의 부산식 돼지갈비 튀김.', '유부주머니를 넣은 따뜻한 유부전골 한 그릇.', '맵기가 과하지 않은 양념 쭈꾸미.', '온천장의 대형 전통 온천 목욕 시설.', '동래의 역사를 따라 걷기 좋은 읍성 터.', '시장을 둘러보다 마음에 드는 떡볶이를 골라 먹는 재미.', '짜장면과 탕수육으로 유명한 중식당.', '온천장역 근처, 모모스 브랜드가 시작된 카페.', '낙지·곱창·새우를 넣은 부산식 매운 전골, 낙곱새.', '동네 사람들이 줄 서는 돼지국밥 한 그릇.', '부산대 앞 카레 양념 치킨.', '줄이 긴 일본식 돈카츠 집.', '간단한 일본식 가정식 정식.', '언덕을 따라 이어지는 알록달록한 마을. 이른 시간에, 편한 신발로.', '송도 해안 산책과 주변 볼거리를 묶기 좋은 해변.', '송도해수욕장 근처에서 아침으로 먹는 대구탕.', '노을 풍경으로 잘 알려진 넓은 해변.', '옛 항구 동네 분위기 속에서 마시는 커피.', '달맞이길 쪽 복국집. 주문 전에 어종과 가격을 확인하자.', '소고기국밥·선지국밥 추천 맛집. 비슷한 이름의 가게가 있으니 33번지를 확인.', '광안대교를 정면으로 보는 해변. 토요일 밤에는 드론쇼가 열린다.', '민락골목시장 입구의 대만 우육탕면 집. 미쉐린 가이드 수록(별·빕구르망 아님).', '광안리 민락 쪽 끝의 1982년부터 이어 온 횟집. 층별 좌석과 코스가 있다.', '1층에서 활어를 고르는 직판장. 무게·손질 방식·상차림비를 먼저 물어보자.', '민락동 숯불 떡갈비. 2026년 미쉐린 빕구르망에 새로 선정됐다.', '민락동 메밀냉면. 미쉐린 2027 사전 공개 명단에 올랐다.', '남천동의 세련된 분위기 돼지국밥. 미쉐린 2024 빕구르망.', '마린시티 메밀국수. 2026년 빕구르망 신규 선정.', '8시간 넘게 끓인 진한 국물의 돼지국밥. 달맞이길 초입.', '해운대로의 가격대 높은 일식 갓포. 미쉐린 신규 수록.', '부산진구 냉면집. 미쉐린 신규 수록.', '전포대로의 곰탕집. 미쉐린 신규 수록.', '보수동 책방골목의 저녁 횟집. 그때그때 제철 생선으로 회를 낸다.', '남포동 노포. 맑은 멸치 육수의 완당이 대표 메뉴.', '넉넉한 치즈로 유명한 부산 피자집. 대기 방식을 먼저 확인하자.', '청학동의 작은 이탈리안. 오후 브레이크타임이 있다.', '남포에서 영도대교를 건너면 바로인 대만 음식점. 공식 자료상 화요일 휴무.', '바다 위 절벽을 따라 난 골목. 주민이 사는 곳이니 조용히.', '영도 끝자락의 해안 공원. 다누비열차 운행 상황을 먼저 확인하자.', '수정시장의 작은 가게. 1989년부터 돼지머리 수육을 낸다.', '부산진역 근처, 오래 사랑받은 함박스테이크 집.', '대연동에서 2대째 이어 온 부산식 복국.', '용호동 돼지국밥집. 2026 미쉐린 빕구르망.', '미쉐린이 수록한 곳은 신평점. 부산역 근처의 같은 이름 가게와 다르다.', '기장 바닷가에서 먹는 전복죽. 동부산 해안 코스와 묶기 좋다.', '공수마을의 짚불 곰장어. 2인분부터 판다.', '바닷가 바위 위의 절. 비 오는 날 계단이 미끄러우니 미끄럼 방지 신발 추천.', '도심 북쪽의 산사. 아래쪽에 오리 요리·산채비빔밥 식당이 모여 있다.'],
+  menu_idx=None, menu_label='대표 메뉴:', menu_text={'Palpal Yangdaechang': '양대창 구이', 'Geumsubokguk': '복국(복지리·복매운탕)', 'Kkang Dwaehu': '돼지갈비 튀김', 'Kkangtong Golmok Halmae Yubu Jeongol': '유부전골', 'Nampo Jjukkumi': '쭈꾸미볶음', 'Mimiru': '짜장면·탕수육', 'MOMOS Coffee Oncheon Flagship': '스페셜티 커피', 'Gaemi-jip (Beomil-dong)': '낙곱새', '60-Year-Old Traditional Halmae Gukbap': '돼지국밥', 'Hoho Chicken House': '카레 치킨', 'Tonshou': '돈카츠', 'Yamabento': '일본식 정식', 'Soksihwonhae Daegutang (Songdo)': '대구탕', 'MOMOS Coffee Yeongdo Roastery': '스페셜티 커피', 'Park Okhee Halmaejip Original Bokguk': '복국', 'Haeundae Wonjo Halmae Gukbap': '소고기국밥·선지국밥', 'Yongkangzzie': '우육탕면', 'THE Bangpaje': '제철 회 코스', 'Millak Fishermen’s Live Fish Direct Market': '활어 즉석 손질', 'Songheonjip': '숯불 떡갈비', 'Yangkyungoak': '메밀냉면', 'Anmok': '돼지국밥', 'Moemiljip': '메밀국수', 'Geodae Dwaeji Gukbap': '돼지국밥', 'Jyugajeonghyo': '일식 갓포 코스', 'Yujinok': '냉면', 'Busan Hyoja Gukbap': '곰탕', 'Yonggwang Hoetjip': '제철 회(미나리 곁들임)', '18 Beon Wandangjip': '완당', 'Lee Jae Mo Pizza': '치즈 피자', 'Grazie': '감자 뇨키·먹물 리소토', 'Ttosia': '홍소우육면·꿔바로우', '88 Suyuk': '돼지머리 수육', 'Gogwan Hambak': '함박스테이크', 'Chowon Bokguk': '복국', 'Hapcheon Gukbapjip': '돼지국밥', 'Jeongjitgan (Sinpyeong)': '돼지국밥', 'Gijang Kkeutjip (Jukseong)': '전복죽', 'Gijang Haebyeon Jjippul Gomjangeo': '짚불 곰장어'},
+  title='부산 맛집 지도: 로컬 식당·시장·볼거리 한눈에',
+  desc='Go2Busan 가이드에 소개된 부산 맛집·시장·카페·볼거리 {n}곳을 한 장의 지도에. 동네별로 골라 보고, 링크 하나로 친구와 공유하세요.',
+  h1='부산 맛집 지도: 가이드에 소개한 식당·시장·볼거리',
+  deck='지도 위 핀은 모두 Go2Busan 가이드에 나온 곳입니다. 동네·종류로 걸러 보고, 핀을 누르면 대표 메뉴와 길찾기가 뜹니다. 링크를 복사하면 보고 있는 화면 그대로 공유됩니다.',
+  eyebrow='여행 준비 · 지도', meta=['{n}곳', '{a}개 지역', '방문 전 영업시간 확인'],
+  view_group='지도·목록 전환', view_map='지도', view_list='목록', busan='부산',
+  bc=('홈', '여행 가이드', '부산 맛집 지도'), skip='본문 바로가기', nav=('여행 가이드', 'Go2Busan 소개', '주요 메뉴'),
+  how='이 지도 사용법',
+  tips=['부산의 모든 가게를 담은 목록이 아니라 가이드에서 직접 다룬 곳만 골랐습니다. ‘로컬 추천’은 부산에 사는 필자가 추천한 곳이라고 가이드에 밝힌 곳입니다.',
+        '핀을 누르면 대표 메뉴·가이드·길찾기를 담은 작은 카드가 열립니다. ‘길찾기’는 그 장소를 도착지로 한 구글 지도를 엽니다.',
+        '영업시간·가격·대기는 수시로 바뀝니다. 출발 전에 최신 정보를 확인하세요.',
+        '‘저장’을 누르면 이 기기에만 나만의 목록이 만들어집니다. ‘이 화면 링크 복사’를 누르면 필터와 선택한 장소(예: #area=nampo&cat=food&p=place-9)가 링크에 담겨, 받은 사람도 같은 화면을 엽니다.'],
+  interactive='인터랙티브 지도', status='인터랙티브 지도는 자바스크립트가 필요합니다. 아래 각 장소에서 구글 지도를 열 수 있습니다.',
+  loadbtn='지도 보기', openbusan='구글 지도에서 부산 열기',
+  note=('선택한 곳: ', '. 핀이나 각 장소의 ‘지도에서 보기’를 눌러 보세요.'),
+  privacy_note=('지도 타일은 OpenStreetMap 서버에서 불러오며 쿠키를 남기지 않습니다. ‘구글 지도에서 열기’와 ‘길찾기’는 구글 사이트로 이동하며, 구글이 자체 쿠키를 설정할 수 있습니다. 자세한 내용은 ', '개인정보 처리방침', '을 참고하세요.'),
+  filt_place='장소 필터', filt_area='지역으로 고르기', filt_cat='종류로 고르기', all_areas='전체 지역', all_cats='전체 종류',
+  save_btn='저장', saved_btn='저장됨 ✓', saved_count='저장한 곳: {n}', saved_only='저장한 곳만 보기 ({n})', route_btn='구글 지도에서 경로 열기', clear_btn='비우기',
+  saved_hint='장소의 ‘저장’을 누르면 이 기기에만 저장됩니다.', share_btn='이 화면 링크 복사',
+  count='{n}곳', empty='두 조건에 모두 맞는 곳이 없습니다. ‘전체 지역’이나 ‘전체 종류’를 눌러 보세요.',
+  plan='지역별로 둘러보기',
+  plan_links=[('haeundae-food-guide', '해운대 맛집 가이드'), ('gwangalli-neighborhood-guide', '광안리 가이드'), ('kkangtong-market-food-guide', '남포·깡통시장 먹거리'), ('dongnae-hot-spring-half-day', '동래 반나절 코스'), ('yeongdo-half-day-coastal-route', '영도 반나절 해안 코스'), ('beomeosa-food-guide', '범어사 맛집 가이드')],
+  alt_og='영도에서 바라본 부산항대교',
+  footer_tag='Go2Busan — 부산 사람이 쓰는 부산 여행 가이드', about='Go2Busan 소개', privacy='개인정보 처리방침', disc='제휴 링크 안내', lang_names=('English', '日本語', '繁體中文'),
+ ),
 }
 
 # The existing JA and zh-TW maps intentionally retain their own visual system.
@@ -290,7 +325,7 @@ def build(code, L):
     for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
         guide_path, has_fragment, guide_fragment = guide.partition('#')
         place_slug = PLACE_LOC.get(name, {}).get(L['dir'])
-        guide_slug = LOC_BY_LANG.get(L['dir'], {}).get(guide_path) or LOC.get(guide_path)
+        guide_slug = LOC_BY_LANG.get(L['dir'], {}).get(guide_path) or (None if L.get('own_loc_only') else LOC.get(guide_path))
         if place_slug:
             href, lang_attr, label = f"/{L['dir']}/guides/{place_slug}/", '', L['read']
         elif guide_slug:
@@ -314,12 +349,12 @@ def build(code, L):
         menu = f'<p class="g2b-place-menu"><strong>{e(L["menu_label"])}</strong> {e(MENU[name][mi])}</p>' if name in MENU and mi is not None else (f'<p class="g2b-place-menu"><strong>{e(L["menu_label"])}</strong> {e(L["menu_text"][name])}</p>' if name in L.get('menu_text', {}) else '')
         cards.append(f'''<li class="g2b-place" id="place-{i}" data-area="{area}" data-cat="{cat}" data-query="{e(query)}"{coord_attrs(name)}>
 <div class="g2b-place-top"><span class="g2b-place-cat">{e(cat_out)}</span>{badge}</div>
-<h3>{e(name_out)} <span lang="ko">{e(ko)}</span></h3>
+<h3>{e(ko) if L.get('ko_primary') else e(name_out) + ' <span lang="ko">' + e(ko) + '</span>'}</h3>
 <p class="g2b-place-area">{e(area_out)}</p>
 {menu}<p class="g2b-place-why">{e(L['why'][i-1])}</p>
 <div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">{e(L['save_btn'])}</button><button type="button" class="g2b-place-show" data-map-show hidden>{e(L['show'])}</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>{e(L['open'])}</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>{e(L['dirs'])}</a><a href="{e(href)}"{lang_attr} data-map-guide>{e(label)}</a></div>
 </li>''')
-        items.append({"@type": "ListItem", "position": i, "name": name_out, "url": B + href})
+        items.append({"@type": "ListItem", "position": i, "name": ko if L.get('ko_primary') else name_out, "url": B + href})
     area_chips = f'<button type="button" class="is-active" data-filter-area="all" aria-pressed="true">{e(L["all_areas"])}</button>' + ''.join(f'<button type="button" data-filter-area="{k}" aria-pressed="false">{e(L["areas"][j])}</button>' for j, (k, _) in enumerate(AREAS))
     cat_chips = f'<button type="button" class="is-active" data-filter-cat="all" aria-pressed="true">{e(L["all_cats"])}</button>' + ''.join(f'<button type="button" data-filter-cat="{k}" aria-pressed="false">{e(L["cats"][j])}</button>' for j, (k, _) in enumerate(CATS))
     page_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "name": L['h1'], "description": L['desc'], "url": url, "inLanguage": L['htmllang'], "isPartOf": {"@type": "WebSite", "name": "Go2Busan", "url": B + "/"}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}}
@@ -336,7 +371,7 @@ def build(code, L):
 <title>{e(L['title'])} | Go2Busan</title>
 <meta name="description" content="{e(L['desc'])}">
 <link rel="canonical" href="{url}">
-<link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="ja" href="{ja_url}"><link rel="alternate" hreflang="zh-TW" href="{tw_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">
+<link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="ja" href="{ja_url}"><link rel="alternate" hreflang="zh-TW" href="{tw_url}"><link rel="alternate" hreflang="ko" href="{B}/ko/guides/busan-map/"><link rel="alternate" hreflang="x-default" href="{en_url}">
 <link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/assets/busan-map.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Go2Busan"><meta property="og:type" content="website"><meta property="og:locale" content="{L['locale']}">
 <meta property="og:title" content="{e(L['title'])}">
