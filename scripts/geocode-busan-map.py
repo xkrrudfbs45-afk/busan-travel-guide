@@ -13,6 +13,13 @@ name. Everything else is stored as "unverified" and gets no pin: the place stays
 in the list with its Google Maps links. Follows the Nominatim usage policy:
 one request per second, an identifying User-Agent, results cached in the file.
 No API key or paid service is involved.
+
+Some places are not in OpenStreetMap under a searchable name or road address.
+Those entries are written by hand with evidence + source_url (a Visit Busan
+listing, Korea Tourism Organization TourAPI, an OSM place node, or two
+independent map listings that agree) and are kept as written: this script never
+overwrites a verified entry that has a source_url, even with --all. --check
+validates both kinds.
 """
 import ast, json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import date
@@ -89,8 +96,11 @@ def check(data, places):
     for n, c in data.get('places', {}).items():
         if n not in names:
             bad.append(f'{n}: not on the map')
-        if c.get('status') == 'verified' and not in_busan(c['lat'], c['lng']):
-            bad.append(f'{n}: outside Busan')
+        if c.get('status') == 'verified':
+            if not in_busan(c['lat'], c['lng']):
+                bad.append(f'{n}: outside Busan')
+            if not (c.get('osm') or c.get('source_url')):
+                bad.append(f'{n}: verified without osm or source_url evidence')
     if bad:
         print('\n'.join(bad)); sys.exit(1)
     v = sum(1 for c in data.get('places', {}).values() if c.get('status') == 'verified')
@@ -105,7 +115,9 @@ def main():
     again = '--all' in sys.argv
     out = data.get('places', {})
     for name, ko, area, cat, why, guide, query, local in places:
-        if not again and out.get(name, {}).get('status') == 'verified':
+        cur = out.get(name, {})
+        if cur.get('status') == 'verified' and (not again or cur.get('source_url')):
+            # Hand-checked entries (source_url) are never replaced by a Nominatim lookup.
             continue
         res = lookup(name, ko, query)
         res['checked'] = date.today().isoformat()

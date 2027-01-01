@@ -477,4 +477,21 @@
   } else {
     fitVisible();
   }
+
+  /* Links inside the page (for example the Korean "한눈에 보기" list: #area=nampo or
+     #area=nampo&p=place-9) only change the hash, so apply the filter and the place again. */
+  window.addEventListener('hashchange', function () {
+    try {
+      var params = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+      pickFilter(params);
+      var p = params.get('p') || '';
+      var node = /^place-\d+$/.test(p) ? document.getElementById(p) : null;
+      if (node && markers[node.id] && map) {
+        if (mobile.matches) setView('map');
+        map.setView(markers[node.id].getLatLng(), Math.max(map.getZoom(), 15));
+        markers[node.id].openPopup();
+        select(node, true);
+      }
+    } catch (e) { /* keep the current view */ }
+  });
 })();
