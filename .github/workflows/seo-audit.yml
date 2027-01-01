@@ -31,6 +31,7 @@ jobs:
 
       - name: Verify deterministic EN/JA/zh-TW Busan map generation
         run: |
+          python3 scripts/geocode-busan-map.py --check
           python3 scripts/generate-busan-map.py
           git diff --exit-code -- guides/busan-map/index.html ja/guides/busan-map/index.html zh-tw/guides/busan-map/index.html
           python3 scripts/generate-busan-map.py
@@ -44,12 +45,16 @@ jobs:
               (Path("ja/guides/busan-map/index.html"), "ja"),
               (Path("zh-tw/guides/busan-map/index.html"), "zh-tw"),
           ]
+          import ast
+          src = Path("scripts/generate-busan-map.py").read_text(encoding="utf-8")
+          expected_count = next(len(ast.literal_eval(n.value)) for n in ast.parse(src).body if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) == "P")
+          assert expected_count >= 30, f"map dataset shrank to {expected_count} places"
           expected_ids = None
           for page_path, locale in pages:
               html = page_path.read_text(encoding="utf-8")
               blocks = re.findall(r'(<li class="g2b-place" id="place-\d+".*?</li>)', html, re.S)
               ids = [re.search(r'id="(place-\d+)"', block).group(1) for block in blocks]
-              assert len(ids) == 30, f"{page_path}: expected 30 cards, found {len(ids)}"
+              assert len(ids) == expected_count, f"{page_path}: expected {expected_count} cards, found {len(ids)}"
               if expected_ids is None:
                   expected_ids = ids
               assert ids == expected_ids, f"{page_path}: place IDs differ from other locales"
