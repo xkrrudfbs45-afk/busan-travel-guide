@@ -1,5 +1,5 @@
 {
- "_note": "Pin coordinates for /guides/busan-map/, from OpenStreetMap Nominatim (data © OpenStreetMap contributors, ODbL). Only status=verified entries get a pin. Regenerate with python3 scripts/geocode-busan-map.py.",
+ "_note": "Pin coordinates for /guides/busan-map/ (shown in EN, JA, zh-TW and KO). Only status=verified entries get a pin. Two kinds of verified entry: (1) OpenStreetMap Nominatim lookups (osm, display_name, match=name/address), written by scripts/geocode-busan-map.py; (2) entries with evidence + source_url, checked by hand on 2027-01-01 against Visit Busan official listings (findPath_goal lat/lng), Korea Tourism Organization TourAPI, an OpenStreetMap place node, or two independent map listings (Kakao Map / Google Maps) that agree and reverse-geocode to the guide's road address. A verified entry with a source_url is kept as written when geocode-busan-map.py runs again. Data © OpenStreetMap contributors (ODbL).",
  "places": {
   "Haeundae Beach": {
    "lat": 35.159286,
@@ -22,8 +22,12 @@
    "checked": "2027-01-01"
   },
   "Haeundae Food Stall Town": {
-   "status": "unverified",
-   "query": "해운대 포장마차촌",
+   "lat": 35.158566,
+   "lng": 129.15723,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing \"해운대해수욕장 해운대 포장마차\" (uc_seq=316): address 해운대해변로 236; findPath_goal lat/lng 35.158566,129.15723. Reverse geocode: 해운대해변로 (Haeundae beachfront). Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=316&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Haeridan-gil": {
@@ -37,8 +41,12 @@
    "checked": "2027-01-01"
   },
   "Palpal Yangdaechang": {
-   "status": "unverified",
-   "query": "팔팔양대창",
+   "lat": 35.160488,
+   "lng": 129.154165,
+   "status": "verified",
+   "match": "Kakao Map place + Google Maps place (agree within 4 m)",
+   "evidence": "Kakao Map place via gajagoapp.kr: 35.1604881,129.1541655; Google Maps place via exa.ai index: 35.160461,129.154202. Official licence address (행안부 일반음식점): 해운대해변로209번길 26, 지번 우동 684-2 (Google record: 684-2 U-dong). Checked 2027-01-01.",
+   "source_url": "https://www.gajagoapp.kr/place/%ED%95%B4%EC%9A%B4%EB%8C%80-%ED%8C%94%ED%8C%94%EC%96%91%EB%8C%80%EC%B0%BD-7879",
    "checked": "2027-01-01"
   },
   "Geumsubokguk": {
@@ -62,8 +70,14 @@
    "checked": "2027-01-01"
   },
   "Nampo-dong & BIFF Square": {
-   "status": "unverified",
-   "query": "남포동·BIFF광장",
+   "lat": 35.098765,
+   "lng": 129.02898,
+   "status": "verified",
+   "match": "OSM name (비프광장 / BIFF Square)",
+   "evidence": "OpenStreetMap node/4524166889, name=비프광장, name:en=BIFF Square, tourism=attraction, inside the 비프광장로 pedestrian square. Checked 2027-01-01.",
+   "osm": "node/4524166889",
+   "display_name": "비프광장, 중구, 부산광역시, 대한민국",
+   "query": "비프광장",
    "checked": "2027-01-01"
   },
   "Jagalchi Market": {
@@ -77,23 +91,39 @@
    "checked": "2027-01-01"
   },
   "Bupyeong Kkangtong Market": {
-   "status": "unverified",
-   "query": "부평깡통시장",
+   "lat": 35.102184,
+   "lng": 129.02582,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing \"부산 먹방의 성지 부평 깡통시장\" (uc_seq=400): address 부평1길 48; findPath_goal lat/lng 35.102184,129.02582. Reverse geocode: 부평1길 (market lane). Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201003001000&uc_seq=400&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Kkang Dwaehu": {
-   "status": "unverified",
-   "query": "깡돼후",
+   "lat": 35.102069,
+   "lng": 129.025775,
+   "status": "verified",
+   "match": "Kakao Map / Naver Place listing (two aggregators agree within 1 m)",
+   "evidence": "Kakao Map place 213124109 / Naver place 1285621590: 부산 중구 부평1길 57 (부평동2가 75-1), phone 051-244-2019. eatbob JSON-LD 35.10206949,129.02577496; matjido 35.1020633,129.0257704. Reverse geocode: 부평1길. Checked 2027-01-01.",
+   "source_url": "https://matjido.kr/store/%ea%b9%a1%eb%8f%bc%ed%9b%84/",
    "checked": "2027-01-01"
   },
   "Kkangtong Golmok Halmae Yubu Jeongol": {
-   "status": "unverified",
-   "query": "깡통골목할매유부전골",
+   "lat": 35.102019,
+   "lng": 129.027053,
+   "status": "verified",
+   "match": "Kakao Map / Naver Place listing + Google Maps place (agree within 2 m)",
+   "evidence": "Address 부산 중구 부평3길 29 (중구청 맛있DAY, Visit Busan). eatbob JSON-LD 35.10201928,129.02705341; Google Maps place via exa.ai index 35.10203,129.02707. Reverse geocode: 부평3길. Checked 2027-01-01.",
+   "source_url": "https://www.bsjunggu.go.kr/board/view.junggu?boardId=LIFE&dataSid=248735&menuCd=DOM_000000205001001000",
    "checked": "2027-01-01"
   },
   "Nampo Jjukkumi": {
-   "status": "unverified",
-   "query": "남포쭈꾸미",
+   "lat": 35.099137,
+   "lng": 129.026935,
+   "status": "verified",
+   "match": "Korea Tourism Organization TourAPI (contentId 4254041) + Google Maps place (agree within 3 m)",
+   "evidence": "TourAPI listing 남포쭈꾸미, address 부산 중구 광복로18번길 4: 35.0991374105,129.0269347826 (ktourmap spotDetails contentId=4254041); Google Maps place 35.099144,129.026958. Reverse geocode: 광복로16번길/18번길 corner. Checked 2027-01-01.",
+   "source_url": "https://www.ktourmap.com/spotDetails.jsp?contentId=4254041",
    "checked": "2027-01-01"
   },
   "Hurshimchung": {
@@ -127,38 +157,64 @@
    "checked": "2027-01-01"
   },
   "Mimiru": {
-   "status": "unverified",
-   "query": "미미루",
+   "lat": 35.219494,
+   "lng": 129.08295,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 미미루 (uc_seq=1555; also 음식 listing uc_seq=1265): address 동래구 온천장로 91-1; findPath_goal lat/lng 35.219494,129.08295. Google Maps place 35.219497,129.082973. Reverse geocode: 온천장로. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201001001000&uc_seq=1555&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "MOMOS Coffee Oncheon Flagship": {
-   "status": "unverified",
-   "query": "모모스커피 온천장 본점",
+   "lat": 35.21928,
+   "lng": 129.08643,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 모모스 커피 본점 (uc_seq=127; second listing uc_seq=1634 gives 35.219234,129.08647): address 금정구 오시게로 20; 35.21928,129.08643. OpenStreetMap node/4681140489 (name=모모스, name:en=Momos Coffee, website momos.co.kr) at 35.2193407,129.0863849 (about 10 m away); reverse geocode: 오시게로. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=127&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Gaemi-jip (Beomil-dong)": {
    "status": "unverified",
    "query": "개미집 범일동",
-   "checked": "2027-01-01"
+   "checked": "2027-01-01",
+   "note": "No 개미집 branch in Beomil-dong found on 2027-01-01: the brand main shop is in Nampo (중구로30번길 21-1, phone 051-246-3186), with other branches at Seomyeon, Busan Station and Judys Taehwa. Left without a pin until the address in the linked guide is corrected."
   },
   "60-Year-Old Traditional Halmae Gukbap": {
-   "status": "unverified",
-   "query": "60년전통할매국밥",
+   "lat": 35.141018,
+   "lng": 129.05618,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 60년전통 할매국밥 (uc_seq=1601 and 246 give the same point): address 동구 중앙대로533번길 4; 35.141018,129.05618. Google Maps place 35.141011,129.056168; licence/road-address coordinate 35.1410214,129.0561801. Reverse geocode: 중앙대로533번길. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002002001&uc_seq=1601&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Hoho Chicken House": {
-   "status": "unverified",
-   "query": "호호닭집",
+   "lat": 35.237922,
+   "lng": 129.082683,
+   "status": "verified",
+   "match": "Kakao Map place + OSM name (호호통닭) (agree within 2 m)",
+   "evidence": "Kakao Map place 11684804 (via busantaste.com): 35.2379220244216,129.08268268751, address 금정구 금강로335번길 68. OpenStreetMap node/4673972362 (name=호호통닭, restaurant) at 35.2379113,129.0826576. Reverse geocode: 금강로335번길. Checked 2027-01-01.",
+   "osm": "node/4673972362",
+   "source_url": "https://www.busantaste.com/ko/r/hoho-chicken-house",
    "checked": "2027-01-01"
   },
   "Tonshou": {
-   "status": "unverified",
-   "query": "톤쇼우",
+   "lat": 35.230446,
+   "lng": 129.08427,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 톤쇼우 (uc_seq=1506): address 금정구 금강로 247-10; 35.230446,129.08427. Google Maps place 35.23044,129.08428. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=1506&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Yamabento": {
-   "status": "unverified",
-   "query": "야마벤또",
+   "lat": 35.23103,
+   "lng": 129.084811,
+   "status": "verified",
+   "match": "Google Maps place + Kakao Map place (agree within 1 m)",
+   "evidence": "Google Maps place \"Yama bento\", 256-1 Geumgang-ro (Jangjeon-dong): 35.23103,129.08481 (exa.ai place index); Kakao Map place via rockpin.ai: 35.2310302,129.084811. Reverse geocode: 금강로, 부산대학교 젊음의 거리. Checked 2027-01-01.",
+   "source_url": "https://rockpin.ai/ko-kr/%EB%B6%80%EC%82%B0%EB%8C%80/%EB%A7%9B%EC%A7%91/%EC%95%BC%EB%A7%88%EB%B2%A4%EB%98%90",
    "checked": "2027-01-01"
   },
   "Gamcheon Culture Village": {
@@ -182,8 +238,12 @@
    "checked": "2027-01-01"
   },
   "Soksihwonhae Daegutang (Songdo)": {
-   "status": "unverified",
-   "query": "속시원해대구탕 송도본점",
+   "lat": 35.075959,
+   "lng": 129.016416,
+   "status": "verified",
+   "match": "Korea Tourism Organization TourAPI (contentId 4258987) + Google Maps place (agree within 10 m)",
+   "evidence": "TourAPI listing 속시원해대구탕 송도본점, address 부산 서구 송도해변로 79 (암남동 357-2): 35.0759588864,129.0164158901 (ktourmap spotDetails contentId=4258987); Google Maps place 35.075872,129.016384. Checked 2027-01-01.",
+   "source_url": "https://www.ktourmap.com/spotDetails.jsp?contentId=4258987",
    "checked": "2027-01-01"
   },
   "Dadaepo Beach": {
@@ -197,8 +257,12 @@
    "checked": "2027-01-01"
   },
   "MOMOS Coffee Yeongdo Roastery": {
-   "status": "unverified",
-   "query": "모모스커피 영도 로스터리",
+   "lat": 35.095932,
+   "lng": 129.04263,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 모모스 로스터리 & 커피바 (uc_seq=2158): address 영도구 봉래나루로 160; 35.095932,129.04263. OpenStreetMap node/9647842708 (name=모모스 로스터리 & 커피바, shop=coffee, source=survey) at 35.0961916,129.0423465 (about 35 m away); reverse geocode: 봉래나루로. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000202003001000&uc_seq=2158&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Park Okhee Halmaejip Original Bokguk": {
@@ -332,8 +396,12 @@
    "checked": "2027-01-01"
   },
   "Busan Hyoja Gukbap": {
-   "status": "unverified",
-   "query": "부산효자국밥 부산 부산진구 전포대로 226-13",
+   "lat": 35.157238,
+   "lng": 129.06577,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 부산효자국밥 (uc_seq=3060): address 부산진구 전포대로 226-13; 35.157238,129.06577. Google Maps place 35.157227,129.065753 (MICHELIN address 226-13 Jeonpo-daero). Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=3060&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Yonggwang Hoetjip": {
@@ -467,8 +535,12 @@
    "checked": "2027-01-01"
   },
   "Gijang Haebyeon Jjippul Gomjangeo": {
-   "status": "unverified",
-   "query": "부산 기장군 기장읍 공수2길 11",
+   "lat": 35.185387,
+   "lng": 129.21161,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 기장해변짚불 곰장어 (uc_seq=2876): address 기장군 기장읍 공수2길 11; 35.185387,129.21161. TourAPI (contentId 1805619) 35.185396,129.211565; road-address coordinate 35.185429,129.21154. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=2876&lang_cd=ko",
    "checked": "2027-01-01"
   },
   "Haedong Yonggungsa": {
@@ -489,6 +561,43 @@
    "osm": "way/131922091",
    "display_name": "범어사, 250, 범어사로, 청룡동, 청룡노포동, 금정구, 부산광역시, 46200, 대한민국",
    "query": "범어사",
+   "checked": "2027-01-01"
+  },
+  "Obanjang": {
+   "lat": 35.16151,
+   "lng": 129.15917,
+   "status": "verified",
+   "match": "Google Maps place + road-address coordinate + TourAPI (agree within 10 m)",
+   "evidence": "Google Maps place \"Obanjang\", 20 Gunam-ro 24beon-gil: 35.16151,129.15917. Road-address coordinate (행안부 licence address 구남로24번길 20, 지번 우동 542-11): 35.1614428,129.1591528 (jidoro.com/store/222957). TourAPI: 35.1615,129.1593 (infotravelog). Reverse geocode: 구남로24번길. Checked 2027-01-01.",
+   "source_url": "https://jidoro.com/store/222957",
+   "checked": "2027-01-01"
+  },
+  "Wonsanmyeonok 1953": {
+   "lat": 35.098976,
+   "lng": 129.03105,
+   "status": "verified",
+   "match": "Visit Busan official listing (address match)",
+   "evidence": "Visit Busan listing 원산면옥 1953 (uc_seq=1137): address 중구 광복로 56-8; findPath_goal lat/lng 35.098976,129.03105. Reverse geocode: 56-8 광복로 (house number matched exactly). Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=1137&lang_cd=ko",
+   "checked": "2027-01-01"
+  },
+  "Halmae Jaecheopguk Busan Main Branch": {
+   "lat": 35.151875,
+   "lng": 129.11638,
+   "status": "verified",
+   "match": "Visit Busan official listing + OSM name (할매재첩국)",
+   "evidence": "Visit Busan listing 할매 재첩국 부산본점 (uc_seq=1519): address 수영구 광남로120번길 8; findPath_goal lat/lng 35.151875,129.11638. OpenStreetMap node/6430216285 (name=할매재첩국, restaurant) at 35.1519056,129.1164266. Checked 2027-01-01.",
+   "osm": "node/6430216285",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=1519&lang_cd=ko",
+   "checked": "2027-01-01"
+  },
+  "Umyongbaek Dwaeji Gukbap": {
+   "lat": 35.16623,
+   "lng": 129.1172,
+   "status": "verified",
+   "match": "Visit Busan official listing + OSM name (엄용백 돼지국밥)",
+   "evidence": "Visit Busan listing 엄용백 돼지국밥 (uc_seq=1129): address 수영구 수영로680번길 39, 1층; findPath_goal lat/lng 35.16623,129.1172. Reverse geocode: OSM POI 엄용백 돼지국밥 on 수영로680번길. Checked 2027-01-01.",
+   "source_url": "https://www.visitbusan.net/kr/index.do?menuCd=DOM_000000201002001000&uc_seq=1129&lang_cd=ko",
    "checked": "2027-01-01"
   }
  }

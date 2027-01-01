@@ -50,6 +50,7 @@ LOC = {
  '/guides/sujeong-market-pork-head-suyuk/': 'sujeong-market-pork-head-suyuk',
  '/guides/busan-budget-eats/': 'busan-budget-eats',
  '/guides/busan-dwaeji-gukbap-history/': 'busan-dwaeji-gukbap-history',
+ '/guides/nampo-neighborhood-guide/': 'nampo-neighborhood-guide',
  '/guides/haedong-yonggungsa-visit-tips/': 'haedong-yonggungsa',
  '/guides/beomeosa-food-guide/': 'beomeosa-food-guide',
 }
@@ -153,6 +154,10 @@ LANGS = {
    '公須村のわら焼きコムジャンオ（ヌタウナギ）。2人前から注文。',
    '岩の上に建つ海辺の寺。雨の日は階段が滑りやすいので、滑りにくい靴で。',
    '市の北部にある山寺。ふもとに鴨料理や山菜ビビンバの店が並びます。',
+   '炭火で焼くガルメギサル（豚ハラミ）。焼き網の縁で卵とキムチも一緒に焼ける。予約不可・当日並び。',
+   '光復路から一歩入った所にある三代替わりの平壌・咸興冷麺の店。',
+   '06:00に開くチェチョプク（しじみのスープ）の店。広安里の北、朝ごはんに向く。',
+   '澄んだ釜山式と濃厚な密陽式のテジクッパを食べ比べ。豚肉のスユクも。水営駅の近く。',
   ],
   title='釜山グルメマップ：地元の店・市場・見どころ',
   desc='Go2Busanのガイドで紹介した釜山の店・市場・カフェ・見どころ{n}か所のインタラクティブ地図。エリアで絞り込み、リンク共有とGoogleマップのルート案内つき。',
@@ -247,6 +252,10 @@ LANGS = {
    '公須村的稻草烤盲鰻（곰장어），以兩人份起售。',
    '建在海邊岩石上的寺廟，雨天階梯濕滑，請穿防滑的鞋。',
    '位於城市北部的山寺，山腳下有鴨肉料理與山菜拌飯餐廳。',
+   '炭火烤豬橫膈膜（갈매기살），烤網邊還能一起烤蛋和泡菜。不接受訂位，現場候位。',
+   '光復路巷弄裡、第三代接手的平壤與咸興冷麵老店。',
+   '早上 06:00 開門的河蜆湯（재첩국）店，位於廣安里北側，適合吃早餐。',
+   '清澈的釜山式與濃郁的密陽式豬肉湯飯一起吃，還有白切豬肉。水營站附近。',
   ],
   title='釜山美食地圖：在地餐廳、市場與景點',
   desc='Go2Busan 指南收錄的 {n} 個釜山餐廳、市場、咖啡館與景點互動地圖，可依地區篩選、複製連結分享，並附 Google 地圖路線。',
@@ -280,8 +289,8 @@ LANGS = {
   cats=['맛집', '시장', '카페', '볼거리', '온천'],
   badge_local='로컬 추천', badge_guide='가이드 수록',
   show='지도에서 보기', open='구글 지도에서 열기', dirs='길찾기', read='가이드 읽기', read_en='영문 가이드 읽기',
-  why=['부산을 대표하는 해변. 동부산 하루 코스의 출발점으로 좋다.', '해변에서 걸어서 금방인 시장. 떡볶이·어묵 같은 분식을 가볍게 맛보기 좋다.', '바다 앞에서 먹는 저녁 해산물. 주문 전에 메뉴판과 총액을 꼭 확인하자.', '해운대역 뒤편 옛 주택가에 들어선 카페·작은 식당 골목.', '양·대창 등 소 특수부위 구이. 고기 좋아하는 일행의 저녁 선택지.', '해운대 복국의 대표 노포 중 하나. 1층 국 식당은 24시간 운영으로 안내돼 있다.', '돼지국밥과 밀면 등 부산 일상 음식을 먹기 좋은 도심 거점.', '씨앗호떡 같은 길거리 간식을 먹으며 둘러보기 좋은 구도심.', '부산 대표 수산시장. 주문 전 무게·가격·상차림비를 확인하자.', '골목 먹거리와 야시장이 있는 시장.', '깡통시장 근처의 부산식 돼지갈비 튀김.', '유부주머니를 넣은 따뜻한 유부전골 한 그릇.', '맵기가 과하지 않은 양념 쭈꾸미.', '온천장의 대형 전통 온천 목욕 시설.', '동래의 역사를 따라 걷기 좋은 읍성 터.', '시장을 둘러보다 마음에 드는 떡볶이를 골라 먹는 재미.', '짜장면과 탕수육으로 유명한 중식당.', '온천장역 근처, 모모스 브랜드가 시작된 카페.', '낙지·곱창·새우를 넣은 부산식 매운 전골, 낙곱새.', '동네 사람들이 줄 서는 돼지국밥 한 그릇.', '부산대 앞 카레 양념 치킨.', '줄이 긴 일본식 돈카츠 집.', '간단한 일본식 가정식 정식.', '언덕을 따라 이어지는 알록달록한 마을. 이른 시간에, 편한 신발로.', '송도 해안 산책과 주변 볼거리를 묶기 좋은 해변.', '송도해수욕장 근처에서 아침으로 먹는 대구탕.', '노을 풍경으로 잘 알려진 넓은 해변.', '옛 항구 동네 분위기 속에서 마시는 커피.', '달맞이길 쪽 복국집. 주문 전에 어종과 가격을 확인하자.', '소고기국밥·선지국밥 추천 맛집. 비슷한 이름의 가게가 있으니 33번지를 확인.', '광안대교를 정면으로 보는 해변. 토요일 밤에는 드론쇼가 열린다.', '민락골목시장 입구의 대만 우육탕면 집. 미쉐린 가이드 수록(별·빕구르망 아님).', '광안리 민락 쪽 끝의 1982년부터 이어 온 횟집. 층별 좌석과 코스가 있다.', '1층에서 활어를 고르는 직판장. 무게·손질 방식·상차림비를 먼저 물어보자.', '민락동 숯불 떡갈비. 2026년 미쉐린 빕구르망에 새로 선정됐다.', '민락동 메밀냉면. 미쉐린 2027 사전 공개 명단에 올랐다.', '남천동의 세련된 분위기 돼지국밥. 미쉐린 2024 빕구르망.', '마린시티 메밀국수. 2026년 빕구르망 신규 선정.', '8시간 넘게 끓인 진한 국물의 돼지국밥. 달맞이길 초입.', '해운대로의 가격대 높은 일식 갓포. 미쉐린 신규 수록.', '부산진구 냉면집. 미쉐린 신규 수록.', '전포대로의 곰탕집. 미쉐린 신규 수록.', '보수동 책방골목의 저녁 횟집. 그때그때 제철 생선으로 회를 낸다.', '남포동 노포. 맑은 멸치 육수의 완당이 대표 메뉴.', '넉넉한 치즈로 유명한 부산 피자집. 대기 방식을 먼저 확인하자.', '청학동의 작은 이탈리안. 오후 브레이크타임이 있다.', '남포에서 영도대교를 건너면 바로인 대만 음식점. 공식 자료상 화요일 휴무.', '바다 위 절벽을 따라 난 골목. 주민이 사는 곳이니 조용히.', '영도 끝자락의 해안 공원. 다누비열차 운행 상황을 먼저 확인하자.', '수정시장의 작은 가게. 1989년부터 돼지머리 수육을 낸다.', '부산진역 근처, 오래 사랑받은 함박스테이크 집.', '대연동에서 2대째 이어 온 부산식 복국.', '용호동 돼지국밥집. 2026 미쉐린 빕구르망.', '미쉐린이 수록한 곳은 신평점. 부산역 근처의 같은 이름 가게와 다르다.', '기장 바닷가에서 먹는 전복죽. 동부산 해안 코스와 묶기 좋다.', '공수마을의 짚불 곰장어. 2인분부터 판다.', '바닷가 바위 위의 절. 비 오는 날 계단이 미끄러우니 미끄럼 방지 신발 추천.', '도심 북쪽의 산사. 아래쪽에 오리 요리·산채비빔밥 식당이 모여 있다.'],
-  menu_idx=None, menu_label='대표 메뉴:', menu_text={'Palpal Yangdaechang': '양대창 구이', 'Geumsubokguk': '복국(복지리·복매운탕)', 'Kkang Dwaehu': '돼지갈비 튀김', 'Kkangtong Golmok Halmae Yubu Jeongol': '유부전골', 'Nampo Jjukkumi': '쭈꾸미볶음', 'Mimiru': '짜장면·탕수육', 'MOMOS Coffee Oncheon Flagship': '스페셜티 커피', 'Gaemi-jip (Beomil-dong)': '낙곱새', '60-Year-Old Traditional Halmae Gukbap': '돼지국밥', 'Hoho Chicken House': '카레 치킨', 'Tonshou': '돈카츠', 'Yamabento': '일본식 정식', 'Soksihwonhae Daegutang (Songdo)': '대구탕', 'MOMOS Coffee Yeongdo Roastery': '스페셜티 커피', 'Park Okhee Halmaejip Original Bokguk': '복국', 'Haeundae Wonjo Halmae Gukbap': '소고기국밥·선지국밥', 'Yongkangzzie': '우육탕면', 'THE Bangpaje': '제철 회 코스', 'Millak Fishermen’s Live Fish Direct Market': '활어 즉석 손질', 'Songheonjip': '숯불 떡갈비', 'Yangkyungoak': '메밀냉면', 'Anmok': '돼지국밥', 'Moemiljip': '메밀국수', 'Geodae Dwaeji Gukbap': '돼지국밥', 'Jyugajeonghyo': '일식 갓포 코스', 'Yujinok': '냉면', 'Busan Hyoja Gukbap': '곰탕', 'Yonggwang Hoetjip': '제철 회(미나리 곁들임)', '18 Beon Wandangjip': '완당', 'Lee Jae Mo Pizza': '치즈 피자', 'Grazie': '감자 뇨키·먹물 리소토', 'Ttosia': '홍소우육면·꿔바로우', '88 Suyuk': '돼지머리 수육', 'Gogwan Hambak': '함박스테이크', 'Chowon Bokguk': '복국', 'Hapcheon Gukbapjip': '돼지국밥', 'Jeongjitgan (Sinpyeong)': '돼지국밥', 'Gijang Kkeutjip (Jukseong)': '전복죽', 'Gijang Haebyeon Jjippul Gomjangeo': '짚불 곰장어'},
+  why=['부산을 대표하는 해변. 동부산 하루 코스의 출발점으로 좋다.', '해변에서 걸어서 금방인 시장. 떡볶이·어묵 같은 분식을 가볍게 맛보기 좋다.', '바다 앞에서 먹는 저녁 해산물. 주문 전에 메뉴판과 총액을 꼭 확인하자.', '해운대역 뒤편 옛 주택가에 들어선 카페·작은 식당 골목.', '양·대창 등 소 특수부위 구이. 고기 좋아하는 일행의 저녁 선택지.', '해운대 복국의 대표 노포 중 하나. 1층 국 식당은 24시간 운영으로 안내돼 있다.', '돼지국밥과 밀면 등 부산 일상 음식을 먹기 좋은 도심 거점.', '씨앗호떡 같은 길거리 간식을 먹으며 둘러보기 좋은 구도심.', '부산 대표 수산시장. 주문 전 무게·가격·상차림비를 확인하자.', '골목 먹거리와 야시장이 있는 시장.', '깡통시장 근처의 부산식 돼지갈비 튀김.', '유부주머니를 넣은 따뜻한 유부전골 한 그릇.', '맵기가 과하지 않은 양념 쭈꾸미.', '온천장의 대형 전통 온천 목욕 시설.', '동래의 역사를 따라 걷기 좋은 읍성 터.', '시장을 둘러보다 마음에 드는 떡볶이를 골라 먹는 재미.', '짜장면과 탕수육으로 유명한 중식당.', '온천장역 근처, 모모스 브랜드가 시작된 카페.', '낙지·곱창·새우를 넣은 부산식 매운 전골, 낙곱새.', '동네 사람들이 줄 서는 돼지국밥 한 그릇.', '부산대 앞 카레 양념 치킨.', '줄이 긴 일본식 돈카츠 집.', '간단한 일본식 가정식 정식.', '언덕을 따라 이어지는 알록달록한 마을. 이른 시간에, 편한 신발로.', '송도 해안 산책과 주변 볼거리를 묶기 좋은 해변.', '송도해수욕장 근처에서 아침으로 먹는 대구탕.', '노을 풍경으로 잘 알려진 넓은 해변.', '옛 항구 동네 분위기 속에서 마시는 커피.', '달맞이길 쪽 복국집. 주문 전에 어종과 가격을 확인하자.', '소고기국밥·선지국밥 추천 맛집. 비슷한 이름의 가게가 있으니 33번지를 확인.', '광안대교를 정면으로 보는 해변. 토요일 밤에는 드론쇼가 열린다.', '민락골목시장 입구의 대만 우육탕면 집. 미쉐린 가이드 수록(별·빕구르망 아님).', '광안리 민락 쪽 끝의 1982년부터 이어 온 횟집. 층별 좌석과 코스가 있다.', '1층에서 활어를 고르는 직판장. 무게·손질 방식·상차림비를 먼저 물어보자.', '민락동 숯불 떡갈비. 2026년 미쉐린 빕구르망에 새로 선정됐다.', '민락동 메밀냉면. 미쉐린 2027 사전 공개 명단에 올랐다.', '남천동의 세련된 분위기 돼지국밥. 미쉐린 2024 빕구르망.', '마린시티 메밀국수. 2026년 빕구르망 신규 선정.', '8시간 넘게 끓인 진한 국물의 돼지국밥. 달맞이길 초입.', '해운대로의 가격대 높은 일식 갓포. 미쉐린 신규 수록.', '부산진구 냉면집. 미쉐린 신규 수록.', '전포대로의 곰탕집. 미쉐린 신규 수록.', '보수동 책방골목의 저녁 횟집. 그때그때 제철 생선으로 회를 낸다.', '남포동 노포. 맑은 멸치 육수의 완당이 대표 메뉴.', '넉넉한 치즈로 유명한 부산 피자집. 대기 방식을 먼저 확인하자.', '청학동의 작은 이탈리안. 오후 브레이크타임이 있다.', '남포에서 영도대교를 건너면 바로인 대만 음식점. 공식 자료상 화요일 휴무.', '바다 위 절벽을 따라 난 골목. 주민이 사는 곳이니 조용히.', '영도 끝자락의 해안 공원. 다누비열차 운행 상황을 먼저 확인하자.', '수정시장의 작은 가게. 1989년부터 돼지머리 수육을 낸다.', '부산진역 근처, 오래 사랑받은 함박스테이크 집.', '대연동에서 2대째 이어 온 부산식 복국.', '용호동 돼지국밥집. 2026 미쉐린 빕구르망.', '미쉐린이 수록한 곳은 신평점. 부산역 근처의 같은 이름 가게와 다르다.', '기장 바닷가에서 먹는 전복죽. 동부산 해안 코스와 묶기 좋다.', '공수마을의 짚불 곰장어. 2인분부터 판다.', '바닷가 바위 위의 절. 비 오는 날 계단이 미끄러우니 미끄럼 방지 신발 추천.', '도심 북쪽의 산사. 아래쪽에 오리 요리·산채비빔밥 식당이 모여 있다.', '숯불에 굽는 갈매기살. 그릴 가장자리에서 계란과 김치도 함께 익힌다. 예약은 받지 않는다.', '광복로에서 한 블록 들어간 3대째 평양·함흥냉면집.', '06:00에 문을 여는 재첩국집. 광안리 북쪽이라 아침 식사로 좋다.', '맑은 부산식과 진한 밀양식 돼지국밥을 함께 낸다. 수육도. 수영역 근처.'],
+  menu_idx=None, menu_label='대표 메뉴:', menu_text={'Palpal Yangdaechang': '양대창 구이', 'Geumsubokguk': '복국(복지리·복매운탕)', 'Kkang Dwaehu': '돼지갈비 튀김', 'Kkangtong Golmok Halmae Yubu Jeongol': '유부전골', 'Nampo Jjukkumi': '쭈꾸미볶음', 'Mimiru': '짜장면·탕수육', 'MOMOS Coffee Oncheon Flagship': '스페셜티 커피', 'Gaemi-jip (Beomil-dong)': '낙곱새', '60-Year-Old Traditional Halmae Gukbap': '돼지국밥', 'Hoho Chicken House': '카레 치킨', 'Tonshou': '돈카츠', 'Yamabento': '일본식 정식', 'Soksihwonhae Daegutang (Songdo)': '대구탕', 'MOMOS Coffee Yeongdo Roastery': '스페셜티 커피', 'Park Okhee Halmaejip Original Bokguk': '복국', 'Haeundae Wonjo Halmae Gukbap': '소고기국밥·선지국밥', 'Yongkangzzie': '우육탕면', 'THE Bangpaje': '제철 회 코스', 'Millak Fishermen’s Live Fish Direct Market': '활어 즉석 손질', 'Songheonjip': '숯불 떡갈비', 'Yangkyungoak': '메밀냉면', 'Anmok': '돼지국밥', 'Moemiljip': '메밀국수', 'Geodae Dwaeji Gukbap': '돼지국밥', 'Jyugajeonghyo': '일식 갓포 코스', 'Yujinok': '냉면', 'Busan Hyoja Gukbap': '곰탕', 'Yonggwang Hoetjip': '제철 회(미나리 곁들임)', '18 Beon Wandangjip': '완당', 'Lee Jae Mo Pizza': '치즈 피자', 'Grazie': '감자 뇨키·먹물 리소토', 'Ttosia': '홍소우육면·꿔바로우', '88 Suyuk': '돼지머리 수육', 'Gogwan Hambak': '함박스테이크', 'Chowon Bokguk': '복국', 'Hapcheon Gukbapjip': '돼지국밥', 'Jeongjitgan (Sinpyeong)': '돼지국밥', 'Gijang Kkeutjip (Jukseong)': '전복죽', 'Gijang Haebyeon Jjippul Gomjangeo': '짚불 곰장어', 'Obanjang': '숯불 갈매기살', 'Wonsanmyeonok 1953': '평양냉면·함흥냉면', 'Halmae Jaecheopguk Busan Main Branch': '재첩국·재첩정식', 'Umyongbaek Dwaeji Gukbap': '돼지국밥·돼지수육'},
   title='부산 맛집 지도: 로컬 식당·시장·볼거리 한눈에',
   desc='Go2Busan 가이드에 소개된 부산 맛집·시장·카페·볼거리 {n}곳을 한 장의 지도에. 동네별로 골라 보고, 링크 하나로 친구와 공유하세요.',
   h1='부산 맛집 지도: 가이드에 소개한 식당·시장·볼거리',
@@ -314,10 +323,60 @@ LANGS = {
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 STYLE_JA_TW = "\n.g2b-map-layout{display:grid;gap:20px;padding-bottom:48px}\n.g2b-map-panel{border:1px solid rgba(0,0,0,.1);border-radius:16px;overflow:hidden;background:#eef3f2}\n.g2b-map-frame{display:block;width:100%;height:min(60vh,420px);border:0}\n.g2b-map-placeholder{padding:20px;display:grid;gap:12px;min-height:180px;align-content:center}\n.g2b-map-placeholder p{margin:0}\n.g2b-map-load{justify-self:start;min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:#155e57;color:#fff;font:inherit;font-weight:600;cursor:pointer}\n.g2b-map-note{font-size:.9rem;opacity:.8;margin:0;padding:10px 14px;background:#fff}\n.g2b-filters{display:grid;gap:10px}\n.g2b-filter-row{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-filter-row button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.92rem;cursor:pointer}\n.g2b-filter-row button.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-place-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}\n.g2b-place{border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:14px 16px;background:#fff}\n.g2b-place.is-selected{border-color:#155e57;box-shadow:0 0 0 2px rgba(21,94,87,.25)}\n.g2b-place h3{margin:6px 0 2px;font-size:1.1rem;overflow-wrap:anywhere}\n.g2b-place h3 span{font-weight:400;font-size:.9rem;opacity:.75;word-break:keep-all;display:inline-block}\n.g2b-place p{margin:4px 0}\n.g2b-place-area{font-size:.88rem;opacity:.75}\n.g2b-place-top{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}\n.g2b-place-badge{padding:2px 8px;border-radius:999px;background:#eef3f2}\n.g2b-place-badge.is-local{background:#fde7c8}\n.g2b-place-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;align-items:center}\n.g2b-place-actions a,.g2b-place-actions button{min-height:40px;display:inline-flex;align-items:center;font:inherit;font-size:.95rem}\n.g2b-place-show{padding:6px 14px;border-radius:999px;border:1px solid #155e57;background:#fff;color:#155e57;font-weight:600;cursor:pointer}\n.g2b-map-count{margin:0;font-size:.92rem}\n.g2b-savedbar{display:grid;gap:8px;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:12px 14px;background:#fff}\n.g2b-savedbar-count{margin:0;font-size:.9rem;font-weight:600}\n.g2b-savedbar-actions{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-savedbar-btn{min-height:40px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.9rem;cursor:pointer}\n.g2b-savedbar-btn:disabled{opacity:.55;cursor:not-allowed}\n.g2b-savedbar-btn.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-savedbar-route{border-color:#155e57;color:#155e57;text-decoration:none}\n.g2b-savedbar-hint{margin:0;font-size:.82rem;opacity:.75;line-height:1.5}\n.g2b-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}\n.g2b-map-share{min-height:40px;padding:6px 13px;border-radius:999px;border:1px dashed rgba(0,0,0,.25);background:#fff;font:inherit;font-size:.82rem;cursor:pointer}\n.g2b-map-share-status{font-size:.82rem;color:#155e57}\n.g2b-place-save{padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font-weight:600;cursor:pointer}\n.g2b-place-save[aria-pressed=\"true\"]{border-color:#155e57;background:#e7f1ef;color:#155e57}\n.g2b-place.is-saved{border-color:#155e57}\n.g2b-map-layout [hidden]{display:none!important}\n@media (max-width:899px){.g2b-filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:thin}.g2b-filter-row button{flex:0 0 auto}}\n@media (min-width:900px){.g2b-map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}.g2b-map-sticky{position:sticky;top:84px}.g2b-map-frame{height:560px}}\n"
 
+# Korean-only summary under the map: every area with its restaurants/markets/cafés as links to the
+# matching pin (#area=..&p=place-N), then hand-picked themes. Names resolve against P by Korean name.
+KO_THEMES = [
+ ('해장·국밥', '아침 일찍 여는 집과 국밥·복국·대구탕부터', ['금수복국', '속시원해대구탕 송도본점', '할매재첩국 부산본점', '해운대원조할매국밥', '60년전통할매국밥', '부산효자국밥', '합천국밥집', '거대 돼지국밥', '엄용백 돼지국밥', '안목', '정짓간', '박옥희할매집원조복국', '초원복국']),
+ ('시장 먹거리', '시장 골목에서 골라 먹는 한 접시', ['부평깡통시장', '해운대시장', '자갈치시장', '민락어민활어직판장', '깡돼후', '깡통골목할매유부전골', '남포쭈꾸미', '18번완당집', '동래시장', '남포동·BIFF광장']),
+ ('숯불·구이', '고기 저녁이 필요할 때', ['팔팔양대창', '오반장', '송헌집', '88돼지집', '기장해변짚불곰장어']),
+ ('미쉐린 수록', '별·빕구르망과 함께 가이드에 오른 곳', ['융캉찌에', '송헌집', '양경옥', '뫼밀집', '거대 돼지국밥', '쥬가정효', '유진옥', '부산효자국밥', '합천국밥집', '안목', '정짓간']),
+ ('커피·카페', '커피 한 잔과 골목 산책', ['모모스커피 온천장 본점', '모모스커피 영도 로스터리', '해리단길', '그라치에', '또시아']),
+ ('바다·야경 코스', '맛집과 묶어 걷기 좋은 곳', ['광안리해수욕장', '해운대해수욕장', '송도해수욕장', '다대포해수욕장', '흰여울문화마을', '태종대', '해동용궁사', '범어사', '동래읍성']),
+]
+
+def ko_curated():
+    id_by_ko = {p[1]: i for i, p in enumerate(P, 1)}
+    area_by_ko = {p[1]: p[2] for p in P}
+    by_area = {}
+    for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
+        by_area.setdefault(area, []).append((i, ko, cat))
+    def link(i, ko, area):
+        return f'<a href="#area={area}&amp;p=place-{i}">{e(ko)}</a>'
+    rows = []
+    labels = LANGS['ko']['areas']
+    for j, (key, _en_label) in enumerate(AREAS):
+        label = labels[j]
+        here = by_area.get(key, [])
+        if not here:
+            continue
+        food = [r for r in here if r[2] in ('food', 'market', 'cafe')]
+        other = [r for r in here if r[2] in ('sight', 'spa')]
+        places = ' · '.join(link(i, ko, key) for i, ko, cat in food)
+        sights = ''
+        if other:
+            sights = '<span class="ko-area-sights">볼거리·온천: ' + ' · '.join(link(i, ko, key) for i, ko, cat in other) + '</span>'
+        rows.append(f'<li><p class="ko-area-name"><a href="#area={key}"><strong>{e(label)}</strong></a> <span class="ko-area-count">{len(here)}곳</span></p><p class="ko-area-places">{places}</p>{sights}</li>')
+    themes = []
+    for title, desc, kos in KO_THEMES:
+        links = []
+        for ko in kos:
+            assert ko in id_by_ko, ko
+            links.append(link(id_by_ko[ko], ko, area_by_ko[ko]))
+        themes.append(f'<li><strong>{e(title)}</strong> <span class="ko-theme-desc">{e(desc)}</span><p>{' · '.join(links)}</p></li>')
+    return ('<section class="shell ko-curated" aria-labelledby="ko-curated-title">'
+            '<h2 id="ko-curated-title">동네별·테마별로 한눈에 보기</h2>'
+            '<p class="ko-curated-lead">동네 이름을 누르면 그 지역만 지도에 남습니다. 가게 이름을 누르면 그 핀으로 지도가 이동하고 카드가 열립니다.</p>'
+            f'<ul class="ko-area-list">{"".join(rows)}</ul>'
+            '<h3>테마로 고르기</h3>'
+            f'<ul class="ko-themes">{"".join(themes)}</ul>'
+            '</section>')
+
+STYLE_KO_CURATED = "\n.ko-curated{padding:0 0 44px}\n.ko-curated h2{font-family:var(--serif);font-size:1.5rem;line-height:1.3;margin:0 0 6px}\n.ko-curated h3{font-family:var(--serif);font-size:1.2rem;margin:6px 0 10px}\n.ko-curated-lead{margin:0 0 16px;color:#526174;font-size:.95rem;line-height:1.7}\n.ko-area-list{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}\n.ko-area-list li{border:1px solid #dce5ef;border-radius:14px;padding:14px 16px;background:#fff}\n.ko-area-name{margin:0 0 6px;font-size:1.06rem}\n.ko-area-name a{color:#0a192f;text-decoration:none}\n.ko-area-count{font-size:.82rem;color:#617084;font-weight:600}\n.ko-area-places{margin:0;font-size:.92rem;line-height:1.9;color:#344256}\n.ko-area-places a,.ko-themes a{color:#145bc5;text-decoration:none;border-bottom:1px solid #c6d5e8}\n.ko-area-sights{display:block;margin-top:6px;font-size:.84rem;line-height:1.9;color:#617084}\n.ko-themes{list-style:none;margin:0;padding:0;display:grid;gap:10px}\n.ko-themes li{border:1px dashed #dce5ef;border-radius:12px;padding:12px 14px;background:#fbfdff;line-height:1.9;font-size:.95rem}\n.ko-themes p{margin:2px 0 0}\n.ko-theme-desc{color:#617084;font-size:.86rem}\n"
+
 def build(code, L):
     L = dict(L, desc=L['desc'].format(n=len(P)))
     locale_page_path = os.path.join(ROOT, L['dir'], 'guides', 'busan-map', 'index.html')
-    style = f"<style>{STYLE_JA_TW}</style>"
+    style = f"<style>{STYLE_JA_TW}{STYLE_KO_CURATED if code == 'ko' else ''}</style>"
     assert len(L['why']) == len(P), f'{code}: {len(L["why"])} descriptions for {len(P)} places'
     url = f"{B}/{L['dir']}/guides/busan-map/"
     en_url, ja_url, tw_url = f'{B}/guides/busan-map/', f'{B}/ja/guides/busan-map/', f'{B}/zh-tw/guides/busan-map/'
@@ -362,6 +421,7 @@ def build(code, L):
     pills = ''.join(f'<a class="language-pill" href="{h}" lang="{lg}">{t}</a>' for h, t, lg in L['pill'])
     meta = ''.join(f'<span>{e(m.format(n=len(P), a=len(AREAS)))}</span>' for m in L['meta'])
     plan = ''.join(f'<li><a href="/{L["dir"]}/guides/{s}/">{e(t)}</a></li>' for s, t in L['plan_links'])
+    curated = ko_curated() if code == 'ko' else ''
     tips = ''.join(f'<li>{e(t)}</li>' for t in L['tips'])
     en_n, ja_n, tw_n = L['lang_names']
     return f'''<!doctype html>
@@ -427,6 +487,7 @@ def build(code, L):
 <p data-map-empty hidden>{e(L['empty'])}</p>
 </div>
 </div>
+{curated}
 <section class="shell" style="padding:0 0 48px"><h2>{e(L['plan'])}</h2><ul>{plan}</ul></section>
 </main>
 <footer class="site-footer"><div class="shell"><p>{e(L['footer_tag'])}</p><div class="footer-links"><a href="/guides/busan-map/">{en_n}</a><a href="/ja/guides/busan-map/">{ja_n}</a><a href="/zh-tw/guides/busan-map/">{tw_n}</a><a href="/about.html">{e(L['about'])}</a><a href="/privacy.html">{e(L['privacy'])}</a> <a href="/disclosure.html">{e(L['disc'])}</a></div></div></footer>

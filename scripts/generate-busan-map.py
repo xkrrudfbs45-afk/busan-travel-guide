@@ -101,6 +101,12 @@ P = [
  ('Haedong Yonggungsa', '해동용궁사', 'gijang', 'sight', 'A seaside temple on the rocks. The steps can be slippery when wet, so wear shoes with grip.', '/guides/haedong-yonggungsa-visit-tips/', '해동용궁사', False),
  # Beomeosa
  ('Beomeosa Temple', '범어사', 'beomeosa', 'sight', 'A mountain temple in the north of the city, with duck and sanchae bibimbap restaurants below it.', '/guides/beomeosa-food-guide/#beomeosa', '범어사 부산 금정구', False),
+ # 2027-01-01 expansion: four restaurants confirmed in Go2Busan guides (EN/JA/zh-TW, checked 1 Jan 2027).
+ # Appended after place-58 so the existing place-1…58 IDs (saved lists) never change.
+ ('Obanjang', '오반장', 'haeundae', 'food', 'Charcoal-grilled galmaegisal (pork skirt meat), with egg and kimchi cooking on the grill ring. Walk-in only.', '/guides/haeundae-food-guide/#obanjang', '오반장 부산 해운대구 구남로24번길 20', False),
+ ('Wonsanmyeonok 1953', '원산면옥 1953', 'nampo', 'food', 'Pyongyang and Hamheung naengmyeon (cold noodles) a step off Gwangbok-ro, run by the third generation.', '/guides/nampo-neighborhood-guide/#wonsanmyeonok', '원산면옥 1953 부산 중구 광복로 56-8', False),
+ ('Halmae Jaecheopguk Busan Main Branch', '할매재첩국 부산본점', 'gwangalli', 'food', 'Jaecheop-guk (marsh-clam soup) from 06:00 — an early breakfast north of Gwangalli Beach.', '/guides/gwangalli-neighborhood-guide/#halmae-jaecheopguk', '할매재첩국 부산본점 부산 수영구 광남로120번길 8', False),
+ ('Umyongbaek Dwaeji Gukbap', '엄용백 돼지국밥', 'gwangalli', 'food', 'Clear Busan-style and rich Miryang-style pork soup side by side, plus pork suyuk, near Suyeong Station.', '/guides/busan-dwaeji-gukbap-history/#umyongbaek', '엄용백 돼지국밥 부산 수영구 수영로680번길 39', False),
 ]
 
 # Signature dish shown on the card and in the map pin popup: (en, ja, zh-tw).
@@ -145,6 +151,10 @@ MENU = {
  'Jeongjitgan (Sinpyeong)': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
  'Gijang Kkeutjip (Jukseong)': ('abalone porridge (jeonbokjuk)', 'アワビ粥（チョンボクチュク）', '鮑魚粥（전복죽）'),
  'Gijang Haebyeon Jjippul Gomjangeo': ('straw-fire grilled hagfish', 'わら焼きのコムジャンオ（ヌタウナギ）', '稻草烤盲鰻（곰장어）'),
+ 'Obanjang': ('charcoal-grilled galmaegisal (pork skirt meat)', '炭火焼きのガルメギサル（豚ハラミ）', '炭火烤豬橫膈膜（갈매기살）'),
+ 'Wonsanmyeonok 1953': ('Pyongyang and Hamheung naengmyeon (cold noodles)', '平壌冷麺・咸興冷麺', '平壤冷麵、咸興冷麵'),
+ 'Halmae Jaecheopguk Busan Main Branch': ('jaecheop-guk (marsh-clam soup)', 'チェチョプク（しじみのスープ）', '河蜆湯（재첩국）'),
+ 'Umyongbaek Dwaeji Gukbap': ('dwaeji-gukbap (Busan and Miryang style) and pork suyuk', 'テジクッパ（釜山式・密陽式）と豚肉のスユク', '豬肉湯飯（釜山式、密陽式）與白切豬肉'),
 }
 
 # Pin coordinates: written by scripts/geocode-busan-map.py from OpenStreetMap
