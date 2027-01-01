@@ -79,7 +79,7 @@ Names like 감나무집, 둥지 and 산수갑산 come up in local listings — c
 
 ### Japan · Post 1 (08:00 JST)
 玉生館（옥생관）は火曜日が休みです。
-1951年創業、中区大青路66で、宝水洞書店街の向かい。11:30〜14:30／16:00〜20:50（中区の案内では休憩開始が14:25）。
+1951年創業、中区大庁路66で、宝水洞書店街の向かい。11:30〜14:30／16:00〜20:50（中区の案内では休憩開始が14:25）。
 火曜日に旧市街で中華を食べるなら、西区忠武大路284-1の新興飯店（신흥반점）へ。月〜土11:00〜20:00、休憩13:50〜16:00、日曜休みです。
 
 ### Japan · Post 2 (20:00 JST)
@@ -99,7 +99,7 @@ It is an outdoor riverside walk — check the weather and your shoes before you 
 ## Day 64 — Two kitchens that have been here for decades
 
 ### Japan · Post 1 (08:00 JST)
-釜山の老舗中華なら玉生館（옥생관）。1951年創業で、中区大青路66、宝水洞書店街の向かいです。
+釜山の老舗中華なら玉生館（옥생관）。1951年創業で、中区大庁路66、宝水洞書店街の向かいです。
 11:30〜14:30／16:00〜20:50、火曜休館（旧正月と秋夕の当日も休み）。
 Visit Busan掲載の価格はジャジャンメン6,000ウォン、チャンポン8,000ウォン、タンスユク23,000ウォン。レビューでは、タンスユクはソースをかけた状態で出るとよく書かれています。
 
@@ -116,7 +116,7 @@ Visit Busan lists jajangmyeon ₩6,000, jjamppong ₩8,000 and tangsuyuk ₩23,0
 ### USA · Post 2 (18:00 ET)
 Near Gwangalli, in Millak: Yongkangzzie (융캉찌에), a Taiwanese noodle shop on the MICHELIN Guide's Busan list.
 It is a Selected listing — not Bib Gourmand, not a star.
-10 Gwang-anhaebyeon-ro 277beon-gil, Suyeong-gu. Hours 11:00–15:00 and 16:00–21:30. The signature is beef noodle soup (우육탕면).
+10 Gwanganhaebyeon-ro 277beon-gil, Suyeong-gu. Hours 11:00–15:00 and 16:00–21:30. The signature is beef noodle soup (우육탕면).
 
 ## Day 65 — Market fish and charcoal ribs
 
