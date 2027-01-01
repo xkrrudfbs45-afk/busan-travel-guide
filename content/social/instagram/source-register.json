@@ -1032,6 +1032,182 @@
       "recheck": "day before publish_at_utc",
       "checked_on": "2026-12-07",
       "note": "Facts taken from the linked Go2Busan guide, which cites the official source. AI illustrations are not photographs."
+    },
+    "ig-jan27-0102-tw": {
+      "facts": [
+        "釜山冬季燈飾: 2027 年 1 月還看得到的免費燈飾。",
+        "海雲台燈飾節: 到 1 月 10 日 · 18:00–23:00 · 免費",
+        "民樂 Luce Festa: 到 1 月 10 日 · 18:00–23:30 · 免費",
+        "冬季燈樹節: 到 1 月 31 日 · 17:30–22:30 · 免費",
+        "溫泉川・西面: 溫泉川到 2/10、西面到 2/14。"
+      ],
+      "urls": [
+        "https://go2busan.com/zh-tw/guides/busan-january-2027-winter-events/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0104-tw": {
+      "facts": [
+        "東萊半日遊: 溫泉、邑城與在地老店，和市區不同的步調。",
+        "虛心廳: 05:30–22:00（最後入場 21:30）· 汗蒸幕 06:30–21:00",
+        "東萊邑城: 週二至週日 09:00–18:00 · 週一休 · 免費",
+        "東萊蔘雞湯: 배종관동래삼계탕 · 週一、週二公休",
+        "석정갈비: 週二公休 · 16:00–23:00 · 烤豬排骨"
+      ],
+      "urls": [
+        "https://go2busan.com/zh-tw/guides/dongnae-hot-spring-half-day/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0106-tw": {
+      "facts": [
+        "釜山老字號中華: 舊市區兩家老牌中華，走路 15–20 分鐘。",
+        "1951 年開業: 中區大廳路 66 · 寶水洞書店街對面",
+        "營業時間: 11:30–14:30／16:00–20:50 · 週二公休",
+        "札嘎其站附近: 週一至週六 11:00–20:00 · 週日公休",
+        "乾炸醬與三鮮: 간짜장是現炒醬；삼선是加海鮮；사천是紅色辣湯。"
+      ],
+      "urls": [
+        "https://go2busan.com/zh-tw/guides/busan-old-school-chinese/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0108-tw": {
+      "facts": [
+        "廣安里美食散步: 往海灘東側的民樂走：牛肉麵與生魚片城。",
+        "牛肉麵: 米其林指南「入選」· 11:00–15:00／16:00–21:30",
+        "廣安海邊路 277 番街 10: 米其林標示為平價級別；頁面沒有公布菜單價格。",
+        "민락회타운: 一樓活魚市場、樓上生魚片餐廳 · 民樂水邊路 1",
+        "先問四件事: 魚種、重量、價格、料理費，問清楚再點。"
+      ],
+      "urls": [
+        "https://go2busan.com/zh-tw/guides/gwangalli-neighborhood-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0103-jp": {
+      "facts": [
+        "1月の釜山・屋内プラン: 寒い日に使える美術館と展示を5つ。",
+        "釜山市立美術館: 無料 · 火〜日 10:00〜18:00 · 月曜休館",
+        "釜山現代美術館: 沙下区 · 無料 · 火〜日 10:00〜18:00",
+        "モネと印象派: 1/2〜3/21 · 複製画 · 大人12,000ウォン",
+        "シャガール展: 映画の殿堂 · 4/8まで · 大人20,000ウォン"
+      ],
+      "urls": [
+        "https://go2busan.com/ja/guides/busan-january-2027-winter-events/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0107-jp": {
+      "facts": [
+        "影島の2軒: 青鶴洞のイタリアンと、影島大橋そばの台湾料理。",
+        "ジャガイモのニョッキ: 16,000ウォン · 11:30〜21:30（休憩15:00〜17:00）",
+        "台湾紅焼牛肉麺: 影島大橋を渡ってすぐ · 11:30〜21:30 · 火曜休み",
+        "南浦駅から徒歩圏: 2軒とも影島大橋の近く、島の北側です。",
+        "並ぶ前に確認: 小さな店なので、昼も夜も待つことがあります。"
+      ],
+      "urls": [
+        "https://go2busan.com/ja/guides/yeongdo-half-day/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0102-us": {
+      "facts": [
+        "Busan Old-School Chinese: Two long-running kitchens, 15–20 minutes apart on foot.",
+        "Oksaenggwan, since 1951: 66 Daecheong-ro · across from Bosu-dong Book Street",
+        "Hours and prices: 11:30–14:30 & 16:00–20:50 · closed Tuesdays · jajangmyeon ₩6,000",
+        "Sinheungbanjeom: 284-1 Chungmu-daero · Mon–Sat 11:00–20:00 · closed Sundays",
+        "Two words to know: samseon = loaded with seafood; sacheon = red, spicy, smoky"
+      ],
+      "urls": [
+        "https://go2busan.com/guides/busan-old-school-chinese/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
+    },
+    "ig-jan27-0105-us": {
+      "facts": [
+        "After Beomeosa: Lunch in the temple foothills: duck, bibimbap, pajeon.",
+        "Line 1, Beomeosa Station: Exit 5 or 7 · walk to the bus stop · bus 90 to the temple",
+        "Duck bulgogi: A shared dish, usually for two or more — ask about the minimum.",
+        "Sanchae bibimbap: Rice with mountain greens and seasonal vegetables; sauce varies by shop.",
+        "Names to search: 감나무집 · 둥지 · 산수갑산 come up in local listings."
+      ],
+      "urls": [
+        "https://go2busan.com/guides/beomeosa-food-guide/"
+      ],
+      "volatile": [
+        "event date and time",
+        "opening hours",
+        "prices",
+        "closed days",
+        "weather or operational changes"
+      ],
+      "recheck": "day before publish_at_utc",
+      "checked_on": "2026-12-31",
+      "note": "Card facts come from the linked live Go2Busan guide, which cites the official sources; written 2027-01-01. AI illustrations are not photographs."
     }
   }
 }

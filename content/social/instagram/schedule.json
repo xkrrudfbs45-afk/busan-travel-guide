@@ -10266,6 +10266,574 @@
         "approved_by": "Tak (chat 2026-12-07: fill all posts to year end)",
         "approved_at": "2026-12-07T05:30:00.000Z"
       }
+    },
+    {
+      "id": "ig-jan27-0102-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-02T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0102-tw-winter",
+        "stylized": true,
+        "prompts": [
+          "A winter seaside promenade at night with colourful light sculptures and a glowing tunnel of lights beside the beach, visitors in padded coats seen from behind, no text, no signs.",
+          "A quiet waterside park at night with soft light installations along the path and a long illuminated bridge across the water in the distance, no text.",
+          "An old downtown shopping street at night lined with illuminated trees and warm golden arch lights, winter, shoppers seen from behind, no readable signs.",
+          "A stream-side walking path at night with glowing lamp installations reflected in the water, bare winter trees, a few walkers in warm clothes, no text.",
+          "A bright early-winter downtown street at night with glowing decorations overhead and warm cafe windows, no readable signs, no identifiable faces."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山冬季燈飾",
+          "body": "2027 年 1 月還看得到的免費燈飾。"
+        },
+        {
+          "cat": "海雲台",
+          "title": "海雲台燈飾節",
+          "body": "到 1 月 10 日 · 18:00–23:00 · 免費"
+        },
+        {
+          "cat": "民樂",
+          "title": "民樂 Luce Festa",
+          "body": "到 1 月 10 日 · 18:00–23:30 · 免費"
+        },
+        {
+          "cat": "光復路",
+          "title": "冬季燈樹節",
+          "body": "到 1 月 31 日 · 17:30–22:30 · 免費"
+        },
+        {
+          "cat": "旅行提醒",
+          "title": "溫泉川・西面",
+          "body": "溫泉川到 2/10、西面到 2/14。",
+          "cta": "出發前先收藏起來。"
+        }
+      ],
+      "caption": "・釜山冬季燈飾：2027 年 1 月還看得到的免費燈飾。\n・海雲台燈飾節：到 1 月 10 日，18:00–23:00，免費。\n・民樂 Luce Festa：到 1 月 10 日，18:00–23:30，免費。\n・光復路冬季燈樹節：到 1 月 31 日，17:30–22:30，免費。\n・第 4 屆溫泉川燈飾節到 2 月 10 日、西面燈飾節到 2 月 14 日。\n\n跨年之後，釜山的冬季燈飾還亮著：海雲台與民樂的水岸燈飾 1 月 10 日結束，想看得先安排；光復路每天 17:30–22:30，一路亮到 1 月 31 日。出發前請再確認主辦單位公告，強風時戶外燈飾可能暫停。\n\n資料：釜山市與 Visit Busan 公告（2026 年 12 月 31 日確認）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #冬季燈飾 #海雲台 #光復路 #韓國旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-january-2027-winter-events/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-january-2027-winter-events/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_tw&utm_content=20270102",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0102-tw",
+        "checked_on": "2026-12-31",
+        "note": "From the live zh-TW guide busan-january-2027-winter-events (Busan City and Visit Busan listings, checked 31 Dec 2026): Haeundae Light Festival to 10 Jan 18:00–23:00; Millak Luce Festa to 10 Jan 18:00–23:30; Gwangbok-ro to 31 Jan 17:30–22:30; Oncheoncheon to 10 Feb 17:00–23:00; Seomyeon to 14 Feb. Outdoor lights may pause in strong wind — recheck organiser notices before approval.",
+        "issues": [],
+        "flags": [
+          "event date and time",
+          "weather"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0104-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-04T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0104-tw-dongnae",
+        "stylized": true,
+        "prompts": [
+          "A warm indoor Korean bathhouse hall with steaming pools, tall windows and wooden loungers, people relaxing seen from behind, no text, no signs, no identifiable faces.",
+          "A gentle hilltop fortress wall path at midday in winter with low stone ramparts and a city view beyond, a few walkers in warm coats, no text.",
+          "A steaming bowl of Korean ginseng chicken soup on a wooden table, whole chicken in milky broth topped with shredded green onion, small side dishes, no text.",
+          "A charcoal grill with pork ribs sizzling on the grate and a small pot of kimchi stew beside it, winter evening, warm light, no text.",
+          "A quiet traditional market street in a Korean neighbourhood on a winter afternoon, low stalls and people in warm jackets, no readable signs, no identifiable faces."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "東萊半日遊",
+          "body": "溫泉、邑城與在地老店，和市區不同的步調。"
+        },
+        {
+          "cat": "溫泉",
+          "title": "虛心廳",
+          "body": "05:30–22:00（最後入場 21:30）· 汗蒸幕 06:30–21:00"
+        },
+        {
+          "cat": "散步",
+          "title": "東萊邑城",
+          "body": "週二至週日 09:00–18:00 · 週一休 · 免費"
+        },
+        {
+          "cat": "午餐",
+          "title": "東萊蔘雞湯",
+          "body": "배종관동래삼계탕 · 週一、週二公休"
+        },
+        {
+          "cat": "晚餐",
+          "title": "석정갈비",
+          "body": "週二公休 · 16:00–23:00 · 烤豬排骨",
+          "cta": "出發前先收藏起來。"
+        }
+      ],
+      "caption": "・東萊半日遊：溫泉、邑城與在地老店，和市區不同的步調。\n・虛心廳：溫泉 05:30–22:00（最後入場 21:30），汗蒸幕 06:30–21:00；成人票價參考為平日 15,000 韓元、週末與國定假日 18,000 韓元。\n・東萊邑城：週二至週日 09:00–18:00，週一休館，免費。\n・배종관동래삼계탕：週一、週二公休，11:00–15:00／17:00–21:00（Visit Busan 英文頁為最後點餐 20:00）；菜單只有東萊蔘雞湯 19,000 韓元與宮中藥蔘雞湯 21,000 韓元。\n・석정갈비：週二公休，16:00–23:00；生排骨 130g 11,000 韓元、醃排骨 180g 11,000 韓元。\n\n以虛心廳為主要停留點，喜歡歷史再走去東萊邑城，最後到東萊市場附近吃飯。東萊和海雲台、南浦洞屬於不同區域，安排成獨立的半天剛剛好。時間、價格與公休日可能變動，出發前請再確認。\n\n資料：韓國觀光公社、Visit Busan 刊載資訊（2026 年 12 月 31 日確認）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #東萊 #溫泉 #釜山美食 #韓國旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/dongnae-hot-spring-half-day/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/dongnae-hot-spring-half-day/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_tw&utm_content=20270104",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0104-tw",
+        "checked_on": "2026-12-31",
+        "note": "From the live zh-TW guide dongnae-hot-spring-half-day (KTO and Visit Busan listings, checked 31 Dec 2026): Hurshimchung 05:30–22:00 last entry 21:30, jjimjilbang 06:30–21:00, adult weekday 15,000 / weekend and holiday 18,000; Dongnae Eupseong Tue–Sun 09:00–18:00, closed Mon, free; Bae Jong-gwan Dongnae Samgyetang closed Mon/Tue, 11:00–15:00/17:00–21:00 (English page last order 20:00), two dishes 19,000/21,000; Seokjeong Galbi closed Tue, 16:00–23:00, fresh 130 g 11,000 / marinated 180 g 11,000. Recheck hours and prices before approval.",
+        "issues": [],
+        "flags": [
+          "prices",
+          "opening hours",
+          "closed days"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0106-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-06T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0106-tw-chinese",
+        "stylized": true,
+        "prompts": [
+          "A warm old Chinese kitchen with a wok over a high flame, cook seen from behind tossing noodles, no readable signs, no identifiable faces.",
+          "A vintage two-storey Chinese restaurant dining room in an old downtown, red tables and warm hanging lamps, no text.",
+          "A glossy plate of noodles with black bean sauce topped with a fried egg, steam rising, wooden table, no text.",
+          "Deep-fried pork pieces with sweet and sour sauce poured over, served on a white plate, no text.",
+          "A bowl of white seafood noodle soup with crab and squid, steam rising, old-fashioned restaurant table, no text."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "釜山老字號中華",
+          "body": "舊市區兩家老牌中華，走路 15–20 分鐘。"
+        },
+        {
+          "cat": "玉生館",
+          "title": "1951 年開業",
+          "body": "中區大廳路 66 · 寶水洞書店街對面"
+        },
+        {
+          "cat": "玉生館",
+          "title": "營業時間",
+          "body": "11:30–14:30／16:00–20:50 · 週二公休"
+        },
+        {
+          "cat": "新興飯店",
+          "title": "札嘎其站附近",
+          "body": "週一至週六 11:00–20:00 · 週日公休"
+        },
+        {
+          "cat": "點餐小詞",
+          "title": "乾炸醬與三鮮",
+          "body": "간짜장是現炒醬；삼선是加海鮮；사천是紅色辣湯。",
+          "cta": "出發前先收藏起來。"
+        }
+      ],
+      "caption": "・釜山老字號中華：舊市區兩家走了幾十年的中華老店。\n・玉生館（옥생관）：1951 年開業，中區大廳路 66，寶水洞書店街對面。11:30–14:30／16:00–20:50，週二公休。\n・新興飯店（신흥반점）：西區忠武大路 284-1，札嘎其站步行約 2–3 分鐘。週一至週六 11:00–20:00（休息 13:50–16:00），週日公休。\n・評論說玉生館的糖醋肉是淋醬上桌、外衣帶點黏性；乾炸醬上會加一顆煎蛋。\n・新興飯店的白湯三鮮炒碼麵和乾烹雞，是評論裡常被提到的兩道。\n\n兩家之間走路約 15–20 分鐘。本篇整理官方資訊與公開評論，不是試吃心得；價格與營業時間可能變動，出發前請再確認。\n\n資料：中區官方觀光介紹、Visit Busan（2026 年 12 月 30–31 日確認）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #釜山美食 #老字號 #南浦洞 #韓國旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/busan-old-school-chinese/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/busan-old-school-chinese/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_tw&utm_content=20270106",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0106-tw",
+        "checked_on": "2026-12-31",
+        "note": "From the live zh-TW guide busan-old-school-chinese (Jung-gu and Visit Busan listings checked 30–31 Dec 2026, plus paraphrased public visitor reviews): Oksaenggwan since 1951, 66 Daecheong-ro, 11:30–14:30/16:00–20:50, closed Tue; Sinheungbanjeom 284-1 Chungmu-daero, Mon–Sat 11:00–20:00, break 13:50–16:00, closed Sun. No prices printed for Sinheungbanjeom. Not a tasting review; recheck hours before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours",
+          "closed days",
+          "review-based taste notes"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0108-tw",
+      "account": "TW",
+      "lang": "zh-TW",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-08T04:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0108-tw-gwangalli",
+        "stylized": true,
+        "prompts": [
+          "A bustling Korean seaside sashimi market at evening, tanks of live fish on the ground floor and warm-lit seafood restaurants above, no readable signs.",
+          "A steaming bowl of Taiwanese beef noodle soup with thick noodles and tender beef in a dark broth, no text.",
+          "A small cosy noodle shop interior with wooden tables and warm lamps in a Korean coastal neighbourhood, no readable signs, no identifiable faces.",
+          "A market counter with fresh fish laid on ice, vendor seen from behind, morning light, no text.",
+          "A calm beachside street at dusk with a wide open sky and bridge lights far across the water, no readable signs."
+        ],
+        "credit": "插畫：AI 生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "在地指南",
+          "title": "廣安里美食散步",
+          "body": "往海灘東側的民樂走：牛肉麵與生魚片城。"
+        },
+        {
+          "cat": "Yongkangzzie",
+          "title": "牛肉麵",
+          "body": "米其林指南「入選」· 11:00–15:00／16:00–21:30"
+        },
+        {
+          "cat": "Yongkangzzie",
+          "title": "廣安海邊路 277 番街 10",
+          "body": "米其林標示為平價級別；頁面沒有公布菜單價格。"
+        },
+        {
+          "cat": "民樂生魚片城",
+          "title": "민락회타운",
+          "body": "一樓活魚市場、樓上生魚片餐廳 · 民樂水邊路 1"
+        },
+        {
+          "cat": "點餐提醒",
+          "title": "先問四件事",
+          "body": "魚種、重量、價格、料理費，問清楚再點。",
+          "cta": "出發前先收藏起來。"
+        }
+      ],
+      "caption": "・廣安里美食散步：往海灘東側的民樂走，巷弄裡有牛肉麵和生魚片。\n・Yongkangzzie（융캉찌에）：米其林指南釜山名單「入選」（Selected），不是必比登推薦，也不是星級餐廳。\n・招牌是牛肉麵（우육탕면）。水營區廣安海邊路 277 番街 10，11:00–15:00／16:00–21:30。\n・米其林標示為最平價級別，頁面沒有公布菜單價格；訂位平台顯示麵類約 10,000–14,000 韓元，僅供參考。\n・民樂生魚片城（민락회타운）：水營區民樂水邊路 1，一樓是活魚市場，樓上是生魚片餐廳。官方旅遊資訊營業 09:00–02:00，各店時間與收費不同。\n\n點生魚片或買海鮮前，先問清楚魚種、重量、價格與料理費。市場各店的營業時間與收費方式不同，出發前請再確認。\n\n資料：米其林指南、釜山市官方旅遊資訊、韓國觀光公社（2026 年 12 月 31 日查核）。\n\n插畫：AI 生成 · Go2Busan\n\n#釜山 #釜山旅行 #廣安里 #民樂 #釜山美食 #韓國旅行 #Go2Busan",
+      "guide_url": "https://go2busan.com/zh-tw/guides/gwangalli-neighborhood-guide/",
+      "bio_link_url": "https://go2busan.com/zh-tw/guides/gwangalli-neighborhood-guide/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_tw&utm_content=20270108",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0108-tw",
+        "checked_on": "2026-12-31",
+        "note": "From the live zh-TW guide gwangalli-neighborhood-guide (MICHELIN Guide listing checked 31 Dec 2026, Busan official tourism info, KTO): Yongkangzzie is a Michelin Selected listing (not Bib Gourmand, not a star), 10 Gwang-anhaebyeon-ro 277beon-gil, 11:00–15:00/16:00–21:30, signature beef noodle soup; the guide notes the third-party booking platform shows noodles about ₩10,000–14,000 as a reference only. Millak Raw Fish Town: 1 Millaksubyeon-ro, ground-floor fish market, 09:00–02:00 per official info, each shop differs. Recheck hours and prices before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours",
+          "prices (third-party reference)",
+          "market conditions"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0103-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-03T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0103-jp-indoor",
+        "stylized": true,
+        "prompts": [
+          "A bright modern art museum lobby with tall windows and visitors in winter coats looking at framed pictures, no readable text, no identifiable faces.",
+          "A quiet white gallery hall with large abstract paintings on the walls and a few visitors seen from behind, no text.",
+          "A soft impressionist-style garden pond with water lilies in morning light, painterly brushwork, no text, no real landmark.",
+          "A gallery room with colourful stained-glass-style artwork and floating shapes in deep blue and red, visitors in silhouette, no text.",
+          "A modern riverside cultural hall in winter at dusk with warm interior light through glass walls, no readable signs."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "1月の釜山・屋内プラン",
+          "body": "寒い日に使える美術館と展示を5つ。"
+        },
+        {
+          "cat": "美術館",
+          "title": "釜山市立美術館",
+          "body": "無料 · 火〜日 10:00〜18:00 · 月曜休館"
+        },
+        {
+          "cat": "美術館",
+          "title": "釜山現代美術館",
+          "body": "沙下区 · 無料 · 火〜日 10:00〜18:00"
+        },
+        {
+          "cat": "東区",
+          "title": "モネと印象派",
+          "body": "1/2〜3/21 · 複製画 · 大人12,000ウォン"
+        },
+        {
+          "cat": "センタムシティ",
+          "title": "シャガール展",
+          "body": "映画の殿堂 · 4/8まで · 大人20,000ウォン",
+          "cta": "釜山旅行の前に保存しておこう。"
+        }
+      ],
+      "caption": "・1月の釜山・屋内プラン：寒い日に使える美術館と展示を5つ。\n・釜山市立美術館：BEXCOの隣、無料、火〜日10:00〜18:00、月曜休館。\n・釜山現代美術館：沙下区、無料、火〜日10:00〜18:00、月曜休館。\n・モネと印象派：1月2日〜3月21日、東区文化プラットフォーム、10:00〜19:00（入場締切18:00）、月曜休館、大人12,000ウォン。\n・シャガール展：映画の殿堂、4月8日まで、大人20,000ウォン。\n\n1月初めの釜山は寒く風も強いので、屋内をうまく組み合わせたいところ。モネ展は東区の告知どおり約60点が複製画で、原画ではありません。釜山市立美術館は12月31日時点で6つの展示を開催中、釜山現代美術館は「世の中はどう読まれるか」（3月28日まで）などを開催しています。休館日と料金は変わることがあるので、行く日の公式ページで確認してください。\n\n出典：各会場・釜山市・Visit Busanの公式案内（2026年12月31日確認）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #美術館 #モネ #シャガール #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/busan-january-2027-winter-events/",
+      "bio_link_url": "https://go2busan.com/ja/guides/busan-january-2027-winter-events/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_jp&utm_content=20270103",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0103-jp",
+        "checked_on": "2026-12-31",
+        "note": "From the live ja guide busan-january-2027-winter-events (venue, city and Visit Busan listings checked 31 Dec 2026): Busan Museum of Art and Busan MoCA free, Tue–Sun 10:00–18:00, closed Mondays; Monet replica exhibition 2 Jan–21 Mar at Dong-gu Cultural Platform, 10:00–19:00 last entry 18:00, closed Mondays, adult ₩12,000, about 60 works are replicas; Chagall at Busan Cinema Center to 8 Apr, adult ₩20,000; Busan MoCA shows 'How the World Is Read' to 28 Mar. Recheck hours, prices and closed days before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours",
+          "prices",
+          "event dates",
+          "closed days"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0107-jp",
+      "account": "JP",
+      "lang": "ja",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-07T03:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0107-jp-yeongdo",
+        "stylized": true,
+        "prompts": [
+          "A small cosy Italian trattoria table with a plate of soft potato gnocchi in a creamy mushroom sauce, warm light, no text.",
+          "A dark squid-ink risotto with a whole squid on top, served on a white plate in a small restaurant, no text.",
+          "A steaming bowl of Taiwanese braised beef noodle soup with green onion on a wooden table, no text.",
+          "A small neighbourhood restaurant facade in a Korean harbour district at dusk, warm windows, no readable signs.",
+          "A gentle walk across a bascule bridge toward an island at evening, water below, no text, no identifiable people."
+        ],
+        "credit": "イラスト：AI生成 · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "旅ガイド",
+          "title": "影島の2軒",
+          "body": "青鶴洞のイタリアンと、影島大橋そばの台湾料理。"
+        },
+        {
+          "cat": "그라치에",
+          "title": "ジャガイモのニョッキ",
+          "body": "16,000ウォン · 11:30〜21:30（休憩15:00〜17:00）"
+        },
+        {
+          "cat": "또시아",
+          "title": "台湾紅焼牛肉麺",
+          "body": "影島大橋を渡ってすぐ · 11:30〜21:30 · 火曜休み"
+        },
+        {
+          "cat": "アクセス",
+          "title": "南浦駅から徒歩圏",
+          "body": "2軒とも影島大橋の近く、島の北側です。"
+        },
+        {
+          "cat": "旅のヒント",
+          "title": "並ぶ前に確認",
+          "body": "小さな店なので、昼も夜も待つことがあります。",
+          "cta": "釜山旅行の前に保存しておこう。"
+        }
+      ],
+      "caption": "・影島の2軒：青鶴洞のイタリアンと、影島大橋そばの台湾料理。\n・그라치에（Grazie）：青鶴洞路12。11:30〜21:30（休憩15:00〜17:00）、休みは旧正月と秋夕のみ。看板はカムジャニョッキ16,000ウォンとイカスミのリゾット17,000ウォン。\n・또시아（Ttosia）：絶影路6、影島大橋を渡ってすぐ。11:30〜21:30（休憩15:00〜17:00）、ラストオーダー14:30、毎週火曜休み。台湾式の紅焼牛肉麺、麻辣麻婆豆腐と卵チャーハン、クォバロウなど。\n・또시아は公式情報に価格がなく、2025〜2026年の訪問者の投稿では料理はおおむね11,000〜15,000ウォン台でした。\n\n2軒とも南浦駅から歩ける島の北側にあり、店が小さいので昼も夜も並ぶことがあります。営業時間・価格・待ち方は変わることがあるので、当日に確認してください。\n\n出典：Visit Busan「그라치에」掲載、韓国観光公社の観光情報「또시아」（2026年12月31日確認）。\n\nイラスト：AI生成 · Go2Busan\n\n#釜山 #釜山旅行 #韓国旅行 #影島 #釜山グルメ #台湾料理 #Go2Busan",
+      "guide_url": "https://go2busan.com/ja/guides/yeongdo-half-day/",
+      "bio_link_url": "https://go2busan.com/ja/guides/yeongdo-half-day/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_jp&utm_content=20270107",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0107-jp",
+        "checked_on": "2026-12-31",
+        "note": "From the live ja guide yeongdo-half-day (Visit Busan '그라치에' listing and KTO TourAPI '또시아', checked 31 Dec 2026, plus paraphrased public visitor reviews): Grazie at 12 Cheonghakdong-ro, 11:30–21:30 break 15:00–17:00, closed only Seollal and Chuseok, potato gnocchi ₩16,000 and squid-ink risotto ₩17,000; Ttosia at 6 Jeoryeong-ro, 11:30–21:30 break 15:00–17:00, last order 14:30, closed Tuesdays, no official prices (visitor posts suggest ₩11,000–15,000). Recheck hours and prices before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours",
+          "prices",
+          "closed days",
+          "review-based notes"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0102-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-02T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0102-us-chinese",
+        "stylized": true,
+        "prompts": [
+          "A warm old Chinese kitchen with a wok over a high flame, cook seen from behind tossing noodles, no readable signs, no identifiable faces.",
+          "A vintage two-storey Chinese restaurant dining room in an old downtown, red tables and warm hanging lamps, no text.",
+          "A glossy plate of noodles with black bean sauce topped with a fried egg, steam rising, wooden table, no text.",
+          "Deep-fried pork pieces with sweet and sour sauce poured over, served on a white plate, no text.",
+          "A bowl of white seafood noodle soup with crab and squid, steam rising, old-fashioned restaurant table, no text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "Busan Old-School Chinese",
+          "body": "Two long-running kitchens, 15–20 minutes apart on foot."
+        },
+        {
+          "cat": "JUNG-GU",
+          "title": "Oksaenggwan, since 1951",
+          "body": "66 Daecheong-ro · across from Bosu-dong Book Street"
+        },
+        {
+          "cat": "OKSAENGGWAN",
+          "title": "Hours and prices",
+          "body": "11:30–14:30 & 16:00–20:50 · closed Tuesdays · jajangmyeon ₩6,000"
+        },
+        {
+          "cat": "SEO-GU",
+          "title": "Sinheungbanjeom",
+          "body": "284-1 Chungmu-daero · Mon–Sat 11:00–20:00 · closed Sundays"
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Two words to know",
+          "body": "samseon = loaded with seafood; sacheon = red, spicy, smoky",
+          "cta": "Save this for your Busan trip."
+        }
+      ],
+      "caption": "・Busan old-school Chinese: two kitchens that have been in the old downtown for decades.\n・Oksaenggwan (옥생관), Jung-gu: 66 Daecheong-ro, across from Bosu-dong Book Street. Open since 1951. 11:30–14:30 and 16:00–20:50, closed Tuesdays.\n・Sinheungbanjeom (신흥반점), Seo-gu: 284-1 Chungmu-daero by the Chungmu-dong rotary, a couple of minutes from Jagalchi Station. Mon–Sat 11:00–20:00, break 13:50–16:00, closed Sundays.\n・Visit Busan lists Oksaenggwan's jajangmyeon at ₩6,000, jjamppong ₩8,000 and tangsuyuk ₩23,000. Its listing prints no prices for Sinheungbanjeom.\n・ganjajang is jajang with a freshly stir-fried sauce and a fried egg on top; samseon means extra seafood; sacheon means a red, spicy, smoky sauce.\n\nReviewers describe Oksaenggwan's tangsuyuk as served with the sauce poured over; at Sinheungbanjeom they often mention the white-broth samseon jjamppong and the kkanpunggi. This is a summary of official listings and public visitor reviews, not our own tasting — hours and prices can change.\n\nSource: Visit Busan and Jung-gu official listings (checked 30–31 Dec 2026).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #BusanFood #KoreanChinese #Nampo #KoreaTravel #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/busan-old-school-chinese/",
+      "bio_link_url": "https://go2busan.com/guides/busan-old-school-chinese/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_us&utm_content=20270102",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0102-us",
+        "checked_on": "2026-12-31",
+        "note": "From the live EN guide busan-old-school-chinese (Visit Busan and Jung-gu listings checked 30–31 Dec 2026, plus paraphrased public visitor reviews): Oksaenggwan since 1951, 66 Daecheong-ro, 11:30–14:30/16:00–20:50, closed Tuesdays; prices from Visit Busan listing: jajangmyeon ₩6,000, jjamppong ₩8,000, tangsuyuk ₩23,000. Sinheungbanjeom 284-1 Chungmu-daero, Mon–Sat 11:00–20:00, break 13:50–16:00, closed Sundays, no prices printed. Not a tasting review; recheck hours and prices before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours",
+          "prices",
+          "closed days",
+          "review-based taste notes"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
+    },
+    {
+      "id": "ig-jan27-0105-us",
+      "account": "US",
+      "lang": "en",
+      "design": "v2",
+      "status": "draft",
+      "publish_at_utc": "2027-01-05T17:00:00.000Z",
+      "art": {
+        "type": "ai",
+        "set": "ig-jan27-0105-us-beomeosa",
+        "stylized": true,
+        "prompts": [
+          "A mountain temple entrance with stone steps and a wooden gate in winter, bare trees and a quiet courtyard, no readable signs.",
+          "A green city bus arriving on a hillside road beside a small bus stop in winter, no readable text, no identifiable faces.",
+          "A sizzling platter of duck bulgogi with vegetables on a table, shared dishes around it, no text.",
+          "A bowl of rice topped with mountain greens, seasonal vegetables and a fried egg, no text.",
+          "A golden savoury pancake and a bowl of milky rice wine on a rustic wooden table, no text."
+        ],
+        "credit": "Illustration: AI-generated · Go2Busan"
+      },
+      "cards": [
+        {
+          "cat": "LOCAL GUIDE",
+          "title": "After Beomeosa",
+          "body": "Lunch in the temple foothills: duck, bibimbap, pajeon."
+        },
+        {
+          "cat": "GETTING THERE",
+          "title": "Line 1, Beomeosa Station",
+          "body": "Exit 5 or 7 · walk to the bus stop · bus 90 to the temple"
+        },
+        {
+          "cat": "ORDER",
+          "title": "Duck bulgogi",
+          "body": "A shared dish, usually for two or more — ask about the minimum."
+        },
+        {
+          "cat": "ORDER",
+          "title": "Sanchae bibimbap",
+          "body": "Rice with mountain greens and seasonal vegetables; sauce varies by shop."
+        },
+        {
+          "cat": "TRAVEL TIP",
+          "title": "Names to search",
+          "body": "감나무집 · 둥지 · 산수갑산 come up in local listings.",
+          "cta": "Save this for your Busan trip."
+        }
+      ],
+      "caption": "・After Beomeosa: a slower lunch in the temple foothills.\n・Duck bulgogi (오리불고기) and roast duck are usually shared dishes for two or more — ask about the minimum portion and cooking time when you order.\n・Sanchae bibimbap (산채비빔밥) is rice with mountain greens and seasonal vegetables; the sauce and side dishes differ by shop.\n・Pajeon and makgeolli are common companions. The names 감나무집, 둥지 and 산수갑산 come up in local listings for this area — check a current map for hours.\n・How to get there: Line 1 Beomeosa Station, Exit 5 or 7, walk up the alley to the Beomeosa entrance stop and take bus 90.\n\nBeomeosa sits on the east slope of Geumjeongsan; the temple and the restaurants are spread along hillside roads, so check how you'll get back before you sit down. This is a guide to what's around the temple, not a review of a specific restaurant.\n\nSource: Geumjeong-gu and Visit Busan official listings (checked 31 Dec 2026).\n\nIllustration: AI-generated · Go2Busan\n\n#Busan #BusanTravel #Beomeosa #BusanFood #KoreanFood #KoreaTravel #Go2Busan",
+      "guide_url": "https://go2busan.com/guides/beomeosa-food-guide/",
+      "bio_link_url": "https://go2busan.com/guides/beomeosa-food-guide/?utm_source=instagram&utm_medium=social&utm_campaign=jan2_8_us&utm_content=20270105",
+      "theme": "bright",
+      "verification": {
+        "status": "needs_check",
+        "register": "ig-jan27-0105-us",
+        "checked_on": "2026-12-31",
+        "note": "From the live EN guide beomeosa-food-guide (Geumjeong-gu and Visit Busan listings checked 31 Dec 2026): Line 1 Beomeosa Station exits 5 or 7, bus 90 from the Beomeosa entrance stop; duck bulgogi shared dishes, sanchae bibimbap, pajeon, makgeolli; restaurant names 감나무집, 둥지, 산수갑산 appear in local listings. No prices stated. Recheck hours on a current map before approval.",
+        "issues": [],
+        "flags": [
+          "opening hours (map check)"
+        ],
+        "verified_by": null,
+        "verified_at": null
+      },
+      "approval": {
+        "approved_by": null,
+        "approved_at": null
+      }
     }
   ]
 }
