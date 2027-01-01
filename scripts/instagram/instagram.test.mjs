@@ -101,7 +101,7 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
   const sched = realSchedule;
   const reg = JSON.parse(rf("content/social/instagram/source-register.json", "utf8"));
   const v2 = sched.posts.filter((p) => p.design === "v2");
-  assert.equal(v2.length, 159); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts + 60 Dec 2-21 drafts + 3 Dec 31 New Year's Eve drafts + 27 Dec 22-30 posts
+  assert.equal(v2.length, 167); // 21 launch series + 45 fifteen-day drafts + 3 Nov 28 event drafts + 60 Dec 2-21 drafts + 3 Dec 31 New Year's Eve drafts + 27 Dec 22-30 posts + 8 Jan 2-8 drafts
   for (const p of v2) {
     assert.deepEqual(checkPost(p), [], p.id);
     // Only posts whose topic was fact-checked (verification.verified) may be approved; everything else stays a draft.
@@ -124,6 +124,8 @@ test("v2 series posts are drafts, valid, share backgrounds per topic and have re
       : set.startsWith("ig-dec20-") && set.endsWith("-jp") ? 1
       : set.startsWith("ig-dec20-") && Object.keys(bySet).some((k) => k.startsWith(set.split("-").slice(0, 3).join("-") + "-") && k.endsWith("-jp")) ? 2
       : bySet[`${set}-jp`] ? 2
+      // January 2027 drafts: one locale per art set (each set id ends in -tw, -jp or -us), so a set has one post.
+      : set.startsWith("ig-jan27-") ? 1
       : 3;
     assert.equal(ps.length, expectedCount, set);
     assert.equal(new Set(ps.map((p) => JSON.stringify(p.art.prompts))).size, 1, `${set} backgrounds identical within the art set`);
