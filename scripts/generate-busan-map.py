@@ -13,6 +13,11 @@ AREAS = [
  ('pnu', 'Pusan National University'),
  ('west', 'Gamcheon, Songdo & Saha'),
  ('yeongdo', 'Yeongdo'),
+ ('gwangalli', 'Gwangalli & Millak'),
+ ('namgu', 'Daeyeon & Yongho'),
+ ('east', 'Busan Station & Sujeong'),
+ ('gijang', 'Gijang coast'),
+ ('beomeosa', 'Beomeosa'),
 ]
 CATS = [('food', 'Restaurants'), ('market', 'Markets'), ('cafe', 'Cafés'), ('sight', 'Sights'), ('spa', 'Hot springs')]
 
@@ -57,7 +62,102 @@ P = [
  ('MOMOS Coffee Yeongdo Roastery', '모모스커피 영도 로스터리', 'yeongdo', 'cafe', 'Coffee with the atmosphere of Busan’s old harbor district.', '/guides/busan-coffee-guide/', 'MOMOS COFFEE Yeongdo Roastery Coffee Bar', False),
  ('Park Okhee Halmaejip Original Bokguk', '박옥희할매집원조복국', 'haeundae', 'food', 'A Haeundae bokguk specialist near Dalmaji-gil; confirm fish type and price before ordering.', '/guides/haeundae-food-guide/#bokguk', '박옥희할매집원조복국 부산 해운대구 달맞이길62번길 28', False),
  ('Haeundae Wonjo Halmae Gukbap', '해운대원조할매국밥', 'haeundae', 'food', 'A local-recommended stop for beef and seonji gukbap. Confirm the address at number 33.', '/guides/haeundae-food-guide/#gukbap', '해운대원조할매국밥 부산 해운대구 구남로21번길 33', True),
+ # 2027-01 expansion: places already verified in other Go2Busan guides (address in the guide).
+ # Gwangalli & Millak
+ ('Gwangalli Beach', '광안리해수욕장', 'gwangalli', 'sight', 'The beach facing Gwangan Bridge, with the drone show on Saturday evenings.', '/guides/gwangalli-neighborhood-guide/', '광안리해수욕장', False),
+ ('Yongkangzzie', '융캉찌에', 'gwangalli', 'food', 'A Michelin-listed Taiwanese noodle shop at the entrance to Millak Alley Market (a listing, not a star).', '/guides/gwangalli-neighborhood-guide/#food', '융캉찌에 부산 수영구 광안해변로277번길 10', False),
+ ('THE Bangpaje', 'THE 방파제', 'gwangalli', 'food', 'A multi-floor sashimi and seafood restaurant at the Millak end of the beach, open since 1982.', '/guides/busan-sashimi-restaurants/#the-bangpaje', 'THE 방파제 부산 수영구 광안해변로294번길 24', False),
+ ('Millak Fishermen’s Live Fish Direct Market', '민락어민활어직판장', 'gwangalli', 'market', 'Pick live fish downstairs; ask about weight, preparation and table fees before you agree.', '/guides/gwangalli-neighborhood-guide/#food', '민락어민활어직판장 부산 수영구 광안해변로312번길 60', False),
+ ('Songheonjip', '송헌집', 'gwangalli', 'food', 'Charcoal-grilled tteokgalbi in Millak, added to the Michelin Bib Gourmand list in 2026.', '/guides/busan-michelin-guide-2027/#new-bib-2026', '송헌집 부산 수영구 민락로19번길 18', False),
+ ('Yangkyungoak', '양경옥', 'gwangalli', 'food', 'Cold buckwheat noodles in Millak, named in Michelin’s 2027 pre-release list.', '/guides/busan-michelin-guide-2027/#pre-release-2027', '양경옥 부산 수영구 민락본동로31번길 16', False),
+ ('Anmok', '안목', 'gwangalli', 'food', 'A more contemporary pork-soup shop in Namcheon-dong, on Michelin’s 2024 Bib Gourmand list.', '/guides/busan-local-food-picks/#busan-gukbap', '안목 부산 수영구 광남로22번길 3', False),
+ # Haeundae additions
+ ('Moemiljip', '뫼밀집', 'haeundae', 'food', 'Buckwheat noodles in Marine City, a 2026 Michelin Bib Gourmand addition.', '/guides/busan-michelin-guide-2027/#new-bib-2026', '뫼밀집 부산 해운대구 마린시티3로 23', False),
+ ('Geodae Dwaeji Gukbap', '거대 돼지국밥', 'haeundae', 'food', 'Pork rice soup with a thick broth simmered for more than eight hours, near the start of Dalmaji-gil.', '/guides/busan-michelin-guide-2027/#pre-release-2027', '거대 돼지국밥 부산 해운대구 달맞이길 16-2', False),
+ ('Jyugajeonghyo', '쥬가정효', 'haeundae', 'food', 'A higher-priced Japanese kappo counter on Haeundae-ro, newly listed by Michelin.', '/guides/busan-michelin-guide-2027/#new-labels', '쥬가정효 부산 해운대구 해운대로 620', False),
+ # Seomyeon & Jeonpo
+ ('Yujinok', '유진옥', 'seomyeon', 'food', 'Naengmyeon (cold noodles) in Busanjin-gu, newly listed by Michelin.', '/guides/busan-michelin-guide-2027/#new-labels', '유진옥 부산 부산진구 서전로57번길 7', False),
+ ('Busan Hyoja Gukbap', '부산효자국밥', 'seomyeon', 'food', 'Beef-bone soup on Jeonpo-daero, newly listed by Michelin.', '/guides/busan-michelin-guide-2027/#new-labels', '부산효자국밥 부산 부산진구 전포대로 226-13', False),
+ # Nampo additions
+ ('Yonggwang Hoetjip', '용광횟집', 'nampo', 'food', 'A small evening fish restaurant in the Bosu-dong book-street lanes; the sashimi is whatever fish is in season.', '/guides/busan-sashimi-restaurants/#yonggwang', '용광횟집 부산 중구 보수대로106번길 35', False),
+ ('18 Beon Wandangjip', '18번완당집', 'nampo', 'food', 'A long-running Nampo-dong shop for wantang, dumplings in a clear anchovy broth.', '/guides/busan-local-food-picks/#nampo', '18번완당집 부산 중구 비프광장로 31', False),
+ ('Lee Jae Mo Pizza', '이재모피자', 'nampo', 'food', 'One of Busan’s best-known pizza restaurants, known for its generous cheese. Check the queue system first.', '/guides/busan-local-food-picks/#ijaemo', '이재모피자 부산 중구', False),
+ # Yeongdo additions
+ ('Grazie', '그라치에', 'yeongdo', 'food', 'A small Italian restaurant in Cheonghak-dong with a break in the afternoon.', '/guides/yeongdo-half-day-coastal-route/#where-to-eat', '그라치에 부산 영도구 청학동로 12', False),
+ ('Ttosia', '또시아', 'yeongdo', 'food', 'Taiwanese food just across Yeongdo Bridge from Nampo; closed on Tuesdays per official data.', '/guides/yeongdo-half-day-coastal-route/#where-to-eat', '또시아 부산 영도구 절영로 6', False),
+ ('Huinnyeoul Culture Village', '흰여울문화마을', 'yeongdo', 'sight', 'Cliff-side lanes above the sea. It is a residential area, so keep voices low.', '/guides/huinnyeoul-culture-village/', '흰여울문화마을', False),
+ ('Taejongdae', '태종대', 'yeongdo', 'sight', 'A coastal park at the tip of Yeongdo. Check the Danubi train status before you go.', '/guides/taejongdae-danubi-train-tips/', '태종대유원지', False),
+ # Busan Station & Sujeong
+ ('88 Suyuk', '88돼지집', 'east', 'food', 'A tiny sit-down room in Sujeong Market serving pork-head suyuk since 1989.', '/guides/sujeong-market-pork-head-suyuk/', '88돼지집 부산 동구 진성로9번길 52', False),
+ ('Gogwan Hambak', '고관함박', 'east', 'food', 'A long-running local favourite for Korean-style hambak steak near Busanjin Station.', '/guides/busan-budget-eats/', '고관함박 부산 동구 중앙대로349번길 14', False),
+ # Nam-gu
+ ('Chowon Bokguk', '초원복국', 'namgu', 'food', 'Busan-style pufferfish soup in Daeyeon-dong from a two-generation kitchen.', '/guides/busan-local-food-picks/#chowon-bokguk', '초원복국 부산 남구 황령대로492번길 30', False),
+ ('Hapcheon Gukbapjip', '합천국밥집', 'namgu', 'food', 'A Yongho-dong pork-soup shop on the 2026 Michelin Bib Gourmand list.', '/guides/busan-dwaeji-gukbap-history/', '합천국밥집 부산 남구 용호로 235', False),
+ # West
+ ('Jeongjitgan (Sinpyeong)', '정짓간', 'west', 'food', 'The Sinpyeong pork-soup shop Michelin lists. A different shop with the same name is near Busan Station.', '/guides/busan-michelin-guide-2027/#jeongjitgan', '정짓간 부산 사하구 비봉로 6', False),
+ # Gijang coast
+ ('Gijang Kkeutjip (Jukseong)', '기장끝집 죽성본점', 'gijang', 'food', 'Abalone porridge by the Gijang coast, worth pairing with a northeast-coast day.', '/guides/gijang-kkeutjip-abalone-porridge/', '기장끝집 죽성본점 부산 기장군 기장읍 기장해안로 895', False),
+ ('Gijang Haebyeon Jjippul Gomjangeo', '기장해변짚불곰장어', 'gijang', 'food', 'Straw-fire grilled hagfish in Gonsu village, sold by the two-person portion.', '/guides/busan-local-food-picks/#gijang-hagfish', '기장해변짚불곰장어 부산 기장군 기장읍 공수2길 11', False),
+ ('Haedong Yonggungsa', '해동용궁사', 'gijang', 'sight', 'A seaside temple on the rocks. The steps can be slippery when wet, so wear shoes with grip.', '/guides/haedong-yonggungsa-visit-tips/', '해동용궁사', False),
+ # Beomeosa
+ ('Beomeosa Temple', '범어사', 'beomeosa', 'sight', 'A mountain temple in the north of the city, with duck and sanchae bibimbap restaurants below it.', '/guides/beomeosa-food-guide/#beomeosa', '범어사 부산 금정구', False),
 ]
+
+# Signature dish shown on the card and in the map pin popup: (en, ja, zh-tw).
+# Only dishes the linked guide itself names.
+MENU = {
+ 'Palpal Yangdaechang': ('grilled beef tripe (yangdaechang)', '牛ホルモン焼き（ヤンデチャン）', '烤牛腸（양대창）'),
+ 'Geumsubokguk': ('bokguk (pufferfish soup)', 'ポックク（フグのスープ）', '河豚湯（복국）'),
+ 'Kkang Dwaehu': ('fried pork galbi', '揚げ豚カルビ', '炸豬排骨'),
+ 'Kkangtong Golmok Halmae Yubu Jeongol': ('yubu-jeongol (tofu-pocket hot pot)', 'ユブジョンゴル（油揚げ巾着鍋）', '油豆腐福袋鍋（유부전골）'),
+ 'Nampo Jjukkumi': ('stir-fried jjukkumi (small octopus)', 'チュクミ炒め（小ダコ）', '辣炒小章魚（쭈꾸미）'),
+ 'Mimiru': ('jjajangmyeon and sweet-and-sour pork', 'ジャジャン麺・酢豚', '炸醬麵、糖醋肉'),
+ 'MOMOS Coffee Oncheon Flagship': ('specialty coffee', 'スペシャルティコーヒー', '精品咖啡'),
+ 'Gaemi-jip (Beomil-dong)': ('nakgopsae (octopus, intestine and shrimp hot pot)', 'ナクコプセ（タコ・ホルモン・エビ鍋）', '章魚牛腸蝦鍋（낙곱새）'),
+ '60-Year-Old Traditional Halmae Gukbap': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
+ 'Hoho Chicken House': ('curry-seasoned fried chicken', 'カレー風味のチキン', '咖哩風味炸雞'),
+ 'Tonshou': ('tonkatsu', 'とんかつ', '炸豬排'),
+ 'Yamabento': ('Japanese-style set meal', '日本風定食', '日式定食'),
+ 'Soksihwonhae Daegutang (Songdo)': ('daegutang (codfish soup)', 'テグタン（タラのスープ）', '鱈魚湯（대구탕）'),
+ 'MOMOS Coffee Yeongdo Roastery': ('specialty coffee', 'スペシャルティコーヒー', '精品咖啡'),
+ 'Park Okhee Halmaejip Original Bokguk': ('bokguk (pufferfish soup)', 'ポックク（フグのスープ）', '河豚湯（복국）'),
+ 'Haeundae Wonjo Halmae Gukbap': ('beef gukbap and seonji gukbap', '牛肉クッパ・ソンジクッパ', '牛肉湯飯、牛血湯飯'),
+ 'Yongkangzzie': ('Taiwanese beef noodle soup', '台湾風牛肉麺', '台式牛肉麵（우육탕면）'),
+ 'THE Bangpaje': ('seasonal sashimi set courses', '季節の刺身コース', '當季生魚片套餐'),
+ 'Millak Fishermen’s Live Fish Direct Market': ('live fish, prepared to order', '活魚をその場でさばいてもらう', '現撈活魚、現場處理'),
+ 'Songheonjip': ('charcoal-grilled tteokgalbi', '炭火焼きトッカルビ', '炭烤牛肉餅（떡갈비）'),
+ 'Yangkyungoak': ('cold buckwheat naengmyeon', 'そば粉の冷麺', '蕎麥冷麵'),
+ 'Anmok': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
+ 'Moemiljip': ('buckwheat noodles', 'そば（メミルグクス）', '蕎麥麵'),
+ 'Geodae Dwaeji Gukbap': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
+ 'Jyugajeonghyo': ('Japanese kappo course', '日本料理（割烹）', '日式割烹'),
+ 'Yujinok': ('naengmyeon (cold noodles)', '冷麺', '冷麵'),
+ 'Busan Hyoja Gukbap': ('gomtang (beef-bone soup)', 'コムタン（牛骨スープ）', '牛骨湯（곰탕）'),
+ 'Yonggwang Hoetjip': ('seasonal sashimi with minari', '季節の刺身（セリ添え）', '當季生魚片佐水芹'),
+ '18 Beon Wandangjip': ('wantang (dumplings in clear broth)', 'ワンタン（澄んだスープ）', '餛飩湯（완당）'),
+ 'Lee Jae Mo Pizza': ('cheese-heavy pizza', 'チーズたっぷりのピザ', '大量起司的披薩'),
+ 'Grazie': ('potato gnocchi, squid-ink risotto', 'じゃがいものニョッキ、イカ墨リゾット', '馬鈴薯麵疙瘩、墨魚燉飯'),
+ 'Ttosia': ('braised-beef noodles, kkwobarou (sweet-and-sour pork)', '紅焼牛肉麺、鍋包肉', '紅燒牛肉麵、鍋包肉'),
+ '88 Suyuk': ('pork-head suyuk (boiled pork)', '豚頭肉のスユク', '豬頭肉白切（수육）'),
+ 'Gogwan Hambak': ('hambak steak', 'ハンバーグステーキ', '漢堡排'),
+ 'Chowon Bokguk': ('bokguk (pufferfish soup)', 'ポックク（フグのスープ）', '河豚湯（복국）'),
+ 'Hapcheon Gukbapjip': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
+ 'Jeongjitgan (Sinpyeong)': ('dwaeji-gukbap (pork rice soup)', 'テジクッパ（豚肉スープご飯）', '豬肉湯飯（돼지국밥）'),
+ 'Gijang Kkeutjip (Jukseong)': ('abalone porridge (jeonbokjuk)', 'アワビ粥（チョンボクチュク）', '鮑魚粥（전복죽）'),
+ 'Gijang Haebyeon Jjippul Gomjangeo': ('straw-fire grilled hagfish', 'わら焼きのコムジャンオ（ヌタウナギ）', '稻草烤盲鰻（곰장어）'),
+}
+
+# Pin coordinates: written by scripts/geocode-busan-map.py from OpenStreetMap
+# (Nominatim) and checked against each guide's address. Places without a verified
+# coordinate stay in the list, without a pin.
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+COORDS_PATH = os.path.join(ROOT, 'content', 'maps', 'busan-map-coords.json')
+COORDS = json.load(open(COORDS_PATH, encoding='utf-8')).get('places', {}) if os.path.exists(COORDS_PATH) else {}
+def coord_attrs(name):
+    c = COORDS.get(name)
+    if not c or c.get('status') != 'verified':
+        return ''
+    return f' data-lat="{c["lat"]:.6f}" data-lng="{c["lng"]:.6f}"'
 
 AREA = dict(AREAS); CAT = dict(CATS)
 def q(s): return urllib.parse.quote_plus(s)
@@ -69,12 +169,13 @@ for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
     search = f'https://www.google.com/maps/search/?api=1&query={q(query)}'
     dirs = f'https://www.google.com/maps/dir/?api=1&destination={q(query)}'
     badge = '<span class="g2b-place-badge is-local">Local pick</span>' if local else '<span class="g2b-place-badge">In our guide</span>'
-    cards.append(f'''<li class="g2b-place" id="{pid}" data-area="{area}" data-cat="{cat}" data-query="{e(query)}">
+    menu = f'<p class="g2b-place-menu"><strong>Signature:</strong> {e(MENU[name][0])}</p>' if name in MENU else ''
+    cards.append(f'''<li class="g2b-place" id="{pid}" data-area="{area}" data-cat="{cat}" data-query="{e(query)}"{coord_attrs(name)}>
 <div class="g2b-place-top"><span class="g2b-place-cat">{e(CAT[cat])}</span>{badge}</div>
 <h3>{e(name)} <span lang="ko">{e(ko)}</span></h3>
 <p class="g2b-place-area">{e(AREA[area])}</p>
-<p>{e(why)}</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="{e(guide)}">Read the guide</a></div>
+{menu}<p class="g2b-place-why">{e(why)}</p>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button><button type="button" class="g2b-place-show" data-map-show hidden>Show on map</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>Open in Google Maps</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>Directions</a><a href="{e(guide)}" data-map-guide>Read the guide</a></div>
 </li>''')
     items.append({"@type": "ListItem", "position": i, "name": name, "url": B + guide})
 
@@ -82,9 +183,9 @@ area_chips = '<button type="button" class="is-active" data-filter-area="all" ari
 cat_chips = '<button type="button" class="is-active" data-filter-cat="all" aria-pressed="true">All types</button>' + ''.join(f'<button type="button" data-filter-cat="{k}" aria-pressed="false">{e(v)}</button>' for k, v in CATS)
 
 url = B + '/guides/busan-map/'
-title = 'Busan Map: Local Food, Markets & Sights'
-desc = 'A curated Busan map of the restaurants, markets, cafés and sights in Go2Busan guides, with area filters, Google Maps directions and a link to each guide.'
-h1 = 'Busan Map: Local Food, Markets and Sights from Our Guides'
+title = 'Busan Food Map: Local Restaurants, Markets and Sights'
+desc = f'An interactive Busan food map: {len(P)} restaurants, markets, cafés and sights from Go2Busan guides, with area filters, shareable links and Google Maps directions.'
+h1 = 'Busan Food Map: Restaurants, Markets and Sights from Our Guides'
 page_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "name": h1, "description": desc, "url": url, "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "Go2Busan", "url": B + "/"}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}}
 bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": B + "/"}, {"@type": "ListItem", "position": 2, "name": "Travel guides", "item": B + "/guides/"}, {"@type": "ListItem", "position": 3, "name": "Busan map", "item": url}]}
 
@@ -96,8 +197,7 @@ page = f'''<!doctype html>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{url}"><link rel="alternate" hreflang="ja" href="{B}/ja/guides/busan-map/"><link rel="alternate" hreflang="zh-TW" href="{B}/zh-tw/guides/busan-map/"><link rel="alternate" hreflang="x-default" href="{url}">
-<link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="g2b-maps-embed-key" content="">
+<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/assets/busan-map.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Go2Busan"><meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -112,7 +212,6 @@ page = f'''<!doctype html>
 <style>
 .g2b-map-layout{{display:grid;gap:22px;padding-bottom:64px}}
 .g2b-map-panel{{border:1px solid #dce5ef;border-radius:18px;overflow:hidden;background:#f1f5f9;box-shadow:0 14px 34px rgba(10,25,47,.08)}}
-.g2b-map-frame{{display:block;width:100%;height:min(60vh,460px);border:0}}
 .g2b-map-placeholder{{padding:clamp(22px,4vw,34px);display:grid;gap:13px;min-height:210px;align-content:center}}
 .g2b-map-placeholder p{{margin:0}}
 .g2b-map-load{{justify-self:start;min-height:46px;padding:11px 20px;border-radius:8px;border:0;background:#0a192f;color:#fff;font:inherit;font-weight:700;cursor:pointer}}
@@ -165,18 +264,19 @@ page = f'''<!doctype html>
 <body><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="shell nav-wrap"><a class="brand" href="/"><span class="brand-mark brand-mark-image"><img src="/assets/go2busan-mark.svg" alt=""></span><span>Go2Busan</span></a><nav aria-label="Main navigation"><a href="/guides/">Travel guides</a><a href="/about.html">Our approach</a></nav><div style="display:flex;gap:8px;align-items:center"><a class="language-pill" href="/ja/guides/busan-map/" lang="ja">日本語</a><a class="language-pill" href="/zh-tw/guides/busan-map/" lang="zh-Hant-TW">繁體中文</a></div></div></header>
 <main id="main">
-<section class="article-hero shell"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/guides/">Travel guides</a> / Busan map</div><p class="eyebrow">TRIP PLANNING · MAP</p><h1>{e(h1)}</h1><p class="article-deck">Every place on this map appears in a Go2Busan guide. Filter by area or type, open a place in Google Maps for directions, then read the guide before you go.</p><div class="article-meta"><span>{len(P)} PLACES</span><span>8 AREAS</span><span>CHECK HOURS BEFORE VISITING</span></div></section>
-<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>“Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li><li>Tap “Save” on any place to keep your own list on this device. “Open route in Google Maps” links your saved places in the order you added them, and the page address keeps your filter (for example #area=nampo&amp;cat=food) so you can copy the link and share it.</li></ul></section>
-<div class="shell g2b-map-layout">
+<section class="article-hero shell"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/guides/">Travel guides</a> / Busan map</div><p class="eyebrow">TRIP PLANNING · MAP</p><h1>{e(h1)}</h1><p class="article-deck">Every pin on this map is a place from a Go2Busan guide. Filter by area or type, tap a pin for the signature dish and directions, and copy the link to share your shortlist.</p><div class="article-meta"><span>{len(P)} PLACES</span><span>{len(AREAS)} AREAS</span><span>CHECK HOURS BEFORE VISITING</span></div></section>
+<section class="quick-summary shell" aria-label="How to use this map"><p class="quick-summary-title">How to use this map</p><ul><li>This is a short, curated list, not every venue in Busan. “Local pick” marks places our guides describe as a Busan-based contributor’s recommendation.</li><li>Tap a pin for a short card with the signature dish, the guide and directions. “Directions” opens Google Maps with the place as your destination, so you can choose subway, bus, taxi or walking.</li><li>Hours, prices and queues change. Check the place’s current listing before you travel.</li><li>Tap “Save” on any place to keep your own list on this device. “Open route in Google Maps” links your saved places in the order you added them, and “Copy link to this view” keeps your filter and the place you selected (for example #area=nampo&amp;cat=food&amp;p=place-9), so a friend opens the same view.</li></ul></section>
+<div class="shell g2b-map-layout" data-view="both">
+<div class="g2b-view-toggle" role="group" aria-label="Map or list view"><button type="button" data-view-btn="map" aria-pressed="false">Map</button><button type="button" data-view-btn="list" aria-pressed="false">List</button></div>
 <div class="g2b-map-sticky">
 <div class="g2b-map-panel" data-map-panel>
 <div class="g2b-map-placeholder" data-map-placeholder>
 <p><strong>Interactive map</strong></p>
-<p data-map-status>Loading the map shows Google Maps inside this page. Google may set its own cookies when it loads.</p>
-<button type="button" class="g2b-map-load" data-map-load hidden>Show the interactive map</button>
+<p data-map-status>The interactive map needs JavaScript. Every place below still opens in Google Maps.</p>
 <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Busan" target="_blank" rel="noopener noreferrer">Open Busan in Google Maps</a></p>
 </div>
-<p class="g2b-map-note" data-map-note hidden>Showing: <span data-map-current>Busan</span>. Choose “Show on map” on any place to move the map.</p>
+<p class="g2b-map-note" data-map-note hidden>Showing: <span data-map-current>Busan</span>. Tap a pin, or “Show on map” on any place.</p>
+<p class="g2b-map-privacy">Map tiles load from OpenStreetMap’s servers and set no cookies. “Open in Google Maps” and “Directions” take you to Google, which may set its own cookies. See our <a href="/privacy.html">privacy policy</a>.</p>
 </div>
 </div>
 <div>
@@ -209,6 +309,7 @@ page = f'''<!doctype html>
 </main>
 <footer class="site-footer"><div class="shell footer-inner"><a class="brand footer-brand" href="/"><span class="brand-mark brand-mark-image"><img src="/assets/go2busan-mark.svg" alt=""></span><span>Go2Busan</span></a><div class="footer-links"><a href="/about.html">About</a><a href="/disclosure.html">Disclosure</a><a href="/privacy.html">Privacy</a></div><p>Busan-based perspectives on local food, neighborhoods and independent travel.</p><p class="footer-disclosure"><strong>Affiliate disclosure:</strong> Some links on this site are affiliate links. We may earn a commission at no extra cost to you. <a href="/disclosure.html">Learn more</a>.</p></div></footer>
 <script defer src="/assets/js/analytics.js"></script>
+<script defer src="/assets/vendor/leaflet-1.9.4/leaflet.js"></script>
 <script defer src="/assets/js/busan-map.js"></script>
 </body></html>
 '''

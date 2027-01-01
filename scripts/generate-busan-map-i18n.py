@@ -12,8 +12,23 @@ def grab(name):
     for node in ast.parse(src).body:
         if isinstance(node, ast.Assign) and getattr(node.targets[0], 'id', None) == name:
             return ast.literal_eval(node.value)
-AREAS, CATS, P = grab('AREAS'), grab('CATS'), grab('P')
+AREAS, CATS, P, MENU = grab('AREAS'), grab('CATS'), grab('P'), grab('MENU')
 q = lambda s: urllib.parse.quote_plus(s)
+_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+_CP = os.path.join(_ROOT, 'content', 'maps', 'busan-map-coords.json')
+COORDS = json.load(open(_CP, encoding='utf-8')).get('places', {}) if os.path.exists(_CP) else {}
+def coord_attrs(name):
+    c = COORDS.get(name)
+    if not c or c.get('status') != 'verified':
+        return ''
+    return f' data-lat="{c["lat"]:.6f}" data-lng="{c["lng"]:.6f}"'
+_IDS = {}
+def has_id(path, frag):
+    # Keep a section link only when the localized page really has that id.
+    f = os.path.join(_ROOT, path.strip('/'), 'index.html')
+    if f not in _IDS:
+        _IDS[f] = set(re.findall(r'\sid="([^"]+)"', open(f, encoding='utf-8').read())) if os.path.exists(f) else set()
+    return frag in _IDS[f]
 
 # Localized guide slug for places whose EN guide has a JA/TW counterpart (taken from sitemap.xml alternates).
 # Anything not listed falls back to the English guide, labelled as English.
@@ -26,6 +41,17 @@ LOC = {
  '/guides/pusan-national-university-food-guide/': 'pusan-national-university-food-guide',
  '/guides/bts-in-busan/': 'bts-in-busan',
  '/guides/busan-coffee-guide/': 'busan-coffee-guide',
+ '/guides/busan-michelin-guide-2027/': 'busan-michelin-guide-2027',
+ '/guides/gwangalli-neighborhood-guide/': 'gwangalli-neighborhood-guide',
+ '/guides/busan-sashimi-restaurants/': 'busan-sashimi-restaurants',
+ '/guides/yeongdo-half-day-coastal-route/': 'yeongdo-half-day',
+ '/guides/huinnyeoul-culture-village/': 'huinnyeoul-culture-village',
+ '/guides/taejongdae-danubi-train-tips/': 'taejongdae',
+ '/guides/sujeong-market-pork-head-suyuk/': 'sujeong-market-pork-head-suyuk',
+ '/guides/busan-budget-eats/': 'busan-budget-eats',
+ '/guides/busan-dwaeji-gukbap-history/': 'busan-dwaeji-gukbap-history',
+ '/guides/haedong-yonggungsa-visit-tips/': 'haedong-yonggungsa',
+ '/guides/beomeosa-food-guide/': 'beomeosa-food-guide',
 }
 LOC_BY_LANG = {
  'ja': {'/guides/songdo-beach-local-breakfast/': 'local-food-by-neighborhood'},
@@ -33,6 +59,7 @@ LOC_BY_LANG = {
   '/guides/busan-local-food-picks/': 'busan-local-food-picks',
   '/guides/kkangtong-market-food-guide/': 'kkangtong-market-food-guide',
   '/guides/songdo-beach-local-breakfast/': 'songdo-beach-local-breakfast',
+  '/guides/gijang-kkeutjip-abalone-porridge/': 'gijang-kkeutjip-abalone-porridge',
  },
 }
 # Translate EN section anchors to the actual IDs used by localized pages.
@@ -59,7 +86,7 @@ PLACE_LOC = {
 LANGS = {
  'ja': dict(
   dir='ja', htmllang='ja', locale='ja_JP', gmaps='ja', pill=[('/guides/busan-map/', 'EN', 'en'), ('/zh-tw/guides/busan-map/', '繁體中文', 'zh-Hant-TW')],
-  areas=['海雲台', '西面', '南浦・中区', '東莱・温泉場', '凡一洞', '釜山大学', '甘川・松島・沙下', '影島'],
+  areas=['海雲台', '西面', '南浦・中区', '東莱・温泉場', '凡一洞', '釜山大学', '甘川・松島・沙下', '影島', '広安里・民楽', '大淵・龍湖', '釜山駅・水晶', '機張の海岸', '梵魚寺'],
   cats=['レストラン', '市場', 'カフェ', '見どころ', '温泉'],
   name_overrides={'Park Okhee Halmaejip Original Bokguk': '朴玉姫ハルメチプ元祖ポックク', 'Haeundae Wonjo Halmae Gukbap': '海雲台元祖ハルメクッパ'},
   cat_overrides={'Park Okhee Halmaejip Original Bokguk': 'フグスープ', 'Haeundae Wonjo Halmae Gukbap': 'クッパ'},
@@ -97,21 +124,51 @@ LANGS = {
    '港町の古い雰囲気が残る影島で味わうコーヒー。',
    '魚種によって価格が異なるフグスープ専門店。注文前に魚種と金額を確認してください。',
    '牛肉クッパとソンジクッパの候補。似た店名が近くにあるため、住所の33番地を確認してください。',
+   '広安大橋を正面に望むビーチ。土曜の夜はドローンショーが行われます。',
+   '民楽路地市場の入口にある台湾式の麺料理店。ミシュランガイド掲載店（星・ビブグルマンではありません）。',
+   'ビーチの民楽側にある、1982年創業の刺身・海鮮専門店。複数フロアでコースがあります。',
+   '1階で活魚を選ぶ市場。重さ・調理方法・席料を確認してから決めましょう。',
+   '民楽の炭火焼きトッカルビ。2026年にミシュランのビブグルマンに新たに選ばれました。',
+   '民楽のそば粉冷麺。ミシュランの2027年事前発表リストに名前があります。',
+   '南川洞にある現代的な雰囲気のテジクッパ店。ミシュラン2024ビブグルマン。',
+   'マリンシティのそば店。2026年ビブグルマンの新規選定店。',
+   '8時間以上煮込んだ濃厚スープのテジクッパ。タルマジ道の入口近く。',
+   '海雲台路にある高価格帯の日本料理（割烹）。ミシュランに新たに掲載。',
+   '釜山鎮区の冷麺店。ミシュランに新たに掲載。',
+   '田浦大路の牛骨スープ（コムタン）。ミシュランに新たに掲載。',
+   '宝水洞の古本屋通りにある夜営業の小さな刺身店。刺身はその時期の旬の魚です。',
+   '南浦洞の老舗。澄んだいりこだしのワンタンが名物。',
+   'チーズたっぷりで知られる釜山の人気ピザ店。並び方（受付方法）を先に確認しましょう。',
+   '青鶴洞の小さなイタリアン。午後に休憩時間があります。',
+   '南浦から影島大橋を渡ってすぐの台湾料理店。公式データでは火曜定休。',
+   '海を見下ろす崖沿いの路地。住宅地なので静かに歩きましょう。',
+   '影島の先端にある海岸公園。行く前にダヌビ列車の運行状況を確認してください。',
+   '水晶市場の小さな座敷店。1989年から豚頭肉のスユクを出しています。',
+   '釜山鎮駅近くの、地元で長く愛されるハンバーグステーキ店。',
+   '大淵洞で二代続く、釜山式のフグスープ（ポックク）。',
+   '龍湖洞のテジクッパ店。2026年ミシュランビブグルマン。',
+   'ミシュランが掲載するのは新平の店。釜山駅近くに同名の別店があります。',
+   '機張の海辺で味わうアワビ粥。北東海岸の1日と組み合わせて。',
+   '公須村のわら焼きコムジャンオ（ヌタウナギ）。2人前から注文。',
+   '岩の上に建つ海辺の寺。雨の日は階段が滑りやすいので、滑りにくい靴で。',
+   '市の北部にある山寺。ふもとに鴨料理や山菜ビビンバの店が並びます。',
   ],
-  title='釜山マップ：地元グルメ・市場・見どころ',
-  desc='Go2Busanのガイドで紹介した釜山のレストラン・市場・カフェ・見どころをまとめた地図。エリアと種類で絞り込み、Googleマップのルート案内と各ガイドへのリンクつき。',
-  h1='釜山マップ：ガイドで紹介した地元グルメ・市場・見どころ',
-  deck='このマップの場所はすべてGo2Busanのガイドに登場します。エリアや種類で絞り込み、Googleマップで道順を確認して、行く前にガイドを読んでください。',
-  eyebrow='旅の計画 · マップ', meta=['{n}か所', '8エリア', '訪問前に営業時間を確認'],
+  title='釜山グルメマップ：地元の店・市場・見どころ',
+  desc='Go2Busanのガイドで紹介した釜山の店・市場・カフェ・見どころ{n}か所のインタラクティブ地図。エリアで絞り込み、リンク共有とGoogleマップのルート案内つき。',
+  h1='釜山グルメマップ：ガイドで紹介した店・市場・見どころ',
+  deck='地図のピンはすべてGo2Busanのガイドに登場する場所です。エリアや種類で絞り込み、ピンをタップすると名物とルートが表示されます。リンクをコピーすれば、そのまま友だちと共有できます。',
+  eyebrow='旅の計画 · マップ', meta=['{n}か所', '{a}エリア', '訪問前に営業時間を確認'],
+  menu_idx=1, menu_label='名物：', view_group='地図とリストの切り替え', view_map='地図', view_list='リスト', busan='釜山',
+  privacy_note=('地図タイルはOpenStreetMapのサーバーから読み込まれ、Cookieは設定されません。「Googleマップで開く」「ルート」はGoogleのサイトに移動し、Google独自のCookieが設定される場合があります。詳しくは', 'プライバシーポリシー', 'をご覧ください。'),
   bc=('ホーム', '旅行ガイド', '釜山マップ'), skip='本文へスキップ', nav=('旅行ガイド', 'Go2Busanについて', '旅行ガイド'),
   how='このマップの使い方',
   tips=['厳選した短いリストで、釜山のすべての店を網羅したものではありません。「地元おすすめ」は、ガイドで釜山在住の寄稿者のおすすめとして紹介している場所です。',
-        '「ルート」を押すと、その場所を目的地にしたGoogleマップが開き、地下鉄・バス・タクシー・徒歩から選べます。',
+        'ピンをタップすると、名物・ガイド・ルートをまとめた小さなカードが開きます。「ルート」を押すと、その場所を目的地にしたGoogleマップが開き、地下鉄・バス・タクシー・徒歩から選べます。',
         '営業時間・価格・行列は変わります。出発前に最新の情報を確認してください。',
-        '各場所の「保存」で自分だけのリストを作れます。「Googleマップでルートを開く」は保存した順につながるルートを開きます。ページのアドレスには絞り込み条件（例：#area=nampo&cat=food）が残るので、リンクをコピーして共有できます。'],
-  interactive='インタラクティブマップ', status='マップを読み込むと、このページ内にGoogleマップが表示されます。読み込み時にGoogle独自のCookieが設定される場合があります。',
+        '各場所の「保存」で自分だけのリストを作れます。「Googleマップでルートを開く」は保存した順につながるルートを開きます。「この表示のリンクをコピー」を押すと、絞り込み条件と選んだ場所（例：#area=nampo&cat=food&p=place-9）がそのままリンクに入るので、受け取った人も同じ画面を開けます。'],
+  interactive='インタラクティブマップ', status='インタラクティブマップにはJavaScriptが必要です。下の各スポットからGoogleマップを開けます。',
   loadbtn='インタラクティブマップを表示', openbusan='Googleマップで釜山を開く',
-  note=('表示中：', '。各場所の「地図で表示」を押すと地図が移動します。'),
+  note=('表示中：', '。ピンか、各場所の「地図で表示」をタップしてください。'),
   filt_place='場所を絞り込む', filt_area='エリアで絞り込む', filt_cat='種類で絞り込む', all_areas='すべてのエリア', all_cats='すべての種類',
   save_btn='保存', saved_btn='保存済み ✓', saved_count='保存した場所：{n}', saved_only='保存した場所だけ表示（{n}）', route_btn='Googleマップでルートを開く', clear_btn='クリア',
   saved_hint='各場所の「保存」を押すと、この端末にだけ保存されます。', share_btn='この表示のリンクをコピー',
@@ -123,7 +180,7 @@ LANGS = {
  ),
  'zh-tw': dict(
   dir='zh-tw', htmllang='zh-Hant-TW', locale='zh_TW', gmaps='zh-TW', pill=[('/guides/busan-map/', 'EN', 'en'), ('/ja/guides/busan-map/', '日本語', 'ja')],
-  areas=['海雲臺', '西面', '南浦洞・中區', '東萊・溫泉場', '凡一洞', '釜山大學', '甘川・松島・沙下', '影島'],
+  areas=['海雲臺', '西面', '南浦洞・中區', '東萊・溫泉場', '凡一洞', '釜山大學', '甘川・松島・沙下', '影島', '廣安里・民樂', '大淵・龍湖', '釜山站・水晶', '機張海岸', '梵魚寺'],
   cats=['餐廳', '市場', '咖啡館', '景點', '溫泉'],
   name_overrides={'Park Okhee Halmaejip Original Bokguk': '朴玉姬奶奶家元祖河豚湯', 'Haeundae Wonjo Halmae Gukbap': '海雲台元祖奶奶湯飯'},
   cat_overrides={'Park Okhee Halmaejip Original Bokguk': '河豚湯', 'Haeundae Wonjo Halmae Gukbap': '湯飯'},
@@ -161,21 +218,51 @@ LANGS = {
    '在影島舊港區的氛圍中喝咖啡。',
    '位於尾浦、達摩吉一帶的河豚湯專門店；點餐前請確認魚種與價格。',
    '可選牛肉湯飯或牛血塊湯飯。附近另有相似店名，請確認地址為33號。',
+   '正對廣安大橋的海灘，週六晚上有無人機表演。',
+   '位於民樂巷弄市場入口的台式麵店，列入米其林指南名單（非星級、非必比登）。',
+   '位於海灘民樂端、1982 年開業的生魚片海鮮餐廳，有多層樓座位與套餐。',
+   '在一樓挑選活魚的市場，先問清重量、處理方式與桌位費再決定。',
+   '民樂的炭烤牛肉餅（떡갈비），2026 年新入選米其林必比登。',
+   '民樂的蕎麥冷麵，名列米其林 2027 年預先公布名單。',
+   '南川洞一家較具現代感的豬肉湯飯店，入選米其林 2024 必比登。',
+   '海雲台 Marine City 的蕎麥麵店，2026 年新入選必比登。',
+   '湯頭熬煮超過八小時的濃郁豬肉湯飯，位於迎月路起點附近。',
+   '海雲台路上價位較高的日式割烹，米其林新收錄。',
+   '釜山鎮區的冷麵店，米其林新收錄。',
+   '田浦大路的牛骨湯（곰탕），米其林新收錄。',
+   '寶水洞舊書街巷弄裡的小型晚間生魚片店，生魚片是當季的魚。',
+   '南浦洞老店，招牌是清澈鯷魚高湯的餛飩湯（완당）。',
+   '以大量起司聞名的釜山人氣披薩店，出發前先確認排隊方式。',
+   '青鶴洞的小型義大利餐廳，下午有休息時間。',
+   '從南浦走過影島大橋就到的台灣料理店，官方資料顯示週二公休。',
+   '俯瞰大海的懸崖巷弄。這裡是住宅區，請放低音量。',
+   '影島尖端的海岸公園，出發前請先確認 Danubi 列車的營運狀況。',
+   '水晶市場裡的小店，自 1989 年起供應豬頭肉白切（수육）。',
+   '釜山鎮站附近、長年受在地人喜愛的漢堡排餐廳。',
+   '大淵洞兩代經營的釜山式河豚湯（복국）。',
+   '龍湖洞的豬肉湯飯店，2026 年米其林必比登。',
+   '米其林收錄的是新平這一家；釜山站附近另有一家同名店。',
+   '在機張海邊吃鮑魚粥，適合搭配東北海岸一日遊。',
+   '公須村的稻草烤盲鰻（곰장어），以兩人份起售。',
+   '建在海邊岩石上的寺廟，雨天階梯濕滑，請穿防滑的鞋。',
+   '位於城市北部的山寺，山腳下有鴨肉料理與山菜拌飯餐廳。',
   ],
-  title='釜山地圖：在地美食、市場與景點',
-  desc='整理 Go2Busan 指南中介紹的釜山餐廳、市場、咖啡館與景點，可依地區與類型篩選，附 Google 地圖路線與各篇指南連結。',
-  h1='釜山地圖：指南中的在地美食、市場與景點',
-  deck='這張地圖上的每個地點都出現在 Go2Busan 的指南中。可依地區或類型篩選，用 Google 地圖查看路線，出發前再閱讀指南。',
-  eyebrow='行程規劃 · 地圖', meta=['{n} 個地點', '8 個地區', '出發前請確認營業時間'],
+  title='釜山美食地圖：在地餐廳、市場與景點',
+  desc='Go2Busan 指南收錄的 {n} 個釜山餐廳、市場、咖啡館與景點互動地圖，可依地區篩選、複製連結分享，並附 Google 地圖路線。',
+  h1='釜山美食地圖：指南中的在地餐廳、市場與景點',
+  deck='地圖上的每個圖釘都是 Go2Busan 指南介紹過的地點。可依地區或類型篩選，點選圖釘就能看到招牌菜與路線，複製連結即可分享給朋友。',
+  eyebrow='行程規劃 · 地圖', meta=['{n} 個地點', '{a} 個地區', '出發前請確認營業時間'],
+  menu_idx=2, menu_label='招牌：', view_group='切換地圖與清單', view_map='地圖', view_list='清單', busan='釜山',
+  privacy_note=('地圖圖磚由 OpenStreetMap 伺服器載入，不會設定 Cookie。「在 Google 地圖開啟」與「路線」會前往 Google 網站，Google 可能設定自己的 Cookie。詳見', '隱私權政策', '。'),
   bc=('首頁', '旅遊指南', '釜山地圖'), skip='跳到主要內容', nav=('旅遊指南', '關於 Go2Busan', '旅遊指南'),
   how='如何使用這張地圖',
   tips=['這是精選的簡短清單，並未涵蓋釜山所有店家。「在地推薦」是指南中標示為釜山在地作者推薦的地點。',
-        '點選「路線」會開啟 Google 地圖並以該地點為目的地，可選擇地鐵、公車、計程車或步行。',
+        '點選圖釘會開啟小卡片，顯示招牌菜、指南與路線。點選「路線」會開啟 Google 地圖並以該地點為目的地，可選擇地鐵、公車、計程車或步行。',
         '營業時間、價格與排隊情況會變動，出發前請查看最新資訊。',
-        '點選任一地點的「收藏」即可建立自己的清單。「在 Google 地圖開啟路線」會依收藏順序串起這些地點；頁面網址也會保留篩選條件（例如 #area=nampo&cat=food），方便複製連結分享。'],
-  interactive='互動地圖', status='載入地圖後，Google 地圖會顯示在此頁面內。載入時 Google 可能會設定自己的 Cookie。',
+        '點選任一地點的「收藏」即可建立自己的清單。「在 Google 地圖開啟路線」會依收藏順序串起這些地點；按下「複製這個檢視的連結」，篩選條件與選取的地點（例如 #area=nampo&cat=food&p=place-9）都會放進連結，對方打開就是同一個畫面。'],
+  interactive='互動地圖', status='互動地圖需要 JavaScript。您仍可透過下方各地點開啟 Google 地圖。',
   loadbtn='顯示互動地圖', openbusan='在 Google 地圖開啟釜山',
-  note=('目前顯示：', '。點選任一地點的「在地圖上顯示」即可移動地圖。'),
+  note=('目前顯示：', '。點選圖釘或任一地點的「在地圖上顯示」。'),
   filt_place='篩選地點', filt_area='依地區篩選', filt_cat='依類型篩選', all_areas='所有地區', all_cats='所有類型',
   save_btn='收藏', saved_btn='已收藏 ✓', saved_count='收藏的地點：{n}', saved_only='只顯示收藏的地點（{n}）', route_btn='在 Google 地圖開啟路線', clear_btn='清除',
   saved_hint='點選地點的「收藏」即可加入清單（只儲存在這台裝置）。', share_btn='複製這個檢視的連結',
@@ -193,6 +280,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 STYLE_JA_TW = "\n.g2b-map-layout{display:grid;gap:20px;padding-bottom:48px}\n.g2b-map-panel{border:1px solid rgba(0,0,0,.1);border-radius:16px;overflow:hidden;background:#eef3f2}\n.g2b-map-frame{display:block;width:100%;height:min(60vh,420px);border:0}\n.g2b-map-placeholder{padding:20px;display:grid;gap:12px;min-height:180px;align-content:center}\n.g2b-map-placeholder p{margin:0}\n.g2b-map-load{justify-self:start;min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:#155e57;color:#fff;font:inherit;font-weight:600;cursor:pointer}\n.g2b-map-note{font-size:.9rem;opacity:.8;margin:0;padding:10px 14px;background:#fff}\n.g2b-filters{display:grid;gap:10px}\n.g2b-filter-row{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-filter-row button{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.92rem;cursor:pointer}\n.g2b-filter-row button.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-place-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}\n.g2b-place{border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:14px 16px;background:#fff}\n.g2b-place.is-selected{border-color:#155e57;box-shadow:0 0 0 2px rgba(21,94,87,.25)}\n.g2b-place h3{margin:6px 0 2px;font-size:1.1rem;overflow-wrap:anywhere}\n.g2b-place h3 span{font-weight:400;font-size:.9rem;opacity:.75;word-break:keep-all;display:inline-block}\n.g2b-place p{margin:4px 0}\n.g2b-place-area{font-size:.88rem;opacity:.75}\n.g2b-place-top{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem;text-transform:uppercase;letter-spacing:.04em}\n.g2b-place-badge{padding:2px 8px;border-radius:999px;background:#eef3f2}\n.g2b-place-badge.is-local{background:#fde7c8}\n.g2b-place-actions{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:10px;align-items:center}\n.g2b-place-actions a,.g2b-place-actions button{min-height:40px;display:inline-flex;align-items:center;font:inherit;font-size:.95rem}\n.g2b-place-show{padding:6px 14px;border-radius:999px;border:1px solid #155e57;background:#fff;color:#155e57;font-weight:600;cursor:pointer}\n.g2b-map-count{margin:0;font-size:.92rem}\n.g2b-savedbar{display:grid;gap:8px;border:1px solid rgba(0,0,0,.1);border-radius:14px;padding:12px 14px;background:#fff}\n.g2b-savedbar-count{margin:0;font-size:.9rem;font-weight:600}\n.g2b-savedbar-actions{display:flex;flex-wrap:wrap;gap:8px}\n.g2b-savedbar-btn{min-height:40px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font:inherit;font-size:.9rem;cursor:pointer}\n.g2b-savedbar-btn:disabled{opacity:.55;cursor:not-allowed}\n.g2b-savedbar-btn.is-active{background:#155e57;border-color:#155e57;color:#fff}\n.g2b-savedbar-route{border-color:#155e57;color:#155e57;text-decoration:none}\n.g2b-savedbar-hint{margin:0;font-size:.82rem;opacity:.75;line-height:1.5}\n.g2b-share-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}\n.g2b-map-share{min-height:40px;padding:6px 13px;border-radius:999px;border:1px dashed rgba(0,0,0,.25);background:#fff;font:inherit;font-size:.82rem;cursor:pointer}\n.g2b-map-share-status{font-size:.82rem;color:#155e57}\n.g2b-place-save{padding:6px 14px;border-radius:999px;border:1px solid rgba(0,0,0,.18);background:#fff;font-weight:600;cursor:pointer}\n.g2b-place-save[aria-pressed=\"true\"]{border-color:#155e57;background:#e7f1ef;color:#155e57}\n.g2b-place.is-saved{border-color:#155e57}\n.g2b-map-layout [hidden]{display:none!important}\n@media (max-width:899px){.g2b-filter-row{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;scrollbar-width:thin}.g2b-filter-row button{flex:0 0 auto}}\n@media (min-width:900px){.g2b-map-layout{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start}.g2b-map-sticky{position:sticky;top:84px}.g2b-map-frame{height:560px}}\n"
 
 def build(code, L):
+    L = dict(L, desc=L['desc'].format(n=len(P)))
     locale_page_path = os.path.join(ROOT, L['dir'], 'guides', 'busan-map', 'index.html')
     style = f"<style>{STYLE_JA_TW}</style>"
     assert len(L['why']) == len(P), f'{code}: {len(L["why"])} descriptions for {len(P)} places'
@@ -209,6 +297,8 @@ def build(code, L):
             anchor = guide_fragment
             if has_fragment:
                 anchor = ANCHOR_MAP.get(L['dir'], {}).get(guide_path, {}).get(guide_fragment, guide_fragment)
+            if anchor and not has_id(f"/{L['dir']}/guides/{guide_slug}/", anchor):
+                anchor = None
             suffix = f"#{anchor}" if anchor else ''
             href, lang_attr, label = f"/{L['dir']}/guides/{guide_slug}/{suffix}", '', L['read']
         else:
@@ -220,12 +310,14 @@ def build(code, L):
         area_out = L.get('area_overrides', {}).get(name, L['areas'][ai])
         search = f'https://www.google.com/maps/search/?api=1&query={q(query)}'
         dirs = f'https://www.google.com/maps/dir/?api=1&destination={q(query)}'
-        cards.append(f'''<li class="g2b-place" id="place-{i}" data-area="{area}" data-cat="{cat}" data-query="{e(query)}">
+        mi = L['menu_idx']
+        menu = f'<p class="g2b-place-menu"><strong>{e(L["menu_label"])}</strong> {e(MENU[name][mi])}</p>' if name in MENU and mi is not None else (f'<p class="g2b-place-menu"><strong>{e(L["menu_label"])}</strong> {e(L["menu_text"][name])}</p>' if name in L.get('menu_text', {}) else '')
+        cards.append(f'''<li class="g2b-place" id="place-{i}" data-area="{area}" data-cat="{cat}" data-query="{e(query)}"{coord_attrs(name)}>
 <div class="g2b-place-top"><span class="g2b-place-cat">{e(cat_out)}</span>{badge}</div>
 <h3>{e(name_out)} <span lang="ko">{e(ko)}</span></h3>
 <p class="g2b-place-area">{e(area_out)}</p>
-<p>{e(L['why'][i-1])}</p>
-<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">{e(L['save_btn'])}</button><button type="button" class="g2b-place-show" data-map-show hidden>{e(L['show'])}</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>{e(L['open'])}</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>{e(L['dirs'])}</a><a href="{e(href)}"{lang_attr}>{e(label)}</a></div>
+{menu}<p class="g2b-place-why">{e(L['why'][i-1])}</p>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">{e(L['save_btn'])}</button><button type="button" class="g2b-place-show" data-map-show hidden>{e(L['show'])}</button><a href="{e(search)}" target="_blank" rel="noopener noreferrer" data-map-open>{e(L['open'])}</a><a href="{e(dirs)}" target="_blank" rel="noopener noreferrer" data-map-directions>{e(L['dirs'])}</a><a href="{e(href)}"{lang_attr} data-map-guide>{e(label)}</a></div>
 </li>''')
         items.append({"@type": "ListItem", "position": i, "name": name_out, "url": B + href})
     area_chips = f'<button type="button" class="is-active" data-filter-area="all" aria-pressed="true">{e(L["all_areas"])}</button>' + ''.join(f'<button type="button" data-filter-area="{k}" aria-pressed="false">{e(L["areas"][j])}</button>' for j, (k, _) in enumerate(AREAS))
@@ -233,7 +325,7 @@ def build(code, L):
     page_ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": url + "#page", "name": L['h1'], "description": L['desc'], "url": url, "inLanguage": L['htmllang'], "isPartOf": {"@type": "WebSite", "name": "Go2Busan", "url": B + "/"}, "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": items}}
     bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": L['bc'][0], "item": f"{B}/{L['dir']}/"}, {"@type": "ListItem", "position": 2, "name": L['bc'][1], "item": f"{B}/{L['dir']}/guides/"}, {"@type": "ListItem", "position": 3, "name": L['bc'][2], "item": url}]}
     pills = ''.join(f'<a class="language-pill" href="{h}" lang="{lg}">{t}</a>' for h, t, lg in L['pill'])
-    meta = ''.join(f'<span>{e(m.format(n=len(P)))}</span>' for m in L['meta'])
+    meta = ''.join(f'<span>{e(m.format(n=len(P), a=len(AREAS)))}</span>' for m in L['meta'])
     plan = ''.join(f'<li><a href="/{L["dir"]}/guides/{s}/">{e(t)}</a></li>' for s, t in L['plan_links'])
     tips = ''.join(f'<li>{e(t)}</li>' for t in L['tips'])
     en_n, ja_n, tw_n = L['lang_names']
@@ -245,8 +337,7 @@ def build(code, L):
 <meta name="description" content="{e(L['desc'])}">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="ja" href="{ja_url}"><link rel="alternate" hreflang="zh-TW" href="{tw_url}"><link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="stylesheet" href="/assets/styles.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="g2b-maps-embed-key" content="">
+<link rel="stylesheet" href="/assets/styles.css"><link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/assets/busan-map.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="Go2Busan"><meta property="og:type" content="website"><meta property="og:locale" content="{L['locale']}">
 <meta property="og:title" content="{e(L['title'])}">
 <meta property="og:description" content="{e(L['desc'])}">
@@ -265,16 +356,17 @@ def build(code, L):
 <main id="main">
 <section class="article-hero shell"><div class="breadcrumbs"><a href="/{L['dir']}/">{e(L['bc'][0])}</a> / <a href="/{L['dir']}/guides/">{e(L['bc'][1])}</a> / {e(L['bc'][2])}</div><p class="eyebrow">{e(L['eyebrow'])}</p><h1>{e(L['h1'])}</h1><p class="article-deck">{e(L['deck'])}</p><div class="article-meta">{meta}</div></section>
 <section class="quick-summary shell" aria-label="{e(L['how'])}"><p class="quick-summary-title">{e(L['how'])}</p><ul>{tips}</ul></section>
-<div class="shell g2b-map-layout">
+<div class="shell g2b-map-layout" data-view="both">
+<div class="g2b-view-toggle" role="group" aria-label="{e(L['view_group'])}"><button type="button" data-view-btn="map" aria-pressed="false">{e(L['view_map'])}</button><button type="button" data-view-btn="list" aria-pressed="false">{e(L['view_list'])}</button></div>
 <div class="g2b-map-sticky">
 <div class="g2b-map-panel" data-map-panel>
 <div class="g2b-map-placeholder" data-map-placeholder>
 <p><strong>{e(L['interactive'])}</strong></p>
 <p data-map-status>{e(L['status'])}</p>
-<button type="button" class="g2b-map-load" data-map-load hidden>{e(L['loadbtn'])}</button>
 <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Busan" target="_blank" rel="noopener noreferrer">{e(L['openbusan'])}</a></p>
 </div>
-<p class="g2b-map-note" data-map-note hidden>{e(L['note'][0])}<span data-map-current>Busan</span>{e(L['note'][1])}</p>
+<p class="g2b-map-note" data-map-note hidden>{e(L['note'][0])}<span data-map-current>{e(L['busan'])}</span>{e(L['note'][1])}</p>
+<p class="g2b-map-privacy">{e(L['privacy_note'][0])}<a href="/privacy.html">{e(L['privacy_note'][1])}</a>{e(L['privacy_note'][2])}</p>
 </div>
 </div>
 <div>
@@ -304,6 +396,7 @@ def build(code, L):
 </main>
 <footer class="site-footer"><div class="shell"><p>{e(L['footer_tag'])}</p><div class="footer-links"><a href="/guides/busan-map/">{en_n}</a><a href="/ja/guides/busan-map/">{ja_n}</a><a href="/zh-tw/guides/busan-map/">{tw_n}</a><a href="/about.html">{e(L['about'])}</a><a href="/privacy.html">{e(L['privacy'])}</a> <a href="/disclosure.html">{e(L['disc'])}</a></div></div></footer>
 <script defer src="/assets/js/analytics.js"></script>
+<script defer src="/assets/vendor/leaflet-1.9.4/leaflet.js"></script>
 <script defer src="/assets/js/busan-map.js"></script>
 </body></html>
 '''
