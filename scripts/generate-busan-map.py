@@ -157,6 +157,53 @@ MENU = {
  'Umyongbaek Dwaeji Gukbap': ('dwaeji-gukbap (Busan and Miryang style) and pork suyuk', 'テジクッパ（釜山式・密陽式）と豚肉のスユク', '豬肉湯飯（釜山式、密陽式）與白切豬肉'),
 }
 
+# Food-culture notes, not confirmed venues. No Gaemi-jip branch was found in Beomil-dong
+# (checked 2027-01-01), so place-19 stays in the list as a culture entry with no restaurant
+# search or directions links. Each locale gives its own card copy and guide link.
+CULTURE = {
+ 'Gaemi-jip (Beomil-dong)': {
+  'en': {
+   'query': 'Beomil-dong Jobang nakji food culture Busan',
+   'cat': 'Food culture', 'badge': 'Branch not verified',
+   'name': 'Beomil-dong nakgopsae food culture', 'span': '조방낙지', 'area': 'Beomil-dong · Jobang',
+   'menu_label': 'Dish:', 'menu': 'Busan-style nakgopsae (octopus, beef tripe and shrimp)',
+   'why': 'A neighbourhood food tradition, not a confirmed Gaemi-jip branch. Read the cultural guide before choosing a restaurant.',
+   'guide': '/guides/beomil-dong-nakgopsae/', 'attrs': '', 'read': 'Read the food-culture guide',
+   'map_searches': [('Beomil-dong Busan', 'Open Beomil-dong in Google Maps'), ('nakgopsae Busan', 'Search Busan nakgopsae on Google Maps')],
+  },
+  'ja': {
+   'query': 'Beomil-dong Jobang nakji food culture Busan',
+   'cat': '食文化', 'badge': '支店未確認',
+   'name': '凡一洞のナッコプセ文化', 'span': '조방낙지', 'area': '凡一洞・チョバン',
+   'menu_label': '料理：', 'menu': '釜山式ナッコプセ（タコ・牛ホルモン・エビ）',
+   'why': '地域の食文化を紹介する項目です。凡一洞のケミチプ支店は確認できていません。',
+   'guide': '/ja/guides/beomil-dong-nakgopsae/', 'attrs': '', 'read': '食文化ガイドを読む',
+   'map_searches': [('Beomil-dong Busan', 'Googleマップで凡一洞を開く'), ('nakgopsae Busan', 'Googleマップで釜山のナッコプセを検索')],
+  },
+  'zh-tw': {
+   'query': 'Beomil-dong Jobang nakji food culture Busan',
+   'cat': '飲食文化', 'badge': '分店尚未確認',
+   'name': '凡一洞 낙곱새 飲食文化', 'span': '조방낙지', 'area': '凡一洞・朝紡一帶',
+   'menu_label': '料理：', 'menu': '釜山風味 낙곱새（章魚、牛腸與蝦）',
+   'why': '此項目介紹街區飲食文化，並非已確認的螞蟻家（개미집）凡一洞分店。',
+   'guide': '/zh-tw/guides/beomil-dong-nakgopsae/', 'attrs': '', 'read': '閱讀飲食文化指南',
+   'map_searches': [('Beomil-dong Busan', '在 Google 地圖開啟凡一洞'), ('nakgopsae Busan', '在 Google 地圖搜尋釜山 낙곱새')],
+  },
+  'ko': {
+   'query': '범일동 조방낙지 음식문화 부산',
+   'cat': '음식문화', 'badge': '지점 미확인',
+   'name': '범일동 조방낙지 음식문화', 'span': '', 'area': '범일동 · 조방 일대',
+   'menu_label': '음식:', 'menu': '부산식 낙곱새(낙지·곱창·새우)',
+   'why': '지역 음식문화 소개 항목입니다. 범일동 개미집 지점은 확인되지 않았으며 특정 식당 위치를 안내하지 않습니다.',
+   'guide': '/guides/beomil-dong-nakgopsae/', 'attrs': ' hreflang="en" lang="en"', 'read': '음식문화 가이드 읽기 (영문)',
+   'map_searches': [('범일동 부산', '구글 지도에서 범일동 열기'), ('낙곱새 부산', '구글 지도에서 부산 낙곱새 검색')],
+  },
+ },
+}
+
+def culture_map_links(cul):
+    return ''.join(f'<a href="{e("https://www.google.com/maps/search/?api=1&query=" + q(t))}" target="_blank" rel="noopener noreferrer" data-map-open>{e(label)}</a>' for t, label in cul['map_searches'])
+
 # Pin coordinates: written by scripts/geocode-busan-map.py from OpenStreetMap
 # (Nominatim) and checked against each guide's address. Places without a verified
 # coordinate stay in the list, without a pin.
@@ -176,6 +223,17 @@ cards = []
 items = []
 for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
     pid = f'place-{i}'
+    cul = CULTURE.get(name, {}).get('en')
+    if cul:
+        cards.append(f'''<li class="g2b-place" id="{pid}" data-area="{area}" data-cat="{cat}" data-query="{e(cul['query'])}">
+<div class="g2b-place-top"><span class="g2b-place-cat">{e(cul['cat'])}</span><span class="g2b-place-badge">{e(cul['badge'])}</span></div>
+<h3>{e(cul['name'])} <span lang="ko">{e(cul['span'])}</span></h3>
+<p class="g2b-place-area">{e(cul['area'])}</p>
+<p class="g2b-place-menu"><strong>{e(cul['menu_label'])}</strong> {e(cul['menu'])}</p><p class="g2b-place-why">{e(cul['why'])}</p>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">Save</button>{culture_map_links(cul)}<a href="{e(cul['guide'])}" data-map-guide>{e(cul['read'])}</a></div>
+</li>''')
+        items.append({"@type": "ListItem", "position": i, "name": cul['name'], "url": B + cul['guide']})
+        continue
     search = f'https://www.google.com/maps/search/?api=1&query={q(query)}'
     dirs = f'https://www.google.com/maps/dir/?api=1&destination={q(query)}'
     badge = '<span class="g2b-place-badge is-local">Local pick</span>' if local else '<span class="g2b-place-badge">In our guide</span>'
