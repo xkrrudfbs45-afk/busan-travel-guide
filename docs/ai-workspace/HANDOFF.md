@@ -1,4 +1,4 @@
-## 2027-01-02 18:00 KST — 피클: 광안리 드론쇼 Klook CTA 수정(상품 교체·문구) + 초량갈비 보강 PR (진행 중, PR 번호는 생성 후 갱신)
+## 2027-01-02 18:00 KST — 피클: 광안리 드론쇼 Klook CTA 교체(Yacht Holic 드론쇼 투어) + 초량갈비 보강 PR [#1046](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1046)
 
 - 기준: `main` `b2141c25`(라이브, 사이트맵 435 URL — #1043·#1044·#1045 머지 완료). **main 머지·배포는 하지 않았다.** 열린 PR: 이번 회차 1건(비Draft, base main) + Draft #1020·#1008·#996·#960·#948·#946 그대로.
 - **18:00 실측 (Go2Busan, GA4 `a414338597p561839877`)**:
@@ -15,14 +15,15 @@
   - **메일(go2busan.travel@gmail.com, `newer_than:2d`) 6건**: 짐캐리(`threadId 1a2d0203a80fcaf7`, SENT 1) **답장 없음** · 새 협업·제휴·광고·독자 문의 **0** · Klook Affiliates 뉴스레터(1/1 15:00)·Involve Asia 뉴스레터(12/31)뿐. **임시보관함 3건(더베이101·다이아몬드베이·굿럭컴퍼니) 건드리지 않았다.** 발송·수정 없음.
   - **광안리 드론·공지(18:19 라이브 curl)**: 공식 공지판 최신은 12/22 「2027 카운트다운 도시철도 연장」 그대로 — **오늘 1/2 19:00·21:00 취소·지연 공지 없음, 1월 프로그램 게시 없음**. (수영구 12/29 발표 기준 1/2 「소원 특급 배송」+레이저.)
   - **좋은날 운세 `/admin/` (18:2x, 30일)**: 오늘 **19명·PV 20·0원** / 어제 11명·PV 12·0원 / **30일 743(고유 717)·4,200원·1건**(`intl_en_sin27`·구글) / **누적 1,791명·22,000원·12건**. AI 정상 1.3초 · 30일 손님 AI 호출 12건(해외 무료 6·해외 유료 6) 실패 0. 30일 깔때기: **타로 36→확인창 0 · 신년 5→0 · 이름·작명 1→0**. 신년 단계: /2027 열람 23·띠 누름 1·결과 5·결제 0. 30일 유입: 바로 693·구글 110·스레드(대만) 13·기타 12·광고 2.
-- **이번 회차 Go2Busan PR (브랜치 `content/klook-drone-cta-choryang-galbi-20270102`, base main)** — **CI 확인 필요.**
+- **이번 회차 Go2Busan PR [#1046](https://github.com/xkrrudfbs45-afk/busan-travel-guide/pull/1046)** — 브랜치 `content/klook-drone-cta-choryang-galbi-20270102`, base main (`b2141c25`). **CI 2/2 SUCCESS · CLEAN(머지 대기).**
   - **① 광안리 드론쇼 가이드 Klook CTA 교체·문구 개선 (EN·JA·zh-TW)** — `guides/gwangalli-drone-show-viewing-tips/index.html`(EN 인라인) · `content/affiliate/ja-cta.json` · `content/affiliate/zh-tw-cta.json`(`cta-drone-yacht` id·위치 유지, `en_counterpart` 체크 통과).
     - 목적지 `223315(Yachtpia)` → **`43419(Yacht Holic, 광안리 출발)`**. 문구: EN “See the Saturday drone show from the water” / JA 「土曜のドローンショーを海の上から見る」 / zh-TW「從海上欣賞週六的廣安里無人機秀」. 본문에 확인값만: `[Drone Show Tour]` 패키지 · 1월 토요일(9·16·23·30) US$33.09(2 Jan 2027 확인) · 광안리 해양레저스포츠센터 · 약 50분 · 4.7/5(387리뷰) · 출항시간이 19:00·21:00 공연과 맞는지 확인 · 최소 6명 · 취소 조건 · 악천후 시 공연·크루즈 모두 취소 가능. 버튼 47px(≥44px) · 390px 넘침 0.
     - 배경: 기존 상품 예약 불가 + 기존 문구가 “드론쇼 관람 장소와 다른 상품”이라고 안내 → 실제로는 드론쇼 전용 패키지를 가진 광안리 출발 상품으로 교체.
   - **② 초량갈비 → `busan-station-local-walk` EN·JA·zh-TW** — 새 `h2#choryang-galbi` (섹션 2 草梁 뒤, 섹션 3 南浦 앞). Busan.net(TourAPI 공공데이터, 1/2 확인): 동구 초량로 17-7 · 12:00–22:30(LO 21:00) · **매달 둘째 화요일 휴무** · 양념돼지갈비·생갈비·생삼겹살. 제3자 공개정보(2026-10): 051-467-9276 · 초량역 약 371m·부산역 약 384m(도보 ~7분) · 양념돼지갈비·생갈비·생삼겹살 12,000원·생갈매기살 13,000원·된장찌개 3,000·된장국수 5,000 (‘공식 아님’ 명시) · 1984년 인허가 · 단체석. 공개 후기 요약(문장 복사 0·1인칭 0): 얇은 생갈비가炭火에 빨리 익음, 달짝지근한 양념, 백김치·파장아찌 등 반찬, 된장찌개·된장국수 마무리, 기름 튐(앞치마), 평일 저녁 붐빔, 같은 골목 여러 갈비집 → 간판 확인. 출처 목록에 Busan.net 동구 음식점 목록 링크 추가. **주차·기자명·기사명 미표기.**
   - 검증: build 0 · public-quality **440쪽 0 findings** · seo-audit ERROR 0(기준선 WARN 16) · sitemap-hreflang WARN 3(기준선) · image-credit --strict 0 errors · language-switch 1494/0 · guide-directory pass · inject-affiliate-cta --check OK(214) · Playwright 390×844: 6쪽 200·가로 넘침 0·JS 오류 0.
   - 스크린샷(`/workspace/downloads/`): `go2busan-drone-klook-cta-en-390-20270102.png`·`-ja-`·`-tw-`, `go2busan-choryang-galbi-en-390-20270102.png`·`-ja-`·`-tw-`.
-- **AdSense**: ‘검토 요청’ 미클릭 유지. **SNS**: 승인·발행 없음(18:05 개인 스레드 예약 게시는 별도 루틴). **좋은날 PR**: 이번 회차는 만들지 않음(개선 여력은 다음 회차 후보로).
+- **AdSense**: ‘검토 요청’ 미클릭 유지. **SNS**: 승인·발행 없음(18:05 개인 스레드 예약 게시는 별도 루틴).
+- **좋은날 운세 PR [#241](https://github.com/xkrrudfbs45-afk/joeunnal/pull/241)** — 브랜치 `content/ja-2027-hatsumode-adultday-dondo-20270102`, base main (`edde9cf`). `public/ja/2027/hatsumode/index.html`에 成人の日(2027-01-11 1月第2月曜)·どんど焼き/左義長(小正月 1月15日ごろ, 지역·신사별 차이) 캘린더 2줄 + 새 섹션 + FAQ 1문항(보이는 FAQ·FAQPage JSON-LD 동기화) + 히어로 설명문 한 구절. `あなた`·`당신`·`您` 0건, `api/`·가격·결제·sitemap 무수정. `npm test` **256 pass·0 fail**(신규 `tests/ja-2027-hatsumode-koshogatsu.test.js` 3건). Playwright 390×844 200·넘침 0·JS 오류 0. 스크린샷 `downloads/gooddayunse-hatsumode-ja-390-20270102.png`·`-mid-`·`-faq-`.
 
 ### Claude 남은 일
 1. **이번 회차 PR 리뷰·머지** — 광안리 드론쇼 CTA 3개 언어(Klook 상품 43419 교체)와 초량갈비 3개 언어 섹션 렌더 확인.
