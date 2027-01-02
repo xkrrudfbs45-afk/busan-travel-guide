@@ -13,6 +13,7 @@ def grab(name):
         if isinstance(node, ast.Assign) and getattr(node.targets[0], 'id', None) == name:
             return ast.literal_eval(node.value)
 AREAS, CATS, P, MENU = grab('AREAS'), grab('CATS'), grab('P'), grab('MENU')
+CULTURE = grab('CULTURE')
 q = lambda s: urllib.parse.quote_plus(s)
 _ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 _CP = os.path.join(_ROOT, 'content', 'maps', 'busan-map-coords.json')
@@ -339,7 +340,8 @@ def ko_curated():
     area_by_ko = {p[1]: p[2] for p in P}
     by_area = {}
     for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
-        by_area.setdefault(area, []).append((i, ko, cat))
+        label = CULTURE.get(name, {}).get('ko', {}).get('name', ko)
+        by_area.setdefault(area, []).append((i, label, cat))
     def link(i, ko, area):
         return f'<a href="#area={area}&amp;p=place-{i}">{e(ko)}</a>'
     rows = []
@@ -382,6 +384,19 @@ def build(code, L):
     en_url, ja_url, tw_url = f'{B}/guides/busan-map/', f'{B}/ja/guides/busan-map/', f'{B}/zh-tw/guides/busan-map/'
     cards, items = [], []
     for i, (name, ko, area, cat, why, guide, query, local) in enumerate(P, 1):
+        cul = CULTURE.get(name, {}).get(code)
+        if cul:
+            links = ''.join(f'<a href="{e("https://www.google.com/maps/search/?api=1&query=" + q(t))}" target="_blank" rel="noopener noreferrer" data-map-open>{e(label)}</a>' for t, label in cul['map_searches'])
+            h3 = e(cul['name']) if not cul['span'] else e(cul['name']) + ' <span lang="ko">' + e(cul['span']) + '</span>'
+            cards.append(f'''<li class="g2b-place" id="place-{i}" data-area="{area}" data-cat="{cat}" data-query="{e(cul['query'])}">
+<div class="g2b-place-top"><span class="g2b-place-cat">{e(cul['cat'])}</span><span class="g2b-place-badge">{e(cul['badge'])}</span></div>
+<h3>{h3}</h3>
+<p class="g2b-place-area">{e(cul['area'])}</p>
+<p class="g2b-place-menu"><strong>{e(cul['menu_label'])}</strong> {e(cul['menu'])}</p><p class="g2b-place-why">{e(cul['why'])}</p>
+<div class="g2b-place-actions"><button type="button" class="g2b-place-save" data-place-save aria-pressed="false">{e(L['save_btn'])}</button>{links}<a href="{e(cul['guide'])}"{cul['attrs']} data-map-guide>{e(cul['read'])}</a></div>
+</li>''')
+            items.append({"@type": "ListItem", "position": i, "name": cul['name'], "url": B + cul['guide']})
+            continue
         guide_path, has_fragment, guide_fragment = guide.partition('#')
         place_slug = PLACE_LOC.get(name, {}).get(L['dir'])
         guide_slug = LOC_BY_LANG.get(L['dir'], {}).get(guide_path) or (None if L.get('own_loc_only') else LOC.get(guide_path))
