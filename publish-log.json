@@ -4710,6 +4710,23 @@
       "reply_container_created_at": "2027-01-02T11:01:02.810Z",
       "reply_id": "18108462578532197",
       "reply_error": null
+    },
+    "d59-tw-2": {
+      "status": "published",
+      "attempts": 1,
+      "last_attempt_at": "2027-01-02T12:00:47.803Z",
+      "creation_id": "18088240334504979",
+      "container_created_at": "2027-01-02T12:00:47.803Z",
+      "thread_id": "17998478868071520",
+      "permalink": "https://www.threads.com/@go2busan.tw/post/DhsVAM0kRq7",
+      "published_at": "2027-01-02T12:00:47.803Z",
+      "last_error": null,
+      "reply_attempts": 1,
+      "reply_status": "done",
+      "reply_creation_id": "18088240571504979",
+      "reply_container_created_at": "2027-01-02T12:00:47.803Z",
+      "reply_id": "18066317861546029",
+      "reply_error": null
     }
   }
 }
